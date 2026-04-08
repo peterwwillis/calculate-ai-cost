@@ -1,80 +1,94 @@
 #!/usr/bin/env python
 
+import os
+import json
+import requests
 import pandas as pd
 
-def get_pricing_data():
-    """Consolidates API token costs and subscription limits from the provided PDF."""
-    
-    # API Models (Prices per 1M tokens)
-    api_models = [
-        {"Provider": "OpenAI", "Model": "gpt-5.4", "Input_1M": 2.50, "Output_1M": 15.00},
-        {"Provider": "OpenAI", "Model": "gpt-5.4-mini", "Input_1M": 0.25, "Output_1M": 4.50},
-        {"Provider": "OpenAI", "Model": "gpt-5.4-nano", "Input_1M": 0.20, "Output_1M": 1.25},
-        {"Provider": "OpenAI", "Model": "gpt-4o", "Input_1M": 2.50, "Output_1M": 10.00},
-        {"Provider": "OpenAI", "Model": "gpt-4o-mini", "Input_1M": 0.15, "Output_1M": 0.60},
-        {"Provider": "OpenAI", "Model": "o1", "Input_1M": 15.00, "Output_1M": 60.00},
-        {"Provider": "OpenAI", "Model": "o3-mini", "Input_1M": 1.10, "Output_1M": 4.40},
-        {"Provider": "Anthropic", "Model": "Claude Opus 4.6", "Input_1M": 5.00, "Output_1M": 25.00},
-        {"Provider": "Anthropic", "Model": "Claude Sonnet 4.6", "Input_1M": 3.00, "Output_1M": 15.00},
-        {"Provider": "Anthropic", "Model": "Claude Haiku 4.5", "Input_1M": 1.00, "Output_1M": 5.00},
-        {"Provider": "Anthropic", "Model": "Claude Haiku 3.5", "Input_1M": 0.80, "Output_1M": 4.00},
-    ]
+CACHE_FILE = "openrouter_cache.json"
 
-    # Subscriptions (Limits normalized to Monthly estimated requests)
+def get_openrouter_pricing():
+    """Fetches OpenRouter pricing and uses a local JSON file as a cache."""
+    # 1. Use Cache if it exists
+    if os.path.exists(CACHE_FILE):
+        with open(CACHE_FILE, "r") as f:
+            return json.load(f)
+
+    # 2. Fetch from API if no cache
+    url = "https://openrouter.ai/api/v1/models"
+    response = requests.get(url)
+    response.raise_for_status()
+    data = response.json().get("data", [])
+
+    # 3. Save to Cache
+    with open(CACHE_FILE, "w") as f:
+        json.dump(data, f, indent=4)
+
+    return data
+
+def main():
+    api_data = get_openrouter_pricing()
+
+    # Define models to compare based on the PDF & typical coding workflows
+    target_models = {
+        "anthropic/claude-3.5-sonnet": "Claude 3.5 Sonnet",
+        "anthropic/claude-3-opus": "Claude 3 Opus",
+        "openai/gpt-4o": "GPT-4o",
+        "openai/gpt-4o-mini": "GPT-4o-mini"
+    }
+
+    api_costs = {}
+    # Assume an average coding request: 3000 input, 1000 output
+    in_tokens = 3000
+    out_tokens = 1000
+
+    for model in api_data:
+        model_id = model.get("id")
+        if model_id in target_models:
+            pricing = model.get("pricing", {})
+            prompt_price = float(pricing.get("prompt", 0))
+            completion_price = float(pricing.get("completion", 0))
+
+            # Calculate total cost per request via API
+            cost_per_req = (prompt_price * in_tokens) + (completion_price * out_tokens)
+            api_costs[target_models[model_id]] = cost_per_req
+
+    # Subscription data extracted from PDF limits
     subscriptions = [
-        {"Provider": "Anthropic", "Plan": "Claude Pro", "Cost": 17.00, "Monthly_Limits": 1440},
-        {"Provider": "Anthropic", "Plan": "Claude Max 5x", "Cost": 100.00, "Monthly_Limits": 7200},
-        {"Provider": "GitHub", "Plan": "Copilot Pro", "Cost": 10.00, "Monthly_Limits": 300},
-        {"Provider": "GitHub", "Plan": "Copilot Pro+", "Cost": 39.00, "Monthly_Limits": 1500},
-        {"Provider": "OpenAI", "Plan": "ChatGPT Plus", "Cost": 20.00, "Monthly_Limits": 4752},
-        {"Provider": "OpenCode", "Plan": "Go", "Cost": 10.00, "Monthly_Limits": 126720}
+        {"Plan": "GitHub Copilot Pro", "Cost": 10.00, "Limit": 300, "Comparable API": "GPT-4o"},
+        {"Plan": "GitHub Copilot Pro+", "Cost": 39.00, "Limit": 1500, "Comparable API": "Claude 3 Opus"},
+        {"Plan": "Claude Pro", "Cost": 17.00, "Limit": 1440, "Comparable API": "Claude 3.5 Sonnet"},
+        {"Plan": "Claude Max 5x", "Cost": 100.00, "Limit": 7200, "Comparable API": "Claude 3.5 Sonnet"},
+        {"Plan": "ChatGPT Plus", "Cost": 20.00, "Limit": 4752, "Comparable API": "GPT-4o"},
+        {"Plan": "OpenCode Go", "Cost": 10.00, "Limit": 126720, "Comparable API": "GPT-4o-mini"}
     ]
-    
-    return api_models, subscriptions
 
-def calculate_best_value(budgets, in_tokens=3000, out_tokens=1000):
-    """Calculates and sorts the best plans based on available budget."""
-    api_models, subscriptions = get_pricing_data()
-    
-    for budget in budgets:
-        print(f"\n{'='*50}\n BUDGET: ${budget}.00 \n{'='*50}")
-        results = []
+    results = []
+    for sub in subscriptions:
+        sub_cost_per_req = sub["Cost"] / sub["Limit"]
+        api_model = sub["Comparable API"]
+        api_cost_per_req = api_costs.get(api_model, 0)
 
-        # 1. Calculate Subscription Returns
-        for sub in subscriptions:
-            if budget >= sub["Cost"]:
-                results.append({
-                    "Type": "Subscription",
-                    "Provider": sub["Provider"],
-                    "Plan/Model": sub["Plan"],
-                    "Cost": f"${sub['Cost']:.2f}",
-                    "Total Requests": sub["Monthly_Limits"]
-                })
+        # Calculate what it would cost to hit the subscription's max limit using the API
+        total_api_cost_for_limit = api_cost_per_req * sub["Limit"]
 
-        # 2. Calculate API Returns
-        for api in api_models:
-            # Formula: (Input cost per token * input tokens) + (Output cost per token * output tokens)
-            cost_per_req = (api["Input_1M"] / 1_000_000 * in_tokens) + (api["Output_1M"] / 1_000_000 * out_tokens)
-            
-            if cost_per_req > 0:
-                total_reqs = int(budget / cost_per_req)
-                results.append({
-                    "Type": "API",
-                    "Provider": api["Provider"],
-                    "Plan/Model": api["Model"],
-                    "Cost": f"${cost_per_req:.4f}/req",
-                    "Total Requests": total_reqs
-                })
+        # Determine which path is cheaper for maximum usage
+        cheaper = "API" if total_api_cost_for_limit < sub["Cost"] else "Subscription"
 
-        # 3. Sort and Display
-        df = pd.DataFrame(results)
-        df = df.sort_values(by="Total Requests", ascending=False).reset_index(drop=True)
-        print(df.to_string(index=False))
+        results.append({
+            "Subscription Plan": sub["Plan"],
+            "Monthly Cost ($)": sub["Cost"],
+            "Max Request Limit": sub["Limit"],
+            "Sub Cost per Request ($)": round(sub_cost_per_req, 4),
+            "Comparable API Model": api_model,
+            "API Cost per Request ($)": round(api_cost_per_req, 4),
+            "API Cost for Max Limit ($)": round(total_api_cost_for_limit, 2),
+            "Cheaper Option": cheaper
+        })
+
+    df = pd.DataFrame(results)
+    df.to_csv("pricing_comparison.csv", index=False)
+    print("Files successfully generated: openrouter_cache.json, pricing_comparison.csv")
 
 if __name__ == "__main__":
-    # Define your specific constraints
-    target_budgets = [20, 40, 100]
-    avg_input_tokens = 3000
-    avg_output_tokens = 1000
-    
-    calculate_best_value(target_budgets, avg_input_tokens, avg_output_tokens)
+    main()
