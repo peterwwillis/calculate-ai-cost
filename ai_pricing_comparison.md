@@ -1,5 +1,7 @@
 # AI Pricing Comparison
 
+--
+
 ## OpenAI Model Pricing
 **Prices are per 1M tokens**
 
@@ -46,6 +48,16 @@
 
 ## Subscription Plans
 
+### OpenAI Plans
+
+* **Go**: \$8/month
+* **Plus**: \$20/month
+  * Includes number of local messages\* per 5h:
+    * **GPT-5.4**: 33-168
+    * **GPT-5.4-mini**: 110-560
+    * **GPT-5.3-Codex**: 45-225
+  * *\*The usage limits for local messages and cloud tasks share a five-hour window. Additional weekly limits may apply.*
+
 ### Claude.ai Plans
 * **Claude Pro**: \$17/month.
     * Includes 5x usage vs free tier; quota resets every 5 hours.
@@ -56,7 +68,7 @@
 ### GitHub Copilot
 * **Free**: \$0. Includes 50 agent/chat requests and 2,000 completions per month.
 * **Pro**: \$10/user/month. Includes 300 premium requests and unlimited GPT-5 mini chats.
-* **Pro+**: \$39/user/month. Access to all models and 5x premium requests compared to Pro.
+* **Pro+**: \$39/user/month. Access to all models and 5x premium requests (1500 total) compared to Pro.
 
 ### OpenCode
 * **Go**: \$10/month (\$5 first month).
