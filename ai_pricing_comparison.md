@@ -1,0 +1,75 @@
+# AI Pricing Comparison
+
+## OpenAI Model Pricing
+**Prices are per 1M tokens**
+
+### Flagship Models
+| Model | Short Input | Short Cached | Short Output | Long Input | Long Cached | Long Output |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **gpt-5.4** | \$2.50 | \$0.25 | \$15.00 | \$5.00 | \$0.50 | \$22.50 |
+| **gpt-5.4-mini** | \$0.75 | \$0.075 | \$4.50 | \$5.00 | \$0.50 | \$22.50 |
+| **gpt-5.4-nano** | \$0.20 | \$0.02 | \$1.25 | - | - | - |
+| **gpt-5.4-pro** | \$30.00 | - | \$180.00 | \$60.00 | - | \$270.00 |
+
+* Regional processing (data residency) endpoints incur a **10% uplift** for all gpt-5.4 models.
+
+### Other Models (Selection)
+| Model | Input | Cached Input | Output |
+| :--- | :--- | :--- | :--- |
+| **gpt-5.2** | \$1.75 | \$0.175 | \$14.00 |
+| **gpt-5.2-pro** | \$21.00 | - | \$168.00 |
+| **gpt-5.1 / gpt-5** | \$1.25 | \$0.125 | \$10.00 |
+| **o1-pro** | \$150.00 | - | \$600.00 |
+| **o1** | \$15.00 | \$7.50 | \$60.00 |
+| **o3-mini / o1-mini**| \$1.10 | \$0.55 | \$4.40 |
+
+---
+
+## Anthropic Model Pricing
+**Prices per Million Tokens (MTok)** 
+
+| Model | Base Input | 5m Cache Write | 1h Cache Write | Cache Hits | Output |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Claude Opus 4.6 / 4.5** | \$5 | \$6.25 | \$10 | \$0.50 | \$25 |
+| **Claude Opus 4.1 / 4** | \$15 | \$18.75 | \$30 | \$1.50 | \$75 |
+| **Claude Sonnet 4.6 / 4** | \$3 | \$3.75 | \$6 | \$0.30 | \$15 |
+| **Claude Haiku 4.5** | \$1 | \$1.25 | \$2 | \$0.10 | \$5 |
+
+### Key Anthropic Pricing Modifiers
+* **Batch Processing**: 50% discount on both input and output tokens.
+* **Fast Mode (Opus 4.6)**: 6x standard rates (\$30/MTok input, \$150/MTok output).
+* **Data Residency**: 1.1x multiplier for US-only inference on Opus 4.6 and newer.
+* **Prompt Caching**: Hits cost 10% of the standard input price.
+* **Claude Managed Agents**: Standard token rates plus **\$0.08 per session-hour**.
+
+---
+
+## Subscription Plans
+
+### Claude.ai Plans
+* **Claude Pro**: \$17/month.
+    * Includes 5x usage vs free tier; quota resets every 5 hours.
+* **Claude Max**: \$100/month.
+    * **Max 5x**: 5x more usage per session than Pro.
+    * **Max 20x**: 20x more usage per session than Pro.
+
+### GitHub Copilot
+* **Free**: \$0. Includes 50 agent/chat requests and 2,000 completions per month.
+* **Pro**: \$10/user/month. Includes 300 premium requests and unlimited GPT-5 mini chats.
+* **Pro+**: \$39/user/month. Access to all models and 5x premium requests compared to Pro.
+
+### OpenCode
+* **Go**: \$10/month (\$5 first month).
+    * Limits defined by dollar value: \$12 per 5 hours, \$30/week, and \$60/month.
+* **Zen**: Pay-as-you-go with zero markups.
+    * Requires \$20 initial balance.
+
+---
+
+## OpenCode Go Estimated Usage
+*Estimated request counts per 5-hour cycle based on typical patterns*:
+
+* **MiniMax M2.5**: 20,000 requests.
+* **MiniMax M2.7**: 14,000 requests.
+* **Kimi K2.5**: 1,850 requests.
+* **GLM-5.1**: 880 requests.
