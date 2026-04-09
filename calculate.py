@@ -13,6 +13,7 @@ WORKING_DAYS_PER_MONTH = 22
 WORKING_HOURS_PER_DAY = 8
 WORKING_HOURS_PER_MONTH = WORKING_DAYS_PER_MONTH * WORKING_HOURS_PER_DAY
 BLOCKS_OF_5H_PER_MONTH = WORKING_HOURS_PER_MONTH / 5
+DAILY_BLOCKS_PER_MONTH = WORKING_DAYS_PER_MONTH
 
 # Assumed tokens per request for API cost calculation
 AVG_INPUT_TOKENS = 3000
@@ -42,19 +43,43 @@ def get_subscriptions():
     """Defines subscriptions and calculates the usable monthly requests based on working hours."""
     # Format: Plan Name, Monthly Cost, Limit, Limit Type ('monthly' or 'per_5h')
     raw_subs = [
-        {"name": "GitHub Copilot Free", "cost": 0.00, "limit": 50, "limit_type":    "monthly"},
-        {"name": "GitHub Copilot Pro",  "cost": 10.00,"limit": 300,"limit_type":    "monthly"},
-        {"name": "GitHub Copilot Pro+", "cost": 39.00,"limit": 1500,"limit_type":   "monthly"},
-        {"name": "ChatGPT Plus",        "cost": 20.00, "limit": 33, "limit_type":   "per_5h"},
-        {"name": "Claude Pro",          "cost": 17.00, "limit": 40, "limit_type":   "per_5h"},
-        {"name": "Claude Max 5x",       "cost": 100.00, "limit": 200, "limit_type": "per_5h"},
-        {"name": "OpenCode Go",         "cost": 10.00, "limit": 880, "limit_type":  "per_5h"},
+        {
+            "name": "GitHub Copilot Free",
+            "cost": 0.00,
+            "limit": 50,
+            "limit_type": "monthly",
+        },
+        {
+            "name": "GitHub Copilot Pro",
+            "cost": 10.00,
+            "limit": 300,
+            "limit_type": "monthly",
+        },
+        {
+            "name": "GitHub Copilot Pro+",
+            "cost": 39.00,
+            "limit": 1500,
+            "limit_type": "monthly",
+        },
+        {"name": "ChatGPT Plus", "cost": 20.00, "limit": 33, "limit_type": "per_5h"},
+        {"name": "Claude Pro", "cost": 17.00, "limit": 40, "limit_type": "per_5h"},
+        {"name": "Claude Max 5x", "cost": 100.00, "limit": 200, "limit_type": "per_5h"},
+        {"name": "OpenCode Go", "cost": 10.00, "limit": 880, "limit_type": "per_5h"},
+        {"name": "OpenRouter Free", "cost": 0.00, "limit": 50, "limit_type": "daily"},
+        {
+            "name": "OpenRouter Free ($10+ credits)",
+            "cost": 0.00,
+            "limit": 1000,
+            "limit_type": "daily",
+        },
     ]
 
     subscriptions = []
     for sub in raw_subs:
         if sub["limit_type"] == "per_5h":
             usable_requests = int(sub["limit"] * BLOCKS_OF_5H_PER_MONTH)
+        elif sub["limit_type"] == "daily":
+            usable_requests = int(sub["limit"] * DAILY_BLOCKS_PER_MONTH)
         else:
             usable_requests = sub["limit"]
 

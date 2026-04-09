@@ -17,6 +17,8 @@ The script tracks these subscription plans:
 | Claude Pro | $17 | per_5h | 40 | 5x free tier |
 | Claude Max 5x | $100 | per_5h | 200 | 5x Pro |
 | OpenCode Go | $10 | per_5h | 880 | GLM-5.1 model estimate |
+| OpenRouter Free | $0 | daily | 50 | :free models only |
+| OpenRouter Free ($10+ credits) | $0 | daily | 1000 | :free models only, after $10+ total credits |
 
 ## Calculations
 
@@ -43,6 +45,12 @@ For `monthly` limits (fixed monthly quota):
 usable_requests = limit
 ```
 
+For `daily` limits (fixed daily quota):
+
+```
+usable_requests = limit × 22 (working days/month)
+```
+
 **Cost per request:**
 
 ```
@@ -66,6 +74,14 @@ The script converts `per_5h` limits to monthly equivalents by multiplying by 35.
 1. The 5-hour window is rolling, not fixed to calendar hours
 2. You can burst all requests in fewer than 5 hours, but then wait for the window to reset
 3. Real usage depends on request distribution
+
+### Daily Limits
+
+The script converts daily limits to monthly by multiplying by 22 (working days). This is an **approximation** because:
+
+1. The daily limit is a calendar day, not working days
+2. You could use all requests on weekends too (if you work weekends)
+3. Limits are per calendar day (00:00-23:59), not rolling 24-hour windows
 
 ### Range Values
 

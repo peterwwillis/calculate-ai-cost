@@ -71,9 +71,17 @@
 * **Pro+**: \$39/user/month. Access to all models and 5x premium requests (1500 total) compared to Pro.
 
 ### OpenCode
-* **Go**: \$10/month (\$5 first month)
+* **Go**: $10/month ($5 first month)
 * **Zen**: Pay-as-you-go with zero markups.
-    * Requires \$20 initial balance.
+    * Requires $20 initial balance.
+
+### OpenRouter Free
+* **Free**: $0
+* **Daily Request Limit**:
+    * Base: 50 requests/day (if < $10 in total credits purchased)
+    * Increased: 1,000 requests/day (if ≥ $10 in total credits purchased)
+* **Rate Limit**: 20 RPM
+* Applies to `:free` model variants only.
 
 ---
 
