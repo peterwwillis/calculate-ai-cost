@@ -41,7 +41,7 @@ def get_openrouter_pricing():
 
 def get_subscriptions():
     """Defines subscriptions and calculates the usable monthly requests based on working hours."""
-    # Format: Plan Name, Monthly Cost, Limit, Limit Type ('monthly' or 'per_5h')
+    # Format: Plan Name, Monthly Cost, Limit, Limit Type ('monthly', 'per_5h', 'daily', 'unlimited')
     raw_subs = [
         {
             "name": "GitHub Copilot Free",
@@ -79,6 +79,12 @@ def get_subscriptions():
             "cost": 0.00,
             "limit": 1000,
             "limit_type": "daily",
+        },
+        {
+            "name": "BlackBox Pro (M2.5 unlimited)",
+            "cost": 10.00,
+            "limit": 20000,
+            "limit_type": "per_5h",
         },
     ]
 

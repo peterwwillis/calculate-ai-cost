@@ -65,8 +65,17 @@
     * **Max 5x**: 5x more usage per session than Pro.
     * **Max 20x**: 20x more usage per session than Pro.
 
+### BlackBox AI
+* **Pro**: $10/month.
+    * $20 in credits to any model.
+    * **Unlimited MiniMax-M2.5**: ~704,000 requests/month (20,000/5h × 35.2).
+* **Pro Plus**: $20/month.
+    * $40 in credits + more features.
+* **Pro Max**: $40/month.
+    * $80 in credits + all features.
+
 ### GitHub Copilot
-* **Free**: \$0. Includes 50 agent/chat requests and 2,000 completions per month.
+* **Free**: $0. Includes 50 agent/chat requests and 2,000 completions per month.
 * **Pro**: \$10/user/month. Includes 300 premium requests and unlimited GPT-5 mini chats.
 * **Pro+**: \$39/user/month. Access to all models and 5x premium requests (1500 total) compared to Pro.
 

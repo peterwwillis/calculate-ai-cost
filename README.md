@@ -20,6 +20,7 @@ The script tracks these subscription plans:
 | MiniMax Starter | $10 | per_5h | 1500 | M2.7 model |
 | MiniMax Plus | $20 | per_5h | 4500 | M2.7 model |
 | MiniMax Max | $50 | per_5h | 15000 | M2.7 model |
+| BlackBox Pro (M2.5 unlimited) | $10 | per_5h | 20000 | MiniMax-M2.5 unlimited |
 | OpenRouter Free | $0 | daily | 50 | :free models only |
 | OpenRouter Free ($10+ credits) | $0 | daily | 1000 | :free models only, after $10+ total credits |
 
