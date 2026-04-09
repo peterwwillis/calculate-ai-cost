@@ -84,6 +84,11 @@
 * **Zen**: Pay-as-you-go with zero markups.
     * Requires $20 initial balance.
 
+### Chutes AI
+* **Base**: $3/month. 300 requests/day, $15 monthly cap.
+* **Plus**: $10/month. 2,000 requests/day, $50 monthly cap. Includes frontier models (GLM-5, Kimi K2.5, Qwen 3.5, MiniMax M2.5).
+* **Pro**: $20/month. 5,000 requests/day, $100 monthly cap.
+
 ### MiniMax Token Plan
 * **Starter**: $10/month: 1,500 requests/5h (M2.7)
 * **Plus**: $20/month: 4,500 requests/5h (M2.7), 4,000 chars/day (Speech 2.8), 50 images/day (image-01)

@@ -21,6 +21,9 @@ The script tracks these subscription plans:
 | MiniMax Plus | $20 | per_5h | 4500 | M2.7 model |
 | MiniMax Max | $50 | per_5h | 15000 | M2.7 model |
 | BlackBox Pro (M2.5 unlimited) | $10 | per_5h | 20000 | MiniMax-M2.5 unlimited |
+| Chutes Base | $3 | daily | 300 | |
+| Chutes Plus | $10 | daily | 2000 | Includes frontier models |
+| Chutes Pro | $20 | daily | 5000 | |
 | OpenRouter Free | $0 | daily | 50 | :free models only |
 | OpenRouter Free ($10+ credits) | $0 | daily | 1000 | :free models only, after $10+ total credits |
 

@@ -86,6 +86,9 @@ def get_subscriptions():
             "limit": 20000,
             "limit_type": "per_5h",
         },
+        {"name": "Chutes Base", "cost": 3.00, "limit": 300, "limit_type": "daily"},
+        {"name": "Chutes Plus", "cost": 10.00, "limit": 2000, "limit_type": "daily"},
+        {"name": "Chutes Pro", "cost": 20.00, "limit": 5000, "limit_type": "daily"},
     ]
 
     subscriptions = []
