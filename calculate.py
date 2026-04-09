@@ -174,12 +174,19 @@ def main():
         )
         dict_writer.writeheader()
         for row in results:
+            cost = row["Cost_Per_Request"]
+            if cost == 0:
+                cost_str = "0.0"
+            else:
+                cost_str = f"{cost:.5f}".rstrip("0").rstrip(".")
+                if cost_str == "":
+                    cost_str = "0.0"
             formatted_row = {
                 "Solution": row["Solution"],
                 "Type": row["Type"],
                 "Monthly Cost ($)": row["Monthly_Cost"],
                 "Usable Requests/Month": row["Usable_Requests_Monthly"],
-                "Cost per Request ($)": round(row["Cost_Per_Request"], 5),
+                "Cost per Request ($)": cost_str,
             }
             dict_writer.writerow(formatted_row)
 
