@@ -75,6 +75,11 @@
 * **Zen**: Pay-as-you-go with zero markups.
     * Requires $20 initial balance.
 
+### MiniMax Token Plan
+* **Starter**: $10/month: 1,500 requests/5h (M2.7)
+* **Plus**: $20/month: 4,500 requests/5h (M2.7), 4,000 chars/day (Speech 2.8), 50 images/day (image-01)
+* **Max**: $50/month: 15,000 requests/5h (M2.7), 11,000 chars/day (Speech 2.8), 120 images/day (image-01), 4 songs/day (Music 2.5)
+
 ### OpenRouter Free
 * **Free**: $0
 * **Daily Request Limit**:
