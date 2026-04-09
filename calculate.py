@@ -143,12 +143,27 @@ def main():
     # Sort by Cost per Request (ascending)
     results.sort(key=lambda x: x["Cost_Per_Request"])
 
-    # Write to CSV
-    keys = results[0].keys()
+    keys = [
+        "Solution",
+        "Type",
+        "Monthly Cost ($)",
+        "Usable Requests/Month",
+        "Cost per Request ($)",
+    ]
     with open(CSV_OUTPUT_FILE, "w", newline="", encoding="utf-8") as output_file:
-        dict_writer = csv.DictWriter(output_file, fieldnames=keys)
+        dict_writer = csv.DictWriter(
+            output_file, fieldnames=keys, extrasaction="ignore"
+        )
         dict_writer.writeheader()
-        dict_writer.writerows(results)
+        for row in results:
+            formatted_row = {
+                "Solution": row["Solution"],
+                "Type": row["Type"],
+                "Monthly Cost ($)": row["Monthly_Cost"],
+                "Usable Requests/Month": row["Usable_Requests_Monthly"],
+                "Cost per Request ($)": round(row["Cost_Per_Request"], 5),
+            }
+            dict_writer.writerow(formatted_row)
 
 
 if __name__ == "__main__":
