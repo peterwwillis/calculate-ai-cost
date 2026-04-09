@@ -16,7 +16,7 @@ The script tracks these subscription plans:
 | ChatGPT Plus | $20 | per_5h | 33-168 | Range: 33-168 (GPT-5.4), 110-560 (GPT-5.4-mini); uses lower bound |
 | Claude Pro | $17 | per_5h | 40 | 5x free tier |
 | Claude Max 5x | $100 | per_5h | 200 | 5x Pro |
-| OpenCode Go | $10 | per_5h | 880 | Dollar-based: $12/5h, $30/week, $60/month |
+| OpenCode Go | $10 | per_5h | 880 | GLM-5.1 model estimate |
 
 ## Calculations
 

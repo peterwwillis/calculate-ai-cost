@@ -71,8 +71,7 @@
 * **Pro+**: \$39/user/month. Access to all models and 5x premium requests (1500 total) compared to Pro.
 
 ### OpenCode
-* **Go**: \$10/month (\$5 first month).
-    * Limits defined by dollar value: \$12 per 5 hours, \$30/week, and \$60/month.
+* **Go**: \$10/month (\$5 first month)
 * **Zen**: Pay-as-you-go with zero markups.
     * Requires \$20 initial balance.
 
