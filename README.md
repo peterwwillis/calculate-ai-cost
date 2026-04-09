@@ -1,46 +1,93 @@
-### LLM Pricing & Limits Summary Data
+# AI Pricing Comparison Calculator
 
-**Objective:**
-Create a single Python script that outputs one CSV (`unified_pricing_comparison.csv`). The CSV must contain both Subscriptions and APIs on their own rows, sharing identical columns, to compare the "Effective Cost per Request" across all solutions.
+## Overview
 
-**Assumptions & Constants:**
-* `tokens_per_request`: 3000 Input / 1000 Output (for coding tasks)
-* `working_hours_per_month`: 176 (assuming 8 hours/day, 22 days/month)
-* `rolling_5h_blocks_per_month`: 35.2 (calculated as 176 / 5)
+`calculate.py` is a Python script that compares AI subscription plans against raw API costs to determine the "effective cost per request" for each solution. It outputs a CSV file (`subscription_vs_api_comparison.csv`) sorted from cheapest to most expensive.
 
-**Subscription Data (Plan, Cost/Mo, Limit, Limit_Type):**
-* GitHub Copilot Free: $0.00, 50, `monthly`
-* GitHub Copilot Pro: $10.00, 300, `monthly`
-* GitHub Copilot Pro+: $39.00, 1500, `monthly`
-* ChatGPT Plus: $20.00, 33, `per_5h`
-* Claude Pro: $17.00, 40, `per_5h`
-* Claude Max 5x: $100.00, 200, `per_5h`
-* OpenCode Go: $10.00, 880, `per_5h`
+## Subscription Plans
 
-*Formula for Subscriptions:* `usable_requests` = If limit_type is 'per_5h', multiply Limit by `rolling_5h_blocks_per_month`. Otherwise, use Limit.
-`cost_per_request` = Cost / `usable_requests`
+The script tracks these subscription plans:
 
-**API Data to Fetch & Calculate:**
-* Source: `https://openrouter.ai/api/v1/models` (Use local JSON cache `openrouter_cache.json` to prevent network blocks).
-* Target Models to filter for:
-    * `anthropic/claude-3.5-sonnet`
-    * `anthropic/claude-3-opus`
-    * `openai/gpt-4o`
-    * `openai/gpt-4o-mini`
-    * `google/gemma-4-26b-a4b-it`
-    * `z-ai/glm-5.1`
-* API JSON Schema points: `id`, `name`, `pricing.prompt` (cost per 1 token), `pricing.completion` (cost per 1 token).
+| Plan | Monthly Cost | Limit Type | Limit | Notes |
+| :--- | :--- | :--- | :--- | :--- |
+| GitHub Copilot Free | $0 | monthly | 50 | |
+| GitHub Copilot Pro | $10 | monthly | 300 | |
+| GitHub Copilot Pro+ | $39 | monthly | 1500 | |
+| ChatGPT Plus | $20 | per_5h | 33-168 | Range: 33-168 (GPT-5.4), 110-560 (GPT-5.4-mini); uses lower bound |
+| Claude Pro | $17 | per_5h | 40 | 5x free tier |
+| Claude Max 5x | $100 | per_5h | 200 | 5x Pro |
+| OpenCode Go | $10 | per_5h | 880 | Dollar-based: $12/5h, $30/week, $60/month |
 
-*Formula for APIs:*
-`cost_per_request` = (`pricing.prompt` * 3000) + (`pricing.completion` * 1000)
-`usable_requests` = "Unlimited"
+## Calculations
 
-**Required CSV Columns:**
-1. Solution Name
-2. Type ("Subscription" or "API")
+### Assumptions
+
+* **Working days per month**: 22
+* **Working hours per day**: 8
+* **Working hours per month**: 176 (22 × 8)
+* **5-hour blocks per month**: 35.2 (176 / 5)
+* **Average input tokens per request**: 3,000
+* **Average output tokens per request**: 1,000
+
+### Subscription Formulas
+
+For `per_5h` limits (rolling 5-hour window):
+
+```
+usable_requests = limit × 35.2
+```
+
+For `monthly` limits (fixed monthly quota):
+
+```
+usable_requests = limit
+```
+
+**Cost per request:**
+
+```
+cost_per_request = monthly_cost / usable_requests
+```
+
+### API Formulas
+
+API pricing is fetched from OpenRouter and cached locally (`openrouter_cache.json`). Prices are per 1M tokens.
+
+```
+cost_per_request = (prompt_price × 3000) + (completion_price × 1000)
+```
+
+## Limitations & Approximations
+
+### per_5h Rolling Window
+
+The script converts `per_5h` limits to monthly equivalents by multiplying by 35.2 (working hours/5). This is an **approximation** because:
+
+1. The 5-hour window is rolling, not fixed to calendar hours
+2. You can burst all requests in fewer than 5 hours, but then wait for the window to reset
+3. Real usage depends on request distribution
+
+### Range Values
+
+Some plans have variable limits (e.g., ChatGPT Plus: 33-168 requests per 5h depending on model). The script uses **conservative values** (lower bounds):
+
+| Plan | Script Uses | Notes |
+| :--- | :--- | :--- |
+| ChatGPT Plus | 33/5h | GPT-5.4 lower bound; GPT-5.4-mini allows 110-560 |
+| OpenCode Go | 880/5h | GLM-5.1 model estimate; ranges 880-20,000 |
+
+### Token Estimates
+
+API costs use fixed averages (3000 input / 1000 output). Actual usage varies by task complexity.
+
+## Output
+
+The script outputs `subscription_vs_api_comparison.csv` with columns:
+
+1. Solution
+2. Type (Subscription/API)
 3. Monthly Cost ($)
 4. Usable Requests/Month
 5. Cost per Request ($)
 
-**Sorting:**
-Sort the final combined list of dictionaries ascending by "Cost per Request ($)" before writing to the CSV. Provide fallback hardcoded API data in case the OpenRouter fetch fails.
+Results are sorted ascending by Cost per Request.
