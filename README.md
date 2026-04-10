@@ -125,3 +125,10 @@ The script outputs `subscription_vs_api_comparison.csv` with columns:
 5. Best Possible Cost per Request ($)
 
 Results are sorted ascending by the Best Possible Cost per Request.
+
+---
+
+Some more notes:
+ - [Optimizing API Usage](./Optimizing_API_Usage.md)
+ - [How AI Agents Optimize Cost](./How_AI_Agents_Optimize_Cost.md)
+
