@@ -2,9 +2,11 @@
 
 ## Overview
 
-`calculate.py` is a Python script that compares AI subscription plans against raw API costs to determine the "true value" of each solution for heavy users. By calculating the maximum possible capacity of a subscription and comparing it against the realistic cost of running an autonomous coding agent via API, it outputs the best possible "effective cost per request."
+`calculate.py` is a Python script that compares AI subscription plans against raw API costs to determine the "true value" of each solution for heavy users. By calculating a realistic maximum use of a subscription and comparing it against the realistic cost of running an autonomous coding agent via API, it outputs the best possible "effective cost per request."
 
-It outputs a CSV file (`true_value_comparison.csv`) sorted from cheapest to most expensive cost per request.
+The script outputs a CSV file [subscription_vs_api_comparison.csv](./subscription_vs_api_comparison.csv) sorted from cheapest to most expensive cost per request.
+
+**Note:** there are many assumptions made in this calculation; modify the defaults and recalculate to get a better idea for your use case.
 
 ## Subscription Plans
 
@@ -18,10 +20,10 @@ The script tracks these subscription plans:
 | ChatGPT Plus | $20 | per_5h | 33-168 | Range: 33-168 (GPT-5.4), 110-560 (GPT-5.4-mini); uses lower bound |
 | Claude Pro | $17 | per_5h | 40 | 5x free tier |
 | Claude Max 5x | $100 | per_5h | 200 | 5x Pro |
-| OpenCode Go | $10 | per_5h | 880 | GLM-5.1 model estimate |
-| MiniMax Starter | $10 | per_5h | 1500 | M2.7 model |
-| MiniMax Plus | $20 | per_5h | 4500 | M2.7 model |
-| MiniMax Max | $50 | per_5h | 15000 | M2.7 model |
+| OpenCode Go | $10 | per_5h | 880 | GLM-5.1 model |
+| MiniMax Starter | $10 | per_5h | 1500 | MiniMax M2.7 model |
+| MiniMax Plus | $20 | per_5h | 4500 | MiniMax M2.7 model |
+| MiniMax Max | $50 | per_5h | 15000 | MiniMax M2.7 model |
 | BlackBox Pro (M2.5 unlimited) | $10 | per_5h | 20000 | MiniMax-M2.5 unlimited |
 | Chutes Base | $3 | daily | 300 | |
 | Chutes Plus | $10 | daily | 2000 | Includes frontier models |
@@ -52,16 +54,14 @@ For `per_5h` limits (rolling 5-hour window):
 usable_requests = limit × 35.2
 ```
 
-For `monthly` limits (fixed monthly quota):
-
-```
-usable_requests = limit
-```
-
 For `daily` limits (fixed daily quota):
-
 ```
 usable_requests = limit × 22 (working days/month)
+```
+
+For `monthly` limits (fixed monthly quota):
+```
+usable_requests = limit
 ```
 
 **Cost per request:**

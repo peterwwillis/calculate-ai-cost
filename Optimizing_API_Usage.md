@@ -22,7 +22,7 @@ Power users often highlight an entire directory and hit send. This burns tokens 
 
 You don't need an expensive frontier model to write a regex or explain a console error.
 
-* **The "Brain" vs. The "Typist":** Use a flagship model (like Claude 3.5 Sonnet or o1) to architect the solution or solve complex logical bugs. Once the plan is established, use a fast, cheap model (like Claude 3.5 Haiku or GPT-4o-mini) to actually write out the boilerplate, format the tests, or document the code.  
+* **The "Brain" vs. The "Typist":** Use a flagship model (like Claude 4.6 Opus or GPT-5.3-Codex) to architect the solution or solve complex logical bugs. Once the plan is established, use a fast, cheap model (like Claude 4.6 Haiku or GPT-5-mini) to actually write out the boilerplate, format the tests, or document the code.  
 * **The Math:** Haiku is roughly **1/10th the cost** of Sonnet. Routing just 30% of your simple tasks to a smaller model slashes your monthly bill.
 
 ### **4\. Use the Batch API for Background Work**
