@@ -15,10 +15,10 @@ WORKING_HOURS_PER_MONTH = WORKING_DAYS_PER_MONTH * WORKING_HOURS_PER_DAY
 BLOCKS_OF_5H_PER_MONTH = WORKING_HOURS_PER_MONTH / 5
 DAILY_BLOCKS_PER_MONTH = WORKING_DAYS_PER_MONTH
 
-# Assumed tokens per request for API cost calculation
-AVG_INPUT_TOKENS = 3000
+# Power User Tokens (Kept for accurate API pricing)
+AVG_INPUT_TOKENS = 60000
 AVG_OUTPUT_TOKENS = 1000
-
+CACHE_HIT_RATE = 0.85
 
 def get_openrouter_pricing():
     """Fetches OpenRouter pricing and uses a local JSON file as a cache."""
@@ -43,34 +43,14 @@ def get_subscriptions():
     """Defines subscriptions and calculates the usable monthly requests based on working hours."""
     # Format: Plan Name, Monthly Cost, Limit, Limit Type ('monthly', 'per_5h', 'daily', 'unlimited')
     raw_subs = [
-        {
-            "name": "GitHub Copilot Free",
-            "cost": 0.00,
-            "limit": 50,
-            "limit_type": "monthly",
-        },
-        {
-            "name": "GitHub Copilot Pro",
-            "cost": 10.00,
-            "limit": 300,
-            "limit_type": "monthly",
-        },
-        {
-            "name": "GitHub Copilot Pro+",
-            "cost": 39.00,
-            "limit": 1500,
-            "limit_type": "monthly",
-        },
+        {"name": "GitHub Copilot Free", "cost": 0.00, "limit": 50, "limit_type": "monthly"},
+        {"name": "GitHub Copilot Pro", "cost": 10.00, "limit": 300, "limit_type": "monthly"},
+        {"name": "GitHub Copilot Pro+", "cost": 39.00, "limit": 1500, "limit_type": "monthly"},
         {"name": "ChatGPT Plus", "cost": 20.00, "limit": 33, "limit_type": "per_5h"},
         {"name": "Claude Pro", "cost": 17.00, "limit": 40, "limit_type": "per_5h"},
         {"name": "Claude Max 5x", "cost": 100.00, "limit": 200, "limit_type": "per_5h"},
         {"name": "OpenCode Go", "cost": 10.00, "limit": 880, "limit_type": "per_5h"},
-        {
-            "name": "MiniMax Starter",
-            "cost": 10.00,
-            "limit": 1500,
-            "limit_type": "per_5h",
-        },
+        {"name": "MiniMax Starter", "cost": 10.00, "limit": 1500, "limit_type": "per_5h"},
         {"name": "MiniMax Plus", "cost": 20.00, "limit": 4500, "limit_type": "per_5h"},
         {"name": "MiniMax Max", "cost": 50.00, "limit": 15000, "limit_type": "per_5h"},
         {"name": "OpenRouter Free", "cost": 0.00, "limit": 50, "limit_type": "daily"},
@@ -80,12 +60,7 @@ def get_subscriptions():
             "limit": 1000,
             "limit_type": "daily",
         },
-        {
-            "name": "BlackBox Pro (M2.5 unlimited)",
-            "cost": 10.00,
-            "limit": 20000,
-            "limit_type": "per_5h",
-        },
+        {"name": "BlackBox Pro (M2.5 unlimited)", "cost": 10.00, "limit": 20000, "limit_type": "per_5h"},
         {"name": "Chutes Base", "cost": 3.00, "limit": 300, "limit_type": "daily"},
         {"name": "Chutes Plus", "cost": 10.00, "limit": 2000, "limit_type": "daily"},
         {"name": "Chutes Pro", "cost": 20.00, "limit": 5000, "limit_type": "daily"},
@@ -97,44 +72,50 @@ def get_subscriptions():
             usable_requests = int(sub["limit"] * BLOCKS_OF_5H_PER_MONTH)
         elif sub["limit_type"] == "daily":
             usable_requests = int(sub["limit"] * DAILY_BLOCKS_PER_MONTH)
-        else:
+        elif sub["limit_type"] == "monthly":
             usable_requests = sub["limit"]
+        else:
+            raise Exception
 
-        subscriptions.append(
-            {
-                "plan": sub["name"],
-                "cost": sub["cost"],
-                "usable_requests": usable_requests,
-            }
-        )
+        subscriptions.append({
+            "plan": sub["name"],
+            "cost": sub["cost"],
+            "usable_requests": usable_requests,
+        })
 
     return subscriptions
 
+def calculate_api_cost_per_request(pricing):
+    prompt_price = float(pricing.get("prompt", 0) or 0)
+    completion_price = float(pricing.get("completion", 0) or 0)
+
+    cached_price = pricing.get("prompt_cached", None)
+    if cached_price is None:
+        cached_price = prompt_price * 0.50
+    else:
+        cached_price = float(cached_price)
+
+    cached_tokens = AVG_INPUT_TOKENS * CACHE_HIT_RATE
+    uncached_tokens = AVG_INPUT_TOKENS * (1.0 - CACHE_HIT_RATE)
+
+    return ((uncached_tokens * prompt_price) + (cached_tokens * cached_price) + (AVG_OUTPUT_TOKENS * completion_price))
 
 def main():
     api_models = get_openrouter_pricing()
     subscriptions = get_subscriptions()
-
     results = []
 
     # Add subscriptions
     for sub in subscriptions:
-        cost_per_request = (
-            sub["cost"] / sub["usable_requests"] if sub["usable_requests"] > 0 else 0
-        )
-        results.append(
-            {
-                "Solution": sub["plan"],
-                "Type": "Subscription",
-                "Monthly_Cost": sub["cost"],
-                "Usable_Requests_Monthly": sub["usable_requests"],
-                "Cost_Per_Request": cost_per_request,
-                "Input_Tokens": "-",
-                "Output_Tokens": "-",
-                "Prompt_Price": "-",
-                "Completion_Price": "-",
-            }
-        )
+        cpr = sub["cost"] / sub["usable_requests"] if sub["usable_requests"] > 0 else 0
+        results.append({
+            "Solution": sub["plan"],
+            "Type": "Subscription",
+            "Monthly_Cost": sub["cost"],
+            "Max_Capacity_Per_Month": sub["usable_requests"],
+            "Cost_Per_Request": cpr
+        })
+
 
     # Add all APIs from cache
     for api in api_models:
@@ -149,55 +130,32 @@ def main():
         if prompt_price <= 0 or completion_price <= 0:
             continue
 
-        cost_per_request = (prompt_price * AVG_INPUT_TOKENS) + (
-            completion_price * AVG_OUTPUT_TOKENS
-        )
+        cost_per_req = calculate_api_cost_per_request(pricing)
 
-        results.append(
-            {
-                "Solution": api.get("name", api.get("id", "")),
-                "Type": "API",
-                "Monthly_Cost": 0,
-                "Usable_Requests_Monthly": "Unlimited",
-                "Cost_Per_Request": cost_per_request,
-                "Input_Tokens": AVG_INPUT_TOKENS,
-                "Output_Tokens": AVG_OUTPUT_TOKENS,
-                "Prompt_Price": f"{prompt_price:.10f}".rstrip("0").rstrip("."),
-                "Completion_Price": f"{completion_price:.10f}".rstrip("0").rstrip("."),
-            }
-        )
+        results.append({
+            "Solution": api.get("name", api.get("id", "")),
+            "Type": "API",
+            "Monthly_Cost": 0.0,
+            "Max_Capacity_Per_Month": "Unlimited",
+            "Cost_Per_Request": cost_per_req
+        })
 
     # Sort by Cost per Request (ascending)
     results.sort(key=lambda x: x["Cost_Per_Request"])
 
-    keys = [
-        "Solution",
-        "Type",
-        "Monthly Cost ($)",
-        "Usable Requests/Month",
-        "Cost per Request ($)",
-    ]
-    with open(CSV_OUTPUT_FILE, "w", newline="", encoding="utf-8") as output_file:
-        dict_writer = csv.DictWriter(
-            output_file, fieldnames=keys, extrasaction="ignore"
-        )
-        dict_writer.writeheader()
-        for row in results:
-            cost = row["Cost_Per_Request"]
-            if cost == 0:
-                cost_str = "0.0"
-            else:
-                cost_str = f"{cost:.5f}".rstrip("0").rstrip(".")
-                if cost_str == "":
-                    cost_str = "0.0"
-            formatted_row = {
-                "Solution": row["Solution"],
-                "Type": row["Type"],
-                "Monthly Cost ($)": row["Monthly_Cost"],
-                "Usable Requests/Month": row["Usable_Requests_Monthly"],
-                "Cost per Request ($)": cost_str,
-            }
-            dict_writer.writerow(formatted_row)
+    with open(CSV_OUTPUT_FILE, "w", newline="", encoding="utf-8") as f:
+        writer = csv.writer(f)
+        writer.writerow(["Solution", "Type", "Monthly Cost ($)", "Max Monthly Capacity (Requests)", "Best Possible Cost per Request ($)"])
+        for r in results:
+            writer.writerow([
+                r["Solution"],
+                r["Type"],
+                r["Monthly_Cost"],
+                r["Max_Capacity_Per_Month"],
+                f"{r['Cost_Per_Request']:.6f}"
+            ])
+
+    print("Execution complete.")
 
 
 if __name__ == "__main__":

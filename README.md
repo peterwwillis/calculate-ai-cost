@@ -2,7 +2,9 @@
 
 ## Overview
 
-`calculate.py` is a Python script that compares AI subscription plans against raw API costs to determine the "effective cost per request" for each solution. It outputs a CSV file (`subscription_vs_api_comparison.csv`) sorted from cheapest to most expensive.
+`calculate.py` is a Python script that compares AI subscription plans against raw API costs to determine the "true value" of each solution for heavy users. By calculating the maximum possible capacity of a subscription and comparing it against the realistic cost of running an autonomous coding agent via API, it outputs the best possible "effective cost per request."
+
+It outputs a CSV file (`true_value_comparison.csv`) sorted from cheapest to most expensive cost per request.
 
 ## Subscription Plans
 
@@ -29,19 +31,23 @@ The script tracks these subscription plans:
 
 ## Calculations
 
-### Assumptions
+### Capacity Assumptions
 
 * **Working days per month**: 22
 * **Working hours per day**: 8
 * **Working hours per month**: 176 (22 × 8)
 * **5-hour blocks per month**: 35.2 (176 / 5)
-* **Average input tokens per request**: 3,000
-* **Average output tokens per request**: 1,000
+
+### Power User Token Assumptions (For API Pricing)
+
+To ensure API costs reflect the reality of using an AI coding agent (like Cursor, Aider, or Cline), the script uses a "Heavy Workload Baseline":
+* **Average input tokens per request**: 60,000 (assumes passing a codebase, logs, and chat history)
+* **Average output tokens per request**: 1,000 (typical code refactor generation)
+* **Cache Hit Rate**: 85% (continuous chat sessions reuse the vast majority of context)
 
 ### Subscription Formulas
 
 For `per_5h` limits (rolling 5-hour window):
-
 ```
 usable_requests = limit × 35.2
 ```
@@ -66,10 +72,15 @@ cost_per_request = monthly_cost / usable_requests
 
 ### API Formulas
 
-API pricing is fetched from OpenRouter and cached locally (`openrouter_cache.json`). Prices are per 1M tokens.
+API pricing is fetched from OpenRouter and cached locally (`openrouter_cache.json`). Prices are per 1M tokens. The script automatically accounts for Prompt Caching discounts. If a model does not explicitly expose a cached token price on OpenRouter, the script assumes a conservative 50% discount for the cached portion of the prompt.
 
 ```
-cost_per_request = (prompt_price × 3000) + (completion_price × 1000)
+uncached_tokens = 60000 × 0.15
+cached_tokens = 60000 × 0.85
+
+cost_per_request = (uncached_tokens × prompt_price) +
+                   (cached_tokens × cached_prompt_price) +
+                   (1000 × completion_price)
 ```
 
 ## Limitations & Approximations
@@ -99,9 +110,9 @@ Some plans have variable limits (e.g., ChatGPT Plus: 33-168 requests per 5h depe
 | ChatGPT Plus | 33/5h | GPT-5.4 lower bound; GPT-5.4-mini allows 110-560 |
 | OpenCode Go | 880/5h | GLM-5.1 model estimate; ranges 880-20,000 |
 
-### Token Estimates
+### The "Maximum Capacity" Variable
 
-API costs use fixed averages (3000 input / 1000 output). Actual usage varies by task complexity.
+By dividing the monthly price by the absolute maximum allowable requests, the script calculates the **Best Possible Value** of a subscription. It assumes a power user who perfectly maximizes their quota during working hours.
 
 ## Output
 
@@ -110,7 +121,7 @@ The script outputs `subscription_vs_api_comparison.csv` with columns:
 1. Solution
 2. Type (Subscription/API)
 3. Monthly Cost ($)
-4. Usable Requests/Month
-5. Cost per Request ($)
+4. Max Monthly Capacity (Requests)
+5. Best Possible Cost per Request ($)
 
-Results are sorted ascending by Cost per Request.
+Results are sorted ascending by the Best Possible Cost per Request.
