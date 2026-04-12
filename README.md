@@ -145,7 +145,7 @@ Results are sorted ascending by Best Possible Cost per Request, with ties broken
 
 ---
 
-Some more notes:
+# Notes on efficient LLM use
  - [Optimizing API Usage](./Optimizing_API_Usage.md)
  - [How AI Agents Optimize Cost](./How_AI_Agents_Optimize_Cost.md)
-
+ - [Prompt best practice](https://platform.kimi.ai/docs/guide/prompt-best-practice)
