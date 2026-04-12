@@ -89,6 +89,8 @@ Qwen: Qwen3 Next 80B A3B Thinking,API,0.0,Unlimited,0.004144
 Qwen: Qwen3 Next 80B A3B Instruct,API,0.0,Unlimited,0.004205
 Qwen2.5 72B Instruct,API,0.0,Unlimited,0.004530
 Google: Gemma 4 26B A4B ,API,0.0,Unlimited,0.004540
+"ChatGPT Pro $200 (GPT-5.4-mini, 20x)",Subscription,200.0,42240,0.004735
+"ChatGPT Pro $100 (GPT-5.4-mini, 5x)",Subscription,100.0,21120,0.004735
 Nous: Hermes 4 70B,API,0.0,Unlimited,0.004885
 NousResearch: Hermes 2 Pro - Llama-3 8B,API,0.0,Unlimited,0.004970
 Qwen: Qwen3 VL 30B A3B Instruct,API,0.0,Unlimited,0.005005
@@ -146,6 +148,9 @@ Kimi Allegro,Subscription,99.0,10560,0.009375
 Inception: Mercury 2,API,0.0,Unlimited,0.009375
 Inception: Mercury,API,0.0,Unlimited,0.009375
 Inception: Mercury Coder,API,0.0,Unlimited,0.009375
+"ChatGPT Pro $200 (GPT-5.3-Codex, 20x)",Subscription,200.0,21120,0.009470
+"ChatGPT Pro $100 (GPT-5.3-Codex, 5x)",Subscription,100.0,10560,0.009470
+ChatGPT Plus (GPT-5.4-mini),Subscription,20.0,2112,0.009470
 DeepSeek: DeepSeek V3.2 Exp,API,0.0,Unlimited,0.009725
 Qwen: Qwen Plus 0728 (thinking),API,0.0,Unlimited,0.009750
 Qwen: Qwen Plus 0728,API,0.0,Unlimited,0.009750
@@ -182,6 +187,8 @@ Google: Gemini 2.5 Flash,API,0.0,Unlimited,0.012850
 Qwen: Qwen3.6 Plus,API,0.0,Unlimited,0.013163
 TheDrummer: UnslopNemo 12B,API,0.0,Unlimited,0.014200
 Meta: Llama 3.1 70B Instruct,API,0.0,Unlimited,0.014200
+"ChatGPT Pro $200 (GPT-5.4, 20x)",Subscription,200.0,14080,0.014205
+"ChatGPT Pro $100 (GPT-5.4, 5x)",Subscription,100.0,7040,0.014205
 Claude Max 5x,Subscription,100.0,7040,0.014205
 MoonshotAI: Kimi K2.5,API,0.0,Unlimited,0.014923
 DeepSeek: DeepSeek V3.2 Speciale,API,0.0,Unlimited,0.015000
@@ -198,13 +205,13 @@ Mistral: Devstral Medium,API,0.0,Unlimited,0.015800
 Mistral: Mistral Medium 3,API,0.0,Unlimited,0.015800
 MiniMax: MiniMax M1,API,0.0,Unlimited,0.016000
 ReMM SLERP 13B,API,0.0,Unlimited,0.016175
-ChatGPT Plus,Subscription,20.0,1161,0.017227
 Qwen: Qwen3 235B A22B,API,0.0,Unlimited,0.017517
 Arcee AI: Coder Large,API,0.0,Unlimited,0.018050
 Meta: Llama 3 70B Instruct,API,0.0,Unlimited,0.018335
 Mistral: Mistral Large 3 2512,API,0.0,Unlimited,0.018750
 OpenAI: GPT-3.5 Turbo,API,0.0,Unlimited,0.018750
 Kimi Vivace,Subscription,199.0,10560,0.018845
+ChatGPT Plus (GPT-5.3-Codex),Subscription,20.0,1056,0.018939
 Mistral: Mixtral 8x7B Instruct,API,0.0,Unlimited,0.019170
 DeepSeek: R1 0528,API,0.0,Unlimited,0.019400
 TheDrummer: Skyfall 36B V2,API,0.0,Unlimited,0.019775
@@ -231,6 +238,7 @@ Mancer: Weaver (alpha),API,0.0,Unlimited,0.026875
 Arcee AI: Virtuoso Large,API,0.0,Unlimited,0.027075
 Z.ai: GLM 5,API,0.0,Unlimited,0.027140
 Qwen: Qwen2.5 VL 72B Instruct,API,0.0,Unlimited,0.028400
+ChatGPT Plus (GPT-5.4),Subscription,20.0,704,0.028409
 Morph: Morph V3 Fast,API,0.0,Unlimited,0.028800
 EleutherAI: Llemma 7b,API,0.0,Unlimited,0.028800
 AlfredPros: CodeLLaMa 7B Instruct Solidity,API,0.0,Unlimited,0.028800

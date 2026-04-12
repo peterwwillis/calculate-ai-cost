@@ -86,13 +86,17 @@
 
 ### OpenAI Plans
 
-* **Go**: \$8/month
-* **Plus**: \$20/month
+* **Go**: $8/month
+* **Plus**: $20/month
   * Includes number of local messages\* per 5h:
-    * **GPT-5.4**: 33-168
-    * **GPT-5.4-mini**: 110-560
-    * **GPT-5.3-Codex**: 45-225
+    * **GPT-5.4**: 20-100
+    * **GPT-5.4-mini**: 60-350
+    * **GPT-5.3-Codex**: 30-150
   * *\*The usage limits for local messages and cloud tasks share a five-hour window. Additional weekly limits may apply.*
+* **Pro $100 (5x)**: $100/month. GPT-5.4: 200-1000, GPT-5.4-mini: 600-3500, GPT-5.3-Codex: 300-1500 per 5h.
+* **Pro $200 (20x)**: $200/month. GPT-5.4: 400-2000, GPT-5.4-mini: 1200-7000, GPT-5.3-Codex: 600-3000 per 5h.
+
+(sources: [1](https://developers.openai.com/codex/pricing) [2](https://help.openai.com/en/articles/20001106-codex-rate-card))
 
 ### Claude.ai Plans
 * **Claude Pro**: \$17/month.

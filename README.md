@@ -17,7 +17,15 @@ The script tracks these subscription plans:
 | GitHub Copilot Free | $0 | monthly | 50 | |
 | GitHub Copilot Pro | $10 | monthly | 300 | |
 | GitHub Copilot Pro+ | $39 | monthly | 1500 | |
-| ChatGPT Plus | $20 | per_5h | 33 | Lower bound (GPT-5.4); GPT-5.4-mini allows 110-560 |
+| ChatGPT Plus (GPT-5.4) | $20 | per_5h | 20 | |
+| ChatGPT Plus (GPT-5.4-mini) | $20 | per_5h | 60 | |
+| ChatGPT Plus (GPT-5.3-Codex) | $20 | per_5h | 30 | |
+| ChatGPT Pro $100 (GPT-5.4, 5x) | $100 | per_5h | 200 | |
+| ChatGPT Pro $100 (GPT-5.4-mini, 5x) | $100 | per_5h | 600 | |
+| ChatGPT Pro $100 (GPT-5.3-Codex, 5x) | $100 | per_5h | 300 | |
+| ChatGPT Pro $200 (GPT-5.4, 20x) | $200 | per_5h | 400 | |
+| ChatGPT Pro $200 (GPT-5.4-mini, 20x) | $200 | per_5h | 1200 | |
+| ChatGPT Pro $200 (GPT-5.3-Codex, 20x) | $200 | per_5h | 600 | |
 | Claude Pro | $17 | per_5h | 40 | 5x free tier |
 | Claude Max 5x | $100 | per_5h | 200 | 5x Pro |
 | OpenCode Go | $10 | per_5h | 880 | GLM-5.1 model |
@@ -116,7 +124,7 @@ Some plans have variable limits (e.g., ChatGPT Plus: 33-168 requests per 5h depe
 
 | Plan | Script Uses | Notes |
 | :--- | :--- | :--- |
-| ChatGPT Plus | 33/5h | GPT-5.4 lower bound; GPT-5.4-mini allows 110-560 |
+| ChatGPT Plus (GPT-5.4) | 20/5h | GPT-5.4 lower bound; GPT-5.4-mini allows 60-350, Codex allows 30-150 |
 | OpenCode Go | 880/5h | GLM-5.1 model estimate; ranges 880-20,000 |
 
 ### The "Maximum Capacity" Variable
