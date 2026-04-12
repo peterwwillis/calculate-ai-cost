@@ -17,19 +17,28 @@ The script tracks these subscription plans:
 | GitHub Copilot Free | $0 | monthly | 50 | |
 | GitHub Copilot Pro | $10 | monthly | 300 | |
 | GitHub Copilot Pro+ | $39 | monthly | 1500 | |
-| ChatGPT Plus | $20 | per_5h | 33-168 | Range: 33-168 (GPT-5.4), 110-560 (GPT-5.4-mini); uses lower bound |
+| ChatGPT Plus | $20 | per_5h | 33 | Lower bound (GPT-5.4); GPT-5.4-mini allows 110-560 |
 | Claude Pro | $17 | per_5h | 40 | 5x free tier |
 | Claude Max 5x | $100 | per_5h | 200 | 5x Pro |
 | OpenCode Go | $10 | per_5h | 880 | GLM-5.1 model |
-| MiniMax Starter | $10 | per_5h | 1500 | MiniMax M2.7 model |
-| MiniMax Plus | $20 | per_5h | 4500 | MiniMax M2.7 model |
-| MiniMax Max | $50 | per_5h | 15000 | MiniMax M2.7 model |
-| BlackBox Pro (M2.5 unlimited) | $10 | per_5h | 20000 | MiniMax-M2.5 unlimited |
-| Chutes Base | $3 | daily | 300 | |
-| Chutes Plus | $10 | daily | 2000 | Includes frontier models |
-| Chutes Pro | $20 | daily | 5000 | |
+| MiniMax Starter | $10 | per_5h | 1500 | |
+| MiniMax Plus | $20 | per_5h | 4500 | |
+| MiniMax Max | $50 | per_5h | 15000 | |
+| BlackBox Pro (M2.5 unlimited) | $10 | per_5h | 20000 | |
 | OpenRouter Free | $0 | daily | 50 | :free models only |
 | OpenRouter Free ($10+ credits) | $0 | daily | 1000 | :free models only, after $10+ total credits |
+| Chutes Base | $3 | daily | 300 | |
+| Chutes Plus | $10 | daily | 2000 | |
+| Chutes Pro | $20 | daily | 5000 | |
+| Kimi Adagio | $0 | per_5h | 300 | |
+| Kimi Moderato | $19 | per_5h | 300 | |
+| Kimi Allegretto | $39 | per_5h | 300 | |
+| Kimi Allegro | $99 | per_5h | 300 | |
+| Kimi Vivace | $199 | per_5h | 300 | |
+| Alibaba Cloud Studio Pro | $50 | per_5h | 6000 | |
+| Z.ai Lite | $18 | per_5h | 80 | |
+| Z.ai Pro | $72 | per_5h | 400 | |
+| Z.ai Max | $160 | per_5h | 1600 | |
 
 ## Calculations
 
@@ -124,7 +133,7 @@ The script outputs `subscription_vs_api_comparison.csv` with columns:
 4. Max Monthly Capacity (Requests)
 5. Best Possible Cost per Request ($)
 
-Results are sorted ascending by the Best Possible Cost per Request.
+Results are sorted ascending by Best Possible Cost per Request, with ties broken by Max Monthly Capacity (descending).
 
 ---
 
