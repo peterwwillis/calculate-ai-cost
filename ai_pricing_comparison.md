@@ -148,6 +148,11 @@ Models: GLM-5.1, GLM-5-Turbo, GLM-4.7, GLM-4.5-Air. Works with Claude Code, Clin
 
 *Note*: GLM-5.1 and GLM-5-Turbo consume at 3x during peak hours (14:00-18:00 UTC+8) and 2x off-peak. Limited-time benefit: 1x during off-peak through end of April. GLM-4.7 is comparable to Claude Sonnet-level; GLM-5.1 is comparable to Claude Opus-level.
 
+### Alibaba Cloud Model Studio Coding Plan
+Models: qwen3.5-plus (vision), kimi-k2.5 (vision), glm-5, MiniMax-M2.5, qwen3-max, qwen3-coder-next, qwen3-coder-plus, glm-4.7. Works with Claude Code, Codex, OpenCode, OpenClaw, Cline, Cursor, Qwen Code, Kilo Code, and more. Lite plan no longer accepts new subscribers (existing users keep access).
+
+* **Pro**: $50/month. 6,000 requests/5h (sliding window), 45,000 requests/week, 90,000 requests/month.
+
 ### MiniMax Token Plan
 * **Starter**: $10/month: 1,500 requests/5h (M2.7)
 * **Plus**: $20/month: 4,500 requests/5h (M2.7), 4,000 chars/day (Speech 2.8), 50 images/day (image-01)

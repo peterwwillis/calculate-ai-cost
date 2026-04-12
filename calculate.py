@@ -69,6 +69,7 @@ def get_subscriptions():
         {"name": "Kimi Allegretto", "cost": 39.00, "limit": 300, "limit_type": "per_5h"},
         {"name": "Kimi Allegro", "cost": 99.00, "limit": 300, "limit_type": "per_5h"},
         {"name": "Kimi Vivace", "cost": 199.00, "limit": 300, "limit_type": "per_5h"},
+        {"name": "Alibaba Cloud Studio Pro", "cost": 50.00, "limit": 6000, "limit_type": "per_5h"},
         {"name": "Z.ai Lite", "cost": 18.00, "limit": 80, "limit_type": "per_5h"},
         {"name": "Z.ai Pro", "cost": 72.00, "limit": 400, "limit_type": "per_5h"},
         {"name": "Z.ai Max", "cost": 160.00, "limit": 1600, "limit_type": "per_5h"},
