@@ -149,8 +149,7 @@ def main():
             "Cost_Per_Request": cost_per_req
         })
 
-    # Sort by Cost per Request (ascending)
-    results.sort(key=lambda x: x["Cost_Per_Request"])
+    results.sort(key=lambda x: (x["Cost_Per_Request"], -x["Max_Capacity_Per_Month"] if isinstance(x["Max_Capacity_Per_Month"], int) else 0))
 
     with open(CSV_OUTPUT_FILE, "w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
