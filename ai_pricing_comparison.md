@@ -125,6 +125,25 @@
 * **Plus**: $10/month. 2,000 requests/day, $50 monthly cap. Includes frontier models (GLM-5, Kimi K2.5, Qwen 3.5, MiniMax M2.5).
 * **Pro**: $20/month. 5,000 requests/day, $100 monthly cap.
 
+### Kimi Membership
+All plans include Kimi K2.5 model access. Agent Usage = number of agent invocations per month.
+
+* **Adagio**: $0/month. 6 Agent Usage, 200 Professional Data requests.
+* **Moderato**: $19/month. 60 Agent Usage, 2,000 Professional Data requests, 2 concurrent tasks, 4x priority speed, Kimi Code 1x credits.
+* **Allegretto**: $39/month. 150 Agent Usage, 5,000 Professional Data requests, 2 concurrent tasks, Agent Swarm (50 uses, 4 subagents), Kimi Code 5x credits, Kimi Claw + Android access.
+* **Allegro**: $99/month. 360 Agent Usage, 12,000 Professional Data requests, 4 concurrent tasks, Agent Swarm (120 uses, 4 subagents), Kimi Code 15x credits.
+* **Vivace**: $199/month. 720 Agent Usage, 24,000 Professional Data requests, 4 concurrent tasks, Agent Swarm (240 uses, 8 subagents), Kimi Code 30x credits.
+
+The 5-hour rolling request limits are undocumented, but these are averages based on web research:
+* **Adagio**: 300–1,200 requests per 5h
+* **Moderato**: 1,200-4,800 requests per 5h
+* **Allegretto**: 6,000–24,000 requests per 5h
+* **Allegro**: 18,000-72,000 requests per 5h
+* **Vivace**: *unlimited* requests per 5h
+
+(sources: [1](https://getalai.com/blog/best-kimi-alternatives) [2](https://www.nxcode.io/resources/news/kimi-code-2026-plans-pricing-developer-guide) [3](https://www.kimi.com/code) [4](https://www.kimi.com/membership/pricing))
+
+
 ### Z.ai GLM Coding Plan
 Models: GLM-5.1, GLM-5-Turbo, GLM-4.7, GLM-4.5-Air. Works with Claude Code, Cline, OpenCode, Roo Code, Kilo Code, Goose, OpenClaw, Crush, and more. All plans include Vision Understanding, Web Search, Web Reader, and Zread MCP.
 

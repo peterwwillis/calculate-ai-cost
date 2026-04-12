@@ -2,13 +2,18 @@ Solution,Type,Monthly Cost ($),Max Monthly Capacity (Requests),Best Possible Cos
 GitHub Copilot Free,Subscription,0.0,50,0.000000
 OpenRouter Free,Subscription,0.0,1100,0.000000
 OpenRouter Free ($10+ credits),Subscription,0.0,22000,0.000000
+Kimi Adagio,Subscription,0.0,10560,0.000000
 BlackBox Pro (M2.5 unlimited),Subscription,10.0,704000,0.000014
 MiniMax Max,Subscription,50.0,528000,0.000095
 MiniMax Plus,Subscription,20.0,158400,0.000126
+Kimi Allegro,Subscription,99.0,633600,0.000156
 Chutes Pro,Subscription,20.0,110000,0.000182
+Kimi Allegretto,Subscription,39.0,211200,0.000185
 MiniMax Starter,Subscription,10.0,52800,0.000189
 Chutes Plus,Subscription,10.0,44000,0.000227
+Kimi Vivace,Subscription,199.0,844800,0.000236
 OpenCode Go,Subscription,10.0,30976,0.000323
+Kimi Moderato,Subscription,19.0,42240,0.000450
 Chutes Base,Subscription,3.0,6600,0.000455
 IBM: Granite 4.0 Micro,API,0.0,Unlimited,0.000696
 Google: Gemma 3n 4B,API,0.0,Unlimited,0.000730
