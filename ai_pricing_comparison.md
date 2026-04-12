@@ -134,14 +134,9 @@ All plans include Kimi K2.5 model access. Agent Usage = number of agent invocati
 * **Allegro**: $99/month. 360 Agent Usage, 12,000 Professional Data requests, 4 concurrent tasks, Agent Swarm (120 uses, 4 subagents), Kimi Code 15x credits.
 * **Vivace**: $199/month. 720 Agent Usage, 24,000 Professional Data requests, 4 concurrent tasks, Agent Swarm (240 uses, 8 subagents), Kimi Code 30x credits.
 
-The 5-hour rolling request limits are undocumented, but these are averages based on web research:
-* **Adagio**: 300–1,200 requests per 5h
-* **Moderato**: 1,200-4,800 requests per 5h
-* **Allegretto**: 6,000–24,000 requests per 5h
-* **Allegro**: 18,000-72,000 requests per 5h
-* **Vivace**: *unlimited* requests per 5h
+There appears to only be one range of requests per 5 hours documented, it being **300-1,200** requests per 5h. Therefore the calculation only uses this one rate for all plans. This doesn't really make sense since their pricing page claims more Kimi Code credits per plan, but without further information, I'm going with the lower/more realistic limit.
 
-(sources: [1](https://getalai.com/blog/best-kimi-alternatives) [2](https://www.nxcode.io/resources/news/kimi-code-2026-plans-pricing-developer-guide) [3](https://www.kimi.com/code) [4](https://www.kimi.com/membership/pricing))
+(sources: [1](https://getalai.com/blog/best-kimi-alternatives) [2](https://www.nxcode.io/resources/news/kimi-code-2026-plans-pricing-developer-guide) [3](https://www.kimi.com/code) [4](https://www.kimi.com/membership/pricing) [5](https://forum.moonshot.ai/t/on-99-plan-but-ran-out-of-quota-in-3-days/287/2))
 
 
 ### Z.ai GLM Coding Plan
