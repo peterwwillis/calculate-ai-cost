@@ -51,6 +51,7 @@ Qwen: Qwen3 Coder 30B A3B Instruct,API,0.0,Unlimited,0.002685
 Baidu: ERNIE 4.5 21B A3B Thinking,API,0.0,Unlimited,0.002695
 Baidu: ERNIE 4.5 21B A3B,API,0.0,Unlimited,0.002695
 Mistral: Mistral Small 3.2 24B,API,0.0,Unlimited,0.002788
+Z.ai Max,Subscription,160.0,56320,0.002841
 ByteDance Seed: Seed 1.6 Flash,API,0.0,Unlimited,0.002887
 OpenAI: gpt-oss-safeguard-20b,API,0.0,Unlimited,0.002887
 Google: Gemini 2.0 Flash Lite,API,0.0,Unlimited,0.002887
@@ -91,6 +92,7 @@ Qwen: Qwen3 Coder Next,API,0.0,Unlimited,0.004890
 NousResearch: Hermes 2 Pro - Llama-3 8B,API,0.0,Unlimited,0.004970
 Qwen: Qwen3 VL 30B A3B Instruct,API,0.0,Unlimited,0.005005
 MiniMax: MiniMax M2.5,API,0.0,Unlimited,0.005061
+Z.ai Pro,Subscription,72.0,14080,0.005114
 Qwen: Qwen VL Plus,API,0.0,Unlimited,0.005119
 Nex AGI: DeepSeek V3.1 Nex N1,API,0.0,Unlimited,0.005158
 Google: Gemma 4 31B,API,0.0,Unlimited,0.005230
@@ -114,6 +116,7 @@ Qwen: Qwen3 VL 30B A3B Thinking,API,0.0,Unlimited,0.006045
 TheDrummer: Rocinante 12B,API,0.0,Unlimited,0.006295
 Arcee AI: Spotlight,API,0.0,Unlimited,0.006390
 Meta: Llama Guard 4 12B,API,0.0,Unlimited,0.006390
+Z.ai Lite,Subscription,18.0,2816,0.006392
 Qwen: Qwen3 235B A22B Thinking 2507,API,0.0,Unlimited,0.006653
 Qwen: Qwen3.5-35B-A3B,API,0.0,Unlimited,0.006906
 Mistral: Ministral 3 14B 2512,API,0.0,Unlimited,0.007100

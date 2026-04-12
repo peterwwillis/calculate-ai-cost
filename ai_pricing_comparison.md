@@ -46,6 +46,42 @@
 
 ---
 
+## Z.ai Model Pricing
+**Prices per 1M tokens**
+
+### Text Models
+| Model | Input | Cached Input | Output |
+| :--- | :--- | :--- | :--- |
+| **GLM-5.1** | $1.40 | $0.26 | $4.40 |
+| **GLM-5** | $1.00 | $0.20 | $3.20 |
+| **GLM-5-Turbo** | $1.20 | $0.24 | $4.00 |
+| **GLM-4.7** | $0.60 | $0.11 | $2.20 |
+| **GLM-4.7-FlashX** | $0.07 | $0.01 | $0.40 |
+| **GLM-4.5-X** | $2.20 | $0.45 | $8.90 |
+| **GLM-4.5-Air** | $0.20 | $0.03 | $1.10 |
+
+### Vision Models
+| Model | Input | Cached Input | Output |
+| :--- | :--- | :--- | :--- |
+| **GLM-5V-Turbo** | $1.20 | $0.24 | $4.00 |
+| **GLM-4.6V** | $0.30 | $0.05 | $0.90 |
+| **GLM-OCR** | $0.03 | - | $0.03 |
+
+### Built-in Tools
+| Tool | Cost |
+| :--- | :--- |
+| **Web Search** | $0.01/use |
+
+### Image & Video
+| Model | Price |
+| :--- | :--- |
+| **GLM-Image** | $0.015/image |
+| **CogView-4** | $0.01/image |
+| **CogVideoX-3** | $0.20/video |
+| **Vidu Q1** | $0.40/video |
+
+---
+
 ## Subscription Plans
 
 ### OpenAI Plans
@@ -88,6 +124,15 @@
 * **Base**: $3/month. 300 requests/day, $15 monthly cap.
 * **Plus**: $10/month. 2,000 requests/day, $50 monthly cap. Includes frontier models (GLM-5, Kimi K2.5, Qwen 3.5, MiniMax M2.5).
 * **Pro**: $20/month. 5,000 requests/day, $100 monthly cap.
+
+### Z.ai GLM Coding Plan
+Models: GLM-5.1, GLM-5-Turbo, GLM-4.7, GLM-4.5-Air. Works with Claude Code, Cline, OpenCode, Roo Code, Kilo Code, Goose, OpenClaw, Crush, and more. All plans include Vision Understanding, Web Search, Web Reader, and Zread MCP.
+
+* **Lite**: $18/month. ~80 prompts/5h, ~400 prompts/week. MCP: 100 web searches + web readers/month.
+* **Pro**: $72/month. ~400 prompts/5h, ~2,000 prompts/week. MCP: 1,000 web searches + web readers/month.
+* **Max**: $160/month. ~1,600 prompts/5h, ~8,000 prompts/week. MCP: 4,000 web searches + web readers/month.
+
+*Note*: GLM-5.1 and GLM-5-Turbo consume at 3x during peak hours (14:00-18:00 UTC+8) and 2x off-peak. Limited-time benefit: 1x during off-peak through end of April. GLM-4.7 is comparable to Claude Sonnet-level; GLM-5.1 is comparable to Claude Opus-level.
 
 ### MiniMax Token Plan
 * **Starter**: $10/month: 1,500 requests/5h (M2.7)

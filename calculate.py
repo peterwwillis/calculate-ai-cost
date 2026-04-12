@@ -64,6 +64,9 @@ def get_subscriptions():
         {"name": "Chutes Base", "cost": 3.00, "limit": 300, "limit_type": "daily"},
         {"name": "Chutes Plus", "cost": 10.00, "limit": 2000, "limit_type": "daily"},
         {"name": "Chutes Pro", "cost": 20.00, "limit": 5000, "limit_type": "daily"},
+        {"name": "Z.ai Lite", "cost": 18.00, "limit": 80, "limit_type": "per_5h"},
+        {"name": "Z.ai Pro", "cost": 72.00, "limit": 400, "limit_type": "per_5h"},
+        {"name": "Z.ai Max", "cost": 160.00, "limit": 1600, "limit_type": "per_5h"},
     ]
 
     subscriptions = []
