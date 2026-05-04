@@ -143,6 +143,10 @@ The script outputs `subscription_vs_api_comparison.csv` with columns:
 
 Results are sorted ascending by Best Possible Cost per Request, with ties broken by Max Monthly Capacity (descending).
 
+# License
+
+This repository and its contents are licensed under [the MIT license](./LICENSE).
+
 ---
 
 # Notes on efficient LLM use
