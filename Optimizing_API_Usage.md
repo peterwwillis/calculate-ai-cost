@@ -37,5 +37,5 @@ Both OpenAI and Anthropic offer a **Batch API** that gives an immediate **50% di
 
 They have spent years optimizing these exact token-saving techniques (repo-mapping, intelligent chunking, and aggressive caching) under the hood so you don't have to manage the raw API payloads yourself.
 
-Read more on [how AI agents can optimize for cost](./How_AI_Agents_Optimize_Cost).
+Read more on [how AI agents can optimize for cost](./How_AI_Agents_Optimize_Cost.md).
 
