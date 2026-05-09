@@ -26,8 +26,11 @@ The script tracks these subscription plans:
 | ChatGPT Pro $200 (GPT-5.4, 20x) | $200 | per_5h | 400 | |
 | ChatGPT Pro $200 (GPT-5.4-mini, 20x) | $200 | per_5h | 1200 | |
 | ChatGPT Pro $200 (GPT-5.3-Codex, 20x) | $200 | per_5h | 600 | |
-| Claude Pro | $17 | per_5h | 40 | 5x free tier |
+| Claude Free | $0 | per_5h | 8 | |
+| Claude Pro | $17 | per_5h | 40 | 5x free tier (annual billing) |
+| Claude Pro (Monthly) | $20 | per_5h | 40 | |
 | Claude Max 5x | $100 | per_5h | 200 | 5x Pro |
+| Claude Max 20x | $200 | per_5h | 800 | 20x Pro |
 | OpenCode Go | $10 | per_5h | 880 | GLM-5.1 model |
 | MiniMax Starter | $10 | per_5h | 1500 | |
 | MiniMax Plus | $20 | per_5h | 4500 | |

@@ -2,6 +2,7 @@ Solution,Type,Monthly Cost ($),Max Monthly Capacity (Requests),Best Possible Cos
 OpenRouter Free ($10+ credits),Subscription,0.0,22000,0.000000
 Kimi Adagio,Subscription,0.0,10560,0.000000
 OpenRouter Free,Subscription,0.0,1100,0.000000
+Claude Free,Subscription,0.0,281,0.000000
 GitHub Copilot Free,Subscription,0.0,50,0.000000
 BlackBox Pro (M2.5 unlimited),Subscription,10.0,704000,0.000014
 MiniMax Max,Subscription,50.0,528000,0.000095
@@ -128,6 +129,7 @@ Meta: Llama Guard 4 12B,API,0.0,Unlimited,0.006390
 Z.ai Lite,Subscription,18.0,2816,0.006392
 Qwen: Qwen3 235B A22B Thinking 2507,API,0.0,Unlimited,0.006653
 Mistral: Ministral 3 14B 2512,API,0.0,Unlimited,0.007100
+Claude Max 20x,Subscription,200.0,28160,0.007102
 xAI: Grok 4.1 Fast,API,0.0,Unlimited,0.007400
 xAI: Grok 4 Fast,API,0.0,Unlimited,0.007400
 Mistral: Saba,API,0.0,Unlimited,0.007500
@@ -193,6 +195,7 @@ Meta: Llama 3.1 70B Instruct,API,0.0,Unlimited,0.014200
 "ChatGPT Pro $200 (GPT-5.4, 20x)",Subscription,200.0,14080,0.014205
 "ChatGPT Pro $100 (GPT-5.4, 5x)",Subscription,100.0,7040,0.014205
 Claude Max 5x,Subscription,100.0,7040,0.014205
+Claude Pro (Monthly),Subscription,20.0,1408,0.014205
 Qwen: Qwen3.6 27B,API,0.0,Unlimited,0.014240
 Z.ai: GLM 4.6,API,0.0,Unlimited,0.015355
 OpenAI: GPT-4.1 Mini,API,0.0,Unlimited,0.015400

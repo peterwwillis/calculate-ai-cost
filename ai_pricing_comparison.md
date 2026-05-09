@@ -99,11 +99,18 @@
 (sources: [1](https://developers.openai.com/codex/pricing) [2](https://help.openai.com/en/articles/20001106-codex-rate-card))
 
 ### Claude.ai Plans
-* **Claude Pro**: \$17/month.
-    * Includes 5x usage vs free tier; quota resets every 5 hours.
-* **Claude Max**: \$100/month.
-    * **Max 5x**: 5x more usage per session than Pro.
-    * **Max 20x**: 20x more usage per session than Pro.
+* **Free**: \$0/month. ~8 requests/5h (Pro is 5x Free). Basic model access.
+* **Pro**: \$17/month (annual billing, \$200 up front) or \$20/month (monthly).
+    * 40 requests/5h. 5x usage vs free tier. Includes Claude Code and Claude Cowork.
+* **Max 5x**: \$100/month (monthly only).
+    * 200 requests/5h (5x Pro). Priority access to new features.
+* **Max 20x**: \$200/month (monthly only).
+    * 800 requests/5h (20x Pro). Priority access to new features.
+* **Team Standard**: \$20/seat/month (annual) or \$25 (monthly). More usage than Pro.
+* **Team Premium**: \$100/seat/month (annual) or \$125 (monthly). 5x more usage than Standard.
+* **Enterprise**: \$20/seat + usage at API rates.
+
+(sources: [1](https://claude.com/pricing) [2](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan) [3](https://support.claude.com/en/articles/11049741-what-is-the-max-plan))
 
 ### BlackBox AI
 * **Pro**: $10/month.
