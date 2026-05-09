@@ -54,6 +54,14 @@ The script tracks these subscription plans:
 | Wafer Lite | $12 | per_5h | 100 | |
 | Wafer Starter | $40 | per_5h | 1000 | |
 | Wafer Privacy | $100 | per_5h | 2000 | Zero Data Retention |
+| CrofAI Hobby | $5 | daily | 500 | Access to all models |
+| CrofAI Pro | $10 | daily | 1000 | Priority Support |
+| CrofAI Intermediate | $20 | daily | 2500 | |
+| CrofAI Scale | $50 | daily | 7500 | |
+| CrofAI Max | $100 | daily | 15000 | |
+| Regolo Core | $43 | daily | 328 | €39/mo, 20M tokens/day |
+| Regolo Boost | $98 | daily | 819 | €89/mo, 50M tokens/day, priority throughput |
+| LLM Gateway Free | $0 | per_5h | 150 | 3 free models, 5 req/10 min rate limit |
 
 ## Calculations
 

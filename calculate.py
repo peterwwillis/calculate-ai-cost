@@ -88,6 +88,14 @@ def get_subscriptions():
         {"name": "Wafer Lite", "cost": 12.00, "limit": 100, "limit_type": "per_5h"},
         {"name": "Wafer Starter", "cost": 40.00, "limit": 1000, "limit_type": "per_5h"},
         {"name": "Wafer Privacy", "cost": 100.00, "limit": 2000, "limit_type": "per_5h"},
+        {"name": "CrofAI Hobby", "cost": 5.00, "limit": 500, "limit_type": "daily"},
+        {"name": "CrofAI Pro", "cost": 10.00, "limit": 1000, "limit_type": "daily"},
+        {"name": "CrofAI Intermediate", "cost": 20.00, "limit": 2500, "limit_type": "daily"},
+        {"name": "CrofAI Scale", "cost": 50.00, "limit": 7500, "limit_type": "daily"},
+        {"name": "CrofAI Max", "cost": 100.00, "limit": 15000, "limit_type": "daily"},
+        {"name": "Regolo Core", "cost": 43.00, "limit": 328, "limit_type": "daily"},
+        {"name": "Regolo Boost", "cost": 98.00, "limit": 819, "limit_type": "daily"},
+        {"name": "LLM Gateway Free", "cost": 0.00, "limit": 150, "limit_type": "per_5h"},
     ]
 
     subscriptions = []

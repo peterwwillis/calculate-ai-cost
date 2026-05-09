@@ -1,6 +1,7 @@
 Solution,Type,Monthly Cost ($),Max Monthly Capacity (Requests),Cost per Request ($)
 OpenRouter Free ($10+ credits),Subscription,0.0,22000,0.000000
 Kimi Adagio,Subscription,0.0,10560,0.000000
+LLM Gateway Free,Subscription,0.0,5280,0.000000
 OpenRouter Free,Subscription,0.0,1100,0.000000
 Claude Free,Subscription,0.0,281,0.000000
 GitHub Copilot Free,Subscription,0.0,50,0.000000
@@ -11,7 +12,12 @@ Chutes Pro,Subscription,20.0,110000,0.000182
 MiniMax Starter,Subscription,10.0,52800,0.000189
 Chutes Plus,Subscription,10.0,44000,0.000227
 Alibaba Cloud Studio Pro,Subscription,50.0,211200,0.000237
+CrofAI Max,Subscription,100.0,330000,0.000303
+CrofAI Scale,Subscription,50.0,165000,0.000303
 OpenCode Go,Subscription,10.0,30976,0.000323
+CrofAI Intermediate,Subscription,20.0,55000,0.000364
+CrofAI Pro,Subscription,10.0,22000,0.000455
+CrofAI Hobby,Subscription,5.0,11000,0.000455
 Chutes Base,Subscription,3.0,6600,0.000455
 IBM: Granite 4.0 Micro,API,0.0,Unlimited,0.000696
 Mistral: Mistral Nemo,API,0.0,Unlimited,0.000720
@@ -109,6 +115,7 @@ Z.ai: GLM 4.5 Air,API,0.0,Unlimited,0.005335
 Baidu: ERNIE 4.5 VL 28B A3B,API,0.0,Unlimited,0.005390
 Tencent: Hunyuan A13B Instruct,API,0.0,Unlimited,0.005400
 Qwen: Qwen3 VL 8B Thinking,API,0.0,Unlimited,0.005402
+Regolo Boost,Subscription,98.0,18018,0.005439
 Arcee AI: Trinity Large Preview,API,0.0,Unlimited,0.005625
 AllenAI: Olmo 3 32B Think,API,0.0,Unlimited,0.005675
 Mistral: Mistral Small 4,API,0.0,Unlimited,0.005775
@@ -120,6 +127,7 @@ OpenAI: GPT-4o-mini (2024-07-18),API,0.0,Unlimited,0.005775
 OpenAI: GPT-4o-mini,API,0.0,Unlimited,0.005775
 Qwen: Qwen3.5-35B-A3B,API,0.0,Unlimited,0.005830
 DeepSeek: DeepSeek V3.1,API,0.0,Unlimited,0.005925
+Regolo Core,Subscription,43.0,7216,0.005959
 Qwen: Qwen3 VL 30B A3B Thinking,API,0.0,Unlimited,0.006045
 Qwen: Qwen3.6 35B A3B,API,0.0,Unlimited,0.006175
 TheDrummer: Rocinante 12B,API,0.0,Unlimited,0.006295

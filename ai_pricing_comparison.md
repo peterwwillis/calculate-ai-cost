@@ -204,6 +204,37 @@ Models: MiniMax-M2.7, DeepSeek-V4-Pro, Qwen3.5-397B-A17B, GLM-5.1. Works with Cl
 Yearly billing saves 20% off weekly rate. Overage available for Qwen3.5-397B ($0.60/$3.60/$0.06 per M tokens in/out/cached) and GLM-5.1 ($1.50/$4.50/$0.15).
 (sources: [1](https://www.wafer.ai/) [2](https://docs.wafer.ai/wafer-pass))
 
+### CrofAI
+Plans: Hobby $5, Pro $10, Intermediate $20, Scale $50, Max $100. All plans include access to all models. Daily request limits.
+
+* **Hobby**: $5/month. 500 daily requests. Access to all models.
+* **Pro**: $10/month. 1,000 daily requests. Priority Support.
+* **Intermediate**: $20/month. 2,500 daily requests.
+* **Scale**: $50/month. 7,500 daily requests.
+* **Max**: $100/month. 15,000 daily requests.
+
+(Source: [CrofAI Pricing](https://crof.ai/pricing))
+
+### Regolo.ai
+European inference provider. Token-based subscription converted to daily requests at 61K tokens/request (project default).
+
+* **Core**: €39/month (~$43). 20M tokens/day (~328 requests/day). Access to Core Chat Models. Email support.
+* **Boost**: €89/month (~$98). 50M tokens/day (~819 requests/day). Priority throughput and support.
+
+70% discount on first 3 months for Core. All plans include Zero Data Retention. Pay-as-you-go also available. Prices exclude VAT (Italy).
+
+(Source: [Regolo Pricing](https://regolo.ai/pricing/))
+
+### LLM Gateway Free
+Free tier with access to free models (zero-cost models). Rate-limited.
+
+* **Free**: $0/month. ~150 requests/5h (5 requests per 10 minutes rate limit).
+* **Elevated**: Adding any credits raises rate limit to 20 req/min (~6,000/5h) without deducting credits.
+
+Paid DevPass plans (Lite $29, Pro $79, Max $179) offer credit-based usage at 3x provider rates.
+
+(Source: [LLM Gateway Pricing](https://llmgateway.io/pricing) [Rate Limits](https://docs.llmgateway.io/resources/rate-limits))
+
 ## OpenCode Go Estimated Usage
 *Estimated request counts per 5-hour cycle based on typical patterns*:
 
