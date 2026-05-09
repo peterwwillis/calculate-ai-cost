@@ -122,9 +122,15 @@
     * $80 in credits + all features.
 
 ### GitHub Copilot
-* **Free**: $0. Includes 50 agent/chat requests and 2,000 completions per month.
-* **Pro**: \$10/user/month. Includes 300 premium requests and unlimited GPT-5 mini chats.
-* **Pro+**: \$39/user/month. Access to all models and 5x premium requests (1500 total) compared to Pro.
+Starting June 1, 2026, Copilot moves from premium request-based billing to **usage-based billing** (GitHub AI Credits). Base plan prices unchanged. Code completions and next-edit suggestions remain unlimited and free.
+
+* **Free**: $0. Includes 50 agent/chat requests and 2,000 completions per month (unchanged).
+* **Pro**: \$10/user/month. Includes \$10 in monthly AI Credits at per-token model rates (\~199 requests with GPT-5.4 at our token assumptions).
+* **Pro+**: \$39/user/month. Includes \$39 in monthly AI Credits at per-token model rates (\~776 requests with GPT-5.4 at our token assumptions).
+
+Actual request capacity depends on model choice and token consumption. Additional AI Credits can be purchased at \$0.01/credit.
+
+(sources: [1](https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/) [2](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing) [3](https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/) [4](https://github.blog/news-insights/company-news/changes-to-github-copilot-individual-plans/) [5](https://docs.github.com/en/copilot/reference/copilot-billing/model-multipliers-for-annual-plans))
 
 ### OpenCode
 * **Go**: $10/month ($5 first month)

@@ -241,7 +241,6 @@ Qwen2.5 Coder 32B Instruct,API,0.0,Unlimited,0.023770
 DeepSeek: R1 Distill Llama 70B,API,0.0,Unlimited,0.024950
 AionLabs: Aion-1.0-Mini,API,0.0,Unlimited,0.025550
 Qwen: Qwen3 Coder Plus,API,0.0,Unlimited,0.025675
-GitHub Copilot Pro+,Subscription,39.0,1500,0.026000
 DeepSeek: R1,API,0.0,Unlimited,0.026650
 Writer: Palmyra X5,API,0.0,Unlimited,0.026700
 Mancer: Weaver (alpha),API,0.0,Unlimited,0.026875
@@ -263,7 +262,6 @@ Qwen: Qwen3 Max,API,0.0,Unlimited,0.030810
 Anthropic: Claude 3.5 Haiku,API,0.0,Unlimited,0.031600
 Switchpoint Router,API,0.0,Unlimited,0.032725
 Morph: Morph V3 Large,API,0.0,Unlimited,0.032950
-GitHub Copilot Pro,Subscription,10.0,300,0.033333
 Arcee AI: Maestro Reasoning,API,0.0,Unlimited,0.034350
 Perplexity: Sonar,API,0.0,Unlimited,0.035500
 Nous: Hermes 3 405B Instruct,API,0.0,Unlimited,0.035500
@@ -286,6 +284,8 @@ Z.ai: GLM 5V Turbo,API,0.0,Unlimited,0.045400
 Z.ai: GLM 5 Turbo,API,0.0,Unlimited,0.045400
 xAI: Grok 4.3,API,0.0,Unlimited,0.045625
 xAI: Grok 4.20,API,0.0,Unlimited,0.045625
+GitHub Copilot Pro,Subscription,10.0,199,0.050251
+GitHub Copilot Pro+,Subscription,39.0,776,0.050258
 Sao10k: Llama 3 Euryale 70B v2.1,API,0.0,Unlimited,0.052540
 OpenAI: GPT-5.1-Codex-Max,API,0.0,Unlimited,0.053125
 OpenAI: GPT-5.1,API,0.0,Unlimited,0.053125

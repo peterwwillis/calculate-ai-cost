@@ -44,8 +44,8 @@ def get_subscriptions():
     # Format: Plan Name, Monthly Cost, Limit, Limit Type ('monthly', 'per_5h', 'daily', 'unlimited')
     raw_subs = [
         {"name": "GitHub Copilot Free", "cost": 0.00, "limit": 50, "limit_type": "monthly"},
-        {"name": "GitHub Copilot Pro", "cost": 10.00, "limit": 300, "limit_type": "monthly"},
-        {"name": "GitHub Copilot Pro+", "cost": 39.00, "limit": 1500, "limit_type": "monthly"},
+        {"name": "GitHub Copilot Pro", "cost": 10.00, "limit": 199, "limit_type": "monthly"},
+        {"name": "GitHub Copilot Pro+", "cost": 39.00, "limit": 776, "limit_type": "monthly"},
         {"name": "ChatGPT Plus (GPT-5.4)", "cost": 20.00, "limit": 20, "limit_type": "per_5h"},
         {"name": "ChatGPT Plus (GPT-5.4-mini)", "cost": 20.00, "limit": 60, "limit_type": "per_5h"},
         {"name": "ChatGPT Plus (GPT-5.3-Codex)", "cost": 20.00, "limit": 30, "limit_type": "per_5h"},

@@ -15,8 +15,8 @@ The script tracks these subscription plans:
 | Plan | Monthly Cost | Limit Type | Limit | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | GitHub Copilot Free | $0 | monthly | 50 | |
-| GitHub Copilot Pro | $10 | monthly | 300 | |
-| GitHub Copilot Pro+ | $39 | monthly | 1500 | |
+| GitHub Copilot Pro | $10 | monthly | 199 | ~$10 AI Credits/mo, varies by model |
+| GitHub Copilot Pro+ | $39 | monthly | 776 | ~$39 AI Credits/mo, varies by model |
 | ChatGPT Plus (GPT-5.4) | $20 | per_5h | 20 | |
 | ChatGPT Plus (GPT-5.4-mini) | $20 | per_5h | 60 | |
 | ChatGPT Plus (GPT-5.3-Codex) | $20 | per_5h | 30 | |
