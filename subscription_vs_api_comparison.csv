@@ -1,4 +1,4 @@
-Solution,Type,Monthly Cost ($),Max Monthly Capacity (Requests),Best Possible Cost per Request ($)
+Solution,Type,Monthly Cost ($),Max Monthly Capacity (Requests),Cost per Request ($)
 OpenRouter Free ($10+ credits),Subscription,0.0,22000,0.000000
 Kimi Adagio,Subscription,0.0,10560,0.000000
 OpenRouter Free,Subscription,0.0,1100,0.000000

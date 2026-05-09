@@ -168,7 +168,7 @@ def main():
 
     with open(CSV_OUTPUT_FILE, "w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
-        writer.writerow(["Solution", "Type", "Monthly Cost ($)", "Max Monthly Capacity (Requests)", "Best Possible Cost per Request ($)"])
+        writer.writerow(["Solution", "Type", "Monthly Cost ($)", "Max Monthly Capacity (Requests)", "Cost per Request ($)"])
         for r in results:
             writer.writerow([
                 r["Solution"],

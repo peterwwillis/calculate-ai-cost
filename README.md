@@ -134,9 +134,9 @@ Some plans have variable limits (e.g., ChatGPT Plus: 33-168 requests per 5h depe
 | ChatGPT Plus (GPT-5.4) | 20/5h | GPT-5.4 lower bound; GPT-5.4-mini allows 60-350, Codex allows 30-150 |
 | OpenCode Go | 880/5h | GLM-5.1 model estimate; ranges 880-20,000 |
 
-### The "Maximum Capacity" Variable
+### The "Minimum Capacity" Variable
 
-By dividing the monthly price by the absolute maximum allowable requests, the script calculates the **Best Possible Value** of a subscription. It assumes a power user who perfectly maximizes their quota during working hours.
+By dividing the monthly price by the minimum allowable requests, the script calculates the **Minimum Possible Value** of a subscription. This is the worst-case scenario in terms of limit of requests per dollar spent. It assumes a power user who perfectly maximizes their quota during working hours.
 
 ## Output
 
@@ -146,9 +146,9 @@ The script outputs `subscription_vs_api_comparison.csv` with columns:
 2. Type (Subscription/API)
 3. Monthly Cost ($)
 4. Max Monthly Capacity (Requests)
-5. Best Possible Cost per Request ($)
+5. Cost per Request ($)
 
-Results are sorted ascending by Best Possible Cost per Request, with ties broken by Max Monthly Capacity (descending).
+Results are sorted ascending by Cost per Request, with ties broken by Max Monthly Capacity (descending).
 
 # License
 
