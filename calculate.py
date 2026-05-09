@@ -81,6 +81,10 @@ def get_subscriptions():
         {"name": "Z.ai Lite", "cost": 18.00, "limit": 80, "limit_type": "per_5h"},
         {"name": "Z.ai Pro", "cost": 72.00, "limit": 400, "limit_type": "per_5h"},
         {"name": "Z.ai Max", "cost": 160.00, "limit": 1600, "limit_type": "per_5h"},
+        {"name": "Synthetic Pack", "cost": 30.00, "limit": 500, "limit_type": "per_5h"},
+        {"name": "Wafer Lite", "cost": 12.00, "limit": 100, "limit_type": "per_5h"},
+        {"name": "Wafer Starter", "cost": 40.00, "limit": 1000, "limit_type": "per_5h"},
+        {"name": "Wafer Privacy", "cost": 100.00, "limit": 2000, "limit_type": "per_5h"},
     ]
 
     subscriptions = []

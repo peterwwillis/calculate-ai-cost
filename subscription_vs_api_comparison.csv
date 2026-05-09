@@ -15,20 +15,24 @@ Chutes Base,Subscription,3.0,6600,0.000455
 IBM: Granite 4.0 Micro,API,0.0,Unlimited,0.000696
 Mistral: Mistral Nemo,API,0.0,Unlimited,0.000720
 Meta: Llama 3.1 8B Instruct,API,0.0,Unlimited,0.000740
-Meta: Llama 3 8B Instruct,API,0.0,Unlimited,0.001075
 Meta: Llama 3.2 1B Instruct,API,0.0,Unlimited,0.001132
+Wafer Starter,Subscription,40.0,35200,0.001136
 LiquidAI: LFM2-24B-A2B,API,0.0,Unlimited,0.001155
 OpenAI: gpt-oss-20b,API,0.0,Unlimited,0.001175
 Qwen: Qwen-Turbo,API,0.0,Unlimited,0.001251
 Amazon: Nova Micro 1.0,API,0.0,Unlimited,0.001348
+Meta: Llama 3 8B Instruct,API,0.0,Unlimited,0.001420
+Wafer Privacy,Subscription,100.0,70400,0.001420
 Sao10K: Llama 3 8B Lunaris,API,0.0,Unlimited,0.001430
 Cohere: Command R7B (12-2024),API,0.0,Unlimited,0.001444
 Google: Gemma 3 4B,API,0.0,Unlimited,0.001460
 Qwen: Qwen2.5 7B Instruct,API,0.0,Unlimited,0.001480
 Google: Gemma 3 12B,API,0.0,Unlimited,0.001510
 OpenAI: gpt-oss-120b,API,0.0,Unlimited,0.001525
+Qwen: Qwen3.5-9B,API,0.0,Unlimited,0.001530
 NVIDIA: Nemotron Nano 9B V2,API,0.0,Unlimited,0.001540
 Arcee AI: Trinity Mini,API,0.0,Unlimited,0.001703
+Synthetic Pack,Subscription,30.0,17600,0.001705
 Kimi Moderato,Subscription,19.0,10560,0.001799
 Mistral: Mistral Small 3,API,0.0,Unlimited,0.001805
 IBM: Granite 4.1 8B,API,0.0,Unlimited,0.001825
@@ -44,6 +48,7 @@ Microsoft: Phi 4,API,0.0,Unlimited,0.002383
 Google: Gemma 4 26B A4B ,API,0.0,Unlimited,0.002400
 Z.ai: GLM 4.7 Flash,API,0.0,Unlimited,0.002470
 Qwen: Qwen3.5-Flash,API,0.0,Unlimited,0.002502
+Tencent: Hy3 preview,API,0.0,Unlimited,0.002537
 Qwen: Qwen3 235B A22B Instruct 2507,API,0.0,Unlimited,0.002550
 Qwen: Qwen3 Coder 30B A3B Instruct,API,0.0,Unlimited,0.002685
 Baidu: ERNIE 4.5 21B A3B Thinking,API,0.0,Unlimited,0.002695
@@ -55,23 +60,24 @@ OpenAI: gpt-oss-safeguard-20b,API,0.0,Unlimited,0.002887
 Google: Gemini 2.0 Flash Lite,API,0.0,Unlimited,0.002887
 Google: Gemma 3 27B,API,0.0,Unlimited,0.002920
 inclusionAI: Ling-2.6-flash,API,0.0,Unlimited,0.003000
-Qwen: Qwen3 32B,API,0.0,Unlimited,0.003000
+Qwen: Qwen3 32B,API,0.0,Unlimited,0.003040
 Meta: Llama 4 Scout,API,0.0,Unlimited,0.003060
+Microsoft: Phi 4 Mini Instruct,API,0.0,Unlimited,0.003110
 Qwen: Qwen3 30B A3B Thinking 2507,API,0.0,Unlimited,0.003160
 Qwen: Qwen3 VL 8B Instruct,API,0.0,Unlimited,0.003260
-Xiaomi: MiMo-V2-Flash,API,0.0,Unlimited,0.003395
 Qwen: Qwen3 30B A3B Instruct 2507,API,0.0,Unlimited,0.003405
+Wafer Lite,Subscription,12.0,3520,0.003409
 Reka Edge,API,0.0,Unlimited,0.003550
 Mistral: Ministral 3 3B 2512,API,0.0,Unlimited,0.003550
 Z.ai: GLM 4 32B ,API,0.0,Unlimited,0.003550
 NVIDIA: Nemotron 3 Super,API,0.0,Unlimited,0.003555
 Tongyi DeepResearch 30B A3B,API,0.0,Unlimited,0.003555
 Qwen: Qwen3 30B A3B,API,0.0,Unlimited,0.003555
-Qwen: Qwen3.5-9B,API,0.0,Unlimited,0.003600
 ByteDance: UI-TARS 7B ,API,0.0,Unlimited,0.003650
 Reka Flash 3,API,0.0,Unlimited,0.003650
 Kimi Allegretto,Subscription,39.0,10560,0.003693
 StepFun: Step 3.5 Flash,API,0.0,Unlimited,0.003750
+Xiaomi: MiMo-V2-Flash,API,0.0,Unlimited,0.003750
 Mistral: Voxtral Small 24B 2507,API,0.0,Unlimited,0.003750
 Mistral: Devstral Small 1.1,API,0.0,Unlimited,0.003750
 Meta: Llama 3.3 70B Instruct,API,0.0,Unlimited,0.003770
@@ -85,11 +91,11 @@ Mistral: Mistral 7B Instruct v0.1,API,0.0,Unlimited,0.003985
 Qwen: Qwen3 VL 32B Instruct,API,0.0,Unlimited,0.004004
 Qwen: Qwen3 Next 80B A3B Thinking,API,0.0,Unlimited,0.004144
 Qwen: Qwen3 Next 80B A3B Instruct,API,0.0,Unlimited,0.004205
+Qwen: Qwen3 Coder Next,API,0.0,Unlimited,0.004595
 "ChatGPT Pro $200 (GPT-5.4-mini, 20x)",Subscription,200.0,42240,0.004735
 "ChatGPT Pro $100 (GPT-5.4-mini, 5x)",Subscription,100.0,21120,0.004735
 Google: Gemma 4 31B,API,0.0,Unlimited,0.004865
 Nous: Hermes 4 70B,API,0.0,Unlimited,0.004885
-Qwen: Qwen3 Coder Next,API,0.0,Unlimited,0.004940
 NousResearch: Hermes 2 Pro - Llama-3 8B,API,0.0,Unlimited,0.004970
 Qwen: Qwen3 VL 30B A3B Instruct,API,0.0,Unlimited,0.005005
 DeepSeek: DeepSeek V4 Flash,API,0.0,Unlimited,0.005110
@@ -111,10 +117,10 @@ OpenAI: GPT-4o-mini Search Preview,API,0.0,Unlimited,0.005775
 Cohere: Command R (08-2024),API,0.0,Unlimited,0.005775
 OpenAI: GPT-4o-mini (2024-07-18),API,0.0,Unlimited,0.005775
 OpenAI: GPT-4o-mini,API,0.0,Unlimited,0.005775
+Qwen: Qwen3.5-35B-A3B,API,0.0,Unlimited,0.005830
 DeepSeek: DeepSeek V3.1,API,0.0,Unlimited,0.005925
 Qwen: Qwen3 VL 30B A3B Thinking,API,0.0,Unlimited,0.006045
 Qwen: Qwen3.6 35B A3B,API,0.0,Unlimited,0.006175
-Qwen: Qwen3.5-35B-A3B,API,0.0,Unlimited,0.006175
 TheDrummer: Rocinante 12B,API,0.0,Unlimited,0.006295
 MiniMax: MiniMax M2.5,API,0.0,Unlimited,0.006325
 Arcee AI: Spotlight,API,0.0,Unlimited,0.006390
@@ -124,8 +130,6 @@ Qwen: Qwen3 235B A22B Thinking 2507,API,0.0,Unlimited,0.006653
 Mistral: Ministral 3 14B 2512,API,0.0,Unlimited,0.007100
 xAI: Grok 4.1 Fast,API,0.0,Unlimited,0.007400
 xAI: Grok 4 Fast,API,0.0,Unlimited,0.007400
-AllenAI: Olmo 3.1 32B Instruct,API,0.0,Unlimited,0.007500
-NVIDIA: Nemotron Nano 12B 2 VL,API,0.0,Unlimited,0.007500
 Mistral: Saba,API,0.0,Unlimited,0.007500
 DeepSeek: DeepSeek V3 0324,API,0.0,Unlimited,0.007670
 Qwen: Qwen3 Coder Flash,API,0.0,Unlimited,0.007703
@@ -151,10 +155,12 @@ Qwen: Qwen Plus 0728,API,0.0,Unlimited,0.009750
 Qwen: Qwen-Plus,API,0.0,Unlimited,0.009750
 MiniMax: MiniMax M2,API,0.0,Unlimited,0.009798
 Anthropic: Claude 3 Haiku,API,0.0,Unlimited,0.009875
+Google: Gemini 3.1 Flash Lite,API,0.0,Unlimited,0.010125
 Qwen: Qwen3.6 Flash,API,0.0,Unlimited,0.010125
 Google: Gemini 3.1 Flash Lite Preview,API,0.0,Unlimited,0.010125
 DeepSeek: DeepSeek V3.1 Terminus,API,0.0,Unlimited,0.010265
 DeepSeek: R1 Distill Qwen 32B,API,0.0,Unlimited,0.010295
+DeepSeek: DeepSeek V3.2 Speciale,API,0.0,Unlimited,0.010333
 Qwen: Qwen3.5 Plus 2026-02-15,API,0.0,Unlimited,0.010530
 ByteDance Seed: Seed-2.0-Lite,API,0.0,Unlimited,0.010625
 ByteDance Seed: Seed 1.6,API,0.0,Unlimited,0.010625
@@ -169,15 +175,15 @@ MiniMax: MiniMax M2.1,API,0.0,Unlimited,0.010955
 Qwen: Qwen3.5-122B-A10B,API,0.0,Unlimited,0.011050
 Z.ai: GLM 4.6V,API,0.0,Unlimited,0.011250
 Mistral: Codestral 2508,API,0.0,Unlimited,0.011250
-TNG: DeepSeek R1T2 Chimera,API,0.0,Unlimited,0.011450
+MiniMax: MiniMax M2.7,API,0.0,Unlimited,0.011516
 Kwaipilot: KAT-Coder-Pro V2,API,0.0,Unlimited,0.011550
-MiniMax: MiniMax M2.7,API,0.0,Unlimited,0.011550
 MiniMax: MiniMax M2-her,API,0.0,Unlimited,0.011550
 Qwen: Qwen3 VL 235B A22B Thinking,API,0.0,Unlimited,0.011570
 DeepSeek: DeepSeek V3,API,0.0,Unlimited,0.011930
 Claude Pro,Subscription,17.0,1408,0.012074
 Mistral: Mistral Small 3.1 24B,API,0.0,Unlimited,0.012635
 Qwen2.5 72B Instruct,API,0.0,Unlimited,0.012820
+inclusionAI: Ling-2.6-1T,API,0.0,Unlimited,0.012850
 Amazon: Nova 2 Lite,API,0.0,Unlimited,0.012850
 Google: Nano Banana (Gemini 2.5 Flash Image),API,0.0,Unlimited,0.012850
 Google: Gemini 2.5 Flash,API,0.0,Unlimited,0.012850
@@ -188,7 +194,6 @@ Meta: Llama 3.1 70B Instruct,API,0.0,Unlimited,0.014200
 "ChatGPT Pro $100 (GPT-5.4, 5x)",Subscription,100.0,7040,0.014205
 Claude Max 5x,Subscription,100.0,7040,0.014205
 Qwen: Qwen3.6 27B,API,0.0,Unlimited,0.014240
-DeepSeek: DeepSeek V3.2 Speciale,API,0.0,Unlimited,0.015000
 Z.ai: GLM 4.6,API,0.0,Unlimited,0.015355
 OpenAI: GPT-4.1 Mini,API,0.0,Unlimited,0.015400
 Z.ai: GLM 4.7,API,0.0,Unlimited,0.015550
@@ -214,7 +219,6 @@ Mistral: Mistral Large 3 2512,API,0.0,Unlimited,0.018750
 OpenAI: GPT-3.5 Turbo,API,0.0,Unlimited,0.018750
 Kimi Vivace,Subscription,199.0,10560,0.018845
 ChatGPT Plus (GPT-5.3-Codex),Subscription,20.0,1056,0.018939
-Mistral: Mixtral 8x7B Instruct,API,0.0,Unlimited,0.019170
 DeepSeek: R1 0528,API,0.0,Unlimited,0.019400
 TheDrummer: Skyfall 36B V2,API,0.0,Unlimited,0.019775
 Qwen: Qwen VL Max,API,0.0,Unlimited,0.020020
@@ -224,7 +228,7 @@ Google: Gemini 3 Flash Preview,API,0.0,Unlimited,0.020250
 MoonshotAI: Kimi K2 0711,API,0.0,Unlimited,0.021965
 WizardLM-2 8x22B,API,0.0,Unlimited,0.022010
 Z.ai: GLM 4.5V,API,0.0,Unlimited,0.022500
-Z.ai: GLM 5,API,0.0,Unlimited,0.022780
+Z.ai: GLM 5,API,0.0,Unlimited,0.022620
 Z.ai: GLM 4.5,API,0.0,Unlimited,0.022900
 Google: Gemma 2 27B,API,0.0,Unlimited,0.023075
 OpenAI: GPT Audio Mini,API,0.0,Unlimited,0.023100
@@ -242,10 +246,10 @@ Arcee AI: Virtuoso Large,API,0.0,Unlimited,0.027075
 ChatGPT Plus (GPT-5.4),Subscription,20.0,704,0.028409
 Morph: Morph V3 Fast,API,0.0,Unlimited,0.028800
 AlfredPros: CodeLLaMa 7B Instruct Solidity,API,0.0,Unlimited,0.028800
-MoonshotAI Kimi Latest,API,0.0,Unlimited,0.029020
-MoonshotAI: Kimi K2.6,API,0.0,Unlimited,0.029020
 AionLabs: Aion-2.0,API,0.0,Unlimited,0.029200
 AionLabs: Aion-RP 1.0 (8B),API,0.0,Unlimited,0.029200
+MoonshotAI Kimi Latest,API,0.0,Unlimited,0.029375
+MoonshotAI: Kimi K2.6,API,0.0,Unlimited,0.029375
 Sao10K: Llama 3.1 Euryale 70B v2.2,API,0.0,Unlimited,0.030175
 OpenAI GPT Mini Latest,API,0.0,Unlimited,0.030375
 OpenAI: GPT-5.4 Mini,API,0.0,Unlimited,0.030375
@@ -274,7 +278,6 @@ OpenAI: o4 Mini High,API,0.0,Unlimited,0.042350
 OpenAI: o4 Mini,API,0.0,Unlimited,0.042350
 OpenAI: o3 Mini High,API,0.0,Unlimited,0.042350
 OpenAI: o3 Mini,API,0.0,Unlimited,0.042350
-NVIDIA: Llama 3.1 Nemotron 70B Instruct,API,0.0,Unlimited,0.042600
 Deep Cogito: Cogito v2.1 671B,API,0.0,Unlimited,0.044375
 Z.ai: GLM 5V Turbo,API,0.0,Unlimited,0.045400
 Z.ai: GLM 5 Turbo,API,0.0,Unlimited,0.045400
@@ -292,6 +295,7 @@ Google: Gemini 2.5 Pro,API,0.0,Unlimited,0.053125
 Google: Gemini 2.5 Pro Preview 06-05,API,0.0,Unlimited,0.053125
 Google: Gemini 2.5 Pro Preview 05-06,API,0.0,Unlimited,0.053125
 OpenAI: GPT-3.5 Turbo Instruct,API,0.0,Unlimited,0.053750
+Mistral: Mistral Medium 3.5,API,0.0,Unlimited,0.059250
 OpenAI: GPT-5.3 Chat,API,0.0,Unlimited,0.074375
 OpenAI: GPT-5.3-Codex,API,0.0,Unlimited,0.074375
 OpenAI: GPT-5.2-Codex,API,0.0,Unlimited,0.074375
@@ -347,6 +351,7 @@ Anthropic: Claude Opus Latest,API,0.0,Unlimited,0.197500
 Anthropic: Claude Opus 4.7,API,0.0,Unlimited,0.197500
 Anthropic: Claude Opus 4.6,API,0.0,Unlimited,0.197500
 Anthropic: Claude Opus 4.5,API,0.0,Unlimited,0.197500
+OpenAI: GPT Chat Latest,API,0.0,Unlimited,0.202500
 OpenAI GPT Latest,API,0.0,Unlimited,0.202500
 OpenAI: GPT-5.5,API,0.0,Unlimited,0.202500
 OpenAI: GPT-5.4 Image 2,API,0.0,Unlimited,0.291000

@@ -47,6 +47,10 @@ The script tracks these subscription plans:
 | Z.ai Lite | $18 | per_5h | 80 | |
 | Z.ai Pro | $72 | per_5h | 400 | |
 | Z.ai Max | $160 | per_5h | 1600 | |
+| Synthetic Pack | $30 | per_5h | 500 | 3x Claude's limits, all models included |
+| Wafer Lite | $12 | per_5h | 100 | |
+| Wafer Starter | $40 | per_5h | 1000 | |
+| Wafer Privacy | $100 | per_5h | 2000 | Zero Data Retention |
 
 ## Calculations
 

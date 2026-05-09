@@ -172,6 +172,25 @@ Models: qwen3.5-plus (vision), kimi-k2.5 (vision), glm-5, MiniMax-M2.5, qwen3-ma
 
 ---
 
+### Synthetic
+* **Pack**: $30/month ($1/day). 500 requests/5h. 1 concurrent request per model (buy more packs to increase).
+* All-inclusive pricing — no per-token billing.
+* All standard models included: DeepSeek-R1-0528, DeepSeek-V3/V3.2, Llama-3.3-70B, MiniMax-M2.5, Kimi-K2.5/K2.6, NVIDIA Nemotron, GPT-OSS-120B, Qwen3-235B, Qwen3-Coder-480B, Qwen3.5-397B, GLM-4.7/4.7-Flash/5/5.1.
+* LoRA models and embedding models (nomic-embed-text-v1.5) also included.
+* Embedding requests don't count against rate limit.
+* Usage-based (per-token) pricing also available for enterprise.
+* Works with any agent framework.
+(sources: [1](https://synthetic.new/pricing))
+
+### Wafer Pass
+Models: MiniMax-M2.7, DeepSeek-V4-Pro, Qwen3.5-397B-A17B, GLM-5.1. Works with Claude Code, Codex, Conductor, OpenClaw, Cline, Roo Code, Kilo Code, OpenHands, and more.
+* **Lite**: $12/month ($3/wk). 100 requests/5h. Hobby projects, casual chat.
+* **Starter**: $40/month ($10/wk). 1,000 requests/5h. Solo devs, daily agents.
+* **Privacy**: $100/month ($25/wk). 2,000 requests/5h. Zero Data Retention. Production agents.
+
+Yearly billing saves 20% off weekly rate. Overage available for Qwen3.5-397B ($0.60/$3.60/$0.06 per M tokens in/out/cached) and GLM-5.1 ($1.50/$4.50/$0.15).
+(sources: [1](https://www.wafer.ai/) [2](https://docs.wafer.ai/wafer-pass))
+
 ## OpenCode Go Estimated Usage
 *Estimated request counts per 5-hour cycle based on typical patterns*:
 
