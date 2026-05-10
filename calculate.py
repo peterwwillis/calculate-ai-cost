@@ -96,6 +96,21 @@ def get_subscriptions():
         {"name": "Regolo Core", "cost": 43.00, "limit": 328, "limit_type": "daily"},
         {"name": "Regolo Boost", "cost": 98.00, "limit": 819, "limit_type": "daily"},
         {"name": "LLM Gateway Free", "cost": 0.00, "limit": 150, "limit_type": "per_5h"},
+        {"name": "StepFun Flash Mini", "cost": 7.00, "limit": 1500, "limit_type": "per_5h"},
+        {"name": "StepFun Plus", "cost": 10.00, "limit": 6000, "limit_type": "per_5h"},
+        {"name": "StepFun Pro", "cost": 29.00, "limit": 22500, "limit_type": "per_5h"},
+        {"name": "StepFun Max", "cost": 99.00, "limit": 75000, "limit_type": "per_5h"},
+        {"name": "Baidu Cloud Lite", "cost": 5.50, "limit": 18000, "limit_type": "monthly"},
+        {"name": "Baidu Cloud Pro", "cost": 27.50, "limit": 90000, "limit_type": "monthly"},
+        {"name": "BytePlus Lite", "cost": 10.00, "limit": 1200, "limit_type": "per_5h"},
+        {"name": "BytePlus Pro", "cost": 50.00, "limit": 6000, "limit_type": "per_5h"},
+        {"name": "routing.run Free", "cost": 0.00, "limit": 20, "limit_type": "daily"},
+        {"name": "routing.run Lite", "cost": 10.00, "limit": 500, "limit_type": "daily"},
+        {"name": "routing.run Premium", "cost": 20.00, "limit": 1500, "limit_type": "daily"},
+        {"name": "routing.run Max", "cost": 50.00, "limit": 3000, "limit_type": "daily"},
+        {"name": "routing.run Ultra", "cost": 100.00, "limit": 10000, "limit_type": "daily"},
+        {"name": "Cerebras Code Pro", "cost": 50.00, "limit": 393, "limit_type": "daily"},
+        {"name": "Cerebras Code Max", "cost": 200.00, "limit": 1967, "limit_type": "daily"},
     ]
 
     subscriptions = []

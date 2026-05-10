@@ -193,6 +193,7 @@ Models: qwen3.5-plus (vision), kimi-k2.5 (vision), glm-5, MiniMax-M2.5, qwen3-ma
 * Embedding requests don't count against rate limit.
 * Usage-based (per-token) pricing also available for enterprise.
 * Works with any agent framework.
+
 (sources: [1](https://synthetic.new/pricing))
 
 ### Wafer Pass
@@ -202,6 +203,7 @@ Models: MiniMax-M2.7, DeepSeek-V4-Pro, Qwen3.5-397B-A17B, GLM-5.1. Works with Cl
 * **Privacy**: $100/month ($25/wk). 2,000 requests/5h. Zero Data Retention. Production agents.
 
 Yearly billing saves 20% off weekly rate. Overage available for Qwen3.5-397B ($0.60/$3.60/$0.06 per M tokens in/out/cached) and GLM-5.1 ($1.50/$4.50/$0.15).
+
 (sources: [1](https://www.wafer.ai/) [2](https://docs.wafer.ai/wafer-pass))
 
 ### CrofAI
@@ -213,7 +215,7 @@ Plans: Hobby $5, Pro $10, Intermediate $20, Scale $50, Max $100. All plans inclu
 * **Scale**: $50/month. 7,500 daily requests.
 * **Max**: $100/month. 15,000 daily requests.
 
-(Source: [CrofAI Pricing](https://crof.ai/pricing))
+(sources: [CrofAI Pricing](https://crof.ai/pricing))
 
 ### Regolo.ai
 European inference provider. Token-based subscription converted to daily requests at 61K tokens/request (project default).
@@ -223,7 +225,7 @@ European inference provider. Token-based subscription converted to daily request
 
 70% discount on first 3 months for Core. All plans include Zero Data Retention. Pay-as-you-go also available. Prices exclude VAT (Italy).
 
-(Source: [Regolo Pricing](https://regolo.ai/pricing/))
+(sources: [Regolo Pricing](https://regolo.ai/pricing/))
 
 ### LLM Gateway Free
 Free tier with access to free models (zero-cost models). Rate-limited.
@@ -233,7 +235,60 @@ Free tier with access to free models (zero-cost models). Rate-limited.
 
 Paid DevPass plans (Lite $29, Pro $79, Max $179) offer credit-based usage at 3x provider rates.
 
-(Source: [LLM Gateway Pricing](https://llmgateway.io/pricing) [Rate Limits](https://docs.llmgateway.io/resources/rate-limits))
+(sources: [LLM Gateway Pricing](https://llmgateway.io/pricing) [Rate Limits](https://docs.llmgateway.io/resources/rate-limits))
+
+### StepFun Coding Plan
+Models: Step-3 (Pro/Agent/Chat), Step-3-Nano, Step-2.14B, Step-3-Turbo, Step-3-Image, Step-3-Video. Works with Claude Code, Codex, OpenCode.
+
+Referral program: 5 requesters per plan. Limits in "prompts per 5h" (≈15 requests each).
+
+* **Flash Mini**: $7/month. 100 prompts/5h (~1,500 requests/5h).
+* **Plus**: $10/month. 400 prompts/5h (~6,000 requests/5h).
+* **Pro**: $29/month. 1,500 prompts/5h (~22,500 requests/5h).
+* **Max**: $99/month. 5,000 prompts/5h (~75,000 requests/5h).
+
+Yearly billing: Flash Mini $5.99/mo, Plus $8.99/mo, Pro $25.99/mo, Max $92.99/mo.
+
+(sources: [StepFun Platform](https://platform.stepfun.ai) [StepFun Plan Overview](https://platform.stepfun.ai/docs/en/step-plan/overview))
+
+### Baidu Cloud Coding Plan
+Models: ERNIE-Turbo-S, ERNIE-Turbo-X, ERNIE 4.7, ERNIE 4.8, ERNIE-3.5. Works with Claude Code, Codex, Cline, OpenCode.
+
+* **Lite**: ¥40/month (~$5.50). 18,000 requests/month, 500 RPM. All ERNIE models.
+* **Pro**: ¥200/month (~$27.50). 90,000 requests/month, 500 RPM. Priority access.
+
+(sources: [Baidu Cloud Coding Plan](https://cloud.baidu.com/doc/AppBuilder/s/llz1q88jq))
+
+### BytePlus Coding Plan
+Powered by BytePlus ModelArk. Works with Claude Code.
+
+* **Lite**: $10/month. ~1,200 requests/5h, 9,000 requests/week, 18,000 requests/month.
+* **Pro**: $50/month. 5x Lite. ~6,000 requests/5h, 45,000 requests/week, 90,000 requests/month.
+
+(sources: [BytePlus ModelArk Docs](https://docs.byteplus.com/en/docs/ModelArk/2165245))
+
+### routing.run
+Fully-private (self-hosted) inference provider. Daily request caps include all models (leading opensource coding models).
+
+* **Free**: $0/month. 20 requests/day.
+* **Lite**: $10/month. 500 requests/day.
+* **Premium**: $20/month. 1,500 requests/day.
+* **Max**: $50/month. 3,000 requests/day.
+* **Ultra**: $100/month. 10,000 requests/day.
+
+All paid plans include 35 concurrent requests, all standard models, managed hosting, and analytics dashboard. Enterprise 5-10x Ultra available on request.
+
+(sources: [routing.run Pricing](https://routing.run/pricing))
+
+### Cerebras Coding Plans
+Token-based daily limits. Uses Llama 4.1 series or Llama 3.3 models. 10x faster token generation.
+
+* **Code Pro**: $50/month. 24M tokens/day (~393 requests/day at 61K tokens/req). 4 concurrent slots.
+* **Code Max**: $200/month. 120M tokens/day (~1,967 requests/day at 61K tokens/req). 8 concurrent slots.
+
+All plans include zero data retention, enterprise security, and support for all agent frameworks (Claude Code, Codex, Cline, OpenCode, Aider, etc.). Yearly discount available.
+
+(sources: [Cerebras Pricing](https://cerebras.ai/pricing))
 
 ## OpenCode Go Estimated Usage
 *Estimated request counts per 5-hour cycle based on typical patterns*:

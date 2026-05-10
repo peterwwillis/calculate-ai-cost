@@ -3,25 +3,38 @@ OpenRouter Free ($10+ credits),Subscription,0.0,22000,0.000000
 Kimi Adagio,Subscription,0.0,10560,0.000000
 LLM Gateway Free,Subscription,0.0,5280,0.000000
 OpenRouter Free,Subscription,0.0,1100,0.000000
+routing.run Free,Subscription,0.0,440,0.000000
 Claude Free,Subscription,0.0,281,0.000000
 GitHub Copilot Free,Subscription,0.0,50,0.000000
 BlackBox Pro (M2.5 unlimited),Subscription,10.0,704000,0.000014
+StepFun Pro,Subscription,29.0,792000,0.000037
+StepFun Max,Subscription,99.0,2640000,0.000037
+StepFun Plus,Subscription,10.0,211200,0.000047
 MiniMax Max,Subscription,50.0,528000,0.000095
 MiniMax Plus,Subscription,20.0,158400,0.000126
+StepFun Flash Mini,Subscription,7.0,52800,0.000133
 Chutes Pro,Subscription,20.0,110000,0.000182
 MiniMax Starter,Subscription,10.0,52800,0.000189
 Chutes Plus,Subscription,10.0,44000,0.000227
 Alibaba Cloud Studio Pro,Subscription,50.0,211200,0.000237
+BytePlus Pro,Subscription,50.0,211200,0.000237
+BytePlus Lite,Subscription,10.0,42240,0.000237
 CrofAI Max,Subscription,100.0,330000,0.000303
 CrofAI Scale,Subscription,50.0,165000,0.000303
+Baidu Cloud Pro,Subscription,27.5,90000,0.000306
+Baidu Cloud Lite,Subscription,5.5,18000,0.000306
 OpenCode Go,Subscription,10.0,30976,0.000323
 CrofAI Intermediate,Subscription,20.0,55000,0.000364
+routing.run Ultra,Subscription,100.0,220000,0.000455
 CrofAI Pro,Subscription,10.0,22000,0.000455
 CrofAI Hobby,Subscription,5.0,11000,0.000455
 Chutes Base,Subscription,3.0,6600,0.000455
+routing.run Premium,Subscription,20.0,33000,0.000606
 IBM: Granite 4.0 Micro,API,0.0,Unlimited,0.000696
 Mistral: Mistral Nemo,API,0.0,Unlimited,0.000720
 Meta: Llama 3.1 8B Instruct,API,0.0,Unlimited,0.000740
+routing.run Max,Subscription,50.0,66000,0.000758
+routing.run Lite,Subscription,10.0,11000,0.000909
 Meta: Llama 3.2 1B Instruct,API,0.0,Unlimited,0.001132
 Wafer Starter,Subscription,40.0,35200,0.001136
 LiquidAI: LFM2-24B-A2B,API,0.0,Unlimited,0.001155
@@ -99,6 +112,7 @@ Qwen: Qwen3 VL 32B Instruct,API,0.0,Unlimited,0.004004
 Qwen: Qwen3 Next 80B A3B Thinking,API,0.0,Unlimited,0.004144
 Qwen: Qwen3 Next 80B A3B Instruct,API,0.0,Unlimited,0.004205
 Qwen: Qwen3 Coder Next,API,0.0,Unlimited,0.004595
+Cerebras Code Max,Subscription,200.0,43274,0.004622
 "ChatGPT Pro $200 (GPT-5.4-mini, 20x)",Subscription,200.0,42240,0.004735
 "ChatGPT Pro $100 (GPT-5.4-mini, 5x)",Subscription,100.0,21120,0.004735
 Google: Gemma 4 31B,API,0.0,Unlimited,0.004865
@@ -125,6 +139,7 @@ OpenAI: GPT-4o-mini Search Preview,API,0.0,Unlimited,0.005775
 Cohere: Command R (08-2024),API,0.0,Unlimited,0.005775
 OpenAI: GPT-4o-mini (2024-07-18),API,0.0,Unlimited,0.005775
 OpenAI: GPT-4o-mini,API,0.0,Unlimited,0.005775
+Cerebras Code Pro,Subscription,50.0,8646,0.005783
 Qwen: Qwen3.5-35B-A3B,API,0.0,Unlimited,0.005830
 DeepSeek: DeepSeek V3.1,API,0.0,Unlimited,0.005925
 Regolo Core,Subscription,43.0,7216,0.005959

@@ -62,6 +62,21 @@ The script tracks these subscription plans:
 | Regolo Core | $43 | daily | 328 | €39/mo, 20M tokens/day |
 | Regolo Boost | $98 | daily | 819 | €89/mo, 50M tokens/day, priority throughput |
 | LLM Gateway Free | $0 | per_5h | 150 | 3 free models, 5 req/10 min rate limit |
+| StepFun Flash Mini | $7 | per_5h | 1500 | 100 prompts/5h |
+| StepFun Plus | $10 | per_5h | 6000 | 400 prompts/5h |
+| StepFun Pro | $29 | per_5h | 22500 | 1500 prompts/5h |
+| StepFun Max | $99 | per_5h | 75000 | 5000 prompts/5h |
+| Baidu Cloud Lite | $5.50 | monthly | 18000 | ¥40/mo |
+| Baidu Cloud Pro | $27.50 | monthly | 90000 | ¥200/mo |
+| BytePlus Lite | $10 | per_5h | 1200 | 18K req/mo, 9K req/wk |
+| BytePlus Pro | $50 | per_5h | 6000 | 5x Lite, 90K req/mo, 45K req/wk |
+| routing.run Free | $0 | daily | 20 | |
+| routing.run Lite | $10 | daily | 500 | |
+| routing.run Premium | $20 | daily | 1500 | |
+| routing.run Max | $50 | daily | 3000 | |
+| routing.run Ultra | $100 | daily | 10000 | |
+| Cerebras Code Pro | $50 | daily | 393 | 24M tokens/day |
+| Cerebras Code Max | $200 | daily | 1967 | 120M tokens/day |
 
 ## Calculations
 
