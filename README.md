@@ -10,7 +10,7 @@ The script outputs a CSV file [subscription_vs_api_comparison.csv](./subscriptio
 
 ## Subscription Plans
 
-The script tracks these subscription plans:
+The script tracks these subscription plans. Many providers document multiple limit windows (per-5h, weekly, and/or monthly); the script records each independently and calculates cost-per-request per limit type.
 
 | Plan | Monthly Cost | Limit Type | Limit | Notes |
 | :--- | :--- | :--- | :--- | :--- |
@@ -54,6 +54,29 @@ The script tracks these subscription plans:
 | Wafer Lite | $12 | per_5h | 100 | |
 | Wafer Starter | $40 | per_5h | 1000 | |
 | Wafer Privacy | $100 | per_5h | 2000 | Zero Data Retention |
+| CrofAI Hobby | $5 | daily | 500 | Access to all models |
+| CrofAI Pro | $10 | daily | 1000 | Priority Support |
+| CrofAI Intermediate | $20 | daily | 2500 | |
+| CrofAI Scale | $50 | daily | 7500 | |
+| CrofAI Max | $100 | daily | 15000 | |
+| Regolo Core | $43 | daily | 328 | €39/mo, 20M tokens/day |
+| Regolo Boost | $98 | daily | 819 | €89/mo, 50M tokens/day, priority throughput |
+| LLM Gateway Free | $0 | per_5h | 150 | 3 free models, 5 req/10 min rate limit |
+| StepFun Flash Mini | $7 | per_5h | 1500 | 100 prompts/5h |
+| StepFun Plus | $10 | per_5h | 6000 | 400 prompts/5h |
+| StepFun Pro | $29 | per_5h | 22500 | 1500 prompts/5h |
+| StepFun Max | $99 | per_5h | 75000 | 5000 prompts/5h |
+| Baidu Cloud Lite | $5.50 | monthly | 18000 | ¥40/mo |
+| Baidu Cloud Pro | $27.50 | monthly | 90000 | ¥200/mo |
+| BytePlus Lite | $10 | per_5h | 1200 | 18K req/mo, 9K req/wk |
+| BytePlus Pro | $50 | per_5h | 6000 | 5x Lite, 90K req/mo, 45K req/wk |
+| routing.run Free | $0 | daily | 20 | |
+| routing.run Lite | $10 | daily | 500 | |
+| routing.run Premium | $20 | daily | 1500 | |
+| routing.run Max | $50 | daily | 3000 | |
+| routing.run Ultra | $100 | daily | 10000 | |
+| Cerebras Code Pro | $50 | daily | 393 | 24M tokens/day |
+| Cerebras Code Max | $200 | daily | 1967 | 120M tokens/day |
 
 ## Calculations
 
@@ -63,6 +86,7 @@ The script tracks these subscription plans:
 * **Working hours per day**: 8
 * **Working hours per month**: 176 (22 × 8)
 * **5-hour blocks per month**: 35.2 (176 / 5)
+* **Working weeks per month**: 4.4 (22 / 5)
 
 ### Power User Token Assumptions (For API Pricing)
 
@@ -78,6 +102,11 @@ For `per_5h` limits (rolling 5-hour window):
 usable_requests = limit × 35.2
 ```
 
+For `weekly` limits (rolling 7-day window):
+```
+usable_requests = limit × 4.4
+```
+
 For `daily` limits (fixed daily quota):
 ```
 usable_requests = limit × 22 (working days/month)
@@ -88,11 +117,19 @@ For `monthly` limits (fixed monthly quota):
 usable_requests = limit
 ```
 
-**Cost per request:**
+**Per-limit-type Cost per Request:**
+```
+cost_per_request_limit_type = monthly_cost / usable_requests
+```
 
-```
-cost_per_request = monthly_cost / usable_requests
-```
+**Generic Cost per Request (fallback):**
+The script calculates a separate cost-per-request for each documented limit type (5-hour, weekly, monthly, daily). The primary "Cost per Request ($)" column uses the first available value in this order:
+1. **5-hour cost per request** (most granular — if a per-5h limit exists)
+2. **Weekly cost per request** (if no per-5h limit)
+3. **Monthly cost per request** (if neither per-5h nor weekly limit)
+4. **Daily cost per request** (final fallback)
+
+This ensures apples-to-apples comparison across providers with different limit structures. For example, a provider with a 5-hour limit that is very generous but a weekly limit that is tight will show both values, and the generic CPR will use the 5-hour figure (the most granular).
 
 ### API Formulas
 
@@ -116,6 +153,13 @@ The script converts `per_5h` limits to monthly equivalents by multiplying by 35.
 1. The 5-hour window is rolling, not fixed to calendar hours
 2. You can burst all requests in fewer than 5 hours, but then wait for the window to reset
 3. Real usage depends on request distribution
+
+### Weekly Limits
+
+The script converts weekly limits to monthly equivalents by multiplying by 4.4 (working weeks/month). This is an **approximation** because:
+
+1. A rolling 7-day window may not align with a fixed work week
+2. Some providers define "week" differently (calendar week vs. rolling window)
 
 ### Daily Limits
 
@@ -145,10 +189,23 @@ The script outputs `subscription_vs_api_comparison.csv` with columns:
 1. Solution
 2. Type (Subscription/API)
 3. Monthly Cost ($)
-4. Max Monthly Capacity (Requests)
-5. Cost per Request ($)
+4. 5-hour Limit
+5. Weekly Limit
+6. Monthly Limit
+7. Daily Limit
+8. 5-hour Monthly Capacity (Requests)
+9. Weekly Monthly Capacity (Requests)
+10. Monthly Capacity (Requests)
+11. Daily Monthly Capacity (Requests)
+12. 5-hour Cost per Request ($)
+13. Weekly Cost per Request ($)
+14. Monthly Cost per Request ($)
+15. Daily Cost per Request ($)
+16. Cost per Request ($) — generic fallback (5h → weekly → monthly → daily)
 
-Results are sorted ascending by Cost per Request, with ties broken by Max Monthly Capacity (descending).
+Results are sorted ascending by the generic Cost per Request, with ties broken by the highest available monthly capacity (descending).
+
+Providers that do not document a given limit type leave the corresponding columns blank. For example, a daily-only provider will only have the Daily Limit, Daily Monthly Capacity, and Daily Cost per Request columns filled; its generic Cost per Request will use the daily rate.
 
 # License
 

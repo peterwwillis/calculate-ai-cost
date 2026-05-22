@@ -14,6 +14,7 @@ WORKING_HOURS_PER_DAY = 8
 WORKING_HOURS_PER_MONTH = WORKING_DAYS_PER_MONTH * WORKING_HOURS_PER_DAY
 BLOCKS_OF_5H_PER_MONTH = WORKING_HOURS_PER_MONTH / 5
 DAILY_BLOCKS_PER_MONTH = WORKING_DAYS_PER_MONTH
+WORKING_WEEKS_PER_MONTH = WORKING_DAYS_PER_MONTH / 5  # 22 working days / 5 days per week = 4.4 weeks
 
 # Power User Tokens (Kept for accurate API pricing)
 AVG_INPUT_TOKENS = 60000
@@ -40,72 +41,71 @@ def get_openrouter_pricing():
 
 
 def get_subscriptions():
-    """Defines subscriptions and calculates the usable monthly requests based on working hours."""
-    # Format: Plan Name, Monthly Cost, Limit, Limit Type ('monthly', 'per_5h', 'daily', 'unlimited')
-    raw_subs = [
-        {"name": "GitHub Copilot Free", "cost": 0.00, "limit": 50, "limit_type": "monthly"},
-        {"name": "GitHub Copilot Pro", "cost": 10.00, "limit": 199, "limit_type": "monthly"},
-        {"name": "GitHub Copilot Pro+", "cost": 39.00, "limit": 776, "limit_type": "monthly"},
-        {"name": "ChatGPT Plus (GPT-5.4)", "cost": 20.00, "limit": 20, "limit_type": "per_5h"},
-        {"name": "ChatGPT Plus (GPT-5.4-mini)", "cost": 20.00, "limit": 60, "limit_type": "per_5h"},
-        {"name": "ChatGPT Plus (GPT-5.3-Codex)", "cost": 20.00, "limit": 30, "limit_type": "per_5h"},
-        {"name": "ChatGPT Pro $100 (GPT-5.4, 5x)", "cost": 100.00, "limit": 200, "limit_type": "per_5h"},
-        {"name": "ChatGPT Pro $100 (GPT-5.4-mini, 5x)", "cost": 100.00, "limit": 600, "limit_type": "per_5h"},
-        {"name": "ChatGPT Pro $100 (GPT-5.3-Codex, 5x)", "cost": 100.00, "limit": 300, "limit_type": "per_5h"},
-        {"name": "ChatGPT Pro $200 (GPT-5.4, 20x)", "cost": 200.00, "limit": 400, "limit_type": "per_5h"},
-        {"name": "ChatGPT Pro $200 (GPT-5.4-mini, 20x)", "cost": 200.00, "limit": 1200, "limit_type": "per_5h"},
-        {"name": "ChatGPT Pro $200 (GPT-5.3-Codex, 20x)", "cost": 200.00, "limit": 600, "limit_type": "per_5h"},
-        {"name": "Claude Free", "cost": 0.00, "limit": 8, "limit_type": "per_5h"},
-        {"name": "Claude Pro", "cost": 17.00, "limit": 40, "limit_type": "per_5h"},
-        {"name": "Claude Pro (Monthly)", "cost": 20.00, "limit": 40, "limit_type": "per_5h"},
-        {"name": "Claude Max 5x", "cost": 100.00, "limit": 200, "limit_type": "per_5h"},
-        {"name": "Claude Max 20x", "cost": 200.00, "limit": 800, "limit_type": "per_5h"},
-        {"name": "OpenCode Go", "cost": 10.00, "limit": 880, "limit_type": "per_5h"},
-        {"name": "MiniMax Starter", "cost": 10.00, "limit": 1500, "limit_type": "per_5h"},
-        {"name": "MiniMax Plus", "cost": 20.00, "limit": 4500, "limit_type": "per_5h"},
-        {"name": "MiniMax Max", "cost": 50.00, "limit": 15000, "limit_type": "per_5h"},
-        {"name": "OpenRouter Free", "cost": 0.00, "limit": 50, "limit_type": "daily"},
-        {
-            "name": "OpenRouter Free ($10+ credits)",
-            "cost": 0.00,
-            "limit": 1000,
-            "limit_type": "daily",
-        },
-        {"name": "BlackBox Pro (M2.5 unlimited)", "cost": 10.00, "limit": 20000, "limit_type": "per_5h"},
-        {"name": "Chutes Base", "cost": 3.00, "limit": 300, "limit_type": "daily"},
-        {"name": "Chutes Plus", "cost": 10.00, "limit": 2000, "limit_type": "daily"},
-        {"name": "Chutes Pro", "cost": 20.00, "limit": 5000, "limit_type": "daily"},
-        {"name": "Kimi Adagio", "cost": 0.00, "limit": 300, "limit_type": "per_5h"},
-        {"name": "Kimi Moderato", "cost": 19.00, "limit": 300, "limit_type": "per_5h"},
-        {"name": "Kimi Allegretto", "cost": 39.00, "limit": 300, "limit_type": "per_5h"},
-        {"name": "Kimi Allegro", "cost": 99.00, "limit": 300, "limit_type": "per_5h"},
-        {"name": "Kimi Vivace", "cost": 199.00, "limit": 300, "limit_type": "per_5h"},
-        {"name": "Alibaba Cloud Studio Pro", "cost": 50.00, "limit": 6000, "limit_type": "per_5h"},
-        {"name": "Z.ai Lite", "cost": 18.00, "limit": 80, "limit_type": "per_5h"},
-        {"name": "Z.ai Pro", "cost": 72.00, "limit": 400, "limit_type": "per_5h"},
-        {"name": "Z.ai Max", "cost": 160.00, "limit": 1600, "limit_type": "per_5h"},
-        {"name": "Synthetic Pack", "cost": 30.00, "limit": 500, "limit_type": "per_5h"},
-        {"name": "Wafer Lite", "cost": 12.00, "limit": 100, "limit_type": "per_5h"},
-        {"name": "Wafer Starter", "cost": 40.00, "limit": 1000, "limit_type": "per_5h"},
-        {"name": "Wafer Privacy", "cost": 100.00, "limit": 2000, "limit_type": "per_5h"},
+    subscriptions = [
+        {"name": "GitHub Copilot Free", "cost": 0.00, "limit_monthly": 50},
+        {"name": "GitHub Copilot Pro", "cost": 10.00, "limit_monthly": 199},
+        {"name": "GitHub Copilot Pro+", "cost": 39.00, "limit_monthly": 776},
+        {"name": "ChatGPT Plus (GPT-5.4)", "cost": 20.00, "limit_per_5h": 20},
+        {"name": "ChatGPT Plus (GPT-5.4-mini)", "cost": 20.00, "limit_per_5h": 60},
+        {"name": "ChatGPT Plus (GPT-5.3-Codex)", "cost": 20.00, "limit_per_5h": 30},
+        {"name": "ChatGPT Pro $100 (GPT-5.4, 5x)", "cost": 100.00, "limit_per_5h": 200},
+        {"name": "ChatGPT Pro $100 (GPT-5.4-mini, 5x)", "cost": 100.00, "limit_per_5h": 600},
+        {"name": "ChatGPT Pro $100 (GPT-5.3-Codex, 5x)", "cost": 100.00, "limit_per_5h": 300},
+        {"name": "ChatGPT Pro $200 (GPT-5.4, 20x)", "cost": 200.00, "limit_per_5h": 400},
+        {"name": "ChatGPT Pro $200 (GPT-5.4-mini, 20x)", "cost": 200.00, "limit_per_5h": 1200},
+        {"name": "ChatGPT Pro $200 (GPT-5.3-Codex, 20x)", "cost": 200.00, "limit_per_5h": 600},
+        {"name": "Claude Free", "cost": 0.00, "limit_per_5h": 8},
+        {"name": "Claude Pro", "cost": 17.00, "limit_per_5h": 40},
+        {"name": "Claude Pro (Monthly)", "cost": 20.00, "limit_per_5h": 40},
+        {"name": "Claude Max 5x", "cost": 100.00, "limit_per_5h": 200},
+        {"name": "Claude Max 20x", "cost": 200.00, "limit_per_5h": 800},
+        {"name": "OpenCode Go", "cost": 10.00, "limit_per_5h": 880},
+        {"name": "MiniMax Starter", "cost": 10.00, "limit_per_5h": 1500},
+        {"name": "MiniMax Plus", "cost": 20.00, "limit_per_5h": 4500},
+        {"name": "MiniMax Max", "cost": 50.00, "limit_per_5h": 15000},
+        {"name": "OpenRouter Free", "cost": 0.00, "limit_daily": 50},
+        {"name": "OpenRouter Free ($10+ credits)", "cost": 0.00, "limit_daily": 1000},
+        {"name": "BlackBox Pro (M2.5 unlimited)", "cost": 10.00, "limit_per_5h": 20000},
+        {"name": "Chutes Base", "cost": 3.00, "limit_daily": 300},
+        {"name": "Chutes Plus", "cost": 10.00, "limit_daily": 2000},
+        {"name": "Chutes Pro", "cost": 20.00, "limit_daily": 5000},
+        {"name": "Kimi Adagio", "cost": 0.00, "limit_per_5h": 300},
+        {"name": "Kimi Moderato", "cost": 19.00, "limit_per_5h": 300},
+        {"name": "Kimi Allegretto", "cost": 39.00, "limit_per_5h": 300},
+        {"name": "Kimi Allegro", "cost": 99.00, "limit_per_5h": 300},
+        {"name": "Kimi Vivace", "cost": 199.00, "limit_per_5h": 300},
+        {"name": "Alibaba Cloud Studio Pro", "cost": 50.00, "limit_per_5h": 6000, "limit_weekly": 45000, "limit_monthly": 90000},
+        {"name": "Z.ai Lite", "cost": 18.00, "limit_per_5h": 80, "limit_weekly": 400},
+        {"name": "Z.ai Pro", "cost": 72.00, "limit_per_5h": 400, "limit_weekly": 2000},
+        {"name": "Z.ai Max", "cost": 160.00, "limit_per_5h": 1600, "limit_weekly": 8000},
+        {"name": "Synthetic Pack", "cost": 30.00, "limit_per_5h": 500},
+        {"name": "Wafer Lite", "cost": 12.00, "limit_per_5h": 100},
+        {"name": "Wafer Starter", "cost": 40.00, "limit_per_5h": 1000},
+        {"name": "Wafer Privacy", "cost": 100.00, "limit_per_5h": 2000},
+        {"name": "CrofAI Hobby", "cost": 5.00, "limit_daily": 500},
+        {"name": "CrofAI Pro", "cost": 10.00, "limit_daily": 1000},
+        {"name": "CrofAI Intermediate", "cost": 20.00, "limit_daily": 2500},
+        {"name": "CrofAI Scale", "cost": 50.00, "limit_daily": 7500},
+        {"name": "CrofAI Max", "cost": 100.00, "limit_daily": 15000},
+        {"name": "Regolo Core", "cost": 43.00, "limit_daily": 328},
+        {"name": "Regolo Boost", "cost": 98.00, "limit_daily": 819},
+        {"name": "LLM Gateway Free", "cost": 0.00, "limit_per_5h": 150},
+        {"name": "StepFun Flash Mini", "cost": 7.00, "limit_per_5h": 1500},
+        {"name": "StepFun Plus", "cost": 10.00, "limit_per_5h": 6000},
+        {"name": "StepFun Pro", "cost": 29.00, "limit_per_5h": 22500},
+        {"name": "StepFun Max", "cost": 99.00, "limit_per_5h": 75000},
+        {"name": "Baidu Cloud Lite", "cost": 5.50, "limit_monthly": 18000},
+        {"name": "Baidu Cloud Pro", "cost": 27.50, "limit_monthly": 90000},
+        {"name": "BytePlus Lite", "cost": 10.00, "limit_per_5h": 1200, "limit_weekly": 9000, "limit_monthly": 18000},
+        {"name": "BytePlus Pro", "cost": 50.00, "limit_per_5h": 6000, "limit_weekly": 45000, "limit_monthly": 90000},
+        {"name": "routing.run Free", "cost": 0.00, "limit_daily": 20},
+        {"name": "routing.run Lite", "cost": 10.00, "limit_daily": 500},
+        {"name": "routing.run Premium", "cost": 20.00, "limit_daily": 1500},
+        {"name": "routing.run Max", "cost": 50.00, "limit_daily": 3000},
+        {"name": "routing.run Ultra", "cost": 100.00, "limit_daily": 10000},
+        {"name": "Cerebras Code Pro", "cost": 50.00, "limit_daily": 393},
+        {"name": "Cerebras Code Max", "cost": 200.00, "limit_daily": 1967},
     ]
-
-    subscriptions = []
-    for sub in raw_subs:
-        if sub["limit_type"] == "per_5h":
-            usable_requests = int(sub["limit"] * BLOCKS_OF_5H_PER_MONTH)
-        elif sub["limit_type"] == "daily":
-            usable_requests = int(sub["limit"] * DAILY_BLOCKS_PER_MONTH)
-        elif sub["limit_type"] == "monthly":
-            usable_requests = sub["limit"]
-        else:
-            raise Exception
-
-        subscriptions.append({
-            "plan": sub["name"],
-            "cost": sub["cost"],
-            "usable_requests": usable_requests,
-        })
 
     return subscriptions
 
@@ -129,19 +129,51 @@ def main():
     subscriptions = get_subscriptions()
     results = []
 
-    # Add subscriptions
     for sub in subscriptions:
-        cpr = sub["cost"] / sub["usable_requests"] if sub["usable_requests"] > 0 else 0
+        cost = sub["cost"]
+        limit_p5 = sub.get("limit_per_5h")
+        limit_wk = sub.get("limit_weekly")
+        limit_mo = sub.get("limit_monthly")
+        limit_dy = sub.get("limit_daily")
+
+        cap_p5 = int(limit_p5 * BLOCKS_OF_5H_PER_MONTH) if limit_p5 is not None else None
+        cap_wk = int(limit_wk * WORKING_WEEKS_PER_MONTH) if limit_wk is not None else None
+        cap_mo = limit_mo
+        cap_dy = int(limit_dy * DAILY_BLOCKS_PER_MONTH) if limit_dy is not None else None
+
+        cpr_p5 = (cost / cap_p5) if cap_p5 is not None and cap_p5 > 0 else None
+        cpr_wk = (cost / cap_wk) if cap_wk is not None and cap_wk > 0 else None
+        cpr_mo = (cost / cap_mo) if cap_mo is not None and cap_mo > 0 else None
+        cpr_dy = (cost / cap_dy) if cap_dy is not None and cap_dy > 0 else None
+
+        if cpr_p5 is not None:
+            generic_cpr = cpr_p5
+        elif cpr_wk is not None:
+            generic_cpr = cpr_wk
+        elif cpr_mo is not None:
+            generic_cpr = cpr_mo
+        else:
+            generic_cpr = cpr_dy if cpr_dy is not None else 0.0
+
         results.append({
-            "Solution": sub["plan"],
+            "Solution": sub["name"],
             "Type": "Subscription",
-            "Monthly_Cost": sub["cost"],
-            "Max_Capacity_Per_Month": sub["usable_requests"],
-            "Cost_Per_Request": cpr
+            "Monthly_Cost": cost,
+            "Limit_5h": limit_p5,
+            "Limit_Weekly": limit_wk,
+            "Limit_Monthly": limit_mo,
+            "Limit_Daily": limit_dy,
+            "Cap_5h": cap_p5,
+            "Cap_Weekly": cap_wk,
+            "Cap_Monthly": cap_mo,
+            "Cap_Daily": cap_dy,
+            "CPR_5h": cpr_p5,
+            "CPR_Weekly": cpr_wk,
+            "CPR_Monthly": cpr_mo,
+            "CPR_Daily": cpr_dy,
+            "Cost_Per_Request": generic_cpr,
         })
 
-
-    # Add all APIs from cache
     for api in api_models:
         pricing = api.get("pricing", {})
         try:
@@ -160,22 +192,89 @@ def main():
             "Solution": api.get("name", api.get("id", "")),
             "Type": "API",
             "Monthly_Cost": 0.0,
-            "Max_Capacity_Per_Month": "Unlimited",
-            "Cost_Per_Request": cost_per_req
+            "Limit_5h": None,
+            "Limit_Weekly": None,
+            "Limit_Monthly": None,
+            "Limit_Daily": None,
+            "Cap_5h": None,
+            "Cap_Weekly": None,
+            "Cap_Monthly": None,
+            "Cap_Daily": None,
+            "CPR_5h": None,
+            "CPR_Weekly": None,
+            "CPR_Monthly": None,
+            "CPR_Daily": None,
+            "Cost_Per_Request": cost_per_req,
         })
 
-    results.sort(key=lambda x: (x["Cost_Per_Request"], -x["Max_Capacity_Per_Month"] if isinstance(x["Max_Capacity_Per_Month"], int) else 0))
+    deepseek_pricing = [
+        {
+            "name": "DeepSeek Direct: deepseek-v4-flash",
+            "pricing": {"prompt": "0.00000014", "completion": "0.00000028", "prompt_cached": "0.0000000028"},
+        },
+        {
+            "name": "DeepSeek Direct: deepseek-v4-pro",
+            "pricing": {"prompt": "0.000000435", "completion": "0.00000087", "prompt_cached": "0.0000000145"},
+        },
+    ]
+
+    for ds in deepseek_pricing:
+        cost_per_req = calculate_api_cost_per_request(ds["pricing"])
+        results.append({
+            "Solution": ds["name"],
+            "Type": "API",
+            "Monthly_Cost": 0.0,
+            "Limit_5h": None,
+            "Limit_Weekly": None,
+            "Limit_Monthly": None,
+            "Limit_Daily": None,
+            "Cap_5h": None,
+            "Cap_Weekly": None,
+            "Cap_Monthly": None,
+            "Cap_Daily": None,
+            "CPR_5h": None,
+            "CPR_Weekly": None,
+            "CPR_Monthly": None,
+            "CPR_Daily": None,
+            "Cost_Per_Request": cost_per_req,
+        })
+
+    def sort_key(x):
+        cpr = x["Cost_Per_Request"]
+        caps = [x.get("Cap_5h"), x.get("Cap_Weekly"), x.get("Cap_Monthly"), x.get("Cap_Daily")]
+        valid_caps = [c for c in caps if c is not None and isinstance(c, (int, float))]
+        max_cap = max(valid_caps) if valid_caps else 0
+        return (cpr, -max_cap)
+
+    results.sort(key=sort_key)
 
     with open(CSV_OUTPUT_FILE, "w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
-        writer.writerow(["Solution", "Type", "Monthly Cost ($)", "Max Monthly Capacity (Requests)", "Cost per Request ($)"])
+        writer.writerow([
+            "Solution", "Type", "Monthly Cost ($)",
+            "5-hour Limit", "Weekly Limit", "Monthly Limit", "Daily Limit",
+            "5-hour Monthly Capacity", "Weekly Monthly Capacity", "Monthly Capacity", "Daily Monthly Capacity",
+            "5-hour Cost per Request ($)", "Weekly Cost per Request ($)", "Monthly Cost per Request ($)", "Daily Cost per Request ($)",
+            "Cost per Request ($)",
+        ])
         for r in results:
             writer.writerow([
                 r["Solution"],
                 r["Type"],
                 r["Monthly_Cost"],
-                r["Max_Capacity_Per_Month"],
-                f"{r['Cost_Per_Request']:.6f}"
+                r["Limit_5h"] if r["Limit_5h"] is not None else "",
+                r["Limit_Weekly"] if r["Limit_Weekly"] is not None else "",
+                r["Limit_Monthly"] if r["Limit_Monthly"] is not None else "",
+                r["Limit_Daily"] if r["Limit_Daily"] is not None else "",
+                r["Cap_5h"] if r["Cap_5h"] is not None else "",
+                r["Cap_Weekly"] if r["Cap_Weekly"] is not None else "",
+                r["Cap_Monthly"] if r["Cap_Monthly"] is not None else "",
+                r["Cap_Daily"] if r["Cap_Daily"] is not None else "",
+                f"{r['CPR_5h']:.6f}" if r["CPR_5h"] is not None else "",
+                f"{r['CPR_Weekly']:.6f}" if r["CPR_Weekly"] is not None else "",
+                f"{r['CPR_Monthly']:.6f}" if r["CPR_Monthly"] is not None else "",
+                f"{r['CPR_Daily']:.6f}" if r["CPR_Daily"] is not None else "",
+                f"{r['Cost_Per_Request']:.6f}",
             ])
 
     print("Execution complete.")
