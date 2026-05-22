@@ -31,12 +31,12 @@ CrofAI Pro,Subscription,10.0,,,,1000,,,,22000,,,,0.000455,0.000455
 CrofAI Hobby,Subscription,5.0,,,,500,,,,11000,,,,0.000455,0.000455
 Chutes Base,Subscription,3.0,,,,300,,,,6600,,,,0.000455,0.000455
 routing.run Premium,Subscription,20.0,,,,1500,,,,33000,,,,0.000606,0.000606
-IBM: Granite 4.0 Micro,API,0.0,,,,,,,,,,,,,0.000696
+IBM: Granite 4.0 Micro,API,0.0,,,,,,,,,,,,,0.000699
 Mistral: Mistral Nemo,API,0.0,,,,,,,,,,,,,0.000720
 Meta: Llama 3.1 8B Instruct,API,0.0,,,,,,,,,,,,,0.000740
 routing.run Max,Subscription,50.0,,,,3000,,,,66000,,,,0.000758,0.000758
 routing.run Lite,Subscription,10.0,,,,500,,,,11000,,,,0.000909,0.000909
-Meta: Llama 3.2 1B Instruct,API,0.0,,,,,,,,,,,,,0.001132
+Meta: Llama 3.2 1B Instruct,API,0.0,,,,,,,,,,,,,0.001133
 Wafer Starter,Subscription,40.0,1000,,,,35200,,,,0.001136,,,,0.001136
 LiquidAI: LFM2-24B-A2B,API,0.0,,,,,,,,,,,,,0.001155
 OpenAI: gpt-oss-20b,API,0.0,,,,,,,,,,,,,0.001175
@@ -57,7 +57,7 @@ Kimi Moderato,Subscription,19.0,300,,,,10560,,,,0.001799,,,,0.001799
 Mistral: Mistral Small 3,API,0.0,,,,,,,,,,,,,0.001805
 IBM: Granite 4.1 8B,API,0.0,,,,,,,,,,,,,0.001825
 NVIDIA: Nemotron 3 Nano 30B A3B,API,0.0,,,,,,,,,,,,,0.001925
-Meta: Llama 3.2 3B Instruct,API,0.0,,,,,,,,,,,,,0.002100
+Meta: Llama 3.2 3B Instruct,API,0.0,,,,,,,,,,,,,0.002091
 OpenAI: GPT-5 Nano,API,0.0,,,,,,,,,,,,,0.002125
 Qwen: Qwen3 8B,API,0.0,,,,,,,,,,,,,0.002125
 MythoMax 13B,API,0.0,,,,,,,,,,,,,0.002130
@@ -82,7 +82,10 @@ Qwen: Qwen3 32B,API,0.0,,,,,,,,,,,,,0.003040
 Meta: Llama 4 Scout,API,0.0,,,,,,,,,,,,,0.003060
 Microsoft: Phi 4 Mini Instruct,API,0.0,,,,,,,,,,,,,0.003110
 Qwen: Qwen3 30B A3B Thinking 2507,API,0.0,,,,,,,,,,,,,0.003160
+inclusionAI: Ring-2.6-1T,API,0.0,,,,,,,,,,,,,0.003213
+inclusionAI: Ling-2.6-1T,API,0.0,,,,,,,,,,,,,0.003213
 Qwen: Qwen3 VL 8B Instruct,API,0.0,,,,,,,,,,,,,0.003260
+StepFun: Step 3.5 Flash,API,0.0,,,,,,,,,,,,,0.003405
 Qwen: Qwen3 30B A3B Instruct 2507,API,0.0,,,,,,,,,,,,,0.003405
 Wafer Lite,Subscription,12.0,100,,,,3520,,,,0.003409,,,,0.003409
 Reka Edge,API,0.0,,,,,,,,,,,,,0.003550
@@ -91,11 +94,11 @@ Z.ai: GLM 4 32B ,API,0.0,,,,,,,,,,,,,0.003550
 NVIDIA: Nemotron 3 Super,API,0.0,,,,,,,,,,,,,0.003555
 Tongyi DeepResearch 30B A3B,API,0.0,,,,,,,,,,,,,0.003555
 Qwen: Qwen3 30B A3B,API,0.0,,,,,,,,,,,,,0.003555
+DeepSeek: DeepSeek V4 Flash,API,0.0,,,,,,,,,,,,,0.003650
 ByteDance: UI-TARS 7B ,API,0.0,,,,,,,,,,,,,0.003650
 Reka Flash 3,API,0.0,,,,,,,,,,,,,0.003650
 Qwen: Qwen3 14B,API,0.0,,,,,,,,,,,,,0.003690
 Kimi Allegretto,Subscription,39.0,300,,,,10560,,,,0.003693,,,,0.003693
-StepFun: Step 3.5 Flash,API,0.0,,,,,,,,,,,,,0.003750
 Xiaomi: MiMo-V2-Flash,API,0.0,,,,,,,,,,,,,0.003750
 Mistral: Voxtral Small 24B 2507,API,0.0,,,,,,,,,,,,,0.003750
 Mistral: Devstral Small 1.1,API,0.0,,,,,,,,,,,,,0.003750
@@ -112,7 +115,6 @@ Qwen: Qwen3 Next 80B A3B Thinking,API,0.0,,,,,,,,,,,,,0.004144
 Qwen: Qwen3 Next 80B A3B Instruct,API,0.0,,,,,,,,,,,,,0.004205
 Google: Gemma 4 31B,API,0.0,,,,,,,,,,,,,0.004510
 Qwen: Qwen3 Coder Next,API,0.0,,,,,,,,,,,,,0.004595
-DeepSeek: DeepSeek V4 Flash,API,0.0,,,,,,,,,,,,,0.004599
 Cerebras Code Max,Subscription,200.0,,,,1967,,,,43274,,,,0.004622,0.004622
 "ChatGPT Pro $200 (GPT-5.4-mini, 20x)",Subscription,200.0,1200,,,,42240,,,,0.004735,,,,0.004735
 "ChatGPT Pro $100 (GPT-5.4-mini, 5x)",Subscription,100.0,600,,,,21120,,,,0.004735,,,,0.004735
@@ -128,7 +130,6 @@ Baidu: ERNIE 4.5 VL 28B A3B,API,0.0,,,,,,,,,,,,,0.005390
 Tencent: Hunyuan A13B Instruct,API,0.0,,,,,,,,,,,,,0.005400
 Qwen: Qwen3 VL 8B Thinking,API,0.0,,,,,,,,,,,,,0.005402
 Regolo Boost,Subscription,98.0,,,,819,,,,18018,,,,0.005439,0.005439
-Arcee AI: Trinity Large Preview,API,0.0,,,,,,,,,,,,,0.005625
 AllenAI: Olmo 3 32B Think,API,0.0,,,,,,,,,,,,,0.005675
 Mistral: Mistral Small 4,API,0.0,,,,,,,,,,,,,0.005775
 Upstage: Solar Pro 3,API,0.0,,,,,,,,,,,,,0.005775
@@ -138,7 +139,7 @@ Cohere: Command R (08-2024),API,0.0,,,,,,,,,,,,,0.005775
 OpenAI: GPT-4o-mini (2024-07-18),API,0.0,,,,,,,,,,,,,0.005775
 OpenAI: GPT-4o-mini,API,0.0,,,,,,,,,,,,,0.005775
 Cerebras Code Pro,Subscription,50.0,,,,393,,,,8646,,,,0.005783,0.005783
-Qwen: Qwen3.5-35B-A3B,API,0.0,,,,,,,,,,,,,0.005830
+Qwen: Qwen3.5-35B-A3B,API,0.0,,,,,,,,,,,,,0.005795
 Regolo Core,Subscription,43.0,,,,328,,,,7216,,,,0.005959,0.005959
 Qwen: Qwen3 VL 30B A3B Thinking,API,0.0,,,,,,,,,,,,,0.006045
 Qwen: Qwen3.6 35B A3B,API,0.0,,,,,,,,,,,,,0.006175
@@ -151,8 +152,6 @@ Qwen: Qwen3 235B A22B Thinking 2507,API,0.0,,,,,,,,,,,,,0.006653
 Perceptron: Perceptron Mk1,API,0.0,,,,,,,,,,,,,0.006675
 Mistral: Ministral 3 14B 2512,API,0.0,,,,,,,,,,,,,0.007100
 Claude Max 20x,Subscription,200.0,800,,,,28160,,,,0.007102,,,,0.007102
-xAI: Grok 4.1 Fast,API,0.0,,,,,,,,,,,,,0.007400
-xAI: Grok 4 Fast,API,0.0,,,,,,,,,,,,,0.007400
 Mistral: Saba,API,0.0,,,,,,,,,,,,,0.007500
 Qwen: Qwen3.6 Flash,API,0.0,,,,,,,,,,,,,0.007594
 DeepSeek: DeepSeek V3 0324,API,0.0,,,,,,,,,,,,,0.007670
@@ -163,7 +162,6 @@ MiniMax: MiniMax-01,API,0.0,,,,,,,,,,,,,0.008000
 DeepSeek: DeepSeek V3.1,API,0.0,,,,,,,,,,,,,0.008035
 OpenAI: GPT-5.4 Nano,API,0.0,,,,,,,,,,,,,0.008150
 Qwen: Qwen3.5-27B,API,0.0,,,,,,,,,,,,,0.008288
-xAI: Grok Code Fast 1,API,0.0,,,,,,,,,,,,,0.008400
 Arcee AI: Trinity Large Thinking,API,0.0,,,,,,,,,,,,,0.008440
 Meta: Llama 3.2 11B Vision Instruct,API,0.0,,,,,,,,,,,,,0.008698
 DeepSeek: DeepSeek V3.2,API,0.0,,,,,,,,,,,,,0.009072
@@ -194,8 +192,6 @@ Nous: Hermes 3 70B Instruct,API,0.0,,,,,,,,,,,,,0.010650
 Baidu: ERNIE 4.5 300B A47B ,API,0.0,,,,,,,,,,,,,0.010760
 MiniMax: MiniMax M2.7,API,0.0,,,,,,,,,,,,,0.010826
 TheDrummer: Cydonia 24B V4.1,API,0.0,,,,,,,,,,,,,0.010850
-xAI: Grok 3 Mini,API,0.0,,,,,,,,,,,,,0.010850
-xAI: Grok 3 Mini Beta,API,0.0,,,,,,,,,,,,,0.010850
 MiniMax: MiniMax M2.1,API,0.0,,,,,,,,,,,,,0.010955
 Qwen: Qwen3.5-122B-A10B,API,0.0,,,,,,,,,,,,,0.011050
 Z.ai: GLM 4.6V,API,0.0,,,,,,,,,,,,,0.011250
@@ -206,20 +202,19 @@ Qwen: Qwen3 VL 235B A22B Thinking,API,0.0,,,,,,,,,,,,,0.011570
 DeepSeek: DeepSeek V3,API,0.0,,,,,,,,,,,,,0.011930
 Claude Pro,Subscription,17.0,40,,,,1408,,,,0.012074,,,,0.012074
 Qwen: Qwen3.5 Plus 2026-04-20,API,0.0,,,,,,,,,,,,,0.012150
-Mistral: Mistral Small 3.1 24B,API,0.0,,,,,,,,,,,,,0.012635
+Mistral: Mistral Small 3.1 24B,API,0.0,,,,,,,,,,,,,0.012665
 Qwen2.5 72B Instruct,API,0.0,,,,,,,,,,,,,0.012820
-inclusionAI: Ling-2.6-1T,API,0.0,,,,,,,,,,,,,0.012850
 Amazon: Nova 2 Lite,API,0.0,,,,,,,,,,,,,0.012850
 Google: Nano Banana (Gemini 2.5 Flash Image),API,0.0,,,,,,,,,,,,,0.012850
 Google: Gemini 2.5 Flash,API,0.0,,,,,,,,,,,,,0.012850
 Qwen: Qwen3.6 Plus,API,0.0,,,,,,,,,,,,,0.013163
+Qwen: Qwen3.6 27B,API,0.0,,,,,,,,,,,,,0.013550
 TheDrummer: UnslopNemo 12B,API,0.0,,,,,,,,,,,,,0.014200
 Meta: Llama 3.1 70B Instruct,API,0.0,,,,,,,,,,,,,0.014200
 "ChatGPT Pro $200 (GPT-5.4, 20x)",Subscription,200.0,400,,,,14080,,,,0.014205,,,,0.014205
 "ChatGPT Pro $100 (GPT-5.4, 5x)",Subscription,100.0,200,,,,7040,,,,0.014205,,,,0.014205
 Claude Max 5x,Subscription,100.0,200,,,,7040,,,,0.014205,,,,0.014205
 Claude Pro (Monthly),Subscription,20.0,40,,,,1408,,,,0.014205,,,,0.014205
-Qwen: Qwen3.6 27B,API,0.0,,,,,,,,,,,,,0.014240
 OpenAI: GPT-4.1 Mini,API,0.0,,,,,,,,,,,,,0.015400
 Z.ai: GLM 4.7,API,0.0,,,,,,,,,,,,,0.015550
 MoonshotAI: Kimi K2.5,API,0.0,,,,,,,,,,,,,0.015700
@@ -235,7 +230,7 @@ DeepSeek: DeepSeek V4 Pro,API,0.0,,,,,,,,,,,,,0.015877
 MiniMax: MiniMax M1,API,0.0,,,,,,,,,,,,,0.016000
 ReMM SLERP 13B,API,0.0,,,,,,,,,,,,,0.016175
 Z.ai: GLM 4.6,API,0.0,,,,,,,,,,,,,0.016575
-Llama Guard 3 8B,API,0.0,,,,,,,,,,,,,0.016590
+Llama Guard 3 8B,API,0.0,,,,,,,,,,,,,0.016728
 Qwen: Qwen3 235B A22B,API,0.0,,,,,,,,,,,,,0.017517
 Arcee AI: Coder Large,API,0.0,,,,,,,,,,,,,0.018050
 Meta: Llama 3 70B Instruct,API,0.0,,,,,,,,,,,,,0.018335
@@ -245,7 +240,6 @@ Kimi Vivace,Subscription,199.0,300,,,,10560,,,,0.018845,,,,0.018845
 ChatGPT Plus (GPT-5.3-Codex),Subscription,20.0,30,,,,1056,,,,0.018939,,,,0.018939
 DeepSeek: R1 0528,API,0.0,,,,,,,,,,,,,0.019400
 TheDrummer: Skyfall 36B V2,API,0.0,,,,,,,,,,,,,0.019775
-Google Gemini Flash Latest,API,0.0,,,,,,,,,,,,,0.020250
 Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview),API,0.0,,,,,,,,,,,,,0.020250
 Google: Gemini 3 Flash Preview,API,0.0,,,,,,,,,,,,,0.020250
 MoonshotAI: Kimi K2 0711,API,0.0,,,,,,,,,,,,,0.021965
@@ -287,6 +281,7 @@ Morph: Morph V3 Large,API,0.0,,,,,,,,,,,,,0.032950
 Arcee AI: Maestro Reasoning,API,0.0,,,,,,,,,,,,,0.034350
 Perplexity: Sonar,API,0.0,,,,,,,,,,,,,0.035500
 Nous: Hermes 3 405B Instruct,API,0.0,,,,,,,,,,,,,0.035500
+xAI: Grok Build 0.1,API,0.0,,,,,,,,,,,,,0.036500
 OpenAI: GPT-3.5 Turbo (older v0613),API,0.0,,,,,,,,,,,,,0.036500
 Z.ai: GLM 5.1,API,0.0,,,,,,,,,,,,,0.036890
 Xiaomi: MiMo-V2.5-Pro,API,0.0,,,,,,,,,,,,,0.037500
@@ -320,6 +315,8 @@ Google: Gemini 2.5 Pro Preview 06-05,API,0.0,,,,,,,,,,,,,0.053125
 Google: Gemini 2.5 Pro Preview 05-06,API,0.0,,,,,,,,,,,,,0.053125
 OpenAI: GPT-3.5 Turbo Instruct,API,0.0,,,,,,,,,,,,,0.053750
 Mistral: Mistral Medium 3.5,API,0.0,,,,,,,,,,,,,0.059250
+Google: Gemini 3.5 Flash,API,0.0,,,,,,,,,,,,,0.060750
+Google Gemini Flash Latest,API,0.0,,,,,,,,,,,,,0.060750
 OpenAI: GPT-5.3 Chat,API,0.0,,,,,,,,,,,,,0.074375
 OpenAI: GPT-5.3-Codex,API,0.0,,,,,,,,,,,,,0.074375
 OpenAI: GPT-5.2-Codex,API,0.0,,,,,,,,,,,,,0.074375
@@ -342,6 +339,7 @@ Google: Gemini 3.1 Pro Preview Custom Tools,API,0.0,,,,,,,,,,,,,0.081000
 Google: Gemini 3.1 Pro Preview,API,0.0,,,,,,,,,,,,,0.081000
 Google: Nano Banana Pro (Gemini 3 Pro Image Preview),API,0.0,,,,,,,,,,,,,0.081000
 OpenAI: GPT-5 Image Mini,API,0.0,,,,,,,,,,,,,0.088250
+Qwen: Qwen3.7 Max,API,0.0,,,,,,,,,,,,,0.093750
 OpenAI: GPT Audio,API,0.0,,,,,,,,,,,,,0.096250
 OpenAI: GPT-4o Audio,API,0.0,,,,,,,,,,,,,0.096250
 Cohere: Command A,API,0.0,,,,,,,,,,,,,0.096250
@@ -361,10 +359,7 @@ Anthropic Claude Sonnet Latest,API,0.0,,,,,,,,,,,,,0.118500
 Anthropic: Claude Sonnet 4.6,API,0.0,,,,,,,,,,,,,0.118500
 Perplexity: Sonar Pro Search,API,0.0,,,,,,,,,,,,,0.118500
 Anthropic: Claude Sonnet 4.5,API,0.0,,,,,,,,,,,,,0.118500
-xAI: Grok 4,API,0.0,,,,,,,,,,,,,0.118500
-xAI: Grok 3,API,0.0,,,,,,,,,,,,,0.118500
 Anthropic: Claude Sonnet 4,API,0.0,,,,,,,,,,,,,0.118500
-xAI: Grok 3 Beta,API,0.0,,,,,,,,,,,,,0.118500
 Perplexity: Sonar Pro,API,0.0,,,,,,,,,,,,,0.118500
 AionLabs: Aion-1.0,API,0.0,,,,,,,,,,,,,0.146000
 OpenAI: GPT-4o (2024-05-13),API,0.0,,,,,,,,,,,,,0.187500
