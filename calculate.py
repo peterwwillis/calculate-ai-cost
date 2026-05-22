@@ -213,12 +213,8 @@ def main():
             "pricing": {"prompt": "0.00000014", "completion": "0.00000028", "prompt_cached": "0.0000000028"},
         },
         {
-            "name": "DeepSeek Direct: deepseek-v4-pro (75% off)",
+            "name": "DeepSeek Direct: deepseek-v4-pro",
             "pricing": {"prompt": "0.000000435", "completion": "0.00000087", "prompt_cached": "0.0000000145"},
-        },
-        {
-            "name": "DeepSeek Direct: deepseek-v4-pro (full price)",
-            "pricing": {"prompt": "0.00000174", "completion": "0.00000348", "prompt_cached": "0.000000058"},
         },
     ]
 

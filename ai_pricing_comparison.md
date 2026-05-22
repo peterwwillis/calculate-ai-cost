@@ -52,12 +52,11 @@
 | Model | Input (Cache Miss) | Input (Cache Hit) | Output |
 | :--- | :--- | :--- | :--- |
 | **deepseek-v4-flash** | \$0.14 | \$0.0028 | \$0.28 |
-| **deepseek-v4-pro (75% off until 2026/05/31)** | \$0.435 | \$0.0145 | \$0.87 |
-| **deepseek-v4-pro (full price after discount ends)** | \$1.74 | \$0.058 | \$3.48 |
+| **deepseek-v4-pro** | \$0.435 | \$0.0145 | \$0.87 |
 
 * Context caching is available for all DeepSeek models.
 * Input cache hit price is 1/10 of the launch price since 2026/04/26.
-* The v4-pro 75% discount promotion ends 2026/05/31. Post-discount pricing will be 4x current.
+* The v4-pro 75% discount promotion ends 2026/05/31, at which point the price will be officially adjusted (permanently) to 1/4 of the original price — i.e., the current discounted rate becomes permanent.
 
 (sources: [1](https://api-docs.deepseek.com/quick_start/pricing))
 
