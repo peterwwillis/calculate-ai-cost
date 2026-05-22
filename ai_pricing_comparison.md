@@ -46,6 +46,23 @@
 
 ---
 
+## DeepSeek Direct API Pricing
+**Prices per 1M tokens** — Direct API (not OpenRouter markup). Significant savings over OpenRouter due to 90% cache hit discount (vs OpenRouter's default 50% cache assumption).
+
+| Model | Input (Cache Miss) | Input (Cache Hit) | Output |
+| :--- | :--- | :--- | :--- |
+| **deepseek-v4-flash** | \$0.14 | \$0.0028 | \$0.28 |
+| **deepseek-v4-pro (75% off until 2026/05/31)** | \$0.435 | \$0.0145 | \$0.87 |
+| **deepseek-v4-pro (full price after discount ends)** | \$1.74 | \$0.058 | \$3.48 |
+
+* Context caching is available for all DeepSeek models.
+* Input cache hit price is 1/10 of the launch price since 2026/04/26.
+* The v4-pro 75% discount promotion ends 2026/05/31. Post-discount pricing will be 4x current.
+
+(sources: [1](https://api-docs.deepseek.com/quick_start/pricing))
+
+---
+
 ## Z.ai Model Pricing
 **Prices per 1M tokens**
 

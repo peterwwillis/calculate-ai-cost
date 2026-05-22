@@ -51,6 +51,7 @@ Google: Gemma 3 12B,API,0.0,,,,,,,,,,,,,0.001510
 OpenAI: gpt-oss-120b,API,0.0,,,,,,,,,,,,,0.001525
 Qwen: Qwen3.5-9B,API,0.0,,,,,,,,,,,,,0.001530
 NVIDIA: Nemotron Nano 9B V2,API,0.0,,,,,,,,,,,,,0.001540
+DeepSeek Direct: deepseek-v4-flash,API,0.0,,,,,,,,,,,,,0.001683
 Arcee AI: Trinity Mini,API,0.0,,,,,,,,,,,,,0.001703
 Synthetic Pack,Subscription,30.0,500,,,,17600,,,,0.001705,,,,0.001705
 Kimi Moderato,Subscription,19.0,300,,,,10560,,,,0.001799,,,,0.001799
@@ -130,6 +131,7 @@ Baidu: ERNIE 4.5 VL 28B A3B,API,0.0,,,,,,,,,,,,,0.005390
 Tencent: Hunyuan A13B Instruct,API,0.0,,,,,,,,,,,,,0.005400
 Qwen: Qwen3 VL 8B Thinking,API,0.0,,,,,,,,,,,,,0.005402
 Regolo Boost,Subscription,98.0,,,,819,,,,18018,,,,0.005439,0.005439
+DeepSeek Direct: deepseek-v4-pro (75% off),API,0.0,,,,,,,,,,,,,0.005525
 AllenAI: Olmo 3 32B Think,API,0.0,,,,,,,,,,,,,0.005675
 Mistral: Mistral Small 4,API,0.0,,,,,,,,,,,,,0.005775
 Upstage: Solar Pro 3,API,0.0,,,,,,,,,,,,,0.005775
@@ -244,6 +246,7 @@ Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview),API,0.0,,,,,,,,,,,,,0.020
 Google: Gemini 3 Flash Preview,API,0.0,,,,,,,,,,,,,0.020250
 MoonshotAI: Kimi K2 0711,API,0.0,,,,,,,,,,,,,0.021965
 WizardLM-2 8x22B,API,0.0,,,,,,,,,,,,,0.022010
+DeepSeek Direct: deepseek-v4-pro (full price),API,0.0,,,,,,,,,,,,,0.022098
 Z.ai: GLM 4.5V,API,0.0,,,,,,,,,,,,,0.022500
 Z.ai: GLM 5,API,0.0,,,,,,,,,,,,,0.022620
 Z.ai: GLM 4.5,API,0.0,,,,,,,,,,,,,0.022900

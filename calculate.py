@@ -207,6 +207,42 @@ def main():
             "Cost_Per_Request": cost_per_req,
         })
 
+    deepseek_pricing = [
+        {
+            "name": "DeepSeek Direct: deepseek-v4-flash",
+            "pricing": {"prompt": "0.00000014", "completion": "0.00000028", "prompt_cached": "0.0000000028"},
+        },
+        {
+            "name": "DeepSeek Direct: deepseek-v4-pro (75% off)",
+            "pricing": {"prompt": "0.000000435", "completion": "0.00000087", "prompt_cached": "0.0000000145"},
+        },
+        {
+            "name": "DeepSeek Direct: deepseek-v4-pro (full price)",
+            "pricing": {"prompt": "0.00000174", "completion": "0.00000348", "prompt_cached": "0.000000058"},
+        },
+    ]
+
+    for ds in deepseek_pricing:
+        cost_per_req = calculate_api_cost_per_request(ds["pricing"])
+        results.append({
+            "Solution": ds["name"],
+            "Type": "API",
+            "Monthly_Cost": 0.0,
+            "Limit_5h": None,
+            "Limit_Weekly": None,
+            "Limit_Monthly": None,
+            "Limit_Daily": None,
+            "Cap_5h": None,
+            "Cap_Weekly": None,
+            "Cap_Monthly": None,
+            "Cap_Daily": None,
+            "CPR_5h": None,
+            "CPR_Weekly": None,
+            "CPR_Monthly": None,
+            "CPR_Daily": None,
+            "Cost_Per_Request": cost_per_req,
+        })
+
     def sort_key(x):
         cpr = x["Cost_Per_Request"]
         caps = [x.get("Cap_5h"), x.get("Cap_Weekly"), x.get("Cap_Monthly"), x.get("Cap_Daily")]
