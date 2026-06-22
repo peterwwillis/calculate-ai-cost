@@ -212,7 +212,21 @@ Models: GLM-5.2 (flagship, June 2026), GLM-5.1, GLM-5-Turbo, GLM-4.7, GLM-4.5-Ai
 * **Pro**: $72/month. ~400 prompts/5h, ~2,000 prompts/week. MCP: 1,000 web searches + web readers/month.
 * **Max**: $160/month. ~1,600 prompts/5h, ~8,000 prompts/week. MCP: 4,000 web searches + web readers/month.
 
-*Note*: GLM-5.1 and GLM-5-Turbo consume at 3x during peak hours (14:00-18:00 UTC+8) and 2x off-peak. GLM-5.2 (744B MoE, 1M context, MIT license) launched June 2026 at same pricing as GLM-5.1.
+*Note: GLM-5.2 and GLM-5-Turbo have usage multipliers — see [Z.ai Quota Multipliers](#zai-quota-multipliers) below. Limits above are raw prompt counts at 1x rate.*
+
+### Z.ai Quota Multipliers
+
+GLM-5.2 and GLM-5-Turbo usage is deducted at a multiplier relative to prompt count:
+
+| Period | Hours (UTC+8) | Multiplier | Effective for US devs |
+|--------|--------------|------------|----------------------|
+| Peak | 14:00–18:00 | **3x** | Ends at ~2am EDT / ~6am UTC — minimal overlap |
+| Off-peak (promo) | 18:00–14:00 | **1x** | Covers the entire US working day |
+| Off-peak (after Sep 2026) | 18:00–14:00 | **2x** | Will halve effective limits for US users |
+
+**The script's limits (80/400/1600 per 5h) assume the current 1x off-peak rate**, which applies to all non-peak hours through September 2026. US developers are almost entirely off-peak. After September, the off-peak multiplier rises to 2x, effectively halving capacity with GLM-5.2/GLM-5-Turbo. GLM-4.7 is always 1x.
+
+For UTC+8 timezone developers, peak hours (14:00–18:00) overlap with the afternoon working window, reducing effective capacity to 1/3 during those 4 hours.
 
 ### Z.ai Pricing Verification (do not repeat past mistakes)
 
@@ -231,10 +245,11 @@ Z.ai has undergone multiple price changes. Third-party review sites (e.g. coding
 
 **Correct verification procedure:**
 - Primary source: `https://docs.z.ai/devpack/transition` (Legacy Plan Migration Notice — contains current standard prices in the migration table)
-- Secondary source: `https://docs.z.ai/devpack/overview` (limits: 80/400/1600 per 5h, 400/2000/8000 per week)
+- Secondary source: `https://docs.z.ai/devpack/overview` (limits: 80/400/1600 per 5h, 400/2000/8000 per week; quota multipliers for GLM-5.2/GLM-5-Turbo)
 - Subscribe page: `https://z.ai/subscribe` (actual checkout prices)
 - There is no publicly accessible `/pricing` page — use developer docs pages above
 - Annual billing offers ~20% discount; quarterly ~10%
+- When checking limits, also verify the current quota multiplier status (1x off-peak promo through Sep 2026; check for extensions or changes)
 
 ### Alibaba Cloud Model Studio Coding Plan
 Models: qwen3.6-plus (vision), kimi-k2.7 (vision), glm-5.2, MiniMax-M3, qwen3-max, qwen3-coder-next, qwen3-coder-plus, glm-4.7. Works with Claude Code, Codex, OpenCode, OpenClaw, Cline, Cursor, Qwen Code, Kilo Code, and more. Lite plan discontinued for new subscribers since March 20, 2026 (existing users keep access).
