@@ -43,14 +43,13 @@ The script tracks these subscription plans. Many providers document multiple lim
 | Kimi Allegretto | $39 | per_5h | 500 | K2.7 Code, 5x credits |
 | Kimi Allegro | $99 | per_5h | 800 | K2.7 Code, 15x credits |
 | Kimi Vivace | $199 | per_5h | 1200 | K2.7 Code, 30x credits |
-| Alibaba Cloud Studio Lite | $10 | per_5h | 1200 | |
 | Alibaba Cloud Studio Pro | $50 | per_5h | 6000 | |
 | Z.ai Lite | $18 | per_5h | 80 | GLM-5.2 model |
 | Z.ai Pro | $72 | per_5h | 400 | GLM-5.2 model |
 | Z.ai Max | $160 | per_5h | 1600 | GLM-5.2 model |
 | Synthetic Pack | $30 | per_5h | 500 | $1/day, all standard models included |
-| Regolo Core | $43 | daily | 393 | €39/mo, 24M tokens/day |
-| Regolo Boost | $98 | daily | 1967 | €89/mo, 120M tokens/day, priority throughput |
+| Regolo Core | $43 | daily | 328 | €39/mo, 20M tokens/day |
+| Regolo Boost | $98 | daily | 819 | €89/mo, 50M tokens/day, priority throughput |
 | StepFun Flash Mini | $7 | per_5h | 1500 | Step 3.7 Flash, 100 prompts/5h |
 | StepFun Plus | $10 | per_5h | 6000 | 400 prompts/5h |
 | StepFun Pro | $29 | per_5h | 22500 | 1500 prompts/5h |

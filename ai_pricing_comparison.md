@@ -215,10 +215,9 @@ Z.ai has undergone multiple price changes. Third-party review sites (e.g. coding
 - Annual billing offers ~20% discount; quarterly ~10%
 
 ### Alibaba Cloud Model Studio Coding Plan
-Models: qwen3.6-plus (vision), kimi-k2.7 (vision), glm-5.2, MiniMax-M3, qwen3-max, qwen3-coder-next, qwen3-coder-plus, glm-4.7. Works with Claude Code, Codex, OpenCode, OpenClaw, Cline, Cursor, Qwen Code, Kilo Code, and more.
+Models: qwen3.6-plus (vision), kimi-k2.7 (vision), glm-5.2, MiniMax-M3, qwen3-max, qwen3-coder-next, qwen3-coder-plus, glm-4.7. Works with Claude Code, Codex, OpenCode, OpenClaw, Cline, Cursor, Qwen Code, Kilo Code, and more. Lite plan discontinued for new subscribers since March 20, 2026 (existing users keep access).
 
-* **Lite**: $10/month. 1,200 requests/5h (sliding window), 9,000 requests/week, 18,000 requests/month.
-* **Pro**: $50/month. 5x Lite. 6,000 requests/5h (sliding window), 45,000 requests/week, 90,000 requests/month.
+* **Pro**: $50/month. 6,000 requests/5h (sliding window), 45,000 requests/week, 90,000 requests/month.
 
 ### MiniMax Token Plan
 Powered by MiniMax M3 (flagship) with M2.7 and M2.5 also available. Limits now expressed as "agent usage" descriptors; specific request counts are estimates.
@@ -255,10 +254,10 @@ Credit packages available for overflow (\$5 for 5k, \$25 for 25k, \$100 for 100k
 ### Regolo.ai
 European inference provider. Token-based subscription converted to daily requests at 61K tokens/request (project default). Models: Qwen3.5-122B, Mistral Small 4 119B, Gemma-4-31B, GPT-OSS-120B, Apertus-70B-2509.
 
-* **Core**: €39/month (~$43). 24M tokens/day (~393 requests/day). Access to Core Chat Models. Email support.
-* **Boost**: €89/month (~$98). 120M tokens/day (~1,967 requests/day). Priority throughput and support.
+* **Core**: €39/month (~$43). 20M tokens/day (~328 requests/day). Access to Core Chat Models. Email support.
+* **Boost**: €89/month (~$98). 50M tokens/day (~819 requests/day). Priority throughput and support.
 
-70% discount on first 3 months for Core. All plans include Zero Data Retention. Pay-as-you-go also available. Prices exclude VAT (Italy).
+70% discount on first 3 months for Core. All plans include Zero Data Retention. 30-day free trial available. Pay-as-you-go also available. Prices exclude VAT (Italy).
 
 (sources: [Regolo Pricing](https://regolo.ai/pricing/))
 

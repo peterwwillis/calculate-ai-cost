@@ -14,7 +14,6 @@ StepFun Flash Mini,Subscription,7.0,1500,,,,52800,,,,0.000133,,,,0.000133
 MiniMax Ultra,Subscription,120.0,21000,,,,739200,,,,0.000162,,,,0.000162
 Alibaba Cloud Studio Pro,Subscription,50.0,6000,45000,90000,,211200,198000,90000,,0.000237,0.000253,0.000556,,0.000237
 BytePlus Pro,Subscription,50.0,6000,45000,90000,,211200,198000,90000,,0.000237,0.000253,0.000556,,0.000237
-Alibaba Cloud Studio Lite,Subscription,10.0,1200,9000,18000,,42240,39600,18000,,0.000237,0.000253,0.000556,,0.000237
 BytePlus Lite,Subscription,10.0,1200,9000,18000,,42240,39600,18000,,0.000237,0.000253,0.000556,,0.000237
 Baidu Cloud Pro,Subscription,27.5,,,90000,,,,90000,,,,0.000306,,0.000306
 Baidu Cloud Lite,Subscription,5.5,,,18000,,,,18000,,,,0.000306,,0.000306
@@ -49,7 +48,6 @@ Qwen: Qwen3 8B,API,0.0,,,,,,,,,,,,,0.002125
 MythoMax 13B,API,0.0,,,,,,,,,,,,,0.002130
 Google: Gemma 3n 4B,API,0.0,,,,,,,,,,,,,0.002190
 Kimi Allegretto,Subscription,39.0,500,,,,17600,,,,0.002216,,,,0.002216
-Regolo Boost,Subscription,98.0,,,,1967,,,,43274,,,,0.002265,0.002265
 Amazon: Nova Lite 1.0,API,0.0,,,,,,,,,,,,,0.002310
 routing.run Max,Subscription,50.0,600,,,,21120,,,,0.002367,,,,0.002367
 Microsoft: Phi 4,API,0.0,,,,,,,,,,,,,0.002383
@@ -101,7 +99,6 @@ Kimi Vivace,Subscription,199.0,1200,,,,42240,,,,0.004711,,,,0.004711
 Nous: Hermes 4 70B,API,0.0,,,,,,,,,,,,,0.004885
 DeepSeek Direct: deepseek-v4-pro,API,0.0,,,,,,,,,,,,,0.004970
 Meta: Llama 3 8B Instruct,API,0.0,,,,,,,,,,,,,0.004970
-Regolo Core,Subscription,43.0,,,,393,,,,8646,,,,0.004973,0.004973
 Qwen: Qwen3 VL 30B A3B Instruct,API,0.0,,,,,,,,,,,,,0.005005
 Xiaomi: MiMo-V2.5,API,0.0,,,,,,,,,,,,,0.005110
 Z.ai Pro,Subscription,72.0,400,2000,,,14080,8800,,,0.005114,0.008182,,,0.005114
@@ -110,6 +107,7 @@ Mistral: Ministral 3 8B 2512,API,0.0,,,,,,,,,,,,,0.005325
 Z.ai: GLM 4.5 Air,API,0.0,,,,,,,,,,,,,0.005335
 Tencent: Hunyuan A13B Instruct,API,0.0,,,,,,,,,,,,,0.005400
 Qwen: Qwen3 VL 8B Thinking,API,0.0,,,,,,,,,,,,,0.005402
+Regolo Boost,Subscription,98.0,,,,819,,,,18018,,,,0.005439,0.005439
 AllenAI: Olmo 3 32B Think,API,0.0,,,,,,,,,,,,,0.005675
 Mistral: Mistral Small 4,API,0.0,,,,,,,,,,,,,0.005775
 Upstage: Solar Pro 3,API,0.0,,,,,,,,,,,,,0.005775
@@ -121,6 +119,7 @@ OpenAI: GPT-4o-mini,API,0.0,,,,,,,,,,,,,0.005775
 Cerebras Code Pro,Subscription,50.0,,,,393,,,,8646,,,,0.005783,0.005783
 Qwen: Qwen3.6 35B A3B,API,0.0,,,,,,,,,,,,,0.005830
 Qwen: Qwen3.5-35B-A3B,API,0.0,,,,,,,,,,,,,0.005830
+Regolo Core,Subscription,43.0,,,,328,,,,7216,,,,0.005959,0.005959
 Qwen: Qwen3 VL 30B A3B Thinking,API,0.0,,,,,,,,,,,,,0.006045
 MiniMax: MiniMax M2.5,API,0.0,,,,,,,,,,,,,0.006075
 TheDrummer: Rocinante 12B,API,0.0,,,,,,,,,,,,,0.006295
