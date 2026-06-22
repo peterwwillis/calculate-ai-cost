@@ -123,6 +123,28 @@
 
 (sources: [1](https://developers.openai.com/codex/pricing) [2](https://help.openai.com/en/articles/11909943) [3](https://openai.com/index/introducing-gpt-5-5/))
 
+### Codex Limits: Two Different Pricing Pages
+
+OpenAI maintains **two separate** Codex pricing pages with different model lists:
+
+| Source | URL | Models in limits table |
+|--------|-----|----------------------|
+| Developer docs | `developers.openai.com/codex/pricing` | GPT-5.5, GPT-5.4, GPT-5.4-mini |
+| Consumer pricing | `chatgpt.com/codex/pricing/` | GPT-5.4, GPT-5.4-mini, **GPT-5.3-Codex** |
+
+Key differences:
+- The **developer docs** list GPT-5.5 (15–80 local msgs/5h on Plus) but omit GPT-5.3-Codex
+- The **consumer page** lists GPT-5.3-Codex (30–150 local msgs/5h on Plus, plus cloud tasks and code reviews) but omits GPT-5.5 from the limits table
+- GPT-5.3-Codex-Spark exists as a Pro-only research preview on both pages (no published limits)
+- The GPT-5.4 and GPT-5.4-mini ranges are identical across both pages
+
+**This project uses the developer docs** (`developers.openai.com/codex/pricing`) as the primary source because:
+1. It is the canonical developer reference (not a marketing page)
+2. It includes the current flagship model (GPT-5.5)
+3. The consumer page is marketing-oriented and may be less precisely maintained
+
+When updating in the future, **check both pages** and reconcile differences. If the consumer page adds GPT-5.5 to its limits table or the developer docs add GPT-5.3-Codex, update accordingly.
+
 ### Claude.ai Plans
 * **Free**: \$0/month. ~8 requests/5h (Pro is 5x Free). Basic model access (Haiku 4.5, Sonnet 4.6).
 * **Pro**: \$17/month (annual billing, \$200 up front) or \$20/month (monthly).
