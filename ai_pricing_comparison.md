@@ -186,11 +186,33 @@ Annual billing available (Adagio n/a, Moderato $15/mo, Allegretto $31/mo, Allegr
 ### Z.ai GLM Coding Plan
 Models: GLM-5.2 (flagship, June 2026), GLM-5.1, GLM-5-Turbo, GLM-4.7, GLM-4.5-Air. Works with Claude Code, Cline, OpenCode, Roo Code, Kilo Code, Goose, OpenClaw, Crush, and more. All plans include Vision Understanding, Web Search, Web Reader, and Zread MCP.
 
-* **Lite**: $3/month. ~80 prompts/5h, ~400 prompts/week. MCP: 100 web searches + web readers/month.
-* **Pro**: $15/month. ~400 prompts/5h, ~2,000 prompts/week. MCP: 1,000 web searches + web readers/month.
-* **Max**: $49/month. ~1,600 prompts/5h, ~8,000 prompts/week. MCP: 4,000 web searches + web readers/month.
+* **Lite**: $18/month. ~80 prompts/5h, ~400 prompts/week. MCP: 100 web searches + web readers/month.
+* **Pro**: $72/month. ~400 prompts/5h, ~2,000 prompts/week. MCP: 1,000 web searches + web readers/month.
+* **Max**: $160/month. ~1,600 prompts/5h, ~8,000 prompts/week. MCP: 4,000 web searches + web readers/month.
 
 *Note*: GLM-5.1 and GLM-5-Turbo consume at 3x during peak hours (14:00-18:00 UTC+8) and 2x off-peak. GLM-5.2 (744B MoE, 1M context, MIT license) launched June 2026 at same pricing as GLM-5.1.
+
+### Z.ai Pricing Verification (do not repeat past mistakes)
+
+Z.ai has undergone multiple price changes. Third-party review sites (e.g. codingplan.run) and search results often report outdated promo/legacy pricing. **Always verify against the official source.**
+
+**Price history (Lite / Pro / Max):**
+- **Launch (~Jan 2025)**: $18 / $72 / $160
+- **Promo (~Feb 2026)**: $3 / $15 / $49 (deep discount, limited time)
+- **Price reset (~Apr 2026)**: Raised from promo back toward original levels
+- **Current (June 2026)**: $18 / $72 / $160 — standard pricing
+
+**Pitfalls when researching Z.ai prices:**
+1. `codingplan.run` shows Lite $10 / Pro $30 / Max $80 with ~120/360/1100 prompts per 5h — these numbers are **wrong** (outdated and inconsistent with official docs)
+2. Search results for "$3 GLM coding plan" reference the expired promo, not current pricing
+3. Reddit threads about price increases may refer to intermediate pricing, not the latest
+
+**Correct verification procedure:**
+- Primary source: `https://docs.z.ai/devpack/transition` (Legacy Plan Migration Notice — contains current standard prices in the migration table)
+- Secondary source: `https://docs.z.ai/devpack/overview` (limits: 80/400/1600 per 5h, 400/2000/8000 per week)
+- Subscribe page: `https://z.ai/subscribe` (actual checkout prices)
+- There is no publicly accessible `/pricing` page — use developer docs pages above
+- Annual billing offers ~20% discount; quarterly ~10%
 
 ### Alibaba Cloud Model Studio Coding Plan
 Models: qwen3.6-plus (vision), kimi-k2.7 (vision), glm-5.2, MiniMax-M3, qwen3-max, qwen3-coder-next, qwen3-coder-plus, glm-4.7. Works with Claude Code, Codex, OpenCode, OpenClaw, Cline, Cursor, Qwen Code, Kilo Code, and more.

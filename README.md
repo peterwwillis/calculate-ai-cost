@@ -45,9 +45,9 @@ The script tracks these subscription plans. Many providers document multiple lim
 | Kimi Vivace | $199 | per_5h | 1200 | K2.7 Code, 30x credits |
 | Alibaba Cloud Studio Lite | $10 | per_5h | 1200 | |
 | Alibaba Cloud Studio Pro | $50 | per_5h | 6000 | |
-| Z.ai Lite | $3 | per_5h | 80 | GLM-5.2 model |
-| Z.ai Pro | $15 | per_5h | 400 | GLM-5.2 model |
-| Z.ai Max | $49 | per_5h | 1600 | GLM-5.2 model |
+| Z.ai Lite | $18 | per_5h | 80 | GLM-5.2 model |
+| Z.ai Pro | $72 | per_5h | 400 | GLM-5.2 model |
+| Z.ai Max | $160 | per_5h | 1600 | GLM-5.2 model |
 | Synthetic Pack | $30 | per_5h | 500 | $1/day, all standard models included |
 | Regolo Core | $43 | daily | 393 | €39/mo, 24M tokens/day |
 | Regolo Boost | $98 | daily | 1967 | €89/mo, 120M tokens/day, priority throughput |
