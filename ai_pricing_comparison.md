@@ -5,21 +5,22 @@
 ## OpenAI Model Pricing
 **Prices are per 1M tokens**
 
-### Flagship Models
+### Flagship Models (GPT-5 Family)
 | Model | Short Input | Short Cached | Short Output | Long Input | Long Cached | Long Output |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **gpt-5.5** | \$5.00 | \$0.50 | \$30.00 | \$10.00 | \$1.00 | \$45.00 |
+| **gpt-5.5-pro** | \$30.00 | - | \$180.00 | \$60.00 | - | \$270.00 |
 | **gpt-5.4** | \$2.50 | \$0.25 | \$15.00 | \$5.00 | \$0.50 | \$22.50 |
 | **gpt-5.4-mini** | \$0.75 | \$0.075 | \$4.50 | \$5.00 | \$0.50 | \$22.50 |
 | **gpt-5.4-nano** | \$0.20 | \$0.02 | \$1.25 | - | - | - |
-| **gpt-5.4-pro** | \$30.00 | - | \$180.00 | \$60.00 | - | \$270.00 |
 
-* Regional processing (data residency) endpoints incur a **10% uplift** for all gpt-5.4 models.
+* GPT-5.5 is the default flagship since April 23, 2026, replacing GPT-5.4 at 2x the per-token pricing.
+* Regional processing (data residency) endpoints incur a **10% uplift** for all gpt-5.4/gpt-5.5 models.
 
 ### Other Models (Selection)
 | Model | Input | Cached Input | Output |
 | :--- | :--- | :--- | :--- |
 | **gpt-5.2** | \$1.75 | \$0.175 | \$14.00 |
-| **gpt-5.2-pro** | \$21.00 | - | \$168.00 |
 | **gpt-5.1 / gpt-5** | \$1.25 | \$0.125 | \$10.00 |
 | **o1-pro** | \$150.00 | - | \$600.00 |
 | **o1** | \$15.00 | \$7.50 | \$60.00 |
@@ -32,14 +33,18 @@
 
 | Model | Base Input | 5m Cache Write | 1h Cache Write | Cache Hits | Output |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Claude Opus 4.6 / 4.5** | \$5 | \$6.25 | \$10 | \$0.50 | \$25 |
+| **Claude Fable 5** | \$10 | \$12.50 | \$20 | \$1.00 | \$50 |
+| **Claude Opus 4.8 / 4.7 / 4.6 / 4.5** | \$5 | \$6.25 | \$10 | \$0.50 | \$25 |
 | **Claude Opus 4.1 / 4** | \$15 | \$18.75 | \$30 | \$1.50 | \$75 |
-| **Claude Sonnet 4.6 / 4** | \$3 | \$3.75 | \$6 | \$0.30 | \$15 |
+| **Claude Sonnet 4.6 / 4.5 / 4** | \$3 | \$3.75 | \$6 | \$0.30 | \$15 |
 | **Claude Haiku 4.5** | \$1 | \$1.25 | \$2 | \$0.10 | \$5 |
+
+* Fable 5 is currently unavailable. [Learn more](https://www.anthropic.com/news/fable-mythos-access)
+* Opus 4.8 is current as of June 2026.
 
 ### Key Anthropic Pricing Modifiers
 * **Batch Processing**: 50% discount on both input and output tokens.
-* **Fast Mode (Opus 4.6)**: 6x standard rates (\$30/MTok input, \$150/MTok output).
+* **Fast Mode (Opus 4.8)**: 2x standard rates (\$10/MTok input, \$50/MTok output).
 * **Data Residency**: 1.1x multiplier for US-only inference on Opus 4.6 and newer.
 * **Prompt Caching**: Hits cost 10% of the standard input price.
 * **Claude Managed Agents**: Standard token rates plus **\$0.08 per session-hour**.
@@ -52,11 +57,11 @@
 | Model | Input (Cache Miss) | Input (Cache Hit) | Output |
 | :--- | :--- | :--- | :--- |
 | **deepseek-v4-flash** | \$0.14 | \$0.0028 | \$0.28 |
-| **deepseek-v4-pro** | \$0.435 | \$0.0145 | \$0.87 |
+| **deepseek-v4-pro** | \$0.435 | \$0.003625 | \$0.87 |
 
 * Context caching is available for all DeepSeek models.
-* Input cache hit price is 1/10 of the launch price since 2026/04/26.
-* The v4-pro 75% discount promotion ends 2026/05/31, at which point the price will be officially adjusted (permanently) to 1/4 of the original price — i.e., the current discounted rate becomes permanent.
+* Input cache hit price is 1/120 of cache-miss for flash, 1/120 for pro.
+* The v4-pro 75% discount on cache hits became permanent as of 2026/05/31.
 
 (sources: [1](https://api-docs.deepseek.com/quick_start/pricing))
 
@@ -68,6 +73,7 @@
 ### Text Models
 | Model | Input | Cached Input | Output |
 | :--- | :--- | :--- | :--- |
+| **GLM-5.2** | $1.40 | $0.26 | $4.40 |
 | **GLM-5.1** | $1.40 | $0.26 | $4.40 |
 | **GLM-5** | $1.00 | $0.20 | $3.20 |
 | **GLM-5-Turbo** | $1.20 | $0.24 | $4.00 |
@@ -102,22 +108,25 @@
 
 ### OpenAI Plans
 
-* **Go**: $8/month
-* **Plus**: $20/month
-  * Includes number of local messages\* per 5h:
+* **Free**: $0/month. GPT-5.3, 10 messages/5h, then falls back to GPT-5.2 Mini. Ads in US.
+* **Go**: $8/month. GPT-5.3 (160 msgs/3h), GPT-5.2 Instant (unlimited). No GPT-5.5 or Codex agent.
+* **Plus**: $20/month.
+  * Includes Codex local messages per 5h (lower bounds):
+    * **GPT-5.5**: 15-80
     * **GPT-5.4**: 20-100
     * **GPT-5.4-mini**: 60-350
-    * **GPT-5.3-Codex**: 30-150
-  * *\*The usage limits for local messages and cloud tasks share a five-hour window. Additional weekly limits may apply.*
-* **Pro $100 (5x)**: $100/month. GPT-5.4: 200-1000, GPT-5.4-mini: 600-3500, GPT-5.3-Codex: 300-1500 per 5h.
-* **Pro $200 (20x)**: $200/month. GPT-5.4: 400-2000, GPT-5.4-mini: 1200-7000, GPT-5.3-Codex: 600-3000 per 5h.
+* **Pro $100 (5x)**: $100/month. GPT-5.5: 75-400, GPT-5.4: 100-500, GPT-5.4-mini: 300-1,750 per 5h.
+  * Launched April 9, 2026. Access to GPT-5.5 Pro and o1 Pro mode.
+  * 10x Codex boost (vs Plus) through May 31, 2026 (launch promotion).
+* **Pro $200 (20x)**: $200/month. GPT-5.5: 300-1,600, GPT-5.4: 400-2,000, GPT-5.4-mini: 1,200-7,000 per 5h.
+  * Unlimited Deep Research and Sora. 1M token context window.
 
-(sources: [1](https://developers.openai.com/codex/pricing) [2](https://help.openai.com/en/articles/20001106-codex-rate-card))
+(sources: [1](https://developers.openai.com/codex/pricing) [2](https://help.openai.com/en/articles/11909943) [3](https://openai.com/index/introducing-gpt-5-5/))
 
 ### Claude.ai Plans
-* **Free**: \$0/month. ~8 requests/5h (Pro is 5x Free). Basic model access.
+* **Free**: \$0/month. ~8 requests/5h (Pro is 5x Free). Basic model access (Haiku 4.5, Sonnet 4.6).
 * **Pro**: \$17/month (annual billing, \$200 up front) or \$20/month (monthly).
-    * 40 requests/5h. 5x usage vs free tier. Includes Claude Code and Claude Cowork.
+    * 40 requests/5h. 5x usage vs free tier. Includes Claude Code, Claude Cowork, Claude Design.
 * **Max 5x**: \$100/month (monthly only).
     * 200 requests/5h (5x Pro). Priority access to new features.
 * **Max 20x**: \$200/month (monthly only).
@@ -126,70 +135,79 @@
 * **Team Premium**: \$100/seat/month (annual) or \$125 (monthly). 5x more usage than Standard.
 * **Enterprise**: \$20/seat + usage at API rates.
 
+*Note: Effective June 15, 2026, Anthropic decouples Agent SDK and claude -p from paid subscriptions. Pro gets a \$20 API credit, Max 5x \$100, Max 20x \$200. Limits doubled May 6, 2026.*
+
 (sources: [1](https://claude.com/pricing) [2](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan) [3](https://support.claude.com/en/articles/11049741-what-is-the-max-plan))
 
 ### BlackBox AI
-* **Pro**: $10/month.
-    * $20 in credits to any model.
-    * **Unlimited MiniMax-M2.5**: ~704,000 requests/month (20,000/5h × 35.2).
-* **Pro Plus**: $20/month.
-    * $40 in credits + more features.
-* **Pro Max**: $40/month.
-    * $80 in credits + all features.
+* **Pro**: $10/month. $20 in credits to any model. Agent requests are unlimited/free.
+* **Pro Plus**: $20/month. $40 in credits + more features.
+* **Pro Max**: $40/month. $80 in credits + all features.
+
+All tiers include unlimited agent requests (no per-5h cap). Credits are used for non-agent chat and features.
+
 
 ### GitHub Copilot
-Starting June 1, 2026, Copilot moves from premium request-based billing to **usage-based billing** (GitHub AI Credits). Base plan prices unchanged. Code completions and next-edit suggestions remain unlimited and free.
+Starting June 1, 2026, Copilot moved to **usage-based billing** (GitHub AI Credits). 1 AI credit = $0.01 USD. Code completions and next-edit suggestions remain unlimited and free.
 
-* **Free**: $0. Includes 50 agent/chat requests and 2,000 completions per month (unchanged).
-* **Pro**: \$10/user/month. Includes \$10 in monthly AI Credits at per-token model rates (\~199 requests with GPT-5.4 at our token assumptions).
-* **Pro+**: \$39/user/month. Includes \$39 in monthly AI Credits at per-token model rates (\~776 requests with GPT-5.4 at our token assumptions).
+* **Free**: $0. Includes 50 agent/chat requests and 2,000 completions per month.
+* **Pro**: \$10/user/month. Includes \$15 in monthly AI Credits (\$10 base + \$5 flex).
+  * At ~\$0.05025/req with GPT-5.4 (60K input, 1K output, 85% cache hit): ~299 requests.
+* **Pro+**: \$39/user/month. Includes \$70 in monthly AI Credits (\$39 base + \$31 flex).
+  * ~1,393 requests with GPT-5.4 at project token assumptions.
+* **Max**: \$100/user/month. Includes \$200 in monthly AI Credits (\$100 base + \$100 flex).
+  * ~3,980 requests with GPT-5.4. Priority access to new models.
+
+All paid plans include access to: Claude Opus 4.8, Sonnet 4.6, Haiku 4.5, Fable 5, GPT-5.5, GPT-5.4, GPT-5.4-mini, Gemini 3.5 Flash, Gemini 3.1 Pro, Raptor mini, and more.
 
 Actual request capacity depends on model choice and token consumption. Additional AI Credits can be purchased at \$0.01/credit.
 
-(sources: [1](https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/) [2](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing) [3](https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/) [4](https://github.blog/news-insights/company-news/changes-to-github-copilot-individual-plans/) [5](https://docs.github.com/en/copilot/reference/copilot-billing/model-multipliers-for-annual-plans))
+(sources: [1](https://github.com/features/copilot/plans) [2](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing) [3](https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/))
 
 ### OpenCode
 * **Go**: $10/month ($5 first month)
 * **Zen**: Pay-as-you-go with zero markups.
     * Requires $20 initial balance.
 
-### Chutes AI
-* **Base**: $3/month. 300 requests/day, $15 monthly cap.
-* **Plus**: $10/month. 2,000 requests/day, $50 monthly cap. Includes frontier models (GLM-5, Kimi K2.5, Qwen 3.5, MiniMax M2.5).
-* **Pro**: $20/month. 5,000 requests/day, $100 monthly cap.
-
 ### Kimi Membership
-All plans include Kimi K2.5 model access. Agent Usage = number of agent invocations per month.
+All paid plans include Kimi K2.7 Code model access. System is now credit-based with multipliers. Free tier (Adagio) has **no Kimi Code access**. Per-5h limits are approximate based on credit multipliers.
 
-* **Adagio**: $0/month. 6 Agent Usage, 200 Professional Data requests.
-* **Moderato**: $19/month. 60 Agent Usage, 2,000 Professional Data requests, 2 concurrent tasks, 4x priority speed, Kimi Code 1x credits.
-* **Allegretto**: $39/month. 150 Agent Usage, 5,000 Professional Data requests, 2 concurrent tasks, Agent Swarm (50 uses, 4 subagents), Kimi Code 5x credits, Kimi Claw + Android access.
-* **Allegro**: $99/month. 360 Agent Usage, 12,000 Professional Data requests, 4 concurrent tasks, Agent Swarm (120 uses, 4 subagents), Kimi Code 15x credits.
-* **Vivace**: $199/month. 720 Agent Usage, 24,000 Professional Data requests, 4 concurrent tasks, Agent Swarm (240 uses, 8 subagents), Kimi Code 30x credits.
+* **Adagio**: $0/month. No Kimi Code access (chat only).
+* **Moderato**: $19/month. 300 requests/5h (est.). 1x credits, ~2,048 req/week.
+* **Allegretto**: $39/month. 500 requests/5h (est.). 5x credits, Agent Swarm (50 uses), Kimi Claw.
+* **Allegro**: $99/month. 800 requests/5h (est.). 15x credits, 4 concurrent tasks, Agent Swarm (120 uses).
+* **Vivace**: $199/month. 1,200 requests/5h (est.). 30x credits, 4 concurrent tasks, Agent Swarm (240 uses, 8 subagents).
 
-There appears to only be one range of requests per 5 hours documented, it being **300-1,200** requests per 5h. Therefore the calculation only uses this one rate for all plans. This doesn't really make sense since their pricing page claims more Kimi Code credits per plan, but without further information, I'm going with the lower/more realistic limit.
+Annual billing available (Adagio n/a, Moderato $15/mo, Allegretto $31/mo, Allegro $79/mo, Vivace $159/mo).
 
-(sources: [1](https://getalai.com/blog/best-kimi-alternatives) [2](https://www.nxcode.io/resources/news/kimi-code-2026-plans-pricing-developer-guide) [3](https://www.kimi.com/code) [4](https://www.kimi.com/membership/pricing) [5](https://forum.moonshot.ai/t/on-99-plan-but-ran-out-of-quota-in-3-days/287/2))
+(sources: [1](https://www.kimi.com/code) [2](https://www.kimi.com/membership/pricing) [3](https://www.nxcode.io/resources/news/kimi-code-2026-plans-pricing-developer-guide))
 
 
 ### Z.ai GLM Coding Plan
-Models: GLM-5.1, GLM-5-Turbo, GLM-4.7, GLM-4.5-Air. Works with Claude Code, Cline, OpenCode, Roo Code, Kilo Code, Goose, OpenClaw, Crush, and more. All plans include Vision Understanding, Web Search, Web Reader, and Zread MCP.
+Models: GLM-5.2 (flagship, June 2026), GLM-5.1, GLM-5-Turbo, GLM-4.7, GLM-4.5-Air. Works with Claude Code, Cline, OpenCode, Roo Code, Kilo Code, Goose, OpenClaw, Crush, and more. All plans include Vision Understanding, Web Search, Web Reader, and Zread MCP.
 
-* **Lite**: $18/month. ~80 prompts/5h, ~400 prompts/week. MCP: 100 web searches + web readers/month.
-* **Pro**: $72/month. ~400 prompts/5h, ~2,000 prompts/week. MCP: 1,000 web searches + web readers/month.
-* **Max**: $160/month. ~1,600 prompts/5h, ~8,000 prompts/week. MCP: 4,000 web searches + web readers/month.
+* **Lite**: $3/month. ~80 prompts/5h, ~400 prompts/week. MCP: 100 web searches + web readers/month.
+* **Pro**: $15/month. ~400 prompts/5h, ~2,000 prompts/week. MCP: 1,000 web searches + web readers/month.
+* **Max**: $49/month. ~1,600 prompts/5h, ~8,000 prompts/week. MCP: 4,000 web searches + web readers/month.
 
-*Note*: GLM-5.1 and GLM-5-Turbo consume at 3x during peak hours (14:00-18:00 UTC+8) and 2x off-peak. Limited-time benefit: 1x during off-peak through end of April. GLM-4.7 is comparable to Claude Sonnet-level; GLM-5.1 is comparable to Claude Opus-level.
+*Note*: GLM-5.1 and GLM-5-Turbo consume at 3x during peak hours (14:00-18:00 UTC+8) and 2x off-peak. GLM-5.2 (744B MoE, 1M context, MIT license) launched June 2026 at same pricing as GLM-5.1.
 
 ### Alibaba Cloud Model Studio Coding Plan
-Models: qwen3.5-plus (vision), kimi-k2.5 (vision), glm-5, MiniMax-M2.5, qwen3-max, qwen3-coder-next, qwen3-coder-plus, glm-4.7. Works with Claude Code, Codex, OpenCode, OpenClaw, Cline, Cursor, Qwen Code, Kilo Code, and more. Lite plan no longer accepts new subscribers (existing users keep access).
+Models: qwen3.6-plus (vision), kimi-k2.7 (vision), glm-5.2, MiniMax-M3, qwen3-max, qwen3-coder-next, qwen3-coder-plus, glm-4.7. Works with Claude Code, Codex, OpenCode, OpenClaw, Cline, Cursor, Qwen Code, Kilo Code, and more.
 
-* **Pro**: $50/month. 6,000 requests/5h (sliding window), 45,000 requests/week, 90,000 requests/month.
+* **Lite**: $10/month. 1,200 requests/5h (sliding window), 9,000 requests/week, 18,000 requests/month.
+* **Pro**: $50/month. 5x Lite. 6,000 requests/5h (sliding window), 45,000 requests/week, 90,000 requests/month.
 
 ### MiniMax Token Plan
-* **Starter**: $10/month: 1,500 requests/5h (M2.7)
-* **Plus**: $20/month: 4,500 requests/5h (M2.7), 4,000 chars/day (Speech 2.8), 50 images/day (image-01)
-* **Max**: $50/month: 15,000 requests/5h (M2.7), 11,000 chars/day (Speech 2.8), 120 images/day (image-01), 4 songs/day (Music 2.5)
+Powered by MiniMax M3 (flagship) with M2.7 and M2.5 also available. Limits now expressed as "agent usage" descriptors; specific request counts are estimates.
+
+* **Plus**: $20/month: 3-4 agents (~4,500 requests/5h)
+* **Max**: $50/month: 4-5 agents (~15,000 requests/5h)
+* **Ultra**: $120/month: 6-7 agents (~21,000 requests/5h)
+
+Credit packages available for overflow (\$5 for 5k, \$25 for 25k, \$100 for 100k). All tiers cover all models on the API platform. The Starter tier ($10) was removed. Annual Highspeed tiers also available.
+
+(sources: [1](https://platform.minimax.io/docs/guides/pricing-token-plan))
 
 ### OpenRouter Free
 * **Free**: $0
@@ -204,7 +222,7 @@ Models: qwen3.5-plus (vision), kimi-k2.5 (vision), glm-5, MiniMax-M2.5, qwen3-ma
 ### Synthetic
 * **Pack**: $30/month ($1/day). 500 requests/5h. 1 concurrent request per model (buy more packs to increase).
 * All-inclusive pricing — no per-token billing.
-* All standard models included: DeepSeek-R1-0528, DeepSeek-V3/V3.2, Llama-3.3-70B, MiniMax-M2.5, Kimi-K2.5/K2.6, NVIDIA Nemotron, GPT-OSS-120B, Qwen3-235B, Qwen3-Coder-480B, Qwen3.5-397B, GLM-4.7/4.7-Flash/5/5.1.
+* Standard models: MiniMax-M3, Kimi-K2.6, NVIDIA-Nemotron-3-Super-120B, GPT-OSS-120B, Qwen3.5-397B-A17B, Qwen3.6-27B, GLM-4.7, GLM-4.7-Flash, GLM-5.1, GLM-5.2.
 * LoRA models and embedding models (nomic-embed-text-v1.5) also included.
 * Embedding requests don't count against rate limit.
 * Usage-based (per-token) pricing also available for enterprise.
@@ -212,49 +230,18 @@ Models: qwen3.5-plus (vision), kimi-k2.5 (vision), glm-5, MiniMax-M2.5, qwen3-ma
 
 (sources: [1](https://synthetic.new/pricing))
 
-### Wafer Pass
-Models: MiniMax-M2.7, DeepSeek-V4-Pro, Qwen3.5-397B-A17B, GLM-5.1. Works with Claude Code, Codex, Conductor, OpenClaw, Cline, Roo Code, Kilo Code, OpenHands, and more.
-* **Lite**: $12/month ($3/wk). 100 requests/5h. Hobby projects, casual chat.
-* **Starter**: $40/month ($10/wk). 1,000 requests/5h. Solo devs, daily agents.
-* **Privacy**: $100/month ($25/wk). 2,000 requests/5h. Zero Data Retention. Production agents.
-
-Yearly billing saves 20% off weekly rate. Overage available for Qwen3.5-397B ($0.60/$3.60/$0.06 per M tokens in/out/cached) and GLM-5.1 ($1.50/$4.50/$0.15).
-
-(sources: [1](https://www.wafer.ai/) [2](https://docs.wafer.ai/wafer-pass))
-
-### CrofAI
-Plans: Hobby $5, Pro $10, Intermediate $20, Scale $50, Max $100. All plans include access to all models. Daily request limits.
-
-* **Hobby**: $5/month. 500 daily requests. Access to all models.
-* **Pro**: $10/month. 1,000 daily requests. Priority Support.
-* **Intermediate**: $20/month. 2,500 daily requests.
-* **Scale**: $50/month. 7,500 daily requests.
-* **Max**: $100/month. 15,000 daily requests.
-
-(sources: [CrofAI Pricing](https://crof.ai/pricing))
-
 ### Regolo.ai
-European inference provider. Token-based subscription converted to daily requests at 61K tokens/request (project default).
+European inference provider. Token-based subscription converted to daily requests at 61K tokens/request (project default). Models: Qwen3.5-122B, Mistral Small 4 119B, Gemma-4-31B, GPT-OSS-120B, Apertus-70B-2509.
 
-* **Core**: €39/month (~$43). 20M tokens/day (~328 requests/day). Access to Core Chat Models. Email support.
-* **Boost**: €89/month (~$98). 50M tokens/day (~819 requests/day). Priority throughput and support.
+* **Core**: €39/month (~$43). 24M tokens/day (~393 requests/day). Access to Core Chat Models. Email support.
+* **Boost**: €89/month (~$98). 120M tokens/day (~1,967 requests/day). Priority throughput and support.
 
 70% discount on first 3 months for Core. All plans include Zero Data Retention. Pay-as-you-go also available. Prices exclude VAT (Italy).
 
 (sources: [Regolo Pricing](https://regolo.ai/pricing/))
 
-### LLM Gateway Free
-Free tier with access to free models (zero-cost models). Rate-limited.
-
-* **Free**: $0/month. ~150 requests/5h (5 requests per 10 minutes rate limit).
-* **Elevated**: Adding any credits raises rate limit to 20 req/min (~6,000/5h) without deducting credits.
-
-Paid DevPass plans (Lite $29, Pro $79, Max $179) offer credit-based usage at 3x provider rates.
-
-(sources: [LLM Gateway Pricing](https://llmgateway.io/pricing) [Rate Limits](https://docs.llmgateway.io/resources/rate-limits))
-
 ### StepFun Coding Plan
-Models: Step-3 (Pro/Agent/Chat), Step-3-Nano, Step-2.14B, Step-3-Turbo, Step-3-Image, Step-3-Video. Works with Claude Code, Codex, OpenCode.
+Models: Step 3.7 Flash (flagship), Step 3.5 Flash, Step 2, Step 1. Works with Claude Code, Codex, OpenCode.
 
 Referral program: 5 requesters per plan. Limits in "prompts per 5h" (≈15 requests each).
 
@@ -268,7 +255,7 @@ Yearly billing: Flash Mini $5.99/mo, Plus $8.99/mo, Pro $25.99/mo, Max $92.99/mo
 (sources: [StepFun Platform](https://platform.stepfun.ai) [StepFun Plan Overview](https://platform.stepfun.ai/docs/en/step-plan/overview))
 
 ### Baidu Cloud Coding Plan
-Models: ERNIE-Turbo-S, ERNIE-Turbo-X, ERNIE 4.7, ERNIE 4.8, ERNIE-3.5. Works with Claude Code, Codex, Cline, OpenCode.
+Models: ERNIE 5.0 (flagship), ERNIE-Turbo-S, ERNIE-Turbo-X, ERNIE 4.8, ERNIE 4.7. Works with Claude Code, Codex, Cline, OpenCode.
 
 * **Lite**: ¥40/month (~$5.50). 18,000 requests/month, 500 RPM. All ERNIE models.
 * **Pro**: ¥200/month (~$27.50). 90,000 requests/month, 500 RPM. Priority access.
@@ -284,20 +271,19 @@ Powered by BytePlus ModelArk. Works with Claude Code.
 (sources: [BytePlus ModelArk Docs](https://docs.byteplus.com/en/docs/ModelArk/2165245))
 
 ### routing.run
-Fully-private (self-hosted) inference provider. Daily request caps include all models (leading opensource coding models).
+Fully-private (self-hosted) inference provider. Per-5h request caps include all models: Qwen3.6 27B, DeepSeek V4 Flash/Pro, GLM-5.1, Kimi K2.6, MiMo V2.5/V2.5-Pro, MiniMax M2.5/M2.7, Step 3.7 Flash, Step 3.5 Flash, Mistral Large 3, Scribe V1/V2, Gemma 4 31B.
 
-* **Free**: $0/month. 20 requests/day.
-* **Lite**: $10/month. 500 requests/day.
-* **Premium**: $20/month. 1,500 requests/day.
-* **Max**: $50/month. 3,000 requests/day.
-* **Ultra**: $100/month. 10,000 requests/day.
+* **Free**: $0/month. 100 requests/5h.
+* **Lite**: $10/month. 150 requests/5h.
+* **Premium**: $20/month. 300 requests/5h.
+* **Max**: $50/month. 600 requests/5h.
 
-All paid plans include 35 concurrent requests, all standard models, managed hosting, and analytics dashboard. Enterprise 5-10x Ultra available on request.
+All paid plans include 35 concurrent requests, all standard models, managed hosting, and analytics dashboard. Ultra tier ($100) removed. Enterprise 5-10x available on request.
 
 (sources: [routing.run Pricing](https://routing.run/pricing))
 
 ### Cerebras Coding Plans
-Token-based daily limits. Uses Llama 4.1 series or Llama 3.3 models. 10x faster token generation.
+Token-based daily limits. Models run: Codex-Spark, Gemma-4-31B, GPT-OSS-120B, GLM 4.7, plus Llama 4.1 and Llama 3.3 series. 10x faster token generation. **Both plans currently sold out.**
 
 * **Code Pro**: $50/month. 24M tokens/day (~393 requests/day at 61K tokens/req). 4 concurrent slots.
 * **Code Max**: $200/month. 120M tokens/day (~1,967 requests/day at 61K tokens/req). 8 concurrent slots.
@@ -309,7 +295,7 @@ All plans include zero data retention, enterprise security, and support for all 
 ## OpenCode Go Estimated Usage
 *Estimated request counts per 5-hour cycle based on typical patterns*:
 
-* **MiniMax M2.5**: 20,000 requests.
+* **MiniMax M3**: 20,000 requests.
 * **MiniMax M2.7**: 14,000 requests.
-* **Kimi K2.5**: 1,850 requests.
-* **GLM-5.1**: 880 requests.
+* **Kimi K2.7**: 1,850 requests.
+* **GLM-5.2**: 880 requests.

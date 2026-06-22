@@ -14,68 +14,56 @@ The script tracks these subscription plans. Many providers document multiple lim
 
 | Plan | Monthly Cost | Limit Type | Limit | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| GitHub Copilot Free | $0 | monthly | 50 | |
-| GitHub Copilot Pro | $10 | monthly | 199 | ~$10 AI Credits/mo, varies by model |
-| GitHub Copilot Pro+ | $39 | monthly | 776 | ~$39 AI Credits/mo, varies by model |
-| ChatGPT Plus (GPT-5.4) | $20 | per_5h | 20 | |
-| ChatGPT Plus (GPT-5.4-mini) | $20 | per_5h | 60 | |
-| ChatGPT Plus (GPT-5.3-Codex) | $20 | per_5h | 30 | |
-| ChatGPT Pro $100 (GPT-5.4, 5x) | $100 | per_5h | 200 | |
-| ChatGPT Pro $100 (GPT-5.4-mini, 5x) | $100 | per_5h | 600 | |
-| ChatGPT Pro $100 (GPT-5.3-Codex, 5x) | $100 | per_5h | 300 | |
+| GitHub Copilot Free | $0 | monthly | 50 | Limited chat and agent usage |
+| GitHub Copilot Pro | $10 | monthly | 299 | $15 AI Credits/mo at ~$0.05025/req with GPT-5.4 |
+| GitHub Copilot Pro+ | $39 | monthly | 1393 | $70 AI Credits/mo |
+| GitHub Copilot Max | $100 | monthly | 3980 | $200 AI Credits/mo |
+| ChatGPT Plus (GPT-5.5) | $20 | per_5h | 15 | Default flagship model (since Apr 2026) |
+| ChatGPT Pro $100 (GPT-5.5, 5x) | $100 | per_5h | 75 | |
+| ChatGPT Pro $200 (GPT-5.5, 20x) | $200 | per_5h | 300 | |
+| ChatGPT Plus (GPT-5.4) | $20 | per_5h | 20 | Previous flagship |
+| ChatGPT Pro $100 (GPT-5.4, 5x) | $100 | per_5h | 100 | |
 | ChatGPT Pro $200 (GPT-5.4, 20x) | $200 | per_5h | 400 | |
+| ChatGPT Plus (GPT-5.4-mini) | $20 | per_5h | 60 | Lightweight model |
+| ChatGPT Pro $100 (GPT-5.4-mini, 5x) | $100 | per_5h | 300 | |
 | ChatGPT Pro $200 (GPT-5.4-mini, 20x) | $200 | per_5h | 1200 | |
-| ChatGPT Pro $200 (GPT-5.3-Codex, 20x) | $200 | per_5h | 600 | |
 | Claude Free | $0 | per_5h | 8 | |
 | Claude Pro | $17 | per_5h | 40 | 5x free tier (annual billing) |
 | Claude Pro (Monthly) | $20 | per_5h | 40 | |
 | Claude Max 5x | $100 | per_5h | 200 | 5x Pro |
 | Claude Max 20x | $200 | per_5h | 800 | 20x Pro |
-| OpenCode Go | $10 | per_5h | 880 | GLM-5.1 model |
-| MiniMax Starter | $10 | per_5h | 1500 | |
-| MiniMax Plus | $20 | per_5h | 4500 | |
-| MiniMax Max | $50 | per_5h | 15000 | |
-| BlackBox Pro (M2.5 unlimited) | $10 | per_5h | 20000 | |
+| OpenCode Go | $10 | per_5h | 880 | GLM-5.2 model |
+| MiniMax Plus | $20 | per_5h | 4500 | M3 model, 3-4 agents |
+| MiniMax Max | $50 | per_5h | 15000 | M3 model, 4-5 agents |
+| MiniMax Ultra | $120 | per_5h | 21000 | M3 model, 6-7 agents |
+| BlackBox Pro | $10 | per_5h | 20000 | $20 in credits, agent requests unlimited/free |
 | OpenRouter Free | $0 | daily | 50 | :free models only |
 | OpenRouter Free ($10+ credits) | $0 | daily | 1000 | :free models only, after $10+ total credits |
-| Chutes Base | $3 | daily | 300 | |
-| Chutes Plus | $10 | daily | 2000 | |
-| Chutes Pro | $20 | daily | 5000 | |
-| Kimi Adagio | $0 | per_5h | 300 | |
-| Kimi Moderato | $19 | per_5h | 300 | |
-| Kimi Allegretto | $39 | per_5h | 300 | |
-| Kimi Allegro | $99 | per_5h | 300 | |
-| Kimi Vivace | $199 | per_5h | 300 | |
+| Kimi Moderato | $19 | per_5h | 300 | K2.7 Code, 1x credits |
+| Kimi Allegretto | $39 | per_5h | 500 | K2.7 Code, 5x credits |
+| Kimi Allegro | $99 | per_5h | 800 | K2.7 Code, 15x credits |
+| Kimi Vivace | $199 | per_5h | 1200 | K2.7 Code, 30x credits |
+| Alibaba Cloud Studio Lite | $10 | per_5h | 1200 | |
 | Alibaba Cloud Studio Pro | $50 | per_5h | 6000 | |
-| Z.ai Lite | $18 | per_5h | 80 | |
-| Z.ai Pro | $72 | per_5h | 400 | |
-| Z.ai Max | $160 | per_5h | 1600 | |
-| Synthetic Pack | $30 | per_5h | 500 | 3x Claude's limits, all models included |
-| Wafer Lite | $12 | per_5h | 100 | |
-| Wafer Starter | $40 | per_5h | 1000 | |
-| Wafer Privacy | $100 | per_5h | 2000 | Zero Data Retention |
-| CrofAI Hobby | $5 | daily | 500 | Access to all models |
-| CrofAI Pro | $10 | daily | 1000 | Priority Support |
-| CrofAI Intermediate | $20 | daily | 2500 | |
-| CrofAI Scale | $50 | daily | 7500 | |
-| CrofAI Max | $100 | daily | 15000 | |
-| Regolo Core | $43 | daily | 328 | €39/mo, 20M tokens/day |
-| Regolo Boost | $98 | daily | 819 | €89/mo, 50M tokens/day, priority throughput |
-| LLM Gateway Free | $0 | per_5h | 150 | 3 free models, 5 req/10 min rate limit |
-| StepFun Flash Mini | $7 | per_5h | 1500 | 100 prompts/5h |
+| Z.ai Lite | $3 | per_5h | 80 | GLM-5.2 model |
+| Z.ai Pro | $15 | per_5h | 400 | GLM-5.2 model |
+| Z.ai Max | $49 | per_5h | 1600 | GLM-5.2 model |
+| Synthetic Pack | $30 | per_5h | 500 | $1/day, all standard models included |
+| Regolo Core | $43 | daily | 393 | €39/mo, 24M tokens/day |
+| Regolo Boost | $98 | daily | 1967 | €89/mo, 120M tokens/day, priority throughput |
+| StepFun Flash Mini | $7 | per_5h | 1500 | Step 3.7 Flash, 100 prompts/5h |
 | StepFun Plus | $10 | per_5h | 6000 | 400 prompts/5h |
 | StepFun Pro | $29 | per_5h | 22500 | 1500 prompts/5h |
 | StepFun Max | $99 | per_5h | 75000 | 5000 prompts/5h |
-| Baidu Cloud Lite | $5.50 | monthly | 18000 | ¥40/mo |
-| Baidu Cloud Pro | $27.50 | monthly | 90000 | ¥200/mo |
+| Baidu Cloud Lite | $5.50 | monthly | 18000 | ERNIE 5.0, ¥40/mo |
+| Baidu Cloud Pro | $27.50 | monthly | 90000 | ERNIE 5.0, ¥200/mo |
 | BytePlus Lite | $10 | per_5h | 1200 | 18K req/mo, 9K req/wk |
 | BytePlus Pro | $50 | per_5h | 6000 | 5x Lite, 90K req/mo, 45K req/wk |
-| routing.run Free | $0 | daily | 20 | |
-| routing.run Lite | $10 | daily | 500 | |
-| routing.run Premium | $20 | daily | 1500 | |
-| routing.run Max | $50 | daily | 3000 | |
-| routing.run Ultra | $100 | daily | 10000 | |
-| Cerebras Code Pro | $50 | daily | 393 | 24M tokens/day |
+| routing.run Free | $0 | per_5h | 100 | |
+| routing.run Lite | $10 | per_5h | 150 | |
+| routing.run Premium | $20 | per_5h | 300 | |
+| routing.run Max | $50 | per_5h | 600 | |
+| Cerebras Code Pro | $50 | daily | 393 | 24M tokens/day, Gemma-4-31B/Codex-Spark |
 | Cerebras Code Max | $200 | daily | 1967 | 120M tokens/day |
 
 ## Calculations
@@ -175,8 +163,8 @@ Some plans have variable limits (e.g., ChatGPT Plus: 33-168 requests per 5h depe
 
 | Plan | Script Uses | Notes |
 | :--- | :--- | :--- |
-| ChatGPT Plus (GPT-5.4) | 20/5h | GPT-5.4 lower bound; GPT-5.4-mini allows 60-350, Codex allows 30-150 |
-| OpenCode Go | 880/5h | GLM-5.1 model estimate; ranges 880-20,000 |
+| ChatGPT Plus (GPT-5.5) | 15/5h | GPT-5.5 lower bound (range 15-80); GPT-5.4 allows 20-100, mini allows 60-350 |
+| OpenCode Go | 880/5h | GLM-5.2 model estimate; ranges 880-20,000 |
 
 ### The "Minimum Capacity" Variable
 
