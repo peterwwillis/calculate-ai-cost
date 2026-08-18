@@ -350,7 +350,177 @@ All plans include zero data retention, enterprise security, and support for all 
 
 (sources: [Cerebras Pricing](https://cerebras.ai/pricing))
 
+* **Kimi K2.7**: 1,850 requests.
+* **GLM-5.2**: 880 requests.
+
+### Featherless
+
+Featherless provides serverless access to models with subscription and concurrent unit-based pricing. From `featherless.md`:
+
+> "Featherless plans are subscription and concurrent unit based. Allowing unlimited monthly requests with a fixed number of concurrent units. Subscription tiers differ by the model size limits, context sizes, and concurrent units offered."
+
+#### Subscription Tiers
+
+| Plan | Monthly Cost ($) | Limits | Features |
+|------|------------------|--------|----------|
+| Premium | $25 | 4 concurrent units | 256K context size, private usage |
+| Token-Based Business | $25+ | 8 concurrent units | Credit-based, configurable limits |
+| GPU-Based Business | Custom | 8 concurrent units | Dedicated GPU resources |
+| Per-Request | $25+ | 100 concurrent units | Pay-per-request model |
+
+#### Concurrent Unit Model Costs
+
+From `featherless.md`:
+
+> "Model category: Small models (less than 16B) = 1 unit per request, Larger models (less than 34B) = 2 units, Very large models (70B or more) = 4 units per request."
+
+### DevPass
+
+DevPass offers usage-based subscriptions with $3 multipliers over provider rates. From `devpass.md`:
+
+> "Every dollar you pay turns into $3 of model usage at provider rates — metered transparently, shown in your dashboard in real time."
+
+#### Subscription Tiers
+
+| Plan | Monthly Cost ($) | Usage Value | Premium Fair-Use |
+|------|------------------|-------------|------------------|
+| Lite | $29 | $87/month | 12% of credits |
+| Pro | $79 | $237/month | 15% of credits |
+| Max | $179 | $537/month | 18% of credits |
+
+Key Features:
+- 14-day self-serve refund
+- All 200+ models included (Claude, GPT-5, Gemini, GLM, Qwen, etc.)
+- Real-time dashboard with per-request cost
+- Switch tiers anytime, no lock-in
+
+From `devpass.md`:
+
+> "Usage is metered at each provider's published per-token rate (input, output, and cached tokens). Every request shows its dollar value in your dashboard in real time."
+
+### Standard Compute
+
+Standard Compute provides flat-rate subscriptions with no per-token billing. From `standardcompute.com`:
+
+> "Pay for the lane, not the traffic. Three flat-rate plans, no per-token fees — you only choose how fast it runs."
+
+#### Subscription Plans
+
+| Plan | Monthly Cost ($) | Features |
+|------|------------------|----------|
+| Economy | $39 | Shared execution pool, Standard lane |
+| Standard | $89 | Priority scheduling, Priority lane |
+| Max | $249 | Highest priority, Maximum lane |
+
+From `standardcompute.com/fair-use`:
+
+> "There is no per-token counter anywhere in the product. Here the price is the price: pick a speed tier, plug the API key into your agent, and stop watching the meter."
+
+Key Notes:
+- All plans include "monthly compute budget visible live in your dashboard"
+- Smart routing and provider optimization stretch budgets 2-7x beyond per-token rates
+- Fair-use policy prevents gaming the system
+
+### Ollama Cloud
+
+Ollama's cloud offerings provide access to larger models without local download requirements. From `ollama.com/pricing`:
+
+#### Cloud Tiers
+
+| Plan | Monthly Cost ($) | Features |
+|------|------------------|----------|
+| Pro | $20 | 50x more cloud usage than Free, run 3 cloud models at a time |
+| Max | $100 | Paused/sold out, run 10 cloud models simultaneously |
+
+Usage Limits:
+- Free: Light usage
+- Pro: Day-to-day work with larger models, coding automation
+- Max: Heavy, sustained usage (when available)
+
+From `ollama.com/pricing`:
+
+> "Each plan has session limits that reset every 5 hours and weekly limits that reset every 7 days."
+
+### Neuralwatt Cloud
+
+Neuralwatt provides energy-based pricing for AI inference. From `neuralwatt.md`:
+
+> "Energy-based pricing aligns your costs with actual GPU resources consumed."
+
+#### Monthly Subscription Plans
+
+| Plan | Monthly Cost ($) | Energy Included |
+|------|------------------|-----------------|
+| Basic | $20 | 2.35 kWh |
+| Standard | $50 | 6.25 kWh |
+| Pro | $100 | 13.33 kWh |
+| Flex | Custom | Negotiated |
+
+Energy Rate: All plans use $10.00/kWh unless specified otherwise.
+
+From `neuralwatt.md`:
+
+> "Energy-based pricing uses a flat $10.0/kWh rate for all models, up to 95% cheaper on efficient architectures."
+
+#### Model Energy Consumption
+
+From `neuralwatt.md` (examples):
+> "DeepSeek V4 Flash: ~190.00 mWh per request"
+> "GLM-5.2: ~1.92 Wh per request"
+
+### Synthetic
+
+Synthetic provides all-inclusive model subscriptions with one flat monthly price. From `synthetic.md`:
+
+> "Run any agent for $1/day."
+
+#### Subscription Packs
+
+| Pack Size | Monthly Cost ($) | Requests | Features |
+|-----------|------------------|----------|----------|
+| 1-Pack | $30 | 500/5h | Base subscription |
+| 5-Pack | $150 | 2500/5h | Bulk discount |
+| 10-Pack | $300 | 5000/5h | Maximum access |
+
+Included Models:
+- MiniMax-M3, Kimi-K2.6, NVIDIA-Nemotron-3-Super-120B, GPT-OSS-120B, Qwen3.5-397B-A17B, Qwen3.6-27B, GLM-4.7, GLM-4.7-Flash, GLM-5.1, GLM-5.2
+
+From `synthetic.md`:
+
+> "All plans include access to all standard models. Embedding requests don't count against rate limit."
+
+### Awan LLM
+
+Awan LLM provides tiered pricing based on request volume and model size limits. From `awanllm.md`:
+
+#### Subscription Tiers
+
+| Plan | Monthly Cost ($) | Small Models | Medium Models | Large Models |
+|------|------------------|--------------|---------------|--------------|
+| Lite | $5 | 5,000 req/day | 3,000 req/day | 10 req/day |
+| Core | $10 | 10,000 req/day | 6,000 req/day | 20 req/day |
+| Plus | $20 | 20,000 req/day | 12,000 req/day | 100 req/day |
+| Pro | $40 | 80,000 req/day | 40,000 req/day | 2,000 req/day |
+| Max | $80 | Unlimited | Unlimited | Unlimited |
+| Enterprise | Custom | Unlimited | Unlimited | Unlimited |
+
+From `awanllm.md`:
+
+> "Small models: less than 16B tokens, Medium models: 16-70B tokens, Large models: 70B+ tokens"
+
+Rate Limits:
+- 20-200 requests/minute depending on tier
+- "Pay per successful request based on model price and token usage"
+- "No model size limit"
+
+#### Model Pricing Examples
+
+From `awanllm.md`:
+
+> "Standard usage pricing ($0.000028 per 1,000 input tokens, $0.000088 per 1,000 output tokens for GLM-5.2-Technical-Preview). Custom models available at negotiated rates."
+
 ## OpenCode Go Estimated Usage
+
 *Estimated request counts per 5-hour cycle based on typical patterns*:
 
 * **MiniMax M3**: 20,000 requests.

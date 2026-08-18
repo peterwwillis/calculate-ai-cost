@@ -58,6 +58,37 @@ The script tracks these subscription plans. Many providers document multiple lim
 | Baidu Cloud Pro | $27.50 | monthly | 90000 | ERNIE 5.0, ¥200/mo |
 | BytePlus Lite | $10 | per_5h | 1200 | 18K req/mo, 9K req/wk |
 | BytePlus Pro | $50 | per_5h | 6000 | 5x Lite, 90K req/mo, 45K req/wk |
+| **Awan LLM** | | | | |
+| Lite | $5/mo | 5h | 200 | Entry-level tier |
+| Core | $10/mo | 5h | 5000 | Mid-tier tier |
+| Plus | $20/mo | 5h | 10000 | Upper mid-tier |
+| Pro | $40/mo | 5h | 80000 | Top-tier tier |
+| Max | $80/mo | 5h | 999999 | Maximum tier |
+| Enterprise | Custom | 5h | Unlimited | Custom pricing |
+| Standard Compute | | | | |
+| Economy | $39 | monthly | 30000 | No per-token billing |
+| Standard | $89 | monthly | 70000 | No per-token billing |
+| Max | $249 | monthly | 200000 | No per-token billing |
+| Featherless | | | | |
+| Premium | $25 | 5h | 400 | 4 concurrent units |
+| Token-Based Business | $25+ | 5h | 800 | 8 concurrent units |
+| GPU-Based Business | Custom | 5h | 800 | 8 concurrent units |
+| Per-Request | $25+ | 5h | 10000 | 100 concurrent units |
+| DevPass | | | | |
+| Lite | $29 | 5h | 3000 | 3x usage |
+| Pro | $79 | 5h | 8000 | 3x usage |
+| Max | $179 | 5h | 18000 | 3x usage |
+| Ollama Cloud | | | | |
+| Pro | $20 | 5h | 2000 | 50x usage than Free |
+| Neuralwatt | | | | |
+| Basic | $20 | monthly | 12000 | 2.35kWh energy |
+| Standard | $50 | monthly | 32000 | 6.25kWh energy |
+| Pro | $100 | monthly | 68000 | 13.33kWh energy |
+| Flex | $0 | monthly | 0 | Energy-based flexible tier |
+| Synthetic | | | | |
+| 1-Pack | $1/day | 5h | 500 | Per-pack subscription |
+| 5-Pack | $30/mo | 5h | 2500 | 5 packs bundled |
+| 10-Pack | $80/mo | 5h | 5000 | 10 packs bundled |
 | routing.run Free | $0 | per_5h | 100 | |
 | routing.run Lite | $10 | per_5h | 150 | |
 | routing.run Premium | $20 | per_5h | 300 | |
