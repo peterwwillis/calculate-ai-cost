@@ -1,3 +1,8 @@
+## Source Snapshot
+
+Official source: https://featherless.ai/docs/plans
+Last edited by the provider: 2026-05-07
+
 Plans
 
 Explaining how our different subscription tiers work.

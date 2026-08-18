@@ -1,3 +1,8 @@
+# Source Snapshot
+
+Official source: https://portal.neuralwatt.com/pricing
+Reviewed 2026-08-17
+
 
 Neuralwatt Cloud — powered by Neuralwatt Optimize Learn more
 Neuralwatt

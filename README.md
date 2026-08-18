@@ -2,99 +2,73 @@
 
 ## Overview
 
-`calculate.py` is a Python script that compares AI subscription plans against raw API costs to determine the "true value" of each solution for heavy users. By calculating a realistic maximum use of a subscription and comparing it against the realistic cost of running an autonomous coding agent via API, it outputs the best possible "effective cost per request."
+`calculate.py` compares AI subscription plans with direct API pricing for a heavy coding-agent workload. It reads the cached OpenRouter model catalog and writes [subscription_vs_api_comparison.csv](./subscription_vs_api_comparison.csv).
 
-The script outputs a CSV file [subscription_vs_api_comparison.csv](./subscription_vs_api_comparison.csv) sorted from cheapest to most expensive cost per request.
+The comparison now separates three cases:
 
-**Note:** there are many assumptions made in this calculation; modify the defaults and recalculate to get a better idea for your use case.
+1. **Published request quotas and direct API rows** have a directly comparable cost per request.
+2. **Benchmark estimates** convert a provider's published credits or token allowance using an explicit model and workload assumption.
+3. **Non-comparable plans** remain documented, but do not receive a fabricated request quota or cost per request.
 
-## Subscription Plans
+Reviewed: **2026-08-17**. Prices are standard month-to-month list prices unless a note says otherwise. Promotions, annual equivalents, taxes, and currency conversion can change the result.
 
-The script tracks these subscription plans. Many providers document multiple limit windows (per-5h, weekly, and/or monthly); the script records each independently and calculates cost-per-request per limit type.
+## Current Subscription Data
 
-| Plan | Monthly Cost | Limit Type | Limit | Notes |
-| :--- | :--- | :--- | :--- | :--- |
-| GitHub Copilot Free | $0 | monthly | 50 | Limited chat and agent usage |
-| GitHub Copilot Pro | $10 | monthly | 299 | $15 AI Credits/mo at ~$0.05025/req with GPT-5.4 |
-| GitHub Copilot Pro+ | $39 | monthly | 1393 | $70 AI Credits/mo |
-| GitHub Copilot Max | $100 | monthly | 3980 | $200 AI Credits/mo |
-| ChatGPT Plus (GPT-5.5) | $20 | per_5h | 15 | Default flagship model (since Apr 2026) |
-| ChatGPT Pro $100 (GPT-5.5, 5x) | $100 | per_5h | 75 | |
-| ChatGPT Pro $200 (GPT-5.5, 20x) | $200 | per_5h | 300 | |
-| ChatGPT Plus (GPT-5.4) | $20 | per_5h | 20 | Previous flagship |
-| ChatGPT Pro $100 (GPT-5.4, 5x) | $100 | per_5h | 100 | |
-| ChatGPT Pro $200 (GPT-5.4, 20x) | $200 | per_5h | 400 | |
-| ChatGPT Plus (GPT-5.4-mini) | $20 | per_5h | 60 | Lightweight model |
-| ChatGPT Pro $100 (GPT-5.4-mini, 5x) | $100 | per_5h | 300 | |
-| ChatGPT Pro $200 (GPT-5.4-mini, 20x) | $200 | per_5h | 1200 | |
-| Claude Free | $0 | per_5h | 8 | |
-| Claude Pro | $17 | per_5h | 40 | 5x free tier (annual billing) |
-| Claude Pro (Monthly) | $20 | per_5h | 40 | |
-| Claude Max 5x | $100 | per_5h | 200 | 5x Pro |
-| Claude Max 20x | $200 | per_5h | 800 | 20x Pro |
-| OpenCode Go | $10 | per_5h | 880 | GLM-5.2 model |
-| MiniMax Plus | $20 | per_5h | 4500 | M3 model, 3-4 agents |
-| MiniMax Max | $50 | per_5h | 15000 | M3 model, 4-5 agents |
-| MiniMax Ultra | $120 | per_5h | 21000 | M3 model, 6-7 agents |
-| BlackBox Pro | $10 | per_5h | 20000 | $20 in credits, agent requests unlimited/free |
-| OpenRouter Free | $0 | daily | 50 | :free models only |
-| OpenRouter Free ($10+ credits) | $0 | daily | 1000 | :free models only, after $10+ total credits |
-| Kimi Moderato | $19 | per_5h | 300 | K2.7 Code, 1x credits |
-| Kimi Allegretto | $39 | per_5h | 500 | K2.7 Code, 5x credits |
-| Kimi Allegro | $99 | per_5h | 800 | K2.7 Code, 15x credits |
-| Kimi Vivace | $199 | per_5h | 1200 | K2.7 Code, 30x credits |
-| Alibaba Cloud Studio Pro | $50 | per_5h | 6000 | |
-| Z.ai Lite | $18 | per_5h | 80 | GLM-5.2 model |
-| Z.ai Pro | $72 | per_5h | 400 | GLM-5.2 model |
-| Z.ai Max | $160 | per_5h | 1600 | GLM-5.2 model |
-| Synthetic Pack | $30 | per_5h | 500 | $1/day, all standard models included |
-| Regolo Core | $43 | daily | 328 | €39/mo, 20M tokens/day |
-| Regolo Boost | $98 | daily | 819 | €89/mo, 50M tokens/day, priority throughput |
-| StepFun Flash Mini | $7 | per_5h | 1500 | Step 3.7 Flash, 100 prompts/5h |
-| StepFun Plus | $10 | per_5h | 6000 | 400 prompts/5h |
-| StepFun Pro | $29 | per_5h | 22500 | 1500 prompts/5h |
-| StepFun Max | $99 | per_5h | 75000 | 5000 prompts/5h |
-| Baidu Cloud Lite | $5.50 | monthly | 18000 | ERNIE 5.0, ¥40/mo |
-| Baidu Cloud Pro | $27.50 | monthly | 90000 | ERNIE 5.0, ¥200/mo |
-| BytePlus Lite | $10 | per_5h | 1200 | 18K req/mo, 9K req/wk |
-| BytePlus Pro | $50 | per_5h | 6000 | 5x Lite, 90K req/mo, 45K req/wk |
-| **Awan LLM** | | | | |
-| Lite | $5/mo | 5h | 200 | Entry-level tier |
-| Core | $10/mo | 5h | 5000 | Mid-tier tier |
-| Plus | $20/mo | 5h | 10000 | Upper mid-tier |
-| Pro | $40/mo | 5h | 80000 | Top-tier tier |
-| Max | $80/mo | 5h | 999999 | Maximum tier |
-| Enterprise | Custom | 5h | Unlimited | Custom pricing |
-| Standard Compute | | | | |
-| Economy | $39 | monthly | 30000 | No per-token billing |
-| Standard | $89 | monthly | 70000 | No per-token billing |
-| Max | $249 | monthly | 200000 | No per-token billing |
-| Featherless | | | | |
-| Premium | $25 | 5h | 400 | 4 concurrent units |
-| Token-Based Business | $25+ | 5h | 800 | 8 concurrent units |
-| GPU-Based Business | Custom | 5h | 800 | 8 concurrent units |
-| Per-Request | $25+ | 5h | 10000 | 100 concurrent units |
-| DevPass | | | | |
-| Lite | $29 | 5h | 3000 | 3x usage |
-| Pro | $79 | 5h | 8000 | 3x usage |
-| Max | $179 | 5h | 18000 | 3x usage |
-| Ollama Cloud | | | | |
-| Pro | $20 | 5h | 2000 | 50x usage than Free |
-| Neuralwatt | | | | |
-| Basic | $20 | monthly | 12000 | 2.35kWh energy |
-| Standard | $50 | monthly | 32000 | 6.25kWh energy |
-| Pro | $100 | monthly | 68000 | 13.33kWh energy |
-| Flex | $0 | monthly | 0 | Energy-based flexible tier |
-| Synthetic | | | | |
-| 1-Pack | $1/day | 5h | 500 | Per-pack subscription |
-| 5-Pack | $30/mo | 5h | 2500 | 5 packs bundled |
-| 10-Pack | $80/mo | 5h | 5000 | 10 packs bundled |
-| routing.run Free | $0 | per_5h | 100 | |
-| routing.run Lite | $10 | per_5h | 150 | |
-| routing.run Premium | $20 | per_5h | 300 | |
-| routing.run Max | $50 | per_5h | 600 | |
-| Cerebras Code Pro | $50 | daily | 393 | 24M tokens/day, Gemma-4-31B/Codex-Spark |
-| Cerebras Code Max | $200 | daily | 1967 | 120M tokens/day |
+### Published Request Quotas
+
+These rows have a finite request quota published by the provider. The calculator uses the binding quota when a plan publishes multiple windows.
+
+| Plan | Monthly Cost | Published quota | Notes |
+| :--- | ---: | :--- | :--- |
+| GitHub Copilot Free | $0 | 50 chat/agent requests/month | 2,000 completions/month are separate |
+| OpenRouter Free | $0 | 50 free-model requests/day | Applies below $10 lifetime credits |
+| OpenRouter Free ($10+ credits) | $0 | 1,000 free-model requests/day | Requires at least $10 lifetime credits |
+| Alibaba Cloud Studio Pro | $50 | 6,000/5h, 45,000/week, 90,000/month | Each query may consume multiple model calls |
+| Synthetic 1-Pack | $30 | 500 requests/5h | $1/day; one concurrent request per model |
+| BytePlus Lite | $10 | 1,200/5h, 9,000/week, 18,000/month | Coding Plan |
+| BytePlus Pro | $50 | 6,000/5h, 45,000/week, 90,000/month | Coding Plan |
+| Awan LLM Lite | $0 | 200 small, 10 medium, 10 large/day | Free tier |
+| Awan LLM Core | $5 | 5,000 small, 3,000 medium, 10 large/day | 20 requests/minute |
+| Awan LLM Plus | $10 | 10,000 small, 6,000 medium, 2,000 large/day | 50 requests/minute |
+| Awan LLM Pro | $20 | 80,000 small, 40,000 medium, 30,000 large/day | 100 requests/minute |
+
+Sources: [OpenRouter limits](https://openrouter.ai/docs/limits), [Alibaba Coding Plan](https://www.alibabacloud.com/help/en/model-studio/coding-plan), [Synthetic pricing](https://synthetic.new/pricing), [BytePlus Coding Plan](https://docs.byteplus.com/en/docs/ModelArk/1925114), [Awan LLM pricing](https://awanllm.com/pricing).
+
+### Benchmark Estimates
+
+These plans do not publish a universal request count. The CSV marks them with `Estimate=yes` and puts the result in `Benchmark Cost per Request ($)` rather than the exact/comparable column.
+
+| Plan or family | Current basis | Estimate caveat |
+| :--- | :--- | :--- |
+| ChatGPT Plus and Pro | Lower end of each published 5-hour range | Actual usage varies by model, context, reasoning, and tools |
+| GitHub Copilot Pro, Pro+, Max | $15, $70, and $200 monthly AI credits | Credit usage varies by model and task |
+| OpenCode Go | Official GLM-5.2 typical-use estimate: 880/5h, 2,150/week, 4,300/month | Other models have different estimates |
+| Kimi Moderato through Vivace | Approximate 300-1,200 requests/5h | Kimi publishes a range, not a fixed per-plan count |
+| Z.ai Lite, Pro, Max | 2,000/12,000/28,000 credits per 5h; 10,000/60,000/140,000 weekly | Estimate uses GLM-5.3 multipliers at peak pricing |
+| Regolo Core, Boost, Pro, Scale | 20M, 50M, 100M, and 200M tokens/day | Converted with the 61,000-token benchmark request |
+| StepFun Flash Mini, Plus, Pro, Max | 400M, 1.6B, 8B, and 40B monthly credits | The former request-based plans were replaced by Token Plan |
+| DevPass Lite, Pro, Max | $87, $237, and $537 provider-rate usage value | Data is from the local snapshot; official public URL not independently verified |
+| Baidu Comate Professional, Flagship | CNY 55 and CNY 199 monthly agent credits | USD conversion uses 7.2 CNY/USD; request count is token/model dependent |
+| routing.run Basic | $10 monthly routing credit | Usage based; no fixed request quota |
+
+Sources: [OpenAI Codex pricing](https://developers.openai.com/codex/pricing), [GitHub Copilot plans](https://github.com/features/copilot/plans), [OpenCode Go](https://opencode.ai/docs/go/), [Kimi Code](https://www.kimi.com/code/docs/en/kimi-code/), [Z.ai DevPack](https://docs.z.ai/devpack/overview), [Regolo pricing](https://regolo.ai/pricing/), [StepFun Token Plan](https://platform.stepfun.ai/docs/en/step-plan/overview), [Baidu Comate pricing](https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a), [routing.run pricing](https://routing.run/pricing).
+
+### Tracked but Not Ranked by Request Cost
+
+No honest single request denominator is available for these plans from the published information:
+
+| Plan or family | Monthly Cost | Published basis |
+| :--- | ---: | :--- |
+| ChatGPT Go | $8 | Variable usage; GPT-5.6 Luna |
+| Claude Free, Pro, Max 5x, Max 20x | $0, $20, $100, $200 | Variable usage; no fixed message count |
+| MiniMax Plus, Max, Ultra | $20, $50, $120 | 3-4, 4-5, and 6-7 agent descriptors |
+| Standard Compute Economy, Standard, Max | $39, $89, $249 | Smart-routed monthly compute budget; no public request quota |
+| Featherless Premium | $25 | Unlimited monthly requests and 4 concurrent units |
+| Ollama Cloud Pro | $20 | Model- and token-dependent cloud usage |
+| Neuralwatt Basic, Standard, Pro | $20, $50, $100 | 2.35, 6.25, and 13.33 kWh |
+| Awan LLM Max | $80 | Unlimited requests/day |
+
+Unavailable or custom tiers are excluded from the calculator: BlackBox individual plans, Cerebras Code Pro/Max, Ollama Max, enterprise/custom tiers, and Featherless business/custom tiers.
 
 ## Calculations
 
@@ -102,136 +76,98 @@ The script tracks these subscription plans. Many providers document multiple lim
 
 * **Working days per month**: 22
 * **Working hours per day**: 8
-* **Working hours per month**: 176 (22 × 8)
-* **5-hour blocks per month**: 35.2 (176 / 5)
-* **Working weeks per month**: 4.4 (22 / 5)
+* **Working hours per month**: 176
+* **5-hour blocks per month**: 35.2
+* **Working weeks per month**: 4.4
 
-### Power User Token Assumptions (For API Pricing)
+These are a workday scenario, not a claim that calendar-day quotas reset only on workdays.
 
-To ensure API costs reflect the reality of using an AI coding agent (like Cursor, Aider, or Cline), the script uses a "Heavy Workload Baseline":
-* **Average input tokens per request**: 60,000 (assumes passing a codebase, logs, and chat history)
-* **Average output tokens per request**: 1,000 (typical code refactor generation)
-* **Cache Hit Rate**: 85% (continuous chat sessions reuse the vast majority of context)
+### Published Request Cost
 
-### Subscription Formulas
+For each documented request quota, the calculator converts each window to a monthly scenario capacity:
 
-For `per_5h` limits (rolling 5-hour window):
-```
-usable_requests = limit × 35.2
+```text
+5-hour capacity = 5-hour limit * 35.2
+weekly capacity = weekly limit * 4.4
+monthly capacity = monthly limit
 ```
 
-For `weekly` limits (rolling 7-day window):
-```
-usable_requests = limit × 4.4
-```
+The effective capacity is the **smallest positive capacity across all published windows**. This matters for plans such as Alibaba and BytePlus, where the monthly quota is tighter than the 5-hour quota.
 
-For `daily` limits (fixed daily quota):
-```
-usable_requests = limit × 22 (working days/month)
+```text
+effective_capacity = min(all available window capacities)
+published_cost_per_request = monthly_cost / effective_capacity
 ```
 
-For `monthly` limits (fixed monthly quota):
-```
-usable_requests = limit
-```
+The CSV still includes the cost per request for each individual window. `Cost per Request ($) - exact/comparable` is populated for plans with a published finite request quota and for direct API rows.
 
-**Per-limit-type Cost per Request:**
-```
-cost_per_request_limit_type = monthly_cost / usable_requests
-```
+### Benchmark Conversion
 
-**Generic Cost per Request (fallback):**
-The script calculates a separate cost-per-request for each documented limit type (5-hour, weekly, monthly, daily). The primary "Cost per Request ($)" column uses the first available value in this order:
-1. **5-hour cost per request** (most granular — if a per-5h limit exists)
-2. **Weekly cost per request** (if no per-5h limit)
-3. **Monthly cost per request** (if neither per-5h nor weekly limit)
-4. **Daily cost per request** (final fallback)
+The benchmark workload is:
 
-This ensures apples-to-apples comparison across providers with different limit structures. For example, a provider with a 5-hour limit that is very generous but a weekly limit that is tight will show both values, and the generic CPR will use the 5-hour figure (the most granular).
+* **Input tokens**: 60,000 per request
+* **Output tokens**: 1,000 per request
+* **Cache hit rate**: 85% of input tokens
+* **Total tokens for token allowances**: 61,000 per request
 
-### API Formulas
+Credits and dollar-value allowances use **GPT-5.6 Terra** direct API short-context prices: $2.00/M input, $0.20/M cached input, and $12.00/M output. That produces a benchmark direct-API request cost of approximately **$0.0402**.
 
-API pricing is fetched from OpenRouter and cached locally (`openrouter_cache.json`). Prices are per 1M tokens. The script automatically accounts for Prompt Caching discounts. If a model does not explicitly expose a cached token price on OpenRouter, the script assumes a conservative 50% discount for the cached portion of the prompt.
-
-```
-uncached_tokens = 60000 × 0.15
-cached_tokens = 60000 × 0.85
-
-cost_per_request = (uncached_tokens × prompt_price) +
-                   (cached_tokens × cached_prompt_price) +
-                   (1000 × completion_price)
+```text
+uncached_input = 60,000 * 0.15
+cached_input = 60,000 * 0.85
+benchmark_cost = (uncached_input * $0.000002)
+                + (cached_input * $0.0000002)
+                + (1,000 * $0.000012)
 ```
 
-## Limitations & Approximations
+The benchmark is useful for scale comparisons, but it is not a provider guarantee. Change the token assumptions in `calculate.py` to model a different agent workload.
 
-### per_5h Rolling Window
+### Z.ai Credit Estimate
 
-The script converts `per_5h` limits to monthly equivalents by multiplying by 35.2 (working hours/5). This is an **approximation** because:
+Z.ai credits are calculated from model-specific multipliers. The CSV uses GLM-5.3 at peak pricing:
 
-1. The 5-hour window is rolling, not fixed to calendar hours
-2. You can burst all requests in fewer than 5 hours, but then wait for the window to reset
-3. Real usage depends on request distribution
+```text
+credits = (input * 6.9 + cached_input * 1.7 + output * 24) / 10,000
+```
 
-### Weekly Limits
+Off-peak usage is charged at half the standard rate, so the real request capacity can be roughly twice the conservative estimate. MCP calls also consume credits and are not included in the request calculation.
 
-The script converts weekly limits to monthly equivalents by multiplying by 4.4 (working weeks/month). This is an **approximation** because:
+### API Pricing
 
-1. A rolling 7-day window may not align with a fixed work week
-2. Some providers define "week" differently (calendar week vs. rolling window)
+OpenRouter model prices are cached locally in `openrouter_cache.json`. OpenRouter's API response stores prices per token; the documentation tables generally display the equivalent price per million tokens. The API request formula is:
 
-### Daily Limits
+```text
+cost = (uncached_input * input_price)
+     + (cached_input * cached_input_price)
+     + (output * output_price)
+```
 
-The script converts daily limits to monthly by multiplying by 22 (working days). This is an **approximation** because:
+If a model does not expose a cached-input price, the script assumes a 50% discount for the cached portion. DeepSeek direct API rows use the current peak and off-peak rates separately.
 
-1. The daily limit is a calendar day, not working days
-2. You could use all requests on weekends too (if you work weekends)
-3. Limits are per calendar day (00:00-23:59), not rolling 24-hour windows
+## Limitations
 
-### Range Values
-
-Some plans have variable limits (e.g., ChatGPT Plus: 33-168 requests per 5h depending on model). The script uses **conservative values** (lower bounds):
-
-| Plan | Script Uses | Notes |
-| :--- | :--- | :--- |
-| ChatGPT Plus (GPT-5.5) | 15/5h | GPT-5.5 lower bound (range 15-80); GPT-5.4 allows 20-100, mini allows 60-350 |
-| OpenCode Go | 880/5h | GLM-5.2 model estimate; ranges 880-20,000 |
-
-### The "Minimum Capacity" Variable
-
-By dividing the monthly price by the minimum allowable requests, the script calculates the **Minimum Possible Value** of a subscription. This is the worst-case scenario in terms of limit of requests per dollar spent. It assumes a power user who perfectly maximizes their quota during working hours.
+* A request is not a consistent unit across providers. Some agent products count model calls, while others count tokens, credits, or weighted tasks.
+* ChatGPT, Claude, Kimi, and OpenCode usage can vary with context size, model choice, tool calls, reasoning, and server demand.
+* Daily, weekly, and 5-hour windows may be rolling or calendar based; the monthly conversion is only a workday scenario.
+* Currency conversions are approximate and do not include tax.
+* A low cost per request says nothing about model quality, latency, privacy, availability, or tool compatibility.
 
 ## Output
 
-The script outputs `subscription_vs_api_comparison.csv` with columns:
+The CSV is sorted in this order:
 
-1. Solution
-2. Type (Subscription/API)
-3. Monthly Cost ($)
-4. 5-hour Limit
-5. Weekly Limit
-6. Monthly Limit
-7. Daily Limit
-8. 5-hour Monthly Capacity (Requests)
-9. Weekly Monthly Capacity (Requests)
-10. Monthly Capacity (Requests)
-11. Daily Monthly Capacity (Requests)
-12. 5-hour Cost per Request ($)
-13. Weekly Cost per Request ($)
-14. Monthly Cost per Request ($)
-15. Daily Cost per Request ($)
-16. Cost per Request ($) — generic fallback (5h → weekly → monthly → daily)
+1. API rows and subscriptions with published finite request quotas.
+2. Benchmark estimates.
+3. Plans that cannot be assigned a request denominator.
 
-Results are sorted ascending by the generic Cost per Request, with ties broken by the highest available monthly capacity (descending).
+The extended columns include quota basis, estimate flag, source URL, effective capacity, benchmark capacity, credit/token/energy allowances, and notes. Blank cost-per-request cells mean that no defensible request comparison was available.
 
-Providers that do not document a given limit type leave the corresponding columns blank. For example, a daily-only provider will only have the Daily Limit, Daily Monthly Capacity, and Daily Cost per Request columns filled; its generic Cost per Request will use the daily rate.
-
-# License
+## License
 
 This repository and its contents are licensed under [the MIT license](./LICENSE).
 
----
+## Notes on Efficient LLM Use
 
-# Notes on efficient LLM use
- - [Optimizing API Usage](./Optimizing_API_Usage.md)
- - [How AI Agents Optimize Cost](./How_AI_Agents_Optimize_Cost.md)
- - [Prompt best practice](https://platform.kimi.ai/docs/guide/prompt-best-practice)
+* [Optimizing API Usage](./Optimizing_API_Usage.md)
+* [How AI Agents Optimize Cost](./How_AI_Agents_Optimize_Cost.md)
+* [Prompt best practice](https://platform.kimi.ai/docs/guide/prompt-best-practice)

@@ -1,3 +1,7 @@
+## Source Snapshot
+
+Reviewed 2026-08-17. This is the local pricing-page snapshot used for the DevPass rows. No independently reachable official public URL was verified during the review, so the calculator labels these rows as benchmark estimates rather than published request quotas.
+
 Flat rate. Every model.
 No token math.
 
@@ -160,4 +164,3 @@ Newsletter
 Stay ahead of the curve
 
 Join developers who get weekly insights on new models, cost optimization, and AI coding tips — straight to their inbox.
-
