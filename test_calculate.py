@@ -36,6 +36,21 @@ class SubscriptionDataTests(unittest.TestCase):
         self.assertIsNotNone(result["Benchmark_Cost_Per_Request"])
         self.assertEqual(result["Credits_5h"], 12000)
 
+    def test_opencode_publishes_model_request_and_token_estimates(self):
+        opencode = [sub for sub in get_subscriptions() if sub["name"].startswith("OpenCode Go (")]
+        self.assertEqual(len(opencode), 19)
+        result = _subscription_result(self.subscriptions["OpenCode Go (GLM-5.2)"])
+        self.assertEqual(result["Quota_Basis"], "published_model_estimate")
+        self.assertEqual(result["Limit_5h"], 880)
+        self.assertEqual(result["Limit_Weekly"], 2150)
+        self.assertEqual(result["Limit_Monthly"], 4300)
+        self.assertEqual(result["Benchmark_Tokens_Per_Request"], 52850)
+        self.assertEqual(result["Usage_Limit_Monthly_USD"], 60.0)
+        self.assertEqual(result["Model_Usage_Budget_USD"], 60.0)
+        self.assertIsNotNone(result["Benchmark_Cost_Per_Request"])
+        self.assertLess(result["Worst_Case_Monthly_Requests"], result["Benchmark_Monthly_Requests"])
+        self.assertAlmostEqual(result["Worst_Case_Monthly_Requests"], 60 / 0.07444, places=4)
+
     def test_openrouter_cached_input_field_is_used(self):
         explicit = calculate_api_cost_per_request({
             "prompt": "0.000001",

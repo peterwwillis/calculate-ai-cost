@@ -42,7 +42,7 @@ These plans do not publish a universal request count. The CSV marks them with `E
 | :--- | :--- | :--- |
 | ChatGPT Plus and Pro | Lower end of each published 5-hour range | Actual usage varies by model, context, reasoning, and tools |
 | GitHub Copilot Pro, Pro+, Max | $15, $70, and $200 monthly AI credits | Credit usage varies by model and task |
-| OpenCode Go | Official GLM-5.2 typical-use estimate: 880/5h, 2,150/week, 4,300/month | Other models have different estimates |
+| OpenCode Go | Official model-specific request estimates, $12/5h, $30/week, and $60/month usage budgets | The CSV tracks all 19 published models, including token profiles |
 | Kimi Moderato through Vivace | Approximate 300-1,200 requests/5h | Kimi publishes a range, not a fixed per-plan count |
 | Z.ai Lite, Pro, Max | 2,000/12,000/28,000 credits per 5h; 10,000/60,000/140,000 weekly | Estimate uses GLM-5.3 multipliers at peak pricing |
 | Regolo Core, Boost, Pro, Scale | 20M, 50M, 100M, and 200M tokens/day | Converted with the 61,000-token benchmark request |
@@ -52,6 +52,8 @@ These plans do not publish a universal request count. The CSV marks them with `E
 | routing.run Basic | $10 monthly routing credit | Usage based; no fixed request quota |
 
 Sources: [OpenAI Codex pricing](https://developers.openai.com/codex/pricing), [GitHub Copilot plans](https://github.com/features/copilot/plans), [OpenCode Go](https://opencode.ai/docs/go/), [Kimi Code](https://www.kimi.com/code/docs/en/kimi-code/), [Z.ai DevPack](https://docs.z.ai/devpack/overview), [Regolo pricing](https://regolo.ai/pricing/), [StepFun Token Plan](https://platform.stepfun.ai/docs/en/step-plan/overview), [Baidu Comate pricing](https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a), [routing.run pricing](https://routing.run/pricing).
+
+OpenCode Go is a first-class published model estimate, not an unquantified plan. Its documentation gives a request count for every supported model, the token profile used for each estimate, and the dollar-value limits that bound the subscription. The calculator keeps one row per model and uses the smallest published monthly-window estimate for that model.
 
 ### Tracked but Not Ranked by Request Cost
 
@@ -122,6 +124,18 @@ benchmark_cost = (uncached_input * $0.000002)
 
 The benchmark is useful for scale comparisons, but it is not a provider guarantee. Change the token assumptions in `calculate.py` to model a different agent workload.
 
+### Conservative Worst Case
+
+The CSV also includes `Worst-case Monthly Requests`, `Worst-case Cost per Request ($)`, and `Worst-case Monthly Tokens`. For dollar-value allowances, this scenario assumes the same 60,000 input and 1,000 output tokens with **zero cache hits**. At the GPT-5.6 Terra reference prices, that is $0.132 per request instead of the cached benchmark's $0.0402.
+
+For OpenCode Go, the worst-case calculation uses each model's published peak input/output prices, the published token profile, and its model usage budget. The official request table remains available as the typical-use estimate; the worst-case columns show how much that estimate falls when caching provides no savings.
+
+### Published Model Estimates
+
+Some providers publish request counts only for a named model and a representative token profile. These are still useful for the goal of this project, but they must not be presented as universal plan limits. The calculator keeps them as `Estimate=yes` rows, preserves the published 5-hour, weekly, and monthly counts, and includes token totals when the provider publishes the token profile.
+
+OpenCode Go is the clearest example: its current documentation publishes 19 model rows with request counts, input/cache/output tokens, and usage budgets. Those rows are included in the benchmark section of the CSV rather than being discarded as "no request count."
+
 ### Z.ai Credit Estimate
 
 Z.ai credits are calculated from model-specific multipliers. The CSV uses GLM-5.3 at peak pricing:
@@ -160,7 +174,7 @@ The CSV is sorted in this order:
 2. Benchmark estimates.
 3. Plans that cannot be assigned a request denominator.
 
-The extended columns include quota basis, estimate flag, source URL, effective capacity, benchmark capacity, credit/token/energy allowances, and notes. Blank cost-per-request cells mean that no defensible request comparison was available.
+The extended columns include model name, quota basis, estimate flag, source URL, effective capacity, benchmark request and token capacity, conservative worst-case request and token capacity, usage budgets, credit/token/energy allowances, and notes. Blank cost-per-request cells mean that no defensible request comparison was available for that row.
 
 ## License
 

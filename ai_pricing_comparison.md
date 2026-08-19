@@ -100,13 +100,15 @@ Sources: [Copilot plans](https://github.com/features/copilot/plans), [Copilot AI
 
 ### OpenCode Go
 
-OpenCode Go costs $10/month after a $5 first month. The current limits are dollar-value limits: $12 per 5 hours, $30 per week, and $60 per month. OpenCode publishes model-specific typical request estimates. The calculator tracks the GLM-5.2 estimate:
+OpenCode Go costs $10/month after a $5 first month. The current limits are dollar-value limits: $12 per 5 hours, $30 per week, and $60 per month. OpenCode publishes model-specific typical request estimates, token profiles, and model usage budgets. The calculator tracks all 19 published model rows; examples include:
 
 | Model | 5 hours | Week | Month |
 | :--- | ---: | ---: | ---: |
 | GLM-5.2 | 880 | 2,150 | 4,300 |
 | GPT-5.6 Luna | 2,050 | 5,100 | 10,250 |
 | DeepSeek V4 Flash | 7,600 | 18,900 | 37,800 |
+
+The CSV also calculates a separate zero-cache conservative scenario from each model's published peak prices and usage budget. This is intentionally lower than the typical request table when prompt caching is doing most of the work.
 
 Source: [OpenCode Go documentation](https://opencode.ai/docs/go/).
 

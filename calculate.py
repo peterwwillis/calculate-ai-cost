@@ -35,6 +35,7 @@ BENCHMARK_REQUEST_COST = (
     + (AVG_OUTPUT_TOKENS * BENCHMARK_COMPLETION_PRICE)
 )
 BENCHMARK_REQUEST_TOKENS = AVG_INPUT_TOKENS + AVG_OUTPUT_TOKENS
+WORST_CASE_REQUEST_COST = (AVG_INPUT_TOKENS * BENCHMARK_PROMPT_PRICE) + (AVG_OUTPUT_TOKENS * BENCHMARK_COMPLETION_PRICE)
 
 # Z.ai's current GLM-5.3 credit multipliers. The estimate uses peak pricing;
 # off-peak usage is charged at half the standard credit rate.
@@ -49,6 +50,9 @@ ZAI_CREDITS_PER_BENCHMARK_REQUEST = (
     )
     / 10000
 )
+ZAI_CREDITS_PER_WORST_CASE_REQUEST = (
+    (AVG_INPUT_TOKENS * ZAI_INPUT_MULTIPLIER) + (AVG_OUTPUT_TOKENS * ZAI_OUTPUT_MULTIPLIER)
+) / 10000
 
 def get_openrouter_pricing():
     """Fetches OpenRouter pricing and uses a local JSON file as a cache."""
@@ -110,7 +114,6 @@ def get_subscriptions():
         {"name": "Claude Max 5x", "cost": 100.00, "quota_basis": "variable_usage", "source": "https://claude.com/pricing", "notes": "5x Pro usage; no fixed request count published"},
         {"name": "Claude Max 20x", "cost": 200.00, "quota_basis": "variable_usage", "source": "https://claude.com/pricing", "notes": "20x Pro usage; no fixed request count published"},
 
-        {"name": "OpenCode Go (GLM-5.2 estimate)", "cost": 10.00, "limit_per_5h": 880, "limit_weekly": 2150, "limit_monthly": 4300, "quota_basis": "benchmark_request", "estimate": True, "source": "https://opencode.ai/docs/go/", "notes": "Official typical-usage estimate; limits are $12/5h, $30/week, and $60/month of model usage"},
         {"name": "MiniMax Plus", "cost": 20.00, "quota_basis": "variable_usage", "source": "https://platform.minimax.io/docs/guides/pricing-token-plan", "notes": "3-4 agent usage descriptor; no fixed request quota"},
         {"name": "MiniMax Max", "cost": 50.00, "quota_basis": "variable_usage", "source": "https://platform.minimax.io/docs/guides/pricing-token-plan", "notes": "4-5 agent usage descriptor; no fixed request quota"},
         {"name": "MiniMax Ultra", "cost": 120.00, "quota_basis": "variable_usage", "source": "https://platform.minimax.io/docs/guides/pricing-token-plan", "notes": "6-7 agent usage descriptor; no fixed request quota"},
@@ -172,6 +175,75 @@ def get_subscriptions():
         {"name": "Awan LLM Max", "cost": 80.00, "quota_basis": "unlimited_usage", "source": "https://awanllm.com/pricing", "notes": "Unlimited requests/day for all model sizes; no finite CPR denominator"},
     ]
 
+    # OpenCode publishes model-specific request estimates, token profiles,
+    # and usage budgets. Keep one row per model so the comparison is useful
+    # instead of hiding the plan's large model-to-model differences.
+    opencode_go_estimates = [
+        ("Grok 4.5", 120, 300, 600, 1100, 71500, 220, 15),
+        ("GPT-5.6 Luna", 2050, 5100, 10250, 1000, 50000, 220, 15),
+        ("GLM-5.3", 220, 540, 1080, 700, 52000, 150, 15),
+        ("GLM-5.2", 880, 2150, 4300, 700, 52000, 150, 60),
+        ("GLM-5.1", 880, 2150, 4300, 700, 52000, 150, 60),
+        ("Kimi K3", 110, 250, 490, 1050, 76500, 300, 15),
+        ("Kimi K2.7 Code", 1350, 3380, 6750, 870, 55000, 200, 60),
+        ("Kimi K2.6", 1150, 2880, 5750, 870, 55000, 200, 60),
+        ("MiMo-V2.5", 30100, 75200, 150400, 830, 71500, 295, 60),
+        ("MiMo-V2.5-Pro", 3250, 8150, 16300, 790, 86000, 305, 15),
+        ("MiniMax M3", 3200, 8000, 16000, 510, 56000, 190, 60),
+        ("MiniMax M2.7", 3400, 8500, 17000, 300, 55000, 125, 60),
+        ("Qwen3.8 Max", 160, 400, 810, 420, 66000, 200, 15),
+        ("Qwen3.7 Max", 340, 840, 1690, 420, 66000, 200, 60),
+        ("Qwen3.7 Plus", 4300, 10800, 21600, 500, 57000, 190, 60),
+        ("Qwen3.6 Plus", 3300, 8200, 16300, 500, 57000, 190, 60),
+        ("DeepSeek V4 Pro", 1050, 2600, 5200, 750, 82000, 290, 15),
+        ("DeepSeek V4 Flash", 7600, 18900, 37800, 410, 71300, 310, 30),
+        ("Hy3", 4300, 10750, 21500, 830, 71500, 295, 60),
+    ]
+    opencode_go_peak_prices = {
+        "Grok 4.5": (2.00, 6.00),
+        "GPT-5.6 Luna": (0.20, 1.20),
+        "GLM-5.3": (1.40, 4.40),
+        "GLM-5.2": (1.40, 4.40),
+        "GLM-5.1": (1.40, 4.40),
+        "Kimi K3": (3.00, 15.00),
+        "Kimi K2.7 Code": (0.95, 4.00),
+        "Kimi K2.6": (0.95, 4.00),
+        "MiMo-V2.5": (0.14, 0.28),
+        "MiMo-V2.5-Pro": (0.435, 0.87),
+        "MiniMax M3": (0.30, 1.20),
+        "MiniMax M2.7": (0.30, 1.20),
+        "Qwen3.8 Max": (2.00, 6.00),
+        "Qwen3.7 Max": (2.50, 7.50),
+        "Qwen3.7 Plus": (0.40, 1.60),
+        "Qwen3.6 Plus": (0.50, 3.00),
+        "DeepSeek V4 Pro": (1.32, 3.96),
+        "DeepSeek V4 Flash": (0.44, 1.32),
+        "Hy3": (0.14, 0.58),
+    }
+    for model, limit_p5, limit_wk, limit_mo, fresh_input, cached_input, output, usage_budget in opencode_go_estimates:
+        input_price, output_price = opencode_go_peak_prices[model]
+        subscriptions.append({
+            "name": f"OpenCode Go ({model})",
+            "model": model,
+            "cost": 10.00,
+            "limit_per_5h": limit_p5,
+            "limit_weekly": limit_wk,
+            "limit_monthly": limit_mo,
+            "usage_limit_per_5h_usd": 12.00,
+            "usage_limit_weekly_usd": 30.00,
+            "usage_limit_monthly_usd": 60.00,
+            "usage_budget_usd": usage_budget,
+            "benchmark_fresh_input_tokens": fresh_input,
+            "benchmark_cached_input_tokens": cached_input,
+            "benchmark_output_tokens": output,
+            "worst_case_input_price_per_million": input_price,
+            "worst_case_output_price_per_million": output_price,
+            "quota_basis": "published_model_estimate",
+            "estimate": True,
+            "source": "https://opencode.ai/docs/go/",
+            "notes": "Official model-specific typical-use request estimate; counts vary by model and token profile",
+        })
+
     return subscriptions
 
 def calculate_api_cost_per_request(pricing):
@@ -215,6 +287,23 @@ def _limits_from_credits(sub):
             limits[limit_name] = int(credits / credits_per_request)
 
     return limits
+
+
+def _monthly_capacity_from_credits(sub, credits_per_request):
+    if credits_per_request is None or credits_per_request <= 0:
+        return None
+
+    capacities = []
+    for credit_name, multiplier in (
+        ("credit_limit_per_5h", BLOCKS_OF_5H_PER_MONTH),
+        ("credit_limit_weekly", WORKING_WEEKS_PER_MONTH),
+        ("credit_limit_monthly", 1),
+        ("credit_limit_daily", DAILY_BLOCKS_PER_MONTH),
+    ):
+        credits = sub.get(credit_name)
+        if credits is not None:
+            capacities.append(int(credits / credits_per_request) * multiplier)
+    return min(capacities) if capacities else None
 
 
 def _token_capacities(sub):
@@ -264,10 +353,47 @@ def _subscription_result(sub):
 
     benchmark_cpr = (cost / benchmark_capacity) if benchmark_capacity is not None and benchmark_capacity > 0 else None
     published_cpr = (cost / effective_capacity) if effective_capacity is not None and sub.get("quota_basis") == "published_request" else None
+    benchmark_fresh_input = sub.get("benchmark_fresh_input_tokens")
+    benchmark_cached_input = sub.get("benchmark_cached_input_tokens")
+    benchmark_output = sub.get("benchmark_output_tokens")
+    benchmark_tokens_per_request = None
+    benchmark_monthly_tokens = None
+    if benchmark_capacity is not None:
+        benchmark_fresh_input = benchmark_fresh_input if benchmark_fresh_input is not None else AVG_INPUT_TOKENS * (1.0 - CACHE_HIT_RATE)
+        benchmark_cached_input = benchmark_cached_input if benchmark_cached_input is not None else AVG_INPUT_TOKENS * CACHE_HIT_RATE
+        benchmark_output = benchmark_output if benchmark_output is not None else AVG_OUTPUT_TOKENS
+        benchmark_tokens_per_request = benchmark_fresh_input + benchmark_cached_input + benchmark_output
+        benchmark_monthly_tokens = benchmark_capacity * benchmark_tokens_per_request
+
+    worst_case_capacity = None
+    worst_case_basis = None
+    worst_case_input_price = sub.get("worst_case_input_price_per_million")
+    worst_case_output_price = sub.get("worst_case_output_price_per_million")
+    if sub.get("usage_budget_usd") is not None and worst_case_input_price is not None and worst_case_output_price is not None:
+        worst_case_request_cost = (
+            ((benchmark_fresh_input or AVG_INPUT_TOKENS) + (benchmark_cached_input or 0)) * worst_case_input_price
+            + (benchmark_output or AVG_OUTPUT_TOKENS) * worst_case_output_price
+        ) / 1000000
+        if worst_case_request_cost > 0:
+            worst_case_capacity = sub["usage_budget_usd"] / worst_case_request_cost
+            worst_case_basis = "Provider model budget at peak list price with zero cache hits"
+    elif sub.get("benchmark_credits_per_request") is not None:
+        worst_case_capacity = _monthly_capacity_from_credits(sub, ZAI_CREDITS_PER_WORST_CASE_REQUEST)
+        worst_case_basis = "Provider credits at peak multipliers with zero cache hits"
+    elif sub.get("benchmark_value_usd") is not None and WORST_CASE_REQUEST_COST > 0:
+        worst_case_capacity = sub["benchmark_value_usd"] / WORST_CASE_REQUEST_COST
+        worst_case_basis = f"{BENCHMARK_MODEL} direct-API equivalent at ${WORST_CASE_REQUEST_COST:.4f}/request with zero cache hits"
+    elif token_capacity is not None:
+        worst_case_capacity = token_capacity
+        worst_case_basis = "Published token allowance; request count uses the same token profile"
+
+    worst_case_cpr = (cost / worst_case_capacity) if worst_case_capacity is not None and worst_case_capacity > 0 else None
+    worst_case_monthly_tokens = worst_case_capacity * benchmark_tokens_per_request if worst_case_capacity is not None and benchmark_tokens_per_request is not None else None
 
     return {
         "Solution": sub["name"],
         "Type": "Subscription",
+        "Model": sub.get("model", ""),
         "Monthly_Cost": cost,
         "Quota_Basis": sub.get("quota_basis", "unknown"),
         "Estimate": sub.get("estimate", False),
@@ -290,6 +416,20 @@ def _subscription_result(sub):
         "Benchmark_Monthly_Requests": benchmark_capacity,
         "Benchmark_Cost_Per_Request": benchmark_cpr,
         "Benchmark_Basis": benchmark_basis or "",
+        "Benchmark_Fresh_Input_Tokens": benchmark_fresh_input,
+        "Benchmark_Cached_Input_Tokens": benchmark_cached_input,
+        "Benchmark_Output_Tokens": benchmark_output,
+        "Benchmark_Tokens_Per_Request": benchmark_tokens_per_request,
+        "Benchmark_Monthly_Tokens": benchmark_monthly_tokens,
+        "Worst_Case_Monthly_Requests": worst_case_capacity,
+        "Worst_Case_Cost_Per_Request": worst_case_cpr,
+        "Worst_Case_Basis": worst_case_basis or "",
+        "Worst_Case_Monthly_Tokens": worst_case_monthly_tokens,
+        "Monthly_Usage_Value_USD": sub.get("benchmark_value_usd"),
+        "Usage_Limit_5h_USD": sub.get("usage_limit_per_5h_usd"),
+        "Usage_Limit_Weekly_USD": sub.get("usage_limit_weekly_usd"),
+        "Usage_Limit_Monthly_USD": sub.get("usage_limit_monthly_usd"),
+        "Model_Usage_Budget_USD": sub.get("usage_budget_usd"),
         "Credits_5h": sub.get("credit_limit_per_5h"),
         "Credits_Weekly": sub.get("credit_limit_weekly"),
         "Credits_Monthly": sub.get("credits_monthly") or sub.get("credit_limit_monthly"),
@@ -326,6 +466,7 @@ def main():
         results.append({
             "Solution": api.get("name", api.get("id", "")),
             "Type": "API",
+            "Model": api.get("id", ""),
             "Monthly_Cost": 0.0,
             "Quota_Basis": "api_token_pricing",
             "Estimate": False,
@@ -348,6 +489,20 @@ def main():
             "Benchmark_Monthly_Requests": None,
             "Benchmark_Cost_Per_Request": None,
             "Benchmark_Basis": "",
+            "Benchmark_Fresh_Input_Tokens": None,
+            "Benchmark_Cached_Input_Tokens": None,
+            "Benchmark_Output_Tokens": None,
+            "Benchmark_Tokens_Per_Request": None,
+            "Benchmark_Monthly_Tokens": None,
+            "Worst_Case_Monthly_Requests": None,
+            "Worst_Case_Cost_Per_Request": None,
+            "Worst_Case_Basis": "",
+            "Worst_Case_Monthly_Tokens": None,
+            "Monthly_Usage_Value_USD": None,
+            "Usage_Limit_5h_USD": None,
+            "Usage_Limit_Weekly_USD": None,
+            "Usage_Limit_Monthly_USD": None,
+            "Model_Usage_Budget_USD": None,
             "Credits_5h": None,
             "Credits_Weekly": None,
             "Credits_Monthly": None,
@@ -382,6 +537,7 @@ def main():
         results.append({
             "Solution": ds["name"],
             "Type": "API",
+            "Model": ds["name"],
             "Monthly_Cost": 0.0,
             "Quota_Basis": "api_token_pricing",
             "Estimate": False,
@@ -404,6 +560,20 @@ def main():
             "Benchmark_Monthly_Requests": None,
             "Benchmark_Cost_Per_Request": None,
             "Benchmark_Basis": "",
+            "Benchmark_Fresh_Input_Tokens": None,
+            "Benchmark_Cached_Input_Tokens": None,
+            "Benchmark_Output_Tokens": None,
+            "Benchmark_Tokens_Per_Request": None,
+            "Benchmark_Monthly_Tokens": None,
+            "Worst_Case_Monthly_Requests": None,
+            "Worst_Case_Cost_Per_Request": None,
+            "Worst_Case_Basis": "",
+            "Worst_Case_Monthly_Tokens": None,
+            "Monthly_Usage_Value_USD": None,
+            "Usage_Limit_5h_USD": None,
+            "Usage_Limit_Weekly_USD": None,
+            "Usage_Limit_Monthly_USD": None,
+            "Model_Usage_Budget_USD": None,
             "Credits_5h": None,
             "Credits_Weekly": None,
             "Credits_Monthly": None,
@@ -426,13 +596,16 @@ def main():
     with open(CSV_OUTPUT_FILE, "w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f, lineterminator="\n")
         writer.writerow([
-            "Solution", "Type", "Monthly Cost ($)", "Quota Basis", "Estimate", "Source", "Notes",
+            "Solution", "Type", "Model", "Monthly Cost ($)", "Quota Basis", "Estimate", "Source", "Notes",
             "5-hour Limit", "Weekly Limit", "Monthly Limit", "Daily Limit",
             "5-hour Monthly Capacity", "Weekly Monthly Capacity", "Monthly Capacity", "Daily Monthly Capacity",
             "Effective Monthly Capacity",
             "5-hour Cost per Request ($)", "Weekly Cost per Request ($)", "Monthly Cost per Request ($)", "Daily Cost per Request ($)",
             "Cost per Request ($) - exact/comparable",
             "Benchmark Monthly Requests", "Benchmark Cost per Request ($)", "Benchmark Basis",
+            "Fresh Input Tokens", "Cached Input Tokens", "Output Tokens", "Tokens per Benchmark Request", "Benchmark Monthly Tokens",
+            "Worst-case Monthly Requests", "Worst-case Cost per Request ($)", "Worst-case Basis", "Worst-case Monthly Tokens",
+            "Monthly Usage Value ($)", "5-hour Usage Budget ($)", "Weekly Usage Budget ($)", "Monthly Usage Budget ($)", "Model Usage Budget ($)",
             "5-hour Credits", "Weekly Credits", "Monthly Credits",
             "Daily Tokens", "Weekly Tokens", "Monthly Tokens", "Energy (kWh)", "Concurrent Units",
         ])
@@ -440,6 +613,7 @@ def main():
             writer.writerow([
                 r["Solution"],
                 r["Type"],
+                r["Model"],
                 f"{r['Monthly_Cost']:.2f}",
                 r["Quota_Basis"],
                 "yes" if r["Estimate"] else "no",
@@ -462,6 +636,20 @@ def main():
                 f"{r['Benchmark_Monthly_Requests']:.2f}" if r["Benchmark_Monthly_Requests"] is not None else "",
                 f"{r['Benchmark_Cost_Per_Request']:.6f}" if r["Benchmark_Cost_Per_Request"] is not None else "",
                 r["Benchmark_Basis"],
+                f"{r['Benchmark_Fresh_Input_Tokens']:.2f}" if r["Benchmark_Fresh_Input_Tokens"] is not None else "",
+                f"{r['Benchmark_Cached_Input_Tokens']:.2f}" if r["Benchmark_Cached_Input_Tokens"] is not None else "",
+                f"{r['Benchmark_Output_Tokens']:.2f}" if r["Benchmark_Output_Tokens"] is not None else "",
+                f"{r['Benchmark_Tokens_Per_Request']:.2f}" if r["Benchmark_Tokens_Per_Request"] is not None else "",
+                f"{r['Benchmark_Monthly_Tokens']:.2f}" if r["Benchmark_Monthly_Tokens"] is not None else "",
+                f"{r['Worst_Case_Monthly_Requests']:.2f}" if r["Worst_Case_Monthly_Requests"] is not None else "",
+                f"{r['Worst_Case_Cost_Per_Request']:.6f}" if r["Worst_Case_Cost_Per_Request"] is not None else "",
+                r["Worst_Case_Basis"],
+                f"{r['Worst_Case_Monthly_Tokens']:.2f}" if r["Worst_Case_Monthly_Tokens"] is not None else "",
+                f"{r['Monthly_Usage_Value_USD']:.2f}" if r["Monthly_Usage_Value_USD"] is not None else "",
+                f"{r['Usage_Limit_5h_USD']:.2f}" if r["Usage_Limit_5h_USD"] is not None else "",
+                f"{r['Usage_Limit_Weekly_USD']:.2f}" if r["Usage_Limit_Weekly_USD"] is not None else "",
+                f"{r['Usage_Limit_Monthly_USD']:.2f}" if r["Usage_Limit_Monthly_USD"] is not None else "",
+                f"{r['Model_Usage_Budget_USD']:.2f}" if r["Model_Usage_Budget_USD"] is not None else "",
                 r["Credits_5h"] if r["Credits_5h"] is not None else "",
                 r["Credits_Weekly"] if r["Credits_Weekly"] is not None else "",
                 r["Credits_Monthly"] if r["Credits_Monthly"] is not None else "",
