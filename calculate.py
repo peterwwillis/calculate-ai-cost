@@ -35,7 +35,12 @@ BENCHMARK_REQUEST_COST = (
     + (AVG_OUTPUT_TOKENS * BENCHMARK_COMPLETION_PRICE)
 )
 BENCHMARK_REQUEST_TOKENS = AVG_INPUT_TOKENS + AVG_OUTPUT_TOKENS
-WORST_CASE_REQUEST_COST = (AVG_INPUT_TOKENS * BENCHMARK_PROMPT_PRICE) + (AVG_OUTPUT_TOKENS * BENCHMARK_COMPLETION_PRICE)
+WORST_CASE_CACHE_HIT_RATE = 0.50
+WORST_CASE_REQUEST_COST = (
+    (AVG_INPUT_TOKENS * (1.0 - WORST_CASE_CACHE_HIT_RATE) * BENCHMARK_PROMPT_PRICE)
+    + (AVG_INPUT_TOKENS * WORST_CASE_CACHE_HIT_RATE * BENCHMARK_CACHED_PROMPT_PRICE)
+    + (AVG_OUTPUT_TOKENS * BENCHMARK_COMPLETION_PRICE)
+)
 
 # Z.ai's current GLM-5.3 credit multipliers. The estimate uses peak pricing;
 # off-peak usage is charged at half the standard credit rate.
@@ -51,7 +56,9 @@ ZAI_CREDITS_PER_BENCHMARK_REQUEST = (
     / 10000
 )
 ZAI_CREDITS_PER_WORST_CASE_REQUEST = (
-    (AVG_INPUT_TOKENS * ZAI_INPUT_MULTIPLIER) + (AVG_OUTPUT_TOKENS * ZAI_OUTPUT_MULTIPLIER)
+    (AVG_INPUT_TOKENS * (1.0 - WORST_CASE_CACHE_HIT_RATE) * ZAI_INPUT_MULTIPLIER)
+    + (AVG_INPUT_TOKENS * WORST_CASE_CACHE_HIT_RATE * ZAI_CACHED_INPUT_MULTIPLIER)
+    + (AVG_OUTPUT_TOKENS * ZAI_OUTPUT_MULTIPLIER)
 ) / 10000
 
 def get_openrouter_pricing():
@@ -121,10 +128,10 @@ def get_subscriptions():
         {"name": "OpenRouter Free", "cost": 0.00, "limit_daily": 50, "quota_basis": "published_request", "source": "https://openrouter.ai/docs/limits", "notes": "Free model variants; under $10 lifetime credits"},
         {"name": "OpenRouter Free ($10+ credits)", "cost": 0.00, "limit_daily": 1000, "quota_basis": "published_request", "source": "https://openrouter.ai/docs/limits", "notes": "Free model variants; requires at least $10 lifetime credits"},
 
-        {"name": "Kimi Moderato", "cost": 19.00, "limit_per_5h": 300, "quota_basis": "benchmark_request", "estimate": True, "source": "https://www.kimi.com/code/docs/en/kimi-code/", "notes": "Approximate lower-tier request estimate; official docs publish roughly 300-1,200 requests per 5h"},
-        {"name": "Kimi Allegretto", "cost": 39.00, "limit_per_5h": 500, "quota_basis": "benchmark_request", "estimate": True, "source": "https://www.kimi.com/code/docs/en/kimi-code/", "notes": "Approximate request estimate; quota is shared with Kimi membership"},
-        {"name": "Kimi Allegro", "cost": 99.00, "limit_per_5h": 800, "quota_basis": "benchmark_request", "estimate": True, "source": "https://www.kimi.com/code/docs/en/kimi-code/", "notes": "Approximate request estimate; quota is shared with Kimi membership"},
-        {"name": "Kimi Vivace", "cost": 199.00, "limit_per_5h": 1200, "quota_basis": "benchmark_request", "estimate": True, "source": "https://www.kimi.com/code/docs/en/kimi-code/", "notes": "Approximate upper-tier request estimate; quota is shared with Kimi membership"},
+        {"name": "Kimi Moderato", "cost": 19.00, "limit_per_5h": 300, "credits_monthly": 60, "quota_basis": "benchmark_request", "estimate": True, "source": "https://www.kimi.ai/help/membership/membership-pricing", "notes": "Approximate lower-tier Kimi Code estimate; 60 shared monthly agent credits; Code docs publish roughly 300-1,200 requests per 5h"},
+        {"name": "Kimi Allegretto", "cost": 39.00, "limit_per_5h": 500, "credits_monthly": 150, "quota_basis": "benchmark_request", "estimate": True, "source": "https://www.kimi.ai/help/membership/membership-pricing", "notes": "Approximate Kimi Code estimate; 150 shared monthly agent credits; quota is shared with Kimi membership"},
+        {"name": "Kimi Allegro", "cost": 99.00, "limit_per_5h": 800, "credits_monthly": 360, "quota_basis": "benchmark_request", "estimate": True, "source": "https://www.kimi.ai/help/membership/membership-pricing", "notes": "Approximate Kimi Code estimate; 360 shared monthly agent credits; quota is shared with Kimi membership"},
+        {"name": "Kimi Vivace", "cost": 199.00, "limit_per_5h": 1200, "credits_monthly": 720, "quota_basis": "benchmark_request", "estimate": True, "source": "https://www.kimi.ai/help/membership/membership-pricing", "notes": "Approximate upper-tier Kimi Code estimate; 720 shared monthly agent credits; quota is shared with Kimi membership"},
 
         {"name": "Alibaba Cloud Studio Pro", "cost": 50.00, "limit_per_5h": 6000, "limit_weekly": 45000, "limit_monthly": 90000, "quota_basis": "published_request", "source": "https://www.alibabacloud.com/help/en/model-studio/coding-plan", "notes": "Each query may consume multiple model calls; Lite is no longer available to new subscribers"},
         {"name": "Z.ai Lite (GLM-5.3 benchmark)", "cost": 18.00, "credit_limit_per_5h": 2000, "credit_limit_weekly": 10000, "benchmark_credits_per_request": ZAI_CREDITS_PER_BENCHMARK_REQUEST, "quota_basis": "benchmark_credits", "estimate": True, "source": "https://docs.z.ai/devpack/overview", "notes": "2,000/10,000 credits; request estimate uses GLM-5.3 and peak multipliers"},
@@ -144,17 +151,17 @@ def get_subscriptions():
 
         {"name": "Baidu Comate Personal Professional", "cost": 100 / 7.2, "benchmark_value_usd": 55 / 7.2, "quota_basis": "credit_allowance", "estimate": True, "source": "https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a", "notes": "CNY 100/month with CNY 55 agent credits; USD values use 7.2 CNY/USD"},
         {"name": "Baidu Comate Personal Flagship", "cost": 299 / 7.2, "benchmark_value_usd": 199 / 7.2, "quota_basis": "credit_allowance", "estimate": True, "source": "https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a", "notes": "CNY 299/month with CNY 199 agent credits; USD values use 7.2 CNY/USD"},
-        {"name": "BytePlus Lite", "cost": 10.00, "limit_per_5h": 1200, "limit_weekly": 9000, "limit_monthly": 18000, "quota_basis": "published_request", "source": "https://docs.byteplus.com/en/docs/ModelArk/1925114", "notes": "Coding Plan quota"},
-        {"name": "BytePlus Pro", "cost": 50.00, "limit_per_5h": 6000, "limit_weekly": 45000, "limit_monthly": 90000, "quota_basis": "published_request", "source": "https://docs.byteplus.com/en/docs/ModelArk/1925114", "notes": "Coding Plan quota"},
+        {"name": "BytePlus Lite", "cost": 10.00, "limit_per_5h": 1900, "limit_weekly": 12000, "limit_monthly": 24000, "quota_basis": "published_request", "source": "https://docs.byteplus.com/en/docs/ModelArk/1925114", "notes": "Current Coding Plan quota; approximately 5-15 model calls per user prompt"},
+        {"name": "BytePlus Pro", "cost": 50.00, "limit_per_5h": 9500, "limit_weekly": 60000, "limit_monthly": 120000, "quota_basis": "published_request", "source": "https://docs.byteplus.com/en/docs/ModelArk/1925114", "notes": "Current Coding Plan quota; approximately 5x Lite"},
 
         {"name": "routing.run Basic", "cost": 10.00, "benchmark_value_usd": 10.00, "quota_basis": "credit_allowance", "estimate": True, "source": "https://routing.run/pricing", "notes": "$10/month includes $10 routing credit; usage-based with no fixed request quota"},
         {"name": "Standard Compute Economy", "cost": 39.00, "quota_basis": "variable_compute", "source": "https://standardcompute.com/", "notes": "Flat-rate smart routing with a private monthly compute budget; no public numeric request quota"},
         {"name": "Standard Compute Standard", "cost": 89.00, "quota_basis": "variable_compute", "source": "https://standardcompute.com/", "notes": "Flat-rate smart routing with a private monthly compute budget; no public numeric request quota"},
         {"name": "Standard Compute Max", "cost": 249.00, "quota_basis": "variable_compute", "source": "https://standardcompute.com/", "notes": "Flat-rate smart routing with a private monthly compute budget; no public numeric request quota"},
         {"name": "Featherless Premium", "cost": 25.00, "concurrent_units": 4, "quota_basis": "concurrency", "source": "https://featherless.ai/docs/plans", "notes": "Unlimited monthly requests; four concurrent units, model-dependent concurrency"},
-        {"name": "DevPass Lite", "cost": 29.00, "benchmark_value_usd": 87.00, "quota_basis": "credit_allowance", "estimate": True, "source": "devpass.md", "notes": "Local source snapshot says 3x provider-rate usage; no public URL independently verified"},
-        {"name": "DevPass Pro", "cost": 79.00, "benchmark_value_usd": 237.00, "quota_basis": "credit_allowance", "estimate": True, "source": "devpass.md", "notes": "Local source snapshot says 3x provider-rate usage; no public URL independently verified"},
-        {"name": "DevPass Max", "cost": 179.00, "benchmark_value_usd": 537.00, "quota_basis": "credit_allowance", "estimate": True, "source": "devpass.md", "notes": "Local source snapshot says 3x provider-rate usage; no public URL independently verified"},
+        {"name": "DevPass Lite", "cost": 29.00, "benchmark_value_usd": 87.00, "quota_basis": "credit_allowance", "estimate": True, "source": "https://devpass.llmgateway.io/pricing", "notes": "3x provider-rate usage; 12% weekly frontier fair-use allowance"},
+        {"name": "DevPass Pro", "cost": 79.00, "benchmark_value_usd": 237.00, "quota_basis": "credit_allowance", "estimate": True, "source": "https://devpass.llmgateway.io/pricing", "notes": "3x provider-rate usage; 15% weekly frontier fair-use allowance"},
+        {"name": "DevPass Max", "cost": 179.00, "benchmark_value_usd": 537.00, "quota_basis": "credit_allowance", "estimate": True, "source": "https://devpass.llmgateway.io/pricing", "notes": "3x provider-rate usage; 18% weekly frontier fair-use allowance"},
         {"name": "Ollama Cloud Pro", "cost": 20.00, "quota_basis": "variable_usage", "source": "https://ollama.com/pricing", "notes": "Usage is model- and token-dependent; session and weekly limits are not published numerically"},
         {"name": "Neuralwatt Basic", "cost": 20.00, "energy_kwh": 2.35, "quota_basis": "energy", "source": "https://portal.neuralwatt.com/pricing", "notes": "2.35 kWh/month; energy allocation, not a request quota"},
         {"name": "Neuralwatt Standard", "cost": 50.00, "energy_kwh": 6.25, "quota_basis": "energy", "source": "https://portal.neuralwatt.com/pricing", "notes": "6.25 kWh/month; energy allocation, not a request quota"},
@@ -200,28 +207,28 @@ def get_subscriptions():
         ("Hy3", 4300, 10750, 21500, 830, 71500, 295, 60),
     ]
     opencode_go_peak_prices = {
-        "Grok 4.5": (2.00, 6.00),
-        "GPT-5.6 Luna": (0.20, 1.20),
-        "GLM-5.3": (1.40, 4.40),
-        "GLM-5.2": (1.40, 4.40),
-        "GLM-5.1": (1.40, 4.40),
-        "Kimi K3": (3.00, 15.00),
-        "Kimi K2.7 Code": (0.95, 4.00),
-        "Kimi K2.6": (0.95, 4.00),
-        "MiMo-V2.5": (0.14, 0.28),
-        "MiMo-V2.5-Pro": (0.435, 0.87),
-        "MiniMax M3": (0.30, 1.20),
-        "MiniMax M2.7": (0.30, 1.20),
-        "Qwen3.8 Max": (2.00, 6.00),
-        "Qwen3.7 Max": (2.50, 7.50),
-        "Qwen3.7 Plus": (0.40, 1.60),
-        "Qwen3.6 Plus": (0.50, 3.00),
-        "DeepSeek V4 Pro": (1.32, 3.96),
-        "DeepSeek V4 Flash": (0.44, 1.32),
-        "Hy3": (0.14, 0.58),
+        "Grok 4.5": (2.00, 0.30, 6.00),
+        "GPT-5.6 Luna": (0.20, 0.02, 1.20),
+        "GLM-5.3": (1.40, 0.26, 4.40),
+        "GLM-5.2": (1.40, 0.26, 4.40),
+        "GLM-5.1": (1.40, 0.26, 4.40),
+        "Kimi K3": (3.00, 0.30, 15.00),
+        "Kimi K2.7 Code": (0.95, 0.19, 4.00),
+        "Kimi K2.6": (0.95, 0.16, 4.00),
+        "MiMo-V2.5": (0.14, 0.0028, 0.28),
+        "MiMo-V2.5-Pro": (0.435, 0.003625, 0.87),
+        "MiniMax M3": (0.30, 0.06, 1.20),
+        "MiniMax M2.7": (0.30, 0.06, 1.20),
+        "Qwen3.8 Max": (2.00, 0.25, 6.00),
+        "Qwen3.7 Max": (2.50, 0.50, 7.50),
+        "Qwen3.7 Plus": (0.40, 0.04, 1.60),
+        "Qwen3.6 Plus": (0.50, 0.05, 3.00),
+        "DeepSeek V4 Pro": (1.32, 0.044, 3.96),
+        "DeepSeek V4 Flash": (0.44, 0.014, 1.32),
+        "Hy3": (0.14, 0.035, 0.58),
     }
     for model, limit_p5, limit_wk, limit_mo, fresh_input, cached_input, output, usage_budget in opencode_go_estimates:
-        input_price, output_price = opencode_go_peak_prices[model]
+        input_price, cached_price, output_price = opencode_go_peak_prices[model]
         subscriptions.append({
             "name": f"OpenCode Go ({model})",
             "model": model,
@@ -237,6 +244,7 @@ def get_subscriptions():
             "benchmark_cached_input_tokens": cached_input,
             "benchmark_output_tokens": output,
             "worst_case_input_price_per_million": input_price,
+            "worst_case_cached_price_per_million": cached_price,
             "worst_case_output_price_per_million": output_price,
             "quota_basis": "published_model_estimate",
             "estimate": True,
@@ -368,21 +376,26 @@ def _subscription_result(sub):
     worst_case_capacity = None
     worst_case_basis = None
     worst_case_input_price = sub.get("worst_case_input_price_per_million")
+    worst_case_cached_price = sub.get("worst_case_cached_price_per_million")
     worst_case_output_price = sub.get("worst_case_output_price_per_million")
-    if sub.get("usage_budget_usd") is not None and worst_case_input_price is not None and worst_case_output_price is not None:
+    if sub.get("usage_budget_usd") is not None and worst_case_input_price is not None and worst_case_cached_price is not None and worst_case_output_price is not None:
+        total_input_tokens = (benchmark_fresh_input or AVG_INPUT_TOKENS) + (benchmark_cached_input or 0)
+        worst_case_fresh_input = total_input_tokens * (1.0 - WORST_CASE_CACHE_HIT_RATE)
+        worst_case_cached_input = total_input_tokens * WORST_CASE_CACHE_HIT_RATE
         worst_case_request_cost = (
-            ((benchmark_fresh_input or AVG_INPUT_TOKENS) + (benchmark_cached_input or 0)) * worst_case_input_price
+            (worst_case_fresh_input * worst_case_input_price)
+            + (worst_case_cached_input * worst_case_cached_price)
             + (benchmark_output or AVG_OUTPUT_TOKENS) * worst_case_output_price
         ) / 1000000
         if worst_case_request_cost > 0:
             worst_case_capacity = sub["usage_budget_usd"] / worst_case_request_cost
-            worst_case_basis = "Provider model budget at peak list price with zero cache hits"
+            worst_case_basis = "Provider model budget at peak list price with a 50% cache-hit floor"
     elif sub.get("benchmark_credits_per_request") is not None:
         worst_case_capacity = _monthly_capacity_from_credits(sub, ZAI_CREDITS_PER_WORST_CASE_REQUEST)
-        worst_case_basis = "Provider credits at peak multipliers with zero cache hits"
+        worst_case_basis = "Provider credits at peak multipliers with a 50% cache-hit floor"
     elif sub.get("benchmark_value_usd") is not None and WORST_CASE_REQUEST_COST > 0:
         worst_case_capacity = sub["benchmark_value_usd"] / WORST_CASE_REQUEST_COST
-        worst_case_basis = f"{BENCHMARK_MODEL} direct-API equivalent at ${WORST_CASE_REQUEST_COST:.4f}/request with zero cache hits"
+        worst_case_basis = f"{BENCHMARK_MODEL} direct-API equivalent at ${WORST_CASE_REQUEST_COST:.4f}/request with a 50% cache-hit floor"
     elif token_capacity is not None:
         worst_case_capacity = token_capacity
         worst_case_basis = "Published token allowance; request count uses the same token profile"

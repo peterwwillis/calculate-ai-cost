@@ -1,6 +1,7 @@
 ## Source Snapshot
 
-Reviewed 2026-08-17. This is the local pricing-page snapshot used for the DevPass rows. No independently reachable official public URL was verified during the review, so the calculator labels these rows as benchmark estimates rather than published request quotas.
+Source: https://devpass.llmgateway.io/pricing
+Reviewed 2026-08-19. This is a local pricing-page snapshot used for the DevPass rows. The plans publish provider-rate usage value, not a fixed request quota, so the calculator converts them with an explicit workload benchmark.
 
 Flat rate. Every model.
 No token math.

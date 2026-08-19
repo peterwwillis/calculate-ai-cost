@@ -108,7 +108,7 @@ OpenCode Go costs $10/month after a $5 first month. The current limits are dolla
 | GPT-5.6 Luna | 2,050 | 5,100 | 10,250 |
 | DeepSeek V4 Flash | 7,600 | 18,900 | 37,800 |
 
-The CSV also calculates a separate zero-cache conservative scenario from each model's published peak prices and usage budget. This is intentionally lower than the typical request table when prompt caching is doing most of the work.
+The CSV also calculates a separate conservative 50%-cache scenario from each model's published peak prices and usage budget. This is intentionally lower than the typical request table while still allowing the reasonable caching expected in coding sessions.
 
 Source: [OpenCode Go documentation](https://opencode.ai/docs/go/).
 
@@ -116,16 +116,16 @@ Source: [OpenCode Go documentation](https://opencode.ai/docs/go/).
 
 Kimi Code is included with Kimi membership. Kimi K3 is available to Moderato and above; Allegretto and above unlock K3's 1M context. Kimi K2.7 Code is available to all members, while HighSpeed requires Allegretto or higher.
 
-| Plan | Monthly price | Approximate 5-hour requests |
-| :--- | ---: | ---: |
-| Moderato | $19 | 300 |
-| Allegretto | $39 | 500 |
-| Allegro | $99 | 800 |
-| Vivace | $199 | 1,200 |
+| Plan | Monthly price | Approximate 5-hour requests | Shared monthly agent credits |
+| :--- | ---: | ---: | ---: |
+| Moderato | $19 | 300 | 60 |
+| Allegretto | $39 | 500 | 150 |
+| Allegro | $99 | 800 | 360 |
+| Vivace | $199 | 1,200 | 720 |
 
-These are approximate comparison estimates. Official Kimi Code documentation describes roughly 300-1,200 requests per five-hour window and states that quota depends on membership, model, context, and speed tier. Quota also refreshes weekly and is shared across Kimi Code clients and API keys.
+These are approximate comparison estimates. The current membership page publishes shared monthly agent credits, while Kimi Code has a separate five-hour and weekly rate limit. Both the credits and rate limit vary with membership, model, context, speed tier, and feature usage. Annual equivalents are $15, $31, $79, and $159 per month.
 
-Source: [Kimi Code overview](https://www.kimi.com/code/docs/en/kimi-code/), [membership benefits](https://www.kimi.com/code/docs/en/kimi-code/membership.html).
+Source: [Kimi pricing details](https://www.kimi.ai/help/membership/membership-pricing), [Kimi Code overview](https://www.kimi.com/code/docs/en/kimi-code/), [membership benefits](https://www.kimi.com/code/docs/en/kimi-code/membership.html).
 
 ### Z.ai GLM Coding Plan
 
@@ -229,10 +229,12 @@ Source: [Baidu Comate pricing](https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a), 
 
 | Plan | Monthly price | 5-hour quota | Weekly quota | Monthly quota |
 | :--- | ---: | ---: | ---: | ---: |
-| Lite | $10 | 1,200 | 9,000 | 18,000 |
-| Pro | $50 | 6,000 | 45,000 | 90,000 |
+| Lite | $10 | 1,900 | 12,000 | 24,000 |
+| Pro | $50 | 9,500 | 60,000 | 120,000 |
 
-Source: [BytePlus Coding Plan overview](https://docs.byteplus.com/en/docs/ModelArk/1925114), last updated July 23, 2026.
+BytePlus defines a request as a model invocation. A single user prompt commonly consumes 5-15 model calls for simple Q&A or code generation and 15-30+ calls for refactors and complex tasks, so the number of end-user prompts is lower than the quota shown above.
+
+Source: [BytePlus Coding Plan overview](https://docs.byteplus.com/en/docs/ModelArk/1925114), current snapshot updated August 17, 2026.
 
 ### routing.run
 
@@ -274,7 +276,9 @@ The local `devpass.md` snapshot describes a $3 provider-rate usage multiplier:
 | Pro | $79 | $237 |
 | Max | $179 | $537 |
 
-No independently reachable official public URL was found during this review. The values remain in the calculator as a clearly marked benchmark source, not as published request quotas. Verify the provider's current checkout and terms before relying on them.
+The official page states that usage is metered at each provider's published per-token rate. The values remain benchmark conversions rather than published request quotas.
+
+Source: [DevPass pricing](https://devpass.llmgateway.io/pricing).
 
 ### Ollama Cloud
 

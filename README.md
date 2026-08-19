@@ -25,8 +25,8 @@ These rows have a finite request quota published by the provider. The calculator
 | OpenRouter Free ($10+ credits) | $0 | 1,000 free-model requests/day | Requires at least $10 lifetime credits |
 | Alibaba Cloud Studio Pro | $50 | 6,000/5h, 45,000/week, 90,000/month | Each query may consume multiple model calls |
 | Synthetic 1-Pack | $30 | 500 requests/5h | $1/day; one concurrent request per model |
-| BytePlus Lite | $10 | 1,200/5h, 9,000/week, 18,000/month | Coding Plan |
-| BytePlus Pro | $50 | 6,000/5h, 45,000/week, 90,000/month | Coding Plan |
+| BytePlus Lite | $10 | 1,900/5h, 12,000/week, 24,000/month | Model-invocation quota; user prompts consume multiple calls |
+| BytePlus Pro | $50 | 9,500/5h, 60,000/week, 120,000/month | Model-invocation quota; approximately 5x Lite |
 | Awan LLM Lite | $0 | 200 small, 10 medium, 10 large/day | Free tier |
 | Awan LLM Core | $5 | 5,000 small, 3,000 medium, 10 large/day | 20 requests/minute |
 | Awan LLM Plus | $10 | 10,000 small, 6,000 medium, 2,000 large/day | 50 requests/minute |
@@ -43,21 +43,23 @@ These plans do not publish a universal request count. The CSV marks them with `E
 | ChatGPT Plus and Pro | Lower end of each published 5-hour range | Actual usage varies by model, context, reasoning, and tools |
 | GitHub Copilot Pro, Pro+, Max | $15, $70, and $200 monthly AI credits | Credit usage varies by model and task |
 | OpenCode Go | Official model-specific request estimates, $12/5h, $30/week, and $60/month usage budgets | The CSV tracks all 19 published models, including token profiles |
-| Kimi Moderato through Vivace | Approximate 300-1,200 requests/5h | Kimi publishes a range, not a fixed per-plan count |
+| Kimi Moderato through Vivace | Approximate 300-1,200 requests/5h; 60/150/360/720 shared agent credits | Kimi Code rate limits and membership credits are separate |
 | Z.ai Lite, Pro, Max | 2,000/12,000/28,000 credits per 5h; 10,000/60,000/140,000 weekly | Estimate uses GLM-5.3 multipliers at peak pricing |
 | Regolo Core, Boost, Pro, Scale | 20M, 50M, 100M, and 200M tokens/day | Converted with the 61,000-token benchmark request |
 | StepFun Flash Mini, Plus, Pro, Max | 400M, 1.6B, 8B, and 40B monthly credits | The former request-based plans were replaced by Token Plan |
-| DevPass Lite, Pro, Max | $87, $237, and $537 provider-rate usage value | Data is from the local snapshot; official public URL not independently verified |
+| DevPass Lite, Pro, Max | $87, $237, and $537 provider-rate usage value | Official pricing says usage is metered at provider rates |
 | Baidu Comate Professional, Flagship | CNY 55 and CNY 199 monthly agent credits | USD conversion uses 7.2 CNY/USD; request count is token/model dependent |
 | routing.run Basic | $10 monthly routing credit | Usage based; no fixed request quota |
 
-Sources: [OpenAI Codex pricing](https://developers.openai.com/codex/pricing), [GitHub Copilot plans](https://github.com/features/copilot/plans), [OpenCode Go](https://opencode.ai/docs/go/), [Kimi Code](https://www.kimi.com/code/docs/en/kimi-code/), [Z.ai DevPack](https://docs.z.ai/devpack/overview), [Regolo pricing](https://regolo.ai/pricing/), [StepFun Token Plan](https://platform.stepfun.ai/docs/en/step-plan/overview), [Baidu Comate pricing](https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a), [routing.run pricing](https://routing.run/pricing).
+Sources: [OpenAI Codex pricing](https://developers.openai.com/codex/pricing), [GitHub Copilot plans](https://github.com/features/copilot/plans), [OpenCode Go](https://opencode.ai/docs/go/), [Kimi pricing details](https://www.kimi.ai/help/membership/membership-pricing), [Kimi Code](https://www.kimi.com/code/docs/en/kimi-code/), [Z.ai DevPack](https://docs.z.ai/devpack/overview), [Regolo pricing](https://regolo.ai/pricing/), [StepFun Token Plan](https://platform.stepfun.ai/docs/en/step-plan/overview), [Baidu Comate pricing](https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a), [routing.run pricing](https://routing.run/pricing), [DevPass pricing](https://devpass.llmgateway.io/pricing).
 
 OpenCode Go is a first-class published model estimate, not an unquantified plan. Its documentation gives a request count for every supported model, the token profile used for each estimate, and the dollar-value limits that bound the subscription. The calculator keeps one row per model and uses the smallest published monthly-window estimate for that model.
 
 ### Tracked but Not Ranked by Request Cost
 
 No honest single request denominator is available for these plans from the published information:
+
+Here, a "numeric budget" means a finite allowance such as dollars of model usage, tokens, credits, or kWh that can be converted using a named model and workload. A concurrency count alone only says how many requests may run at once; without request duration or a finite usage allowance it does not say how many requests a month the subscription supports.
 
 | Plan or family | Monthly Cost | Published basis |
 | :--- | ---: | :--- |
@@ -126,9 +128,9 @@ The benchmark is useful for scale comparisons, but it is not a provider guarante
 
 ### Conservative Worst Case
 
-The CSV also includes `Worst-case Monthly Requests`, `Worst-case Cost per Request ($)`, and `Worst-case Monthly Tokens`. For dollar-value allowances, this scenario assumes the same 60,000 input and 1,000 output tokens with **zero cache hits**. At the GPT-5.6 Terra reference prices, that is $0.132 per request instead of the cached benchmark's $0.0402.
+The CSV also includes `Worst-case Monthly Requests`, `Worst-case Cost per Request ($)`, and `Worst-case Monthly Tokens`. For dollar-value allowances, this scenario assumes the same 60,000 input and 1,000 output tokens with a conservative **50% cache hit rate**. At the GPT-5.6 Terra reference prices, that is $0.078 per request instead of the typical cached benchmark's $0.0402.
 
-For OpenCode Go, the worst-case calculation uses each model's published peak input/output prices, the published token profile, and its model usage budget. The official request table remains available as the typical-use estimate; the worst-case columns show how much that estimate falls when caching provides no savings.
+For OpenCode Go, the worst-case calculation uses each model's published peak input, cached-input, and output prices, the published token profile, and its model usage budget. The official request table remains available as the typical-use estimate; the worst-case columns show how much that estimate falls when caching is only moderately effective.
 
 ### Published Model Estimates
 

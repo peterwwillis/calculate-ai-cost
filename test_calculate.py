@@ -17,6 +17,12 @@ class SubscriptionDataTests(unittest.TestCase):
         self.assertEqual(result["Effective_Monthly_Capacity"], 90000)
         self.assertAlmostEqual(result["Cost_Per_Request"], 50 / 90000)
 
+        byteplus = _subscription_result(self.subscriptions["BytePlus Lite"])
+        self.assertEqual(byteplus["Limit_5h"], 1900)
+        self.assertEqual(byteplus["Limit_Weekly"], 12000)
+        self.assertEqual(byteplus["Limit_Monthly"], 24000)
+        self.assertEqual(byteplus["Effective_Monthly_Capacity"], 24000)
+
     def test_non_request_plans_are_not_given_published_cpr(self):
         for name in ("Standard Compute Standard", "Featherless Premium", "Ollama Cloud Pro"):
             result = _subscription_result(self.subscriptions[name])
@@ -49,7 +55,14 @@ class SubscriptionDataTests(unittest.TestCase):
         self.assertEqual(result["Model_Usage_Budget_USD"], 60.0)
         self.assertIsNotNone(result["Benchmark_Cost_Per_Request"])
         self.assertLess(result["Worst_Case_Monthly_Requests"], result["Benchmark_Monthly_Requests"])
-        self.assertAlmostEqual(result["Worst_Case_Monthly_Requests"], 60 / 0.07444, places=4)
+        worst_request_cost = ((52700 * 0.5 * 1.4) + (52700 * 0.5 * 0.26) + (150 * 4.4)) / 1000000
+        self.assertAlmostEqual(result["Worst_Case_Monthly_Requests"], 60 / worst_request_cost, places=4)
+
+    def test_kimi_tracks_shared_membership_credits(self):
+        self.assertEqual(self.subscriptions["Kimi Moderato"]["credits_monthly"], 60)
+        self.assertEqual(self.subscriptions["Kimi Allegretto"]["credits_monthly"], 150)
+        self.assertEqual(self.subscriptions["Kimi Allegro"]["credits_monthly"], 360)
+        self.assertEqual(self.subscriptions["Kimi Vivace"]["credits_monthly"], 720)
 
     def test_openrouter_cached_input_field_is_used(self):
         explicit = calculate_api_cost_per_request({
