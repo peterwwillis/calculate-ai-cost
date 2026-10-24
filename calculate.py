@@ -138,7 +138,6 @@ def get_subscriptions():
         {"name": "Z.ai Pro (GLM-5.3 benchmark)", "cost": 72.00, "credit_limit_per_5h": 12000, "credit_limit_weekly": 60000, "benchmark_credits_per_request": ZAI_CREDITS_PER_BENCHMARK_REQUEST, "quota_basis": "benchmark_credits", "estimate": True, "source": "https://docs.z.ai/devpack/overview", "notes": "12,000/60,000 credits; request estimate uses GLM-5.3 and peak multipliers"},
         {"name": "Z.ai Max (GLM-5.3 benchmark)", "cost": 160.00, "credit_limit_per_5h": 28000, "credit_limit_weekly": 140000, "benchmark_credits_per_request": ZAI_CREDITS_PER_BENCHMARK_REQUEST, "quota_basis": "benchmark_credits", "estimate": True, "source": "https://docs.z.ai/devpack/overview", "notes": "28,000/140,000 credits; request estimate uses GLM-5.3 and peak multipliers"},
 
-        {"name": "Synthetic 1-Pack", "cost": 30.00, "limit_per_5h": 500, "quota_basis": "published_request", "source": "https://synthetic.new/pricing", "notes": "$1/day; one concurrent request per model; extra pack pricing is not listed on the current page"},
         {"name": "Regolo Core", "cost": 43.00, "tokens_daily": 20000000, "tokens_monthly": 600000000, "quota_basis": "benchmark_tokens", "estimate": True, "source": "https://regolo.ai/pricing/", "notes": "EUR 39/month; 20M tokens/day and up to 600M tokens/month, before VAT"},
         {"name": "Regolo Boost", "cost": 98.00, "tokens_daily": 50000000, "tokens_monthly": 1500000000, "quota_basis": "benchmark_tokens", "estimate": True, "source": "https://regolo.ai/pricing/", "notes": "EUR 89/month; 50M tokens/day and up to 1.5B tokens/month, before VAT"},
         {"name": "Regolo Pro", "cost": 186.00, "tokens_daily": 100000000, "tokens_monthly": 3000000000, "quota_basis": "benchmark_tokens", "estimate": True, "source": "https://regolo.ai/pricing/", "notes": "EUR 169/month; 100M tokens/day and up to 3B tokens/month, before VAT"},
@@ -252,6 +251,33 @@ def get_subscriptions():
             "estimate": True,
             "source": "https://opencode.ai/docs/go/",
             "notes": "Official model-specific typical-use request estimate; counts vary by model and token profile",
+        })
+
+    # Synthetic: one $30/month subscription ("Big plan"). Limits are weekly credits that
+    # regenerate continuously (2% of the weekly limit every ~3.4 hours; full regeneration in
+    # one week). There are no 5-hour or monthly limits. The pricing page publishes a monthly
+    # token allowance per model, which the calculator converts to a benchmark request estimate.
+    synthetic_rows = [
+        ("Synthetic (gpt-oss-120b)", "openai/gpt-oss-120b", 7_320_000_000),
+        ("Synthetic (GLM-4.7-Flash)", "zai-org/GLM-4.7-Flash", 7_320_000_000),
+        ("Synthetic (DeepSeek-V4.1-Flash)", "deepseek-ai/DeepSeek-V4.1-Flash", 2_700_000_000),
+        ("Synthetic (DeepSeek-V4.1-Flash-1017)", "deepseek-ai/DeepSeek-V4.1-Flash-1017", 2_700_000_000),
+        ("Synthetic (GLM-5.3-Flash)", "zai-org/GLM-5.3-Flash", 1_020_000_000),
+        ("Synthetic (Nemotron-3-Super-120B)", "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4", 968_000_000),
+        ("Synthetic (Qwen3.8-27B)", "Qwen/Qwen3.8-27B", 391_000_000),
+        ("Synthetic (GLM-5.3)", "zai-org/GLM-5.3", 248_000_000),
+        ("Synthetic (Kimi-K3)", "moonshotai/Kimi-K3", 71_900_000),
+    ]
+    for name, model, tokens_monthly in synthetic_rows:
+        subscriptions.append({
+            "name": name,
+            "model": model,
+            "cost": 30.00,
+            "tokens_monthly": tokens_monthly,
+            "quota_basis": "benchmark_tokens",
+            "estimate": True,
+            "source": "https://synthetic.new/pricing",
+            "notes": "$30/month single subscription; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week). Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast mode (2x credits and speed) and Infinite mode (uncounted, slower, DeepSeek V4.1 Flash only) included.",
         })
 
     return subscriptions

@@ -24,7 +24,6 @@ These rows have a finite request quota published by the provider. The calculator
 | OpenRouter Free | $0 | 50 free-model requests/day | Applies below $10 lifetime credits |
 | OpenRouter Free ($10+ credits) | $0 | 1,000 free-model requests/day | Requires at least $10 lifetime credits |
 | Alibaba Cloud Studio Pro | $50 | 6,000/5h, 45,000/week, 90,000/month | Each query may consume multiple model calls |
-| Synthetic 1-Pack | $30 | 500 requests/5h | $1/day; one concurrent request per model |
 | BytePlus Lite | $10 | 1,900/5h, 12,000/week, 24,000/month | Model-invocation quota; user prompts consume multiple calls |
 | BytePlus Pro | $50 | 9,500/5h, 60,000/week, 120,000/month | Model-invocation quota; approximately 5x Lite |
 | Awan LLM Lite | $0 | 200 small, 10 medium, 10 large/day | Free tier |
@@ -32,7 +31,7 @@ These rows have a finite request quota published by the provider. The calculator
 | Awan LLM Plus | $10 | 10,000 small, 6,000 medium, 2,000 large/day | 50 requests/minute |
 | Awan LLM Pro | $20 | 80,000 small, 40,000 medium, 30,000 large/day | 100 requests/minute |
 
-Sources: [OpenRouter limits](https://openrouter.ai/docs/limits), [Alibaba Coding Plan](https://www.alibabacloud.com/help/en/model-studio/coding-plan), [Synthetic pricing](https://synthetic.new/pricing), [BytePlus Coding Plan](https://docs.byteplus.com/en/docs/ModelArk/1925114), [Awan LLM pricing](https://awanllm.com/pricing).
+Sources: [OpenRouter limits](https://openrouter.ai/docs/limits), [Alibaba Coding Plan](https://www.alibabacloud.com/help/en/model-studio/coding-plan), [Synthetic pricing](https://synthetic.new/pricing), [Synthetic rate limits](https://synthetic.new/rate-limits), [BytePlus Coding Plan](https://docs.byteplus.com/en/docs/ModelArk/1925114), [Awan LLM pricing](https://awanllm.com/pricing).
 
 ### Benchmark Estimates
 
@@ -50,6 +49,7 @@ These plans do not publish a universal request count. The CSV marks them with `E
 | DevPass Lite, Pro, Max | $87, $237, and $537 provider-rate usage value | Official pricing says usage is metered at provider rates |
 | Baidu Comate Professional, Flagship | CNY 55 and CNY 199 monthly agent credits | USD conversion uses 7.2 CNY/USD; request count is token/model dependent |
 | routing.run Basic | $10 monthly routing credit | Usage based; no fixed request quota |
+| Synthetic ($30/month, per model) | Published monthly token allowance per model (71.9M–7.32B tokens/mo); converted with the 61,000-token benchmark request | Weekly credit limit regenerates (2% every ~3.4 h; full reset in 1 week); no 5-hour or monthly limits; fast/infinite modes change burn rate |
 | Charm Hyper Free | 100 Hypercredits/month (1 = $0.05) | Usage based; no fixed request quota |
 | Charm Hyper Subscription | 250 Hypercredits/day ($275/month at 22 working days) | Usage based; no fixed request quota |
 

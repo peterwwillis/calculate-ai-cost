@@ -173,13 +173,23 @@ Source: [OpenRouter limits](https://openrouter.ai/docs/limits).
 
 ### Synthetic
 
-| Plan | Monthly price | Limit |
-| :--- | ---: | ---: |
-| 1-Pack | $30, advertised as $1/day | 500 requests/5h |
+Synthetic has a single $30/month subscription ("Big plan"). Limits are weekly credits that regenerate continuously (2% of the weekly limit every ~3.4 hours; full regeneration in one week). There are no 5-hour or monthly request limits. The pricing page publishes a monthly token allowance per model:
 
-All always-on standard models are included at one flat price. The current pricing page states one concurrent request per model and does not list separate 5-Pack or 10-Pack subscription prices. Those duplicate or unsupported rows were removed from the calculator.
+| Model | Monthly token allowance |
+| :--- | ---: |
+| gpt-oss-120b | 7.32B |
+| GLM-4.7-Flash | 7.32B |
+| DeepSeek-V4.1-Flash | 2.70B |
+| DeepSeek-V4.1-Flash-1017 (Beta) | 2.70B |
+| GLM-5.3-Flash | 1.02B |
+| Nemotron-3-Super-120B | 968M |
+| Qwen3.8-27B | 391M |
+| GLM-5.3 (Beta) | 248M |
+| Kimi-K3 | 71.9M |
 
-Source: [Synthetic pricing](https://synthetic.new/pricing).
+The calculator converts each model's allowance to a benchmark request estimate using the 60,000-input/1,000-output-token workload (61,000 tokens/request). This is not a provider-published request quota. Fast mode doubles credit consumption and speed; Infinite mode (DeepSeek V4.1 Flash only) never counts against the rate limit but runs much slower. Usage beyond the allowance is billed at usage-based, subscription-discounted rates.
+
+Sources: [Synthetic pricing](https://synthetic.new/pricing), [Synthetic rate limits](https://synthetic.new/rate-limits), [Synthetic model pricing](https://synthetic.new/pricing/models).
 
 ### Regolo.ai
 
