@@ -242,6 +242,19 @@ routing.run currently has one Basic plan at $10/month, including $10 in routing 
 
 Source: [routing.run pricing](https://routing.run/pricing).
 
+### Charm Hyper
+
+Charm Hyper offers inference for coding agents with a credit-based model. Hypercredits map directly to token costs at 1 Hypercredit = $0.05.
+
+| Plan | Monthly price | Included credits | Notes |
+| :--- | ---: | ---: | :--- |
+| Free | $0 | 100 Hypercredits/month | Static monthly allowance |
+| Subscription | $20 | 250 Hypercredits/day (~$275/month at 22 working days) | Refreshing daily credit pool |
+
+Prepaid bundles are also available at $5/100, $10/500, and $20/2,000 Hypercredits. Because pricing is usage-based and credit consumption varies by model and token count, the calculator does not assign a fixed request quota.
+
+Source: [Charm Hyper](https://hyper.charm.land).
+
 ### Standard Compute
 
 | Plan | Monthly price | Published basis |
