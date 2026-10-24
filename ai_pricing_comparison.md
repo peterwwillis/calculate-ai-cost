@@ -260,16 +260,25 @@ Source: [routing.run pricing](https://routing.run/pricing).
 
 ### Charm Hyper
 
-Charm Hyper offers inference for coding agents with a credit-based model. Hypercredits map directly to token costs at 1 Hypercredit = $0.05.
+Charm Hyper offers inference for coding agents with a credit-based model. Hypercredits map directly to token costs at 1 Hypercredit = $0.05 of inference. Subscription Hypercredits refresh every week (Sunday 00:00 UTC) with a 5-hour rolling window, so part of the weekly allocation becomes available again over time. Every plan includes all available models and the Prism routing model.
 
-| Plan | Monthly price | Included credits | Notes |
-| :--- | ---: | ---: | :--- |
-| Free | $0 | 100 Hypercredits/month | Static monthly allowance |
-| Subscription | $20 | 250 Hypercredits/day (~$275/month at 22 working days) | Refreshing daily credit pool |
+Personal plans (billed per month):
 
-Prepaid bundles are also available at $5/100, $10/500, and $20/2,000 Hypercredits. Because pricing is usage-based and credit consumption varies by model and token count, the calculator does not assign a fixed request quota.
+| Plan | Price | Hypercredits/week | Inference/week | Credits per 5h | Concurrent |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| Shred Diet | $10/mo | 180 | ≈ $9.00 | 100 | 2 |
+| Shred Classic | $20/mo | 250 | ≈ $12.50 | 150 | 3 |
+| Shred Energy | $50/mo | 400 | ≈ $20.00 | 250 | 4 |
+| Shred Nitro | $100/mo | 690 | ≈ $34.50 | 400 | 8 |
+| Shred Animal | $200/mo | 1,200 | ≈ $60.00 | 700 | 12 |
 
-Source: [Charm Hyper](https://hyper.charm.land).
+Team plans are the same tiers billed per user per month ($30 / $40 / $70 / $120 / $220) and are always Zero Data Retention (ZDR). Prepaid Hypercredit bundles start at $5, never expire, are always ZDR, and stack on top of a subscription; auto top-up is available.
+
+The free tier is now Pay As You Go: no fixed subscription credit allocation — you buy prepaid bundles or enable auto top-up. Because there is no published fixed request quota, the Free tier is tracked but not ranked by request cost. The paid plans are converted to benchmark request estimates using the weekly inference value (60,000-input/1,000-output-token workload, ≈$0.0402/request benchmark).
+
+Because credit consumption varies by model and token count, these are estimates, not provider-published request quotas.
+
+Sources: [Charm Hyper plans & billing](https://hyper.charm.land/docs/plans-billing.html), [Charm Hyper](https://hyper.charm.land).
 
 ### Standard Compute
 

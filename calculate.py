@@ -154,8 +154,6 @@ def get_subscriptions():
         {"name": "BytePlus Pro", "cost": 50.00, "limit_per_5h": 9500, "limit_weekly": 60000, "limit_monthly": 120000, "quota_basis": "published_request", "source": "https://docs.byteplus.com/en/docs/ModelArk/1925114", "notes": "Current Coding Plan quota; approximately 5x Lite"},
 
         {"name": "routing.run Basic", "cost": 10.00, "benchmark_value_usd": 10.00, "quota_basis": "credit_allowance", "estimate": True, "source": "https://routing.run/pricing", "notes": "$10/month includes $10 routing credit; usage-based with no fixed request quota"},
-        {"name": "Charm Hyper Free", "cost": 0.00, "benchmark_value_usd": 5.00, "quota_basis": "credit_allowance", "estimate": True, "source": "https://hyper.charm.land", "notes": "100 Hypercredits/month (1 Hypercredit = $0.05)"},
-        {"name": "Charm Hyper Subscription", "cost": 20.00, "benchmark_value_usd": 275.00, "quota_basis": "credit_allowance", "estimate": True, "source": "https://hyper.charm.land", "notes": "250 Hypercredits/day (1 Hypercredit = $0.05); ~$275/month at 22 working days"},
         {"name": "Standard Compute Economy", "cost": 39.00, "quota_basis": "variable_compute", "source": "https://standardcompute.com/", "notes": "Flat-rate smart routing with a private monthly compute budget; no public numeric request quota"},
         {"name": "Standard Compute Standard", "cost": 89.00, "quota_basis": "variable_compute", "source": "https://standardcompute.com/", "notes": "Flat-rate smart routing with a private monthly compute budget; no public numeric request quota"},
         {"name": "Standard Compute Max", "cost": 249.00, "quota_basis": "variable_compute", "source": "https://standardcompute.com/", "notes": "Flat-rate smart routing with a private monthly compute budget; no public numeric request quota"},
@@ -299,6 +297,38 @@ def get_subscriptions():
                 "source": "https://synthetic.new/pricing",
                 "notes": notes,
             })
+
+    # Charm Hyper: credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window.
+    # 1 Hypercredit = $0.05 of inference; every plan includes all models + Prism routing.
+    # Personal plans are billed per month. Monthly inference value = weekly inference * 4.4 weeks.
+    charm_rows = [
+        ("Charm Hyper Shred Diet", 10.00, 180, 9.00, 100, 2, "$10/month; 180 Hypercredits/week (≈$9.00 inference/week); 100 credits per 5-hour window; 2 concurrent requests"),
+        ("Charm Hyper Shred Classic", 20.00, 250, 12.50, 150, 3, "$20/month; 250 Hypercredits/week (≈$12.50 inference/week); 150 credits per 5-hour window; 3 concurrent requests"),
+        ("Charm Hyper Shred Energy", 50.00, 400, 20.00, 250, 4, "$50/month; 400 Hypercredits/week (≈$20.00 inference/week); 250 credits per 5-hour window; 4 concurrent requests"),
+        ("Charm Hyper Shred Nitro", 100.00, 690, 34.50, 400, 8, "$100/month; 690 Hypercredits/week (≈$34.50 inference/week); 400 credits per 5-hour window; 8 concurrent requests"),
+        ("Charm Hyper Shred Animal", 200.00, 1200, 60.00, 700, 12, "$200/month; 1,200 Hypercredits/week (≈$60.00 inference/week); 700 credits per 5-hour window; 12 concurrent requests"),
+    ]
+    for name, cost, credits_week, inference_week, credits_5h, concurrent, notes in charm_rows:
+        subscriptions.append({
+            "name": name,
+            "cost": cost,
+            "benchmark_value_usd": inference_week * WORKING_WEEKS_PER_MONTH,
+            "quota_basis": "credit_allowance",
+            "estimate": True,
+            "source": "https://hyper.charm.land/docs/plans-billing.html",
+            "notes": notes + ". Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available.",
+            "limit_per_5h": credits_5h,
+            "concurrent_units": concurrent,
+        })
+    # Free tier is now Pay As You Go: no fixed subscription credit allocation; buy prepaid
+    # bundles from $5 or enable auto top-up. No honest request denominator, so not ranked.
+    subscriptions.append({
+        "name": "Charm Hyper Free (Pay As You Go)",
+        "cost": 0.00,
+        "quota_basis": "variable_usage",
+        "source": "https://hyper.charm.land/docs/plans-billing.html",
+        "notes": "No fixed subscription credit allocation; spend prepaid Hypercredits purchased from $5 (never expire, always ZDR, no rate limits). No published request quota.",
+    })
 
     return subscriptions
 
