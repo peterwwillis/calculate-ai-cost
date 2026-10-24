@@ -24,7 +24,7 @@ class SubscriptionDataTests(unittest.TestCase):
         self.assertEqual(byteplus["Effective_Monthly_Capacity"], 24000)
 
     def test_non_request_plans_are_not_given_published_cpr(self):
-        for name in ("Standard Compute Standard", "Featherless Premium", "Ollama Cloud Pro"):
+        for name in ("Standard Compute Standard", "Featherless Chat", "Ollama Cloud Pro"):
             result = _subscription_result(self.subscriptions[name])
             self.assertIsNone(result["Cost_Per_Request"], name)
 

@@ -1,7 +1,7 @@
 # Source Snapshot
 
 Official source: https://portal.neuralwatt.com/pricing
-Reviewed 2026-08-17
+Reviewed 2026-10-24
 
 
 Neuralwatt Cloud — powered by Neuralwatt Optimize Learn more
@@ -62,9 +62,24 @@ $100 /month
     Overage at $7.50/kWh when you need more
 
 Get Started
+Max
+
+Maximum self-serve capacity. Sustains the heaviest workloads with shed-last priority routing.
+$200 /month
+28.57 kWh included
+
+    Everything in Pro
+    The most included energy of any self-serve plan
+    Shed-last priority: the last requests slowed under load
+    Overage at $7.00/kWh when you need more
+
+Get Started
+Billing
+Monthly · Quarterly — 1 month free/year, billed upfront · Annual — 2 months free, billed upfront
+
 Estimate your monthly bill
 
-Enter the tokens you push through in a month and see what that costs under energy pricing at the $10.00/kWh rate — next to what the same usage would cost at the model's token prices. The input/output/cached mix defaults to real measured traffic; adjust it under “Advanced” if your workload looks different.
+Enter the tokens you push through in a month and see what that costs under energy pricing at the $10.00/kWh rate — next to what the same usage would cost at the model's token prices. The input/output/cached mix defaults to real measured traffic; adjust it under "Advanced" if your workload looks different.
 Model
 Billing plan
 Total tokens per month
@@ -82,7 +97,7 @@ Token pricing, same usage 96% of input cached, billed at $0.000028/1k 	$3.42
 
 The energy figure uses this model's measured energy per million tokens from the trailing 7 days of real traffic, at the traffic's real cache mix. It's an estimate, not a quote — your actual bill meters each request's real energy.
 
-If you change the mix, the energy estimate scales with the tokens that need fresh compute. Cached tokens still use energy (roughly a quarter to a half of a fresh token, model-dependent), so lowering your cache rate raises the estimate gently, not one-for-one. This is a fleet average and your real usage varies — signed-in users see their own figures in "Compare with your usage" below. The token leg bills cached input at the discounted cached-input rate, matching how token-priced requests are actually billed.
+If you change the mix, the energy estimate scales by how many tokens need fresh compute. Cached tokens still use energy (roughly a quarter to a half of a fresh token, model-dependent), so lowering your cache rate raises the estimate gently, not one-for-one. This is a fleet average and your real usage varies — signed-in users see their own figures in "Compare with your usage" below. The token leg bills cached input at the discounted cached-input rate, matching how token-priced requests are actually billed.
 Why Subscribe?
 
 Subscriptions are billed in kWh (energy), not tokens. This means the same rate applies to all models: use a small, fast model or a large reasoning model with zero markup. You always know exactly what you'll pay.
@@ -93,62 +108,72 @@ How we measure energy
 Model 	Context 	Token Input 	Cached Input† 	Token Output 	Avg Energy/Req* 	Features 	
 DeepSeek V4 Flash
 DeepSeek
-	1048K 	$0.14 /M tokens 	$0.03 /M tokens 	$0.28 /M tokens 	~190.00 mWh 	
+	1048K 	$0.14 /M tokens 	$0.03 /M tokens 	$0.28 /M tokens 	~261.92 mWh 	
 R T J
 	Try
-GLM-5.2
+DeepSeek V4.1 Flash
+DeepSeek
+	1048K 	$0.15 /M tokens 	$0.02 /M tokens 	$0.60 /M tokens 	~247.04 mWh 	
+R T J
+	Try
+GLM 5.3
 ZhipuAI
-	1048K 	$1.45 /M tokens 	$0.14 /M tokens 	$4.50 /M tokens 	~1.92 Wh 	
+	1048K 	$1.45 /M tokens 	$0.14 /M tokens 	$4.50 /M tokens 	~1.74 Wh 	
 R T
 	Try
-GLM-5.2 (fast)
+GLM-5.3 Flash
 ZhipuAI
-	1048K 	$1.45 /M tokens 	$0.14 /M tokens 	$4.50 /M tokens 	~742.22 mWh 	
-R T
-	Try
-GLM-5.2 (short)
-ZhipuAI
-	200K 	$1.45 /M tokens 	$0.14 /M tokens 	$4.50 /M tokens 	~1.19 Wh 	
-R T
-	Try
-GLM-5.2 (short, fast)
-ZhipuAI
-	200K 	$1.45 /M tokens 	$0.14 /M tokens 	$4.50 /M tokens 	~871.10 mWh 	
+	1048K 	$0.15 /M tokens 	$0.03 /M tokens 	$0.50 /M tokens 	~210.14 mWh 	
 R T
 	Try
 Gemma 4 31B
 nvidia
-	262K 	$0.14 /M tokens 	$0.01 /M tokens 	$0.42 /M tokens 	~50.64 mWh 	
-R V T J
-	Try
-Kimi K2.7 Code
-MoonshotAI
-	262K 	$0.95 /M tokens 	$0.10 /M tokens 	$4.00 /M tokens 	~495.48 mWh 	
-R V T J
-	Try
-Kimi K2.7 Code Fast
-MoonshotAI
-	262K 	$0.95 /M tokens 	$0.10 /M tokens 	$4.00 /M tokens 	~1.03 Wh 	
+	262K 	$0.14 /M tokens 	$0.01 /M tokens 	$0.42 /M tokens 	~46.25 mWh 	
 R V T J
 	Try
 Kimi K3
 MoonshotAI
-	1048K 	$3.00 /M tokens 	$0.30 /M tokens 	$15.00 /M tokens 	~7.34 Wh 	
+	1048K 	$3.00 /M tokens 	$0.30 /M tokens 	$15.00 /M tokens 	~1.54 Wh 	
 R V T J
 	Try
 Kimi K3 Fast
 MoonshotAI
-	1048K 	$3.00 /M tokens 	$0.30 /M tokens 	$15.00 /M tokens 	~3.59 Wh 	
+	1048K 	$3.00 /M tokens 	$0.30 /M tokens 	$15.00 /M tokens 	~1.05 Wh 	
 V T J
+	Try
+MiMo-V2.6-Pro
+Xiaomi
+	1048K 	$0.87 /M tokens 	$0.04 /M tokens 	$1.74 /M tokens 	~953.69 mWh 	
+R V A T J
+	Try
+Neuralwatt Flash
+DeepSeek
+	1048K 	$0.15 /M tokens 	$0.02 /M tokens 	$0.60 /M tokens 	~203.81 mWh 	
+R V T J
+	Try
+Neuralwatt Large
+MoonshotAI
+	1048K 	$3.00 /M tokens 	$0.30 /M tokens 	$15.00 /M tokens 	~1.56 Wh 	
+R V T J
+	Try
+Neuralwatt Small
+Qwen
+	262K 	$0.45 /M tokens 	$0.25 /M tokens 	$3.20 /M tokens 	~1.32 Wh 	
+R V T J
+	Try
+Qwen 3.8 27B
+Qwen
+	262K 	$0.45 /M tokens 	$0.25 /M tokens 	$3.20 /M tokens 	~497.34 mWh 	
+R V T J
 	Try
 Qwen3.6 35B
 Qwen
-	131K 	$0.29 /M tokens 	$0.03 /M tokens 	$1.15 /M tokens 	~118.26 mWh 	
+	131K 	$0.29 /M tokens 	$0.03 /M tokens 	$1.15 /M tokens 	~38.38 mWh 	
 R V T J
 	Try
 Qwen3.6 35B Fast
 Qwen
-	131K 	$0.29 /M tokens 	$0.03 /M tokens 	$1.15 /M tokens 	~31.91 mWh 	
+	131K 	$0.29 /M tokens 	$0.03 /M tokens 	$1.15 /M tokens 	~15.29 mWh 	
 V T J
 	Try
 

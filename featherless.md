@@ -1,18 +1,65 @@
 ## Source Snapshot
 
 Official source: https://featherless.ai/docs/plans
-Last edited by the provider: 2026-05-07
+Last edited by the provider: Sep 15, 2026
 
 Plans
 
 Explaining how our different subscription tiers work.
 
-Featherless provides serverless access to models as well agent runtimes, enabling you to power AI-applications without needing to manage infrastructure.
+Featherless provides serverless access to AI models and agent runtimes, allowing you to power AI applications without managing your own inference infrastructure.
 
-Our plans are subscription and concurrent unit based. Allowing unlimited monthly requests with a fixed number of concurrent units. Subscription tiers differ by the model size limits, context sizes, and concurrent units offered.
+Featherless offers two primary types of plans:
 
-Featherless offers consumer plans with smaller plans for interactive chat for assistants and role-playing, and two larger plans for agentic inference and coding plans.
-Consumer Plans
+Chat plans are subscription and concurrent-unit based, providing unlimited monthly requests with a fixed number of concurrent units. Subscription tiers vary by supported model sizes, context lengths, and the number of concurrent units included. These plans range from smaller consumer tiers designed for interactive chat, assistants, and role-playing to larger plans built for coding and agentic workloads.
+
+Developer and Pay-As-You-Go Plans
+
+Developer and Pay-As-You-Go plans are subscription and credit based. Instead of unlimited requests tied to concurrent units, usage is deducted from a monthly credit balance based on the models and inference consumed. Pay-As-You-Go plans are designed for API-driven applications and workloads where usage may vary over time. Pay-As-You-Go plans are scalable, allowing users to purchase larger amounts of inference to for coding or to power production applications - whether agent fleets or other AI applications.
+
+Plan
+	
+
+Price (/unit/month)
+	
+
+Features
+
+Developer
+	
+
+From $50 credits/month
+	
+
+    Credit-based API access with monthly prepaid credits
+
+    Pay per successful request based on model price and token usage
+
+    No model size limit
+
+    100 concurrent units*
+
+    Context size up to 256K
+
+    See Developer and Credits for billing details
+
+Pay-As-You-Go
+	
+
+Pay for what you use
+	
+
+    No monthly commitment — add credits whenever you need them
+
+    Pay per successful request based on model price and token usage
+
+    No model size limit
+
+    100 concurrent units*
+
+    Context size up to 256K
+
+Chat Plans
 
 Plan
 	
@@ -25,7 +72,7 @@ Price (/month)
 
 Features
 
-Featherless Premium
+Featherless Chat
 	
 
 Chat
@@ -36,108 +83,103 @@ $25
 
     Private, secure, and anonymous usage (no logs)
 
-    Access any model in the catalogue (including Kimi & GLM)
+    Access any model in the catalogue (including Kimi, DeepSeek & GLM)
 
     4 concurrent units*
 
-Featherless Token-Based Business
+    Context size up to 32K
+
+Business - Dedicated GPUs with custom pricing
+
+Dedicated GPU deployments are available for workloads that need more capacity, custom infrastructure, or greater control than our standard plans provide. They are a good fit for larger models, specialized configurations, consistently high-throughput workloads, or applications whose growth has reached the point where token-based billing is no longer the most economical option.
+
+Dedicated deployments can be tailored around your model, performance, and scaling requirements, giving you reserved capacity and predictable infrastructure costs.
+
+GPU
 	
 
-Agentic
+RAM
 	
 
-$25+
+Models
 	
 
-    Private, secure, and anonymous usage (no logs)
+Price
 
-    Credit-based monthly billing that scales with usage
-
-    8 concurrent units*
-
-    Context size up to 256K
-
-    One agent sandbox
-
-Featherless GPU-Based Business
+NVIDIA B300
 	
 
-Agentic
+288 GB · HBM3
 	
 
-Custom
+288 GB
+
+1.5B per month
+
+1B per month
 	
 
-    Private, secure, and anonymous usage (no logs)
+Contact Us
 
-    Access any model in the catalogue (including DeepSeek, Kimi & GLM)
-
-    8 concurrent units*
-
-    Context size up to 256K
-
-    One agent sandbox
-
-*smaller models allow for higher concurrency than larger models. See more below.
-Business Plans
-
-Business plans are scalable, allowing users to purchase larger amounts of inference to power production applications - whether agent fleets or other AI applications.
-
-Plan
+AMD MI325X
 	
 
-Price (/unit/month)
+256 GB · HBM3
 	
 
-Features
+256 GB
 
-Feather Token-Based API
+500M per month
+
+675M per month
 	
 
-$25+
+Contact Us
+
+NVIDIA B200
 	
 
-    Private, secure, and anonymous usage (no logs)
-
-    Credit-based monthly billing with prepaid tiers
-
-    8 concurrent units*
-
-    Context size up to 256K
-
-    One sandbox per unit
-
-Feather GPU-Based
+180 GB · HBM3E
 	
 
-Custom
+180 GB
+
+1B per month
+
+700M per month
 	
 
-    Private, secure, and anonymous usage (no logs)
+Contact Us
 
-    Access any model in the catalogue (including DeepSeek, Kimi & GLM)
-
-    8 concurrent units*
-
-    Context size up to 256K
-
-    One sandbox per unit
-
-Feather Per-Request
+NVIDIA RTX PRO 6000
 	
 
-$25+
+96 GB · GDDR7
 	
 
-    Credit-based API access with monthly prepaid credits
+96 GB
 
-    Pay per successful request based on model price and token usage
+NA
 
-    No model size limit
+10M per month
+	
 
-    100 concurrent units
+Contact Us
 
-    See Request Pricing and Credits for billing details
+NVIDIA H100
+	
+
+80 GB · HBM2E
+	
+
+80 GB
+
+200M per month
+
+70M per month
+	
+
+Contact Us
 
 *For more info on how the concurrent unit limits work visit:
 
