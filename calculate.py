@@ -253,32 +253,52 @@ def get_subscriptions():
             "notes": "Official model-specific typical-use request estimate; counts vary by model and token profile",
         })
 
-    # Synthetic: one $30/month subscription ("Big plan"). Limits are weekly credits that
-    # regenerate continuously (2% of the weekly limit every ~3.4 hours; full regeneration in
-    # one week). There are no 5-hour or monthly limits. The pricing page publishes a monthly
-    # token allowance per model, which the calculator converts to a benchmark request estimate.
-    synthetic_rows = [
-        ("Synthetic (gpt-oss-120b)", "openai/gpt-oss-120b", 7_320_000_000),
-        ("Synthetic (GLM-4.7-Flash)", "zai-org/GLM-4.7-Flash", 7_320_000_000),
-        ("Synthetic (DeepSeek-V4.1-Flash)", "deepseek-ai/DeepSeek-V4.1-Flash", 2_700_000_000),
-        ("Synthetic (DeepSeek-V4.1-Flash-1017)", "deepseek-ai/DeepSeek-V4.1-Flash-1017", 2_700_000_000),
-        ("Synthetic (GLM-5.3-Flash)", "zai-org/GLM-5.3-Flash", 1_020_000_000),
-        ("Synthetic (Nemotron-3-Super-120B)", "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4", 968_000_000),
-        ("Synthetic (Qwen3.8-27B)", "Qwen/Qwen3.8-27B", 391_000_000),
-        ("Synthetic (GLM-5.3)", "zai-org/GLM-5.3", 248_000_000),
-        ("Synthetic (Kimi-K3)", "moonshotai/Kimi-K3", 71_900_000),
+    # Synthetic: three subscription tiers (Go $9/mo, Standard $30/mo, Big $90/mo).
+    # Limits are weekly credits that regenerate continuously (2% of the weekly limit
+    # every ~3.4 hours; full regeneration in one week). There are no 5-hour or monthly
+    # request limits. The pricing page publishes a monthly token allowance per model
+    # per plan (tokensByPlan), which the calculator converts to a benchmark request
+    # estimate. Extra usage is billed at usage-based, subscription-discounted rates.
+    # Fast mode (2x credits and speed) and Infinite mode (uncounted, slower, DeepSeek
+    # V4.1 Flash only) are included; Infinite mode is Beta on the Big plan.
+    synthetic_plans = [
+        ("Synthetic Go", "go", 9.00, "Generous limits and reliable access"),
+        ("Synthetic Standard", "standard", 30.00, "Larger limits for more demanding projects"),
+        ("Synthetic Big", "big", 90.00, "Biggest limits for the biggest projects"),
     ]
-    for name, model, tokens_monthly in synthetic_rows:
-        subscriptions.append({
-            "name": name,
-            "model": model,
-            "cost": 30.00,
-            "tokens_monthly": tokens_monthly,
-            "quota_basis": "benchmark_tokens",
-            "estimate": True,
-            "source": "https://synthetic.new/pricing",
-            "notes": "$30/month single subscription; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week). Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast mode (2x credits and speed) and Infinite mode (uncounted, slower, DeepSeek V4.1 Flash only) included.",
-        })
+    synthetic_models = [
+        ("openai/gpt-oss-120b", "gpt-oss-120b", False, 2_195_121_951, 7_317_073_171, 21_951_219_512),
+        ("zai-org/GLM-5.3-Flash", "GLM-5.3-Flash", False, 305_084_746, 1_016_949_153, 3_050_847_458),
+        ("zai-org/GLM-4.7-Flash", "GLM-4.7-Flash", False, 2_195_121_951, 7_317_073_171, 21_951_219_512),
+        ("deepseek-ai/DeepSeek-V4.1-Flash", "DeepSeek-V4.1-Flash", False, 810_810_811, 2_702_702_703, 8_108_108_108),
+        ("deepseek-ai/DeepSeek-V4.1-Flash-1017", "DeepSeek-V4.1-Flash-1017", True, 810_810_811, 2_702_702_703, 8_108_108_108),
+        ("zai-org/GLM-5.3", "GLM-5.3", True, 74_380_165, 247_933_884, 743_801_653),
+        ("nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4", "Nemotron-3-Super-120B", False, 290_322_581, 967_741_935, 2_903_225_806),
+        ("Qwen/Qwen3.8-27B", "Qwen3.8-27B", False, 117_340_287, 391_134_289, 1_173_402_868),
+        ("moonshotai/Kimi-K3", "Kimi-K3", False, 21_582_734, 71_942_446, 215_827_338),
+    ]
+    for plan_name, plan_key, plan_cost, plan_desc in synthetic_plans:
+        for model_id, model_short, beta, go_tok, std_tok, big_tok in synthetic_models:
+            tokens = {"go": go_tok, "standard": std_tok, "big": big_tok}[plan_key]
+            notes = (
+                f"{plan_desc}. ${plan_cost:.0f}/month; weekly credit limit regenerates "
+                "(2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. "
+                "Token allowance is per model and is the published monthly equivalent; "
+                "discounted subscription rates apply. Fast mode (2x credits and speed) "
+                "and Infinite mode (uncounted, slower, DeepSeek V4.1 Flash only) included."
+            )
+            if beta:
+                notes += " Model is in Beta."
+            subscriptions.append({
+                "name": f"Synthetic {plan_name.split(' ', 1)[1]} ({model_short})",
+                "model": model_id,
+                "cost": plan_cost,
+                "tokens_monthly": tokens,
+                "quota_basis": "benchmark_tokens",
+                "estimate": True,
+                "source": "https://synthetic.new/pricing",
+                "notes": notes,
+            })
 
     return subscriptions
 

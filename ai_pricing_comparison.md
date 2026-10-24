@@ -173,21 +173,27 @@ Source: [OpenRouter limits](https://openrouter.ai/docs/limits).
 
 ### Synthetic
 
-Synthetic has a single $30/month subscription ("Big plan"). Limits are weekly credits that regenerate continuously (2% of the weekly limit every ~3.4 hours; full regeneration in one week). There are no 5-hour or monthly request limits. The pricing page publishes a monthly token allowance per model:
+Synthetic has three subscription tiers:
 
-| Model | Monthly token allowance |
-| :--- | ---: |
-| gpt-oss-120b | 7.32B |
-| GLM-4.7-Flash | 7.32B |
-| DeepSeek-V4.1-Flash | 2.70B |
-| DeepSeek-V4.1-Flash-1017 (Beta) | 2.70B |
-| GLM-5.3-Flash | 1.02B |
-| Nemotron-3-Super-120B | 968M |
-| Qwen3.8-27B | 391M |
-| GLM-5.3 (Beta) | 248M |
-| Kimi-K3 | 71.9M |
+| Plan | Monthly price | Positioning |
+| :--- | ---: | :--- |
+| Go | $9 | Generous limits and reliable access |
+| Standard | $30 | Larger limits for more demanding projects |
+| Big | $90 | Biggest limits for the biggest projects |
 
-The calculator converts each model's allowance to a benchmark request estimate using the 60,000-input/1,000-output-token workload (61,000 tokens/request). This is not a provider-published request quota. Fast mode doubles credit consumption and speed; Infinite mode (DeepSeek V4.1 Flash only) never counts against the rate limit but runs much slower. Usage beyond the allowance is billed at usage-based, subscription-discounted rates.
+Limits are weekly credits that regenerate continuously (2% of the weekly limit every ~3.4 hours; full regeneration in one week). There are no 5-hour or monthly request limits. The pricing page publishes a monthly token allowance per model per plan, which the calculator converts to a benchmark request estimate using the 60,000-input/1,000-output-token workload (61,000 tokens/request). This is not a provider-published request quota. Extra usage is billed at usage-based, subscription-discounted rates. Fast mode doubles credit consumption and speed; Infinite mode (DeepSeek V4.1 Flash only) never counts against the rate limit but runs much slower.
+
+| Model | Go tokens/mo | Standard tokens/mo | Big tokens/mo |
+| :--- | ---: | ---: | ---: |
+| gpt-oss-120b | 2.20B | 7.32B | 21.95B |
+| GLM-4.7-Flash | 2.20B | 7.32B | 21.95B |
+| DeepSeek-V4.1-Flash | 811M | 2.70B | 8.11B |
+| DeepSeek-V4.1-Flash-1017 (Beta) | 811M | 2.70B | 8.11B |
+| GLM-5.3-Flash | 305M | 1.02B | 3.05B |
+| Nemotron-3-Super-120B | 290M | 968M | 2.90B |
+| Qwen3.8-27B | 117M | 391M | 1.17B |
+| GLM-5.3 (Beta) | 74M | 248M | 744M |
+| Kimi-K3 | 22M | 72M | 216M |
 
 Sources: [Synthetic pricing](https://synthetic.new/pricing), [Synthetic rate limits](https://synthetic.new/rate-limits), [Synthetic model pricing](https://synthetic.new/pricing/models).
 

@@ -49,7 +49,7 @@ These plans do not publish a universal request count. The CSV marks them with `E
 | DevPass Lite, Pro, Max | $87, $237, and $537 provider-rate usage value | Official pricing says usage is metered at provider rates |
 | Baidu Comate Professional, Flagship | CNY 55 and CNY 199 monthly agent credits | USD conversion uses 7.2 CNY/USD; request count is token/model dependent |
 | routing.run Basic | $10 monthly routing credit | Usage based; no fixed request quota |
-| Synthetic ($30/month, per model) | Published monthly token allowance per model (71.9M–7.32B tokens/mo); converted with the 61,000-token benchmark request | Weekly credit limit regenerates (2% every ~3.4 h; full reset in 1 week); no 5-hour or monthly limits; fast/infinite modes change burn rate |
+| Synthetic Go / Standard / Big | $9 / $30 / $90 per month; monthly token allowance per model and plan (71.9M–21.95B tokens/mo); converted with the 61,000-token benchmark request | Weekly credit limit regenerates (2% every ~3.4 h; full reset in 1 week); no 5-hour or monthly limits; extra usage billed at API pricing; fast/infinite modes change burn rate |
 | Charm Hyper Free | 100 Hypercredits/month (1 = $0.05) | Usage based; no fixed request quota |
 | Charm Hyper Subscription | 250 Hypercredits/day ($275/month at 22 working days) | Usage based; no fixed request quota |
 
