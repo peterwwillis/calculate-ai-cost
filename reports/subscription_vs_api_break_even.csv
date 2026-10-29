@@ -1,94 +1,94 @@
-Solution,Provider,Monthly Cost ($),Plan Capacity (Benchmark Requests/mo),Benchmark Cost per Request ($),Cheapest API Cost per Request ($),Break-even Requests vs Cheapest API,Beats Cheapest API at Full Capacity,Median API Cost per Request ($),Break-even Requests vs Median API,Beats Median API at Full Capacity,Same-model API Cost per Request ($),Break-even Requests vs Same-model API,Beats Same-model API at Full Capacity,Notes
-OpenCode Go (MiMo-V2.5),OpenCode,10.00,"150,400",0.000066,0.000453,"22,075",yes,0.012850,778,yes,0.001439,"6,949",yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-Synthetic Big (GLM-4.7-Flash),Synthetic,90.00,"359,856",0.000250,0.000453,"198,675",yes,0.012850,"7,004",yes,0.002487,"36,188",yes,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
-Synthetic Big (gpt-oss-120b),Synthetic,90.00,"359,856",0.000250,0.000453,"198,675",yes,0.012850,"7,004",yes,0.001157,"77,787",yes,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
-Synthetic Standard (GLM-4.7-Flash),Synthetic,30.00,"119,952",0.000250,0.000453,"66,225",yes,0.012850,"2,335",yes,0.002487,"12,063",yes,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
-Synthetic Standard (gpt-oss-120b),Synthetic,30.00,"119,952",0.000250,0.000453,"66,225",yes,0.012850,"2,335",yes,0.001157,"25,929",yes,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
-Synthetic Go (GLM-4.7-Flash),Synthetic,9.00,"35,985",0.000250,0.000453,"19,868",yes,0.012850,700,yes,0.002487,"3,619",yes,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
-Synthetic Go (gpt-oss-120b),Synthetic,9.00,"35,985",0.000250,0.000453,"19,868",yes,0.012850,700,yes,0.001157,"7,779",yes,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
-OpenCode Go (DeepSeek V4 Flash),OpenCode,10.00,"37,800",0.000265,0.000453,"22,075",yes,0.012850,778,yes,0.001929,"5,184",yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-OpenCode Go (Qwen3.7 Plus),OpenCode,10.00,"21,600",0.000463,0.000453,"22,075",no,0.012850,778,yes,0.007424,"1,347",yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-OpenCode Go (Hy3),OpenCode,10.00,"21,500",0.000465,0.000453,"22,075",no,0.012850,778,yes,0.003399,"2,942",yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-OpenCode Go (MiniMax M2.7),OpenCode,10.00,"17,000",0.000588,0.000453,"22,075",no,0.012850,778,yes,0.006960,"1,437",yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-OpenCode Go (MiMo-V2.5-Pro),OpenCode,10.00,"16,300",0.000613,0.000453,"22,075",no,0.012850,778,yes,0.003492,"2,864",yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-OpenCode Go (Qwen3.6 Plus),OpenCode,10.00,"16,300",0.000613,0.000453,"22,075",no,0.012850,778,yes,0.013163,760,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-OpenCode Go (MiniMax M3),OpenCode,10.00,"16,000",0.000625,0.000453,"22,075",no,0.012850,778,yes,0.006960,"1,437",yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-Synthetic Big (DeepSeek-V4.1-Flash),Synthetic,90.00,"132,919",0.000677,0.000453,"198,675",no,0.012850,"7,004",yes,0.000804,"111,940",yes,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
-Synthetic Big (DeepSeek-V4.1-Flash-1017),Synthetic,90.00,"132,919",0.000677,0.000453,"198,675",no,0.012850,"7,004",yes,0.002103,"42,796",yes,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
-Synthetic Standard (DeepSeek-V4.1-Flash),Synthetic,30.00,"44,306",0.000677,0.000453,"66,225",no,0.012850,"2,335",yes,0.000804,"37,313",yes,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
-Synthetic Standard (DeepSeek-V4.1-Flash-1017),Synthetic,30.00,"44,306",0.000677,0.000453,"66,225",no,0.012850,"2,335",yes,0.002103,"14,265",yes,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
-Synthetic Go (DeepSeek-V4.1-Flash),Synthetic,9.00,"13,291",0.000677,0.000453,"19,868",no,0.012850,700,yes,0.000804,"11,194",yes,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
-Synthetic Go (DeepSeek-V4.1-Flash-1017),Synthetic,9.00,"13,291",0.000677,0.000453,"19,868",no,0.012850,700,yes,0.002103,"4,280",yes,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
-StepFun Flash Max,StepFun,99.00,"142,146",0.000696,0.000453,"218,543",no,0.012850,"7,704",yes,,,,40B monthly credits; old request-based Coding Plan replaced by Token Plan
-OpenCode Go (GPT-5.6 Luna),OpenCode,10.00,"10,250",0.000976,0.000453,"22,075",no,0.012850,778,yes,0.002010,"4,975",yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-StepFun Flash Pro,StepFun,29.00,"28,429",0.001020,0.000453,"64,018",no,0.012850,"2,257",yes,,,,8B monthly credits; old request-based Coding Plan replaced by Token Plan
-"ChatGPT Pro $200 (GPT-5.6 Luna, 20x)",ChatGPT,200.00,"176,000",0.001136,0.000453,"441,501",no,0.012850,"15,564",yes,0.002010,"99,502",yes,"Published range: 5,000-40,000 local messages per 5h"
-OpenCode Go (Kimi K2.7 Code),OpenCode,10.00,"6,750",0.001481,0.000453,"22,075",no,0.012850,778,yes,0.017041,587,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-OpenCode Go (Kimi K2.6),OpenCode,10.00,"5,750",0.001739,0.000453,"22,075",no,0.012850,778,yes,0.016910,591,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-StepFun Flash Plus,StepFun,9.99,"5,686",0.001757,0.000453,"22,053",no,0.012850,777,yes,,,,1.6B monthly credits; old request-based Coding Plan replaced by Token Plan
-Kimi Moderato,Kimi,19.00,"10,560",0.001799,0.000453,"41,943",no,0.012850,"1,479",yes,,,,"Approximate lower-tier Kimi Code estimate; 60 shared monthly agent credits; Code docs publish roughly 300-1,2…"
-Synthetic Big (GLM-5.3-Flash),Synthetic,90.00,"50,013",0.001800,0.000453,"198,675",no,0.012850,"7,004",yes,0.001140,"78,947",no,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
-Synthetic Standard (GLM-5.3-Flash),Synthetic,30.00,"16,671",0.001800,0.000453,"66,225",no,0.012850,"2,335",yes,0.001140,"26,316",no,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
-Synthetic Go (GLM-5.3-Flash),Synthetic,9.00,"5,001",0.001800,0.000453,"19,868",no,0.012850,700,yes,0.001140,"7,895",no,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
-Synthetic Big (Nemotron-3-Super-120B),Synthetic,90.00,"47,593",0.001891,0.000453,"198,675",no,0.012850,"7,004",yes,,,,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
-Synthetic Standard (Nemotron-3-Super-120B),Synthetic,30.00,"15,864",0.001891,0.000453,"66,225",no,0.012850,"2,335",yes,,,,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
-Synthetic Go (Nemotron-3-Super-120B),Synthetic,9.00,"4,759",0.001891,0.000453,"19,868",no,0.012850,700,yes,,,,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
-OpenCode Go (DeepSeek V4 Pro),OpenCode,10.00,"5,200",0.001923,0.000453,"22,075",no,0.012850,778,yes,0.007780,"1,285",yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-Kimi Allegretto,Kimi,39.00,"17,600",0.002216,0.000453,"86,093",no,0.012850,"3,035",yes,,,,Approximate Kimi Code estimate; 150 shared monthly agent credits; quota is shared with Kimi membership
-"ChatGPT Pro $100 (GPT-5.6 Luna, 5x)",ChatGPT,100.00,"44,000",0.002273,0.000453,"220,751",no,0.012850,"7,782",yes,0.002010,"49,751",no,"Published range: 1,250-10,000 local messages per 5h"
-ChatGPT Plus (GPT-5.6 Luna),ChatGPT,20.00,"8,800",0.002273,0.000453,"44,150",no,0.012850,"1,556",yes,0.002010,"9,950",no,"Published range: 250-2,000 local messages per 5h"
-OpenCode Go (GLM-5.1),OpenCode,10.00,"4,300",0.002326,0.000453,"22,075",no,0.012850,778,yes,0.030260,330,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-OpenCode Go (GLM-5.2),OpenCode,10.00,"4,300",0.002326,0.000453,"22,075",no,0.012850,778,yes,0.008990,"1,112",yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-Kimi Allegro,Kimi,99.00,"28,160",0.003516,0.000453,"218,543",no,0.012850,"7,704",yes,,,,Approximate Kimi Code estimate; 360 shared monthly agent credits; quota is shared with Kimi membership
-Z.ai Max (GLM-5.3 benchmark),Z.ai,160.00,"35,644",0.004489,0.000453,"353,201",no,0.012850,"12,451",yes,0.006089,"26,277",yes,"28,000/140,000 credits; request estimate uses GLM-5.3 and peak multipliers"
-Synthetic Big (Qwen3.8-27B),Synthetic,90.00,"19,236",0.004679,0.000453,"198,675",no,0.012850,"7,004",yes,0.008890,"10,124",yes,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
-Synthetic Standard (Qwen3.8-27B),Synthetic,30.00,"6,412",0.004679,0.000453,"66,225",no,0.012850,"2,335",yes,0.008890,"3,375",yes,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
-Synthetic Go (Qwen3.8-27B),Synthetic,9.00,"1,923",0.004680,0.000453,"19,868",no,0.012850,700,yes,0.008890,"1,012",yes,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
-Kimi Vivace,Kimi,199.00,"42,240",0.004711,0.000453,"439,294",no,0.012850,"15,486",yes,,,,Approximate upper-tier Kimi Code estimate; 720 shared monthly agent credits; quota is shared with Kimi member…
-Z.ai Pro (GLM-5.3 benchmark),Z.ai,72.00,"15,276",0.004713,0.000453,"158,940",no,0.012850,"5,603",yes,0.006089,"11,825",yes,"12,000/60,000 credits; request estimate uses GLM-5.3 and peak multipliers"
-"ChatGPT Pro $200 (GPT-5.4-mini, 20x)",ChatGPT,200.00,"42,240",0.004735,0.000453,"441,501",no,0.012850,"15,564",yes,0.007538,"26,532",yes,"Published range: 1,200-7,000 local messages per 5h"
-Regolo Scale,Regolo,352.00,"72,131",0.004880,0.000453,"777,042",no,0.012850,"27,393",yes,,,,"EUR 319/month; 200M tokens/day and up to 6B tokens/month, before VAT"
-StepFun Flash Mini,StepFun,6.99,"1,421",0.004917,0.000453,"15,430",no,0.012850,544,yes,,,,400M monthly credits; old request-based Coding Plan replaced by Token Plan
-Regolo Pro,Regolo,186.00,"36,065",0.005157,0.000453,"410,596",no,0.012850,"14,475",yes,,,,"EUR 169/month; 100M tokens/day and up to 3B tokens/month, before VAT"
-Regolo Boost,Regolo,98.00,"18,032",0.005435,0.000453,"216,336",no,0.012850,"7,626",yes,,,,"EUR 89/month; 50M tokens/day and up to 1.5B tokens/month, before VAT"
-OpenCode Go (Qwen3.7 Max),OpenCode,10.00,"1,690",0.005917,0.000453,"22,075",no,0.012850,778,yes,0.032745,305,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-Regolo Core,Regolo,43.00,"7,213",0.005961,0.000453,"94,923",no,0.012850,"3,346",yes,,,,"EUR 39/month; 20M tokens/day and up to 600M tokens/month, before VAT"
-Z.ai Lite (GLM-5.3 benchmark),Z.ai,18.00,"2,543",0.007078,0.000453,"39,735",no,0.012850,"1,401",yes,0.006089,"2,956",no,"2,000/10,000 credits; request estimate uses GLM-5.3 and peak multipliers"
-Synthetic Big (GLM-5.3),Synthetic,90.00,"12,193",0.007381,0.000453,"198,675",no,0.012850,"7,004",yes,0.006089,"14,781",no,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
-Synthetic Standard (GLM-5.3),Synthetic,30.00,"4,064",0.007382,0.000453,"66,225",no,0.012850,"2,335",yes,0.006089,"4,927",no,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
-Synthetic Go (GLM-5.3),Synthetic,9.00,"1,219",0.007383,0.000453,"19,868",no,0.012850,700,yes,0.006089,"1,478",no,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
-OpenCode Go (GLM-5.3),OpenCode,10.00,"1,080",0.009259,0.000453,"22,075",no,0.012850,778,yes,0.006089,"1,642",no,Official model-specific typical-use request estimate; counts vary by model and token profile
-"ChatGPT Pro $100 (GPT-5.4-mini, 5x)",ChatGPT,100.00,"10,560",0.009470,0.000453,"220,751",no,0.012850,"7,782",yes,0.007538,"13,266",no,"Published range: 300-1,750 local messages per 5h"
-ChatGPT Plus (GPT-5.4-mini),ChatGPT,20.00,"2,112",0.009470,0.000453,"44,150",no,0.012850,"1,556",yes,0.007538,"2,653",no,Published range: 60-350 local messages per 5h
-Charm Hyper Shred Diet,Charm Hyper,10.00,985,0.010152,0.000453,"22,075",no,0.012850,778,yes,,,,$10/month; 180 Hypercredits/week (≈$9.00 inference/week); 100 credits per 5-hour window; 2 concurrent request…
-"ChatGPT Pro $200 (GPT-5.6 Terra, 20x)",ChatGPT,200.00,"17,600",0.011364,0.000453,"441,501",no,0.012850,"15,564",yes,0.020100,"9,950",yes,"Published range: 500-4,000 local messages per 5h"
-OpenCode Go (Qwen3.8 Max),OpenCode,10.00,810,0.012346,0.000453,"22,075",no,0.012850,778,yes,,,,Official model-specific typical-use request estimate; counts vary by model and token profile
-"ChatGPT Pro $200 (GPT-5.4, 20x)",ChatGPT,200.00,"14,080",0.014205,0.000453,"441,501",no,0.012850,"15,564",no,0.025125,"7,960",yes,"Published range: 400-2,000 local messages per 5h"
-Charm Hyper Shred Classic,Charm Hyper,20.00,"1,368",0.014618,0.000453,"44,150",no,0.012850,"1,556",no,,,,$20/month; 250 Hypercredits/week (≈$12.50 inference/week); 150 credits per 5-hour window; 3 concurrent reques…
-OpenCode Go (Grok 4.5),OpenCode,10.00,600,0.016667,0.000453,"22,075",no,0.012850,778,no,0.039300,254,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-"ChatGPT Pro $200 (GPT-5.5, 20x)",ChatGPT,200.00,"10,560",0.018939,0.000453,"441,501",no,0.012850,"15,564",no,0.050250,"3,980",yes,"Published range: 300-1,600 local messages per 5h"
-DevPass Max,DevPass,179.00,"8,905",0.020100,0.000453,"395,143",no,0.012850,"13,930",no,,,,2x provider-rate usage; 15% weekly frontier fair-use allowance
-GitHub Copilot Max,GitHub Copilot,100.00,"4,975",0.020100,0.000453,"220,751",no,0.012850,"7,782",no,,,,$200 monthly AI credits; request count varies by model and task
-DevPass Pro,DevPass,79.00,"3,930",0.020100,0.000453,"174,393",no,0.012850,"6,148",no,,,,2x provider-rate usage; 12% weekly frontier fair-use allowance
-DevPass Lite,DevPass,29.00,"1,443",0.020100,0.000453,"64,018",no,0.012850,"2,257",no,,,,2x provider-rate usage; 10% weekly frontier fair-use allowance
-OpenCode Go (Kimi K3),OpenCode,10.00,490,0.020408,0.000453,"22,075",no,0.012850,778,no,0.023661,423,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-GitHub Copilot Pro+,GitHub Copilot,39.00,"1,741",0.022397,0.000453,"86,093",no,0.012850,"3,035",no,,,,$70 monthly AI credits; request count varies by model and task
-"ChatGPT Pro $100 (GPT-5.6 Terra, 5x)",ChatGPT,100.00,"4,400",0.022727,0.000453,"220,751",no,0.012850,"7,782",no,0.020100,"4,975",no,"Published range: 125-1,000 local messages per 5h"
-ChatGPT Plus (GPT-5.6 Terra),ChatGPT,20.00,880,0.022727,0.000453,"44,150",no,0.012850,"1,556",no,0.020100,995,no,Published range: 25-200 local messages per 5h
-Charm Hyper Shred Energy,Charm Hyper,50.00,"2,189",0.022841,0.000453,"110,375",no,0.012850,"3,891",no,,,,$50/month; 400 Hypercredits/week (≈$20.00 inference/week); 250 credits per 5-hour window; 4 concurrent reques…
-Synthetic Big (Kimi-K3),Synthetic,90.00,"3,538",0.025438,0.000453,"198,675",no,0.012850,"7,004",no,0.023661,"3,804",no,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
-Synthetic Standard (Kimi-K3),Synthetic,30.00,"1,179",0.025445,0.000453,"66,225",no,0.012850,"2,335",no,0.023661,"1,268",no,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
-Synthetic Go (Kimi-K3),Synthetic,9.00,353,0.025496,0.000453,"19,868",no,0.012850,700,no,0.023661,380,no,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
-Charm Hyper Shred Nitro,Charm Hyper,100.00,"3,776",0.026482,0.000453,"220,751",no,0.012850,"7,782",no,,,,$100/month; 690 Hypercredits/week (≈$34.50 inference/week); 400 credits per 5-hour window; 8 concurrent reque…
-GitHub Copilot Pro,GitHub Copilot,10.00,373,0.026800,0.000453,"22,075",no,0.012850,778,no,,,,$15 monthly AI credits; request count varies by model and task
-"ChatGPT Pro $200 (GPT-5.6 Sol, 20x)",ChatGPT,200.00,"7,040",0.028409,0.000453,"441,501",no,0.012850,"15,564",no,0.038200,"5,236",yes,"Published range: 200-2,000 local messages per 5h"
-"ChatGPT Pro $100 (GPT-5.4, 5x)",ChatGPT,100.00,"3,520",0.028409,0.000453,"220,751",no,0.012850,"7,782",no,0.025125,"3,980",no,Published range: 100-500 local messages per 5h
-ChatGPT Plus (GPT-5.4),ChatGPT,20.00,704,0.028409,0.000453,"44,150",no,0.012850,"1,556",no,0.025125,796,no,Published range: 20-100 local messages per 5h
-Charm Hyper Shred Animal,Charm Hyper,200.00,"6,567",0.030455,0.000453,"441,501",no,0.012850,"15,564",no,,,,"$200/month; 1,200 Hypercredits/week (≈$60.00 inference/week); 700 credits per 5-hour window; 12 concurrent re…"
-"ChatGPT Pro $100 (GPT-5.5, 5x)",ChatGPT,100.00,"2,640",0.037879,0.000453,"220,751",no,0.012850,"7,782",no,0.050250,"1,990",yes,Published range: 75-400 local messages per 5h
-ChatGPT Plus (GPT-5.5),ChatGPT,20.00,528,0.037879,0.000453,"44,150",no,0.012850,"1,556",no,0.050250,398,yes,Published range: 15-80 local messages per 5h
-routing.run Basic,routing.run,10.00,249,0.040200,0.000453,"22,075",no,0.012850,778,no,,,,$10/month includes $10 routing credit; usage-based with no fixed request quota
-"ChatGPT Pro $100 (GPT-5.6 Sol, 5x)",ChatGPT,100.00,"1,760",0.056818,0.000453,"220,751",no,0.012850,"7,782",no,0.038200,"2,618",no,Published range: 50-500 local messages per 5h
-ChatGPT Plus (GPT-5.6 Sol),ChatGPT,20.00,352,0.056818,0.000453,"44,150",no,0.012850,"1,556",no,0.038200,524,no,Published range: 10-100 local messages per 5h
-Baidu Comate Personal Flagship,Baidu Comate,41.53,688,0.060401,0.000453,"91,678",no,0.012850,"3,232",no,,,,CNY 299/month with CNY 199 agent credits; USD values use 7.2 CNY/USD
-Baidu Comate Personal Professional,Baidu Comate,13.89,190,0.073091,0.000453,"30,662",no,0.012850,"1,081",no,,,,CNY 100/month with CNY 55 agent credits; USD values use 7.2 CNY/USD
+Solution,Monthly Cost ($),Plan Capacity (Benchmark Requests/mo),Break-even Requests vs Same-model API,Beats Same-model API at Full Capacity
+OpenCode Go (Grok 4.5),10.00,600,254,yes
+OpenCode Go (Qwen3.7 Max),10.00,"1,690",305,yes
+OpenCode Go (GLM-5.1),10.00,"4,300",330,yes
+Synthetic Go (Kimi-K3),9.00,353,380,no
+ChatGPT Plus (GPT-5.5),20.00,528,398,yes
+OpenCode Go (Kimi K3),10.00,490,423,yes
+ChatGPT Plus (GPT-5.6 Sol),20.00,352,524,no
+OpenCode Go (Kimi K2.7 Code),10.00,"6,750",587,yes
+OpenCode Go (Kimi K2.6),10.00,"5,750",591,yes
+OpenCode Go (Qwen3.6 Plus),10.00,"16,300",760,yes
+ChatGPT Plus (GPT-5.4),20.00,704,796,no
+ChatGPT Plus (GPT-5.6 Terra),20.00,880,995,no
+Synthetic Go (Qwen3.8-27B),9.00,"1,923","1,012",yes
+OpenCode Go (GLM-5.2),10.00,"4,300","1,112",yes
+Synthetic Standard (Kimi-K3),30.00,"1,179","1,268",no
+OpenCode Go (DeepSeek V4 Pro),10.00,"5,200","1,285",yes
+OpenCode Go (Qwen3.7 Plus),10.00,"21,600","1,347",yes
+OpenCode Go (MiniMax M2.7),10.00,"17,000","1,437",yes
+OpenCode Go (MiniMax M3),10.00,"16,000","1,437",yes
+Synthetic Go (GLM-5.3),9.00,"1,219","1,478",no
+OpenCode Go (GLM-5.3),10.00,"1,080","1,642",no
+"ChatGPT Pro $100 (GPT-5.5, 5x)",100.00,"2,640","1,990",yes
+"ChatGPT Pro $100 (GPT-5.6 Sol, 5x)",100.00,"1,760","2,618",no
+ChatGPT Plus (GPT-5.4-mini),20.00,"2,112","2,653",no
+OpenCode Go (MiMo-V2.5-Pro),10.00,"16,300","2,864",yes
+OpenCode Go (Hy3),10.00,"21,500","2,942",yes
+Z.ai Lite (GLM-5.3 benchmark),18.00,"2,543","2,956",no
+Synthetic Standard (Qwen3.8-27B),30.00,"6,412","3,375",yes
+Synthetic Go (GLM-4.7-Flash),9.00,"35,985","3,619",yes
+Synthetic Big (Kimi-K3),90.00,"3,538","3,804",no
+"ChatGPT Pro $200 (GPT-5.5, 20x)",200.00,"10,560","3,980",yes
+"ChatGPT Pro $100 (GPT-5.4, 5x)",100.00,"3,520","3,980",no
+Synthetic Go (DeepSeek-V4.1-Flash-1017),9.00,"13,291","4,280",yes
+Synthetic Standard (GLM-5.3),30.00,"4,064","4,927",no
+OpenCode Go (GPT-5.6 Luna),10.00,"10,250","4,975",yes
+"ChatGPT Pro $100 (GPT-5.6 Terra, 5x)",100.00,"4,400","4,975",no
+OpenCode Go (DeepSeek V4 Flash),10.00,"37,800","5,184",yes
+"ChatGPT Pro $200 (GPT-5.6 Sol, 20x)",200.00,"7,040","5,236",yes
+OpenCode Go (MiMo-V2.5),10.00,"150,400","6,949",yes
+Synthetic Go (gpt-oss-120b),9.00,"35,985","7,779",yes
+Synthetic Go (GLM-5.3-Flash),9.00,"5,001","7,895",no
+"ChatGPT Pro $200 (GPT-5.4, 20x)",200.00,"14,080","7,960",yes
+"ChatGPT Pro $200 (GPT-5.6 Terra, 20x)",200.00,"17,600","9,950",yes
+ChatGPT Plus (GPT-5.6 Luna),20.00,"8,800","9,950",no
+Synthetic Big (Qwen3.8-27B),90.00,"19,236","10,124",yes
+Synthetic Go (DeepSeek-V4.1-Flash),9.00,"13,291","11,194",yes
+Z.ai Pro (GLM-5.3 benchmark),72.00,"15,276","11,825",yes
+Synthetic Standard (GLM-4.7-Flash),30.00,"119,952","12,063",yes
+"ChatGPT Pro $100 (GPT-5.4-mini, 5x)",100.00,"10,560","13,266",no
+Synthetic Standard (DeepSeek-V4.1-Flash-1017),30.00,"44,306","14,265",yes
+Synthetic Big (GLM-5.3),90.00,"12,193","14,781",no
+Synthetic Standard (gpt-oss-120b),30.00,"119,952","25,929",yes
+Z.ai Max (GLM-5.3 benchmark),160.00,"35,644","26,277",yes
+Synthetic Standard (GLM-5.3-Flash),30.00,"16,671","26,316",no
+"ChatGPT Pro $200 (GPT-5.4-mini, 20x)",200.00,"42,240","26,532",yes
+Synthetic Big (GLM-4.7-Flash),90.00,"359,856","36,188",yes
+Synthetic Standard (DeepSeek-V4.1-Flash),30.00,"44,306","37,313",yes
+Synthetic Big (DeepSeek-V4.1-Flash-1017),90.00,"132,919","42,796",yes
+"ChatGPT Pro $100 (GPT-5.6 Luna, 5x)",100.00,"44,000","49,751",no
+Synthetic Big (gpt-oss-120b),90.00,"359,856","77,787",yes
+Synthetic Big (GLM-5.3-Flash),90.00,"50,013","78,947",no
+"ChatGPT Pro $200 (GPT-5.6 Luna, 20x)",200.00,"176,000","99,502",yes
+Synthetic Big (DeepSeek-V4.1-Flash),90.00,"132,919","111,940",yes
+StepFun Flash Max,99.00,"142,146",,
+Regolo Scale,352.00,"72,131",,
+Synthetic Big (Nemotron-3-Super-120B),90.00,"47,593",,
+Kimi Vivace,199.00,"42,240",,
+Regolo Pro,186.00,"36,065",,
+StepFun Flash Pro,29.00,"28,429",,
+Kimi Allegro,99.00,"28,160",,
+Regolo Boost,98.00,"18,032",,
+Kimi Allegretto,39.00,"17,600",,
+Synthetic Standard (Nemotron-3-Super-120B),30.00,"15,864",,
+Kimi Moderato,19.00,"10,560",,
+DevPass Max,179.00,"8,905",,
+Regolo Core,43.00,"7,213",,
+Charm Hyper Shred Animal,200.00,"6,567",,
+StepFun Flash Plus,9.99,"5,686",,
+GitHub Copilot Max,100.00,"4,975",,
+Synthetic Go (Nemotron-3-Super-120B),9.00,"4,759",,
+DevPass Pro,79.00,"3,930",,
+Charm Hyper Shred Nitro,100.00,"3,776",,
+Charm Hyper Shred Energy,50.00,"2,189",,
+GitHub Copilot Pro+,39.00,"1,741",,
+DevPass Lite,29.00,"1,443",,
+StepFun Flash Mini,6.99,"1,421",,
+Charm Hyper Shred Classic,20.00,"1,368",,
+Charm Hyper Shred Diet,10.00,985,,
+OpenCode Go (Qwen3.8 Max),10.00,810,,
+Baidu Comate Personal Flagship,41.53,688,,
+GitHub Copilot Pro,10.00,373,,
+routing.run Basic,10.00,249,,
+Baidu Comate Personal Professional,13.89,190,,

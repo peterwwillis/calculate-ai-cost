@@ -9,7 +9,6 @@ import csv
 import json
 import os
 import re
-import statistics
 
 # Inputs and outputs live at the repo root regardless of the caller's cwd.
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -150,8 +149,9 @@ def subscription_ranking(rows, fields, label, allow_published_fallback, outfile,
     """Generic subscription value ranking.
 
     fields: dict with keys req/cpr/tok pointing at parent-CSV column names.
-    Ranks paid plans by tokens-per-$ (fallback requests-per-$), lists free
-    tiers and unrankable plans separately.
+    Ranks paid plans by Value per $ descending (tokens per $, or requests
+    per $ when only a published request quota exists), lists free tiers and
+    unrankable plans separately.
     """
     subs = [r for r in rows if r[COL["type"]] == "Subscription"]
     ranked, free, unranked = [], [], []
@@ -189,9 +189,7 @@ def subscription_ranking(rows, fields, label, allow_published_fallback, outfile,
             unranked.append(row)
 
     def value_key(row):
-        if row["Tokens per $"]:
-            return (0, -row["Tokens per $"])
-        return (1, -(row["Requests per $"] or 0))
+        return -(row["Tokens per $"] or row["Requests per $"] or 0)
 
     ranked.sort(key=value_key)
     free.sort(key=lambda r: -(r["Monthly Requests"] or 0))
@@ -212,29 +210,26 @@ def subscription_ranking(rows, fields, label, allow_published_fallback, outfile,
     def base_row(row, solution_suffix=""):
         tokens_per_dollar = row.get("Tokens per $")
         requests_per_dollar = row.get("Requests per $")
+        value = tokens_per_dollar or requests_per_dollar
         return {
             "Solution": row["Solution"] + solution_suffix,
-            "Provider": row["Provider"],
             "Monthly Cost ($)": f"{row['Monthly Cost ($)']:.2f}",
             "Value Metric": (
                 f"{metric_label_prefix}tokens per $" if tokens_per_dollar
                 else f"{metric_label_prefix}requests per $" if requests_per_dollar
                 else ""
             ),
-            "Tokens per $": f"{tokens_per_dollar:,.0f}" if tokens_per_dollar else "",
-            "Requests per $": f"{requests_per_dollar:,.1f}" if requests_per_dollar else "",
+            "Value per $": (
+                f"{tokens_per_dollar:,.0f}" if tokens_per_dollar
+                else f"{requests_per_dollar:,.1f}" if requests_per_dollar
+                else ""
+            ),
             "Value vs Best (x)": (
                 f"{tokens_per_dollar / best_tokens:.2f}" if tokens_per_dollar and best_tokens
                 else f"{requests_per_dollar / best_requests:.2f}" if requests_per_dollar and best_requests
                 else ""
             ),
             "Best Deal for Provider": "",
-            "Estimate": row["Estimate"],
-            "Quota Basis": row["Quota Basis"],
-            "Monthly Requests": f"{row['Monthly Requests']:,.0f}" if row["Monthly Requests"] else "",
-            "Cost per Request ($)": f"{row['Cost per Request ($)']:.6f}" if row["Cost per Request ($)"] else "",
-            "Monthly Tokens": f"{row['Monthly Tokens']:,.0f}" if row["Monthly Tokens"] else "",
-            "Notes": row["Notes"],
         }
 
     out = []
@@ -252,10 +247,8 @@ def subscription_ranking(rows, fields, label, allow_published_fallback, outfile,
         out.append(base_row(row, " [not rankable]"))
 
     header = [
-        "Rank", "Solution", "Provider", "Monthly Cost ($)", "Value Metric",
-        "Tokens per $", "Requests per $", "Value vs Best (x)",
-        "Best Deal for Provider", "Estimate", "Quota Basis",
-        "Monthly Requests", "Cost per Request ($)", "Monthly Tokens", "Notes",
+        "Rank", "Solution", "Monthly Cost ($)", "Value Metric",
+        "Value per $", "Value vs Best (x)", "Best Deal for Provider",
     ]
     path = write_report(outfile, header, out)
     return path, len(ranked), len(free), len(unranked)
@@ -289,7 +282,13 @@ def model_value_ranking(rows, outfile):
         groups.setdefault(key, []).append(r)
 
     out = []
-    for key in sorted(groups):
+    # groups ordered by their cheapest offering, offerings by cost per request
+    def group_best_cpr(group):
+        vals = [fnum(r[COL["pub_cpr"]]) for r in group
+                if fnum(r[COL["pub_cpr"]]) and fnum(r[COL["pub_cpr"]]) > 0]
+        return min(vals) if vals else float("inf")
+
+    for key in sorted(groups, key=lambda k: (group_best_cpr(groups[k]), k)):
         group = groups[key]
         # decision-useful groups only: at least one subscription offering
         if not any(r[COL["type"]] == "Subscription" for r in group) or len(group) < 2:
@@ -308,11 +307,8 @@ def model_value_ranking(rows, outfile):
                     "Type": "Subscription",
                     "Offering": r[COL["solution"]],
                     "Monthly Cost ($)": cost,
-                    "Included Monthly Requests": fnum(r[COL["b_req"]]),
                     "Cost per Request ($)": cpr,
                     "Tokens per $": tps,
-                    "Worst-case Cost per Request ($)": fnum(r[COL["w_cpr"]]),
-                    "Notes": short_notes(r[COL["notes"]]),
                 })
             else:
                 cpr = fnum(r[COL["pub_cpr"]])
@@ -323,58 +319,36 @@ def model_value_ranking(rows, outfile):
                     "Type": "API",
                     "Offering": r[COL["solution"]],
                     "Monthly Cost ($)": None,
-                    "Included Monthly Requests": None,
                     "Cost per Request ($)": cpr,
                     "Tokens per $": BENCH_TOKENS_PER_REQUEST / cpr,
-                    "Worst-case Cost per Request ($)": None,
-                    "Notes": "pay-per-use API",
                 })
 
-        ranked_rows.sort(key=lambda x: -(x["Tokens per $"] or 0))
+        ranked_rows.sort(key=lambda x: x["Cost per Request ($)"] or 0)
         for i, rr in enumerate(ranked_rows, 1):
             out.append({
                 "Model": display,
                 "Rank in Model": i,
-                "Provider": rr["Provider"],
                 "Type": rr["Type"],
                 "Offering": rr["Offering"],
                 "Monthly Cost ($)": f"{rr['Monthly Cost ($)']:.2f}" if rr["Monthly Cost ($)"] is not None else "",
-                "Included Monthly Requests": f"{rr['Included Monthly Requests']:,.0f}" if rr["Included Monthly Requests"] else "",
                 "Cost per Request ($)": f"{rr['Cost per Request ($)']:.6f}" if rr["Cost per Request ($)"] else "",
-                "Tokens per $": f"{rr['Tokens per $']:,.0f}" if rr["Tokens per $"] else "",
                 "Best for Model": "yes" if i == 1 else "",
-                "Worst-case Cost per Request ($)": f"{rr['Worst-case Cost per Request ($)']:.6f}" if rr["Worst-case Cost per Request ($)"] else "",
-                "Notes": rr["Notes"],
             })
 
     header = [
-        "Model", "Rank in Model", "Provider", "Type", "Offering",
-        "Monthly Cost ($)", "Included Monthly Requests", "Cost per Request ($)",
-        "Tokens per $", "Best for Model", "Worst-case Cost per Request ($)", "Notes",
+        "Model", "Rank in Model", "Type", "Offering",
+        "Monthly Cost ($)", "Cost per Request ($)", "Best for Model",
     ]
     models = len({r["Model"] for r in out})
     path = write_report(outfile, header, out)
     return path, len(out), models
 
 
-def cheapest_api_refs(api_rows):
-    """Cheapest and median API cost per request over usable API rows."""
-    cprs = [(fnum(r[COL["pub_cpr"]]), r) for r in api_rows
-            if fnum(r[COL["pub_cpr"]]) and fnum(r[COL["pub_cpr"]]) > 0]
-    if not cprs:
-        return None, None, None
-    cprs.sort(key=lambda x: x[0])
-    cheapest = cprs[0][1]
-    median = statistics.median(c for c, _ in cprs)
-    return cheapest, median, len(cprs)
-
-
 def break_even_report(rows, model_groups, outfile):
-    """Report: at what monthly usage does a subscription beat paying API?"""
-    api_rows = [r for r in rows if r[COL["type"]] == "API"]
-    cheapest, median_cpr, _ = cheapest_api_refs(api_rows)
-    cheapest_cpr = fnum(cheapest[COL["pub_cpr"]]) if cheapest else None
+    """Report: at what monthly usage does a subscription beat paying API?
 
+    Reference is the cheapest API offering of the same model.
+    """
     out = []
     for r in rows:
         if r[COL["type"]] != "Subscription":
@@ -387,73 +361,50 @@ def break_even_report(rows, model_groups, outfile):
 
         row = {
             "Solution": r[COL["solution"]],
-            "Provider": provider_of(r[COL["solution"]]),
             "Monthly Cost ($)": cost,
             "Plan Capacity (Benchmark Requests/mo)": n_plan,
-            "Benchmark Cost per Request ($)": cpr,
-            "Notes": short_notes(r[COL["notes"]]),
+            "Break-even Requests vs Same-model API": None,
+            "Beats Same-model API at Full Capacity": "",
         }
 
-        for ref_name, ref_row, ref_cpr in (
-            ("Cheapest API", cheapest, cheapest_cpr),
-            ("Median API", None, median_cpr),
-        ):
-            if not ref_cpr or ref_cpr <= 0:
-                continue
-            break_even = cost / ref_cpr
-            row[f"{ref_name} Cost per Request ($)"] = ref_cpr
-            row[f"Break-even Requests vs {ref_name}"] = break_even
-            row[f"Beats {ref_name} at Full Capacity"] = "yes" if n_plan > break_even else "no"
-
         # same-model API comparison via normalized model groups
-        same_cpr = same_name = None
         key = sub_model_key(r, {k for k in model_groups})
         if key and key in model_groups:
             api_cprs = [
-                (fnum(ar[COL["pub_cpr"]]), ar[COL["solution"]])
+                fnum(ar[COL["pub_cpr"]])
                 for ar in model_groups[key]
                 if ar[COL["type"]] == "API"
                 and fnum(ar[COL["pub_cpr"]]) and fnum(ar[COL["pub_cpr"]]) > 0
             ]
             if api_cprs:
-                same_cpr, same_name = min(api_cprs)
-        if same_cpr:
-            break_even = cost / same_cpr
-            row["Same-model Cheapest API"] = same_name
-            row["Same-model API Cost per Request ($)"] = same_cpr
-            row["Break-even Requests vs Same-model API"] = break_even
-            row["Beats Same-model API at Full Capacity"] = "yes" if n_plan > break_even else "no"
+                break_even = cost / min(api_cprs)
+                row["Break-even Requests vs Same-model API"] = break_even
+                row["Beats Same-model API at Full Capacity"] = (
+                    "yes" if n_plan > break_even else "no")
 
         out.append(row)
 
-    out.sort(key=lambda r: r["Benchmark Cost per Request ($)"])
+    out.sort(key=lambda r: (
+        (0, r["Break-even Requests vs Same-model API"], -r["Plan Capacity (Benchmark Requests/mo)"])
+        if r["Break-even Requests vs Same-model API"] is not None
+        else (1, 0, -r["Plan Capacity (Benchmark Requests/mo)"])
+    ))
 
-    def fmt(row, key, dec):
-        v = row.get(key)
-        return f"{v:,.{dec}f}" if isinstance(v, (int, float)) else ""
-
-    header = ["Solution", "Provider", "Monthly Cost ($)",
-              "Plan Capacity (Benchmark Requests/mo)", "Benchmark Cost per Request ($)"]
-    for ref in ("Cheapest API", "Median API", "Same-model API"):
-        header += [f"{ref} Cost per Request ($)", f"Break-even Requests vs {ref}",
-                   f"Beats {ref} at Full Capacity"]
-    header += ["Notes"]
+    header = ["Solution", "Monthly Cost ($)",
+              "Plan Capacity (Benchmark Requests/mo)",
+              "Break-even Requests vs Same-model API",
+              "Beats Same-model API at Full Capacity"]
 
     out_rows = []
     for row in out:
-        rec = {
+        break_even = row["Break-even Requests vs Same-model API"]
+        out_rows.append({
             "Solution": row["Solution"],
-            "Provider": row["Provider"],
             "Monthly Cost ($)": f"{row['Monthly Cost ($)']:.2f}",
             "Plan Capacity (Benchmark Requests/mo)": f"{row['Plan Capacity (Benchmark Requests/mo)']:,.0f}",
-            "Benchmark Cost per Request ($)": f"{row['Benchmark Cost per Request ($)']:.6f}",
-        }
-        for ref in ("Cheapest API", "Median API", "Same-model API"):
-            rec[f"{ref} Cost per Request ($)"] = fmt(row, f"{ref} Cost per Request ($)", 6)
-            rec[f"Break-even Requests vs {ref}"] = fmt(row, f"Break-even Requests vs {ref}", 0)
-            rec[f"Beats {ref} at Full Capacity"] = row.get(f"Beats {ref} at Full Capacity", "")
-        rec["Notes"] = row["Notes"]
-        out_rows.append(rec)
+            "Break-even Requests vs Same-model API": f"{break_even:,.0f}" if break_even else "",
+            "Beats Same-model API at Full Capacity": row["Beats Same-model API at Full Capacity"],
+        })
 
     path = write_report(outfile, header, out_rows)
     return path, len(out_rows)
@@ -490,41 +441,34 @@ def budget_tiers_report(rows, outfile, tiers=(0, 10, 20, 50, 100, 200), top_n=3)
         tier_subs = sorted((s for s in subs if s["cost"] <= tier),
                            key=lambda s: -s["value"])[:top_n]
         tier_apis = sorted(apis, key=lambda a: a["cpr"])[:top_n]
-        for i, s in enumerate(tier_subs, 1):
+        for s in tier_subs:
             r = s["row"]
+            value = (s["tokens"] / s["cost"]) if s["tokens"] else (
+                (s["reqs"] / s["cost"]) if s["reqs"] else None)
             out.append({
                 "Budget ($)": tier,
                 "Kind": "Subscription",
-                "Rank in Tier": i,
                 "Solution": r[COL["solution"]],
                 "Monthly Cost ($)": f"{s['cost']:.2f}",
                 "Benchmark Monthly Tokens": f"{s['tokens']:,.0f}" if s["tokens"] is not None else "",
-                "Monthly Requests": f"{s['reqs']:,.0f}" if s["reqs"] is not None else "",
-                "Cost per Request ($)": f"{fnum(r[COL['b_cpr']]):.6f}" if fnum(r[COL['b_cpr']]) else "",
-                "Estimate": r[COL["estimate"]],
-                "Notes": short_notes(r[COL["notes"]]),
+                "Value per $": f"{value:,.0f}" if value else "",
             })
         if tier == 0:
             continue
-        for i, a in enumerate(tier_apis, 1):
+        for a in tier_apis:
             r = a["row"]
             capacity = tier / a["cpr"]
             out.append({
                 "Budget ($)": tier,
                 "Kind": "API (pay-per-use)",
-                "Rank in Tier": i,
                 "Solution": r[COL["solution"]],
                 "Monthly Cost ($)": f"{tier:.2f}",
                 "Benchmark Monthly Tokens": f"{capacity * BENCH_TOKENS_PER_REQUEST:,.0f}",
-                "Monthly Requests": f"{capacity:,.0f}",
-                "Cost per Request ($)": f"{a['cpr']:.6f}",
-                "Estimate": "no",
-                "Notes": short_notes(r[COL["notes"]], 60),
+                "Value per $": f"{BENCH_TOKENS_PER_REQUEST / a['cpr']:,.0f}",
             })
 
-    header = ["Budget ($)", "Kind", "Rank in Tier", "Solution", "Monthly Cost ($)",
-              "Benchmark Monthly Tokens", "Monthly Requests", "Cost per Request ($)",
-              "Estimate", "Notes"]
+    header = ["Budget ($)", "Kind", "Solution", "Monthly Cost ($)",
+              "Benchmark Monthly Tokens", "Value per $"]
     path = write_report(outfile, header, out)
     return path, len(out)
 
@@ -563,22 +507,17 @@ def best_case_ranking(rows, outfile):
             out.append({
                 "Type": "Subscription",
                 "Solution": r[COL["solution"]],
-                "Provider": provider_of(r[COL["solution"]]),
-                "Monthly Cost ($)": f"{cost:.2f}",
                 "Best-case Cost per Request ($)": f"{cpr:.6f}",
-                "Best-case Tokens per $": f"{(tokens / cost) if tokens else (BENCH_TOKENS_PER_REQUEST / cpr):,.0f}",
-                "Cache Price Source": "",
-                "Notes": short_notes(r[COL["notes"]]),
+                "Best-case vs 85% Benchmark (x)": "",
+                "_sort": (tokens / cost) if tokens else (BENCH_TOKENS_PER_REQUEST / cpr),
             })
             continue
 
         model = r[COL["model"]].strip()
         pricing = None
-        cache_source = ""
         if model in deepseek_direct:
             prompt, completion, cached = deepseek_direct[model]
             pricing = {"prompt": prompt, "completion": completion, "cached": cached}
-            cache_source = "published (direct)"
         elif model in cache_pricing:
             p = cache_pricing[model]
             try:
@@ -589,12 +528,7 @@ def best_case_ranking(rows, outfile):
             if prompt <= 0 or completion <= 0:
                 continue
             cached_raw = p.get("input_cache_read")
-            if cached_raw:
-                cached = float(cached_raw)
-                cache_source = "published"
-            else:
-                cached = prompt * 0.5
-                cache_source = "assumed 0.5x prompt"
+            cached = float(cached_raw) if cached_raw else prompt * 0.5
             pricing = {"prompt": prompt, "completion": completion, "cached": cached}
         else:
             continue
@@ -607,27 +541,17 @@ def best_case_ranking(rows, outfile):
         out.append({
             "Type": "API",
             "Solution": r[COL["solution"]],
-            "Provider": model.split("/")[0] if "/" in model else "Direct",
-            "Monthly Cost ($)": "",
             "Best-case Cost per Request ($)": f"{best_cpr:.6f}",
-            "Best-case Tokens per $": f"{BENCH_TOKENS_PER_REQUEST / best_cpr:,.0f}",
             "Best-case vs 85% Benchmark (x)": f"{improvement:.2f}" if improvement else "",
-            "Cache Price Source": cache_source,
-            "Notes": "API with 100% cache-hit benchmark request",
+            "_sort": BENCH_TOKENS_PER_REQUEST / best_cpr,
         })
 
-    def sort_key(row):
-        try:
-            return -float(row["Best-case Tokens per $"].replace(",", ""))
-        except ValueError:
-            return 0
-
-    out.sort(key=sort_key)
+    out.sort(key=lambda r: -r["_sort"])
     for i, row in enumerate(out, 1):
         row["Rank"] = i
-    header = ["Rank", "Type", "Solution", "Provider", "Monthly Cost ($)",
-              "Best-case Cost per Request ($)", "Best-case Tokens per $",
-              "Best-case vs 85% Benchmark (x)", "Cache Price Source", "Notes"]
+        del row["_sort"]
+    header = ["Rank", "Type", "Solution",
+              "Best-case Cost per Request ($)", "Best-case vs 85% Benchmark (x)"]
     path = write_report(outfile, header, out)
     return path, len(out)
 
@@ -664,26 +588,16 @@ def rate_limit_bottlenecks_report(rows, outfile):
         sustained = min(paces.values()) if paces else None
         out.append({
             "Solution": r[COL["solution"]],
-            "Provider": provider_of(r[COL["solution"]]),
             "Monthly Cost ($)": f"{fnum(r[COL['cost']]):.2f}",
             "Binding Limit (monthly capacity)": binding,
             "Binding Monthly Capacity": f"{present[binding]:,.0f}",
-            "5-hour Cap": f"{cap5:,.0f}" if cap5 else "",
-            "Weekly Cap": f"{capw:,.0f}" if capw else "",
-            "Monthly Cap": f"{capm:,.0f}" if capm else "",
-            "Daily Cap": f"{capd:,.0f}" if capd else "",
-            "Binding Pace Constraint": min(paces, key=paces.get) if paces else "",
             "Sustained Requests per Workday": f"{sustained:,.1f}" if sustained else "",
-            "Estimate": r[COL["estimate"]],
-            "Notes": short_notes(r[COL["notes"]]),
         })
 
     out.sort(key=lambda r: -float(r["Sustained Requests per Workday"].replace(",", "") or 0))
-    header = ["Solution", "Provider", "Monthly Cost ($)",
+    header = ["Solution", "Monthly Cost ($)",
               "Binding Limit (monthly capacity)", "Binding Monthly Capacity",
-              "5-hour Cap", "Weekly Cap", "Monthly Cap", "Daily Cap",
-              "Binding Pace Constraint", "Sustained Requests per Workday",
-              "Estimate", "Notes"]
+              "Sustained Requests per Workday"]
     path = write_report(outfile, header, out)
     return path, len(out)
 

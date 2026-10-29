@@ -1,68 +1,68 @@
-Solution,Provider,Monthly Cost ($),Binding Limit (monthly capacity),Binding Monthly Capacity,5-hour Cap,Weekly Cap,Monthly Cap,Daily Cap,Binding Pace Constraint,Sustained Requests per Workday,Estimate,Notes
-Awan LLM Pro (small models),Awan LLM,20.00,Daily,"1,760,000",,,,"1,760,000",Daily,"80,000.0",no,Small-model quota; 100 requests/minute
-Awan LLM Pro (medium models),Awan LLM,20.00,Daily,"880,000",,,,"880,000",Daily,"40,000.0",no,Medium-model quota; 100 requests/minute
-Awan LLM Pro (large models),Awan LLM,20.00,Daily,"660,000",,,,"660,000",Daily,"30,000.0",no,Large-model quota; 100 requests/minute
-Awan LLM Plus (small models),Awan LLM,10.00,Daily,"220,000",,,,"220,000",Daily,"10,000.0",no,Small-model quota; 50 requests/minute
-"ChatGPT Pro $200 (GPT-5.6 Luna, 20x)",ChatGPT,200.00,5-hour,"176,000","176,000",,,,5-hour,"8,000.0",yes,"Published range: 5,000-40,000 local messages per 5h"
-OpenCode Go (MiMo-V2.5),OpenCode,10.00,Monthly,"150,400","1,059,520","330,880","150,400",,Monthly,"6,836.4",yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-Awan LLM Plus (medium models),Awan LLM,10.00,Daily,"132,000",,,,"132,000",Daily,"6,000.0",no,Medium-model quota; 50 requests/minute
-BytePlus Pro,BytePlus,50.00,Monthly,"120,000","334,400","264,000","120,000",,Monthly,"5,454.5",no,Current Coding Plan quota; approximately 5x Lite
-Awan LLM Core (small models),Awan LLM,5.00,Daily,"110,000",,,,"110,000",Daily,"5,000.0",no,Small-model quota; 20 requests/minute
-Alibaba Cloud Studio Pro,Alibaba Cloud,50.00,Monthly,"90,000","211,200","198,000","90,000",,Monthly,"4,090.9",no,Each query may consume multiple model calls; Lite is no longer available to new subscribers
-Awan LLM Core (medium models),Awan LLM,5.00,Daily,"66,000",,,,"66,000",Daily,"3,000.0",no,Medium-model quota; 20 requests/minute
-Awan LLM Plus (large models),Awan LLM,10.00,Daily,"44,000",,,,"44,000",Daily,"2,000.0",no,Large-model quota; 50 requests/minute
-"ChatGPT Pro $100 (GPT-5.6 Luna, 5x)",ChatGPT,100.00,5-hour,"44,000","44,000",,,,5-hour,"2,000.0",yes,"Published range: 1,250-10,000 local messages per 5h"
-Kimi Vivace,Kimi,199.00,5-hour,"42,240","42,240",,,,5-hour,"1,920.0",yes,Approximate upper-tier Kimi Code estimate; 720 shared monthly agent credits; quota is shared with Kimi member…
-"ChatGPT Pro $200 (GPT-5.4-mini, 20x)",ChatGPT,200.00,5-hour,"42,240","42,240",,,,5-hour,"1,920.0",yes,"Published range: 1,200-7,000 local messages per 5h"
-OpenCode Go (DeepSeek V4 Flash),OpenCode,10.00,Monthly,"37,800","267,520","83,160","37,800",,Monthly,"1,718.2",yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-Z.ai Max (GLM-5.3 benchmark),Z.ai,160.00,Weekly,"35,644","57,024","35,644",,,Weekly,"1,620.2",yes,"28,000/140,000 credits; request estimate uses GLM-5.3 and peak multipliers"
-Kimi Allegro,Kimi,99.00,5-hour,"28,160","28,160",,,,5-hour,"1,280.0",yes,Approximate Kimi Code estimate; 360 shared monthly agent credits; quota is shared with Kimi membership
-Charm Hyper Shred Animal,Charm Hyper,200.00,5-hour,"24,640","24,640",,,,5-hour,"1,120.0",yes,"$200/month; 1,200 Hypercredits/week (≈$60.00 inference/week); 700 credits per 5-hour window; 12 concurrent re…"
-BytePlus Lite,BytePlus,10.00,Monthly,"24,000","66,880","52,800","24,000",,Monthly,"1,090.9",no,Current Coding Plan quota; approximately 5-15 model calls per user prompt
-OpenRouter Free ($10+ credits),OpenRouter,0.00,Daily,"22,000",,,,"22,000",Daily,"1,000.0",no,Free model variants; requires at least $10 lifetime credits
-OpenCode Go (Qwen3.7 Plus),OpenCode,10.00,Monthly,"21,600","151,360","47,520","21,600",,Monthly,981.8,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-OpenCode Go (Hy3),OpenCode,10.00,Monthly,"21,500","151,360","47,300","21,500",,Monthly,977.3,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-Kimi Allegretto,Kimi,39.00,5-hour,"17,600","17,600",,,,5-hour,800.0,yes,Approximate Kimi Code estimate; 150 shared monthly agent credits; quota is shared with Kimi membership
-"ChatGPT Pro $200 (GPT-5.6 Terra, 20x)",ChatGPT,200.00,5-hour,"17,600","17,600",,,,5-hour,800.0,yes,"Published range: 500-4,000 local messages per 5h"
-OpenCode Go (MiniMax M2.7),OpenCode,10.00,Monthly,"17,000","119,680","37,400","17,000",,Monthly,772.7,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-OpenCode Go (MiMo-V2.5-Pro),OpenCode,10.00,Monthly,"16,300","114,400","35,860","16,300",,Monthly,740.9,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-OpenCode Go (Qwen3.6 Plus),OpenCode,10.00,Monthly,"16,300","116,160","36,080","16,300",,Monthly,740.9,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-OpenCode Go (MiniMax M3),OpenCode,10.00,Monthly,"16,000","112,640","35,200","16,000",,Monthly,727.3,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-Z.ai Pro (GLM-5.3 benchmark),Z.ai,72.00,Weekly,"15,276","24,428","15,276",,,Weekly,694.4,yes,"12,000/60,000 credits; request estimate uses GLM-5.3 and peak multipliers"
-"ChatGPT Pro $200 (GPT-5.4, 20x)",ChatGPT,200.00,5-hour,"14,080","14,080",,,,5-hour,640.0,yes,"Published range: 400-2,000 local messages per 5h"
-Charm Hyper Shred Nitro,Charm Hyper,100.00,5-hour,"14,080","14,080",,,,5-hour,640.0,yes,$100/month; 690 Hypercredits/week (≈$34.50 inference/week); 400 credits per 5-hour window; 8 concurrent reque…
-Kimi Moderato,Kimi,19.00,5-hour,"10,560","10,560",,,,5-hour,480.0,yes,"Approximate lower-tier Kimi Code estimate; 60 shared monthly agent credits; Code docs publish roughly 300-1,2…"
-"ChatGPT Pro $100 (GPT-5.4-mini, 5x)",ChatGPT,100.00,5-hour,"10,560","10,560",,,,5-hour,480.0,yes,"Published range: 300-1,750 local messages per 5h"
-"ChatGPT Pro $200 (GPT-5.5, 20x)",ChatGPT,200.00,5-hour,"10,560","10,560",,,,5-hour,480.0,yes,"Published range: 300-1,600 local messages per 5h"
-OpenCode Go (GPT-5.6 Luna),OpenCode,10.00,Monthly,"10,250","72,160","22,440","10,250",,Monthly,465.9,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-ChatGPT Plus (GPT-5.6 Luna),ChatGPT,20.00,5-hour,"8,800","8,800",,,,5-hour,400.0,yes,"Published range: 250-2,000 local messages per 5h"
-Charm Hyper Shred Energy,Charm Hyper,50.00,5-hour,"8,800","8,800",,,,5-hour,400.0,yes,$50/month; 400 Hypercredits/week (≈$20.00 inference/week); 250 credits per 5-hour window; 4 concurrent reques…
-"ChatGPT Pro $200 (GPT-5.6 Sol, 20x)",ChatGPT,200.00,5-hour,"7,040","7,040",,,,5-hour,320.0,yes,"Published range: 200-2,000 local messages per 5h"
-OpenCode Go (Kimi K2.7 Code),OpenCode,10.00,Monthly,"6,750","47,520","14,872","6,750",,Monthly,306.8,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-OpenCode Go (Kimi K2.6),OpenCode,10.00,Monthly,"5,750","40,480","12,672","5,750",,Monthly,261.4,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-Charm Hyper Shred Classic,Charm Hyper,20.00,5-hour,"5,280","5,280",,,,5-hour,240.0,yes,$20/month; 250 Hypercredits/week (≈$12.50 inference/week); 150 credits per 5-hour window; 3 concurrent reques…
-OpenCode Go (DeepSeek V4 Pro),OpenCode,10.00,Monthly,"5,200","36,960","11,440","5,200",,Monthly,236.4,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-Awan LLM Lite (small models),Awan LLM,0.00,Daily,"4,400",,,,"4,400",Daily,200.0,no,Free tier; small-model quota
-"ChatGPT Pro $100 (GPT-5.6 Terra, 5x)",ChatGPT,100.00,5-hour,"4,400","4,400",,,,5-hour,200.0,yes,"Published range: 125-1,000 local messages per 5h"
-OpenCode Go (GLM-5.1),OpenCode,10.00,Monthly,"4,300","30,976","9,460","4,300",,Monthly,195.5,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-OpenCode Go (GLM-5.2),OpenCode,10.00,Monthly,"4,300","30,976","9,460","4,300",,Monthly,195.5,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-Charm Hyper Shred Diet,Charm Hyper,10.00,5-hour,"3,520","3,520",,,,5-hour,160.0,yes,$10/month; 180 Hypercredits/week (≈$9.00 inference/week); 100 credits per 5-hour window; 2 concurrent request…
-"ChatGPT Pro $100 (GPT-5.4, 5x)",ChatGPT,100.00,5-hour,"3,520","3,520",,,,5-hour,160.0,yes,Published range: 100-500 local messages per 5h
-"ChatGPT Pro $100 (GPT-5.5, 5x)",ChatGPT,100.00,5-hour,"2,640","2,640",,,,5-hour,120.0,yes,Published range: 75-400 local messages per 5h
-Z.ai Lite (GLM-5.3 benchmark),Z.ai,18.00,Weekly,"2,543","4,048","2,543",,,Weekly,115.6,yes,"2,000/10,000 credits; request estimate uses GLM-5.3 and peak multipliers"
-ChatGPT Plus (GPT-5.4-mini),ChatGPT,20.00,5-hour,"2,112","2,112",,,,5-hour,96.0,yes,Published range: 60-350 local messages per 5h
-"ChatGPT Pro $100 (GPT-5.6 Sol, 5x)",ChatGPT,100.00,5-hour,"1,760","1,760",,,,5-hour,80.0,yes,Published range: 50-500 local messages per 5h
-OpenCode Go (Qwen3.7 Max),OpenCode,10.00,Monthly,"1,690","11,968","3,696","1,690",,Monthly,76.8,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-OpenRouter Free,OpenRouter,0.00,Daily,"1,100",,,,"1,100",Daily,50.0,no,Free model variants; under $10 lifetime credits
-OpenCode Go (GLM-5.3),OpenCode,10.00,Monthly,"1,080","7,744","2,376","1,080",,Monthly,49.1,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-ChatGPT Plus (GPT-5.6 Terra),ChatGPT,20.00,5-hour,880,880,,,,5-hour,40.0,yes,Published range: 25-200 local messages per 5h
-OpenCode Go (Qwen3.8 Max),OpenCode,10.00,Monthly,810,"5,632","1,760",810,,Monthly,36.8,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-ChatGPT Plus (GPT-5.4),ChatGPT,20.00,5-hour,704,704,,,,5-hour,32.0,yes,Published range: 20-100 local messages per 5h
-OpenCode Go (Grok 4.5),OpenCode,10.00,Monthly,600,"4,224","1,320",600,,Monthly,27.3,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-ChatGPT Plus (GPT-5.5),ChatGPT,20.00,5-hour,528,528,,,,5-hour,24.0,yes,Published range: 15-80 local messages per 5h
-OpenCode Go (Kimi K3),OpenCode,10.00,Monthly,490,"3,872","1,100",490,,Monthly,22.3,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
-ChatGPT Plus (GPT-5.6 Sol),ChatGPT,20.00,5-hour,352,352,,,,5-hour,16.0,yes,Published range: 10-100 local messages per 5h
-Awan LLM Lite (large models),Awan LLM,0.00,Daily,220,,,,220,Daily,10.0,no,Free tier; large-model quota
-Awan LLM Lite (medium models),Awan LLM,0.00,Daily,220,,,,220,Daily,10.0,no,Free tier; medium-model quota
-Awan LLM Core (large models),Awan LLM,5.00,Daily,220,,,,220,Daily,10.0,no,Large-model quota; 20 requests/minute
-GitHub Copilot Free,GitHub Copilot,0.00,Monthly,50,,,50,,Monthly,2.3,no,"50 chat/agent requests per month; 2,000 completions are separate"
+Solution,Monthly Cost ($),Binding Limit (monthly capacity),Binding Monthly Capacity,Sustained Requests per Workday
+Awan LLM Pro (small models),20.00,Daily,"1,760,000","80,000.0"
+Awan LLM Pro (medium models),20.00,Daily,"880,000","40,000.0"
+Awan LLM Pro (large models),20.00,Daily,"660,000","30,000.0"
+Awan LLM Plus (small models),10.00,Daily,"220,000","10,000.0"
+"ChatGPT Pro $200 (GPT-5.6 Luna, 20x)",200.00,5-hour,"176,000","8,000.0"
+OpenCode Go (MiMo-V2.5),10.00,Monthly,"150,400","6,836.4"
+Awan LLM Plus (medium models),10.00,Daily,"132,000","6,000.0"
+BytePlus Pro,50.00,Monthly,"120,000","5,454.5"
+Awan LLM Core (small models),5.00,Daily,"110,000","5,000.0"
+Alibaba Cloud Studio Pro,50.00,Monthly,"90,000","4,090.9"
+Awan LLM Core (medium models),5.00,Daily,"66,000","3,000.0"
+Awan LLM Plus (large models),10.00,Daily,"44,000","2,000.0"
+"ChatGPT Pro $100 (GPT-5.6 Luna, 5x)",100.00,5-hour,"44,000","2,000.0"
+Kimi Vivace,199.00,5-hour,"42,240","1,920.0"
+"ChatGPT Pro $200 (GPT-5.4-mini, 20x)",200.00,5-hour,"42,240","1,920.0"
+OpenCode Go (DeepSeek V4 Flash),10.00,Monthly,"37,800","1,718.2"
+Z.ai Max (GLM-5.3 benchmark),160.00,Weekly,"35,644","1,620.2"
+Kimi Allegro,99.00,5-hour,"28,160","1,280.0"
+Charm Hyper Shred Animal,200.00,5-hour,"24,640","1,120.0"
+BytePlus Lite,10.00,Monthly,"24,000","1,090.9"
+OpenRouter Free ($10+ credits),0.00,Daily,"22,000","1,000.0"
+OpenCode Go (Qwen3.7 Plus),10.00,Monthly,"21,600",981.8
+OpenCode Go (Hy3),10.00,Monthly,"21,500",977.3
+Kimi Allegretto,39.00,5-hour,"17,600",800.0
+"ChatGPT Pro $200 (GPT-5.6 Terra, 20x)",200.00,5-hour,"17,600",800.0
+OpenCode Go (MiniMax M2.7),10.00,Monthly,"17,000",772.7
+OpenCode Go (MiMo-V2.5-Pro),10.00,Monthly,"16,300",740.9
+OpenCode Go (Qwen3.6 Plus),10.00,Monthly,"16,300",740.9
+OpenCode Go (MiniMax M3),10.00,Monthly,"16,000",727.3
+Z.ai Pro (GLM-5.3 benchmark),72.00,Weekly,"15,276",694.4
+"ChatGPT Pro $200 (GPT-5.4, 20x)",200.00,5-hour,"14,080",640.0
+Charm Hyper Shred Nitro,100.00,5-hour,"14,080",640.0
+Kimi Moderato,19.00,5-hour,"10,560",480.0
+"ChatGPT Pro $100 (GPT-5.4-mini, 5x)",100.00,5-hour,"10,560",480.0
+"ChatGPT Pro $200 (GPT-5.5, 20x)",200.00,5-hour,"10,560",480.0
+OpenCode Go (GPT-5.6 Luna),10.00,Monthly,"10,250",465.9
+ChatGPT Plus (GPT-5.6 Luna),20.00,5-hour,"8,800",400.0
+Charm Hyper Shred Energy,50.00,5-hour,"8,800",400.0
+"ChatGPT Pro $200 (GPT-5.6 Sol, 20x)",200.00,5-hour,"7,040",320.0
+OpenCode Go (Kimi K2.7 Code),10.00,Monthly,"6,750",306.8
+OpenCode Go (Kimi K2.6),10.00,Monthly,"5,750",261.4
+Charm Hyper Shred Classic,20.00,5-hour,"5,280",240.0
+OpenCode Go (DeepSeek V4 Pro),10.00,Monthly,"5,200",236.4
+Awan LLM Lite (small models),0.00,Daily,"4,400",200.0
+"ChatGPT Pro $100 (GPT-5.6 Terra, 5x)",100.00,5-hour,"4,400",200.0
+OpenCode Go (GLM-5.1),10.00,Monthly,"4,300",195.5
+OpenCode Go (GLM-5.2),10.00,Monthly,"4,300",195.5
+Charm Hyper Shred Diet,10.00,5-hour,"3,520",160.0
+"ChatGPT Pro $100 (GPT-5.4, 5x)",100.00,5-hour,"3,520",160.0
+"ChatGPT Pro $100 (GPT-5.5, 5x)",100.00,5-hour,"2,640",120.0
+Z.ai Lite (GLM-5.3 benchmark),18.00,Weekly,"2,543",115.6
+ChatGPT Plus (GPT-5.4-mini),20.00,5-hour,"2,112",96.0
+"ChatGPT Pro $100 (GPT-5.6 Sol, 5x)",100.00,5-hour,"1,760",80.0
+OpenCode Go (Qwen3.7 Max),10.00,Monthly,"1,690",76.8
+OpenRouter Free,0.00,Daily,"1,100",50.0
+OpenCode Go (GLM-5.3),10.00,Monthly,"1,080",49.1
+ChatGPT Plus (GPT-5.6 Terra),20.00,5-hour,880,40.0
+OpenCode Go (Qwen3.8 Max),10.00,Monthly,810,36.8
+ChatGPT Plus (GPT-5.4),20.00,5-hour,704,32.0
+OpenCode Go (Grok 4.5),10.00,Monthly,600,27.3
+ChatGPT Plus (GPT-5.5),20.00,5-hour,528,24.0
+OpenCode Go (Kimi K3),10.00,Monthly,490,22.3
+ChatGPT Plus (GPT-5.6 Sol),20.00,5-hour,352,16.0
+Awan LLM Lite (large models),0.00,Daily,220,10.0
+Awan LLM Lite (medium models),0.00,Daily,220,10.0
+Awan LLM Core (large models),5.00,Daily,220,10.0
+GitHub Copilot Free,0.00,Monthly,50,2.3
