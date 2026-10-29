@@ -1,6 +1,6 @@
 # AI Pricing Comparison
 
-Reviewed: **2026-08-17**
+Reviewed: **2025-11-24**
 
 This document records the current pricing and quota evidence used by `scripts/calculate.py`. The calculator distinguishes finite published request quotas from model-dependent benchmark estimates. See [README.md](../README.md) for the formulas and assumptions.
 
@@ -8,20 +8,19 @@ This document records the current pricing and quota evidence used by `scripts/ca
 
 ### OpenAI
 
-Prices below are per 1M tokens for short-context standard processing. The calculator's benchmark uses GPT-5.6 Terra with an 85% cache hit rate.
+Prices below are per 1M tokens for short-context standard processing. The calculator's benchmark uses GPT-6.1 Terra with an 85% cache hit rate.
 
 | Model | Input | Cached input | Output |
 | :--- | ---: | ---: | ---: |
-| GPT-5.6 Sol | $5.00 | $0.50 | $30.00 |
-| GPT-5.6 Terra | $2.00 | $0.20 | $12.00 |
-| GPT-5.6 Luna | $0.20 | $0.02 | $1.20 |
-| GPT-5.5 | $5.00 | $0.50 | $30.00 |
-| GPT-5.4 | $2.50 | $0.25 | $15.00 |
-| GPT-5.4 mini | $0.75 | $0.075 | $4.50 |
+| GPT-6.1 Sol | $2.00 | $0.10 | $10.00 |
+| GPT-6.1 Terra | $1.00 | $0.05 | $5.00 |
+| GPT-6.1 Luna | $0.20 | $0.02 | $1.20 |
+| GPT-6 Sol | $2.00 | $0.05 | $10.00 |
+| GPT-6 Astra | $2.50 | $0.25 | $12.00 |
 
-Fast mode is charged at a higher rate. Data-residency processing can add a 10% uplift for eligible models.
+Fast and Ultrafast modes are charged at a higher rate. Data-residency processing can add a 10% uplift for eligible models.
 
-Source: [OpenAI API pricing](https://developers.openai.com/api/docs/pricing).
+GPT-5.6 Sol, Terra, and Luna models have been retired from OpenAI's Codex. Source: [OpenAI API pricing](https://developers.openai.com/api/docs/pricing).
 
 ### Anthropic
 
@@ -57,18 +56,26 @@ OpenRouter model prices are intentionally not duplicated here. `calculate.py` re
 
 ### OpenAI ChatGPT and Codex
 
-ChatGPT and Codex share usage, credits, and five-hour windows. OpenAI publishes model-specific ranges rather than a universal request quota. The calculator uses the lower end of each range as a conservative benchmark estimate.
+ChatGPT and Codex share usage, credits, and five-hour windows. OpenAI publishes model-specific ranges rather than a universal request quota. The calculator uses the lower end of each range as a conservative benchmark estimate. OpenAI credits convert to dollar value using the following per-1M-token rates:
 
-| Plan | Monthly price | GPT-5.6 Sol | GPT-5.6 Terra | GPT-5.6 Luna |
-| :--- | ---: | ---: | ---: | ---: |
-| Go | $8 | Not included | Codex access varies | Default model |
-| Plus | $20 | 10-100/5h | 25-200/5h | 250-2,000/5h |
-| Pro 5x | $100 | 50-500/5h | 125-1,000/5h | 1,250-10,000/5h |
-| Pro 20x | $200 | 200-2,000/5h | 500-4,000/5h | 5,000-40,000/5h |
+| Model | Input (credits) | Cached input (credits) | Output (credits) |
+| :--- | ---: | ---: | ---: |
+| GPT-6 Astra | 250 | 25 | 1,250 |
+| GPT-6.1 Sol | 50 | 2.5 | 250 |
+| GPT-6.1 Terra | 25 | 1.25 | 125 |
+| GPT-6 Sol | 50 | 5 | 250 |
+| GPT-6 Luna | 2.5 | 0.25 | 12.5 |
 
-GPT-5.5, GPT-5.4, and GPT-5.4 mini remain in the calculator because OpenAI still documents their ranges. OpenAI describes the range as dependent on task size, context, reasoning, tools, and caching, so these are not guaranteed request counts.
+| Plan | Monthly price | GPT-6 Astra | GPT-6 Sol | GPT-6.1 Terra | GPT-6.1 Sol | GPT-6.1 Luna |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Go | $8 | Not included | Not included | Not included | Default model | Not included |
+| Plus | $20 | 5-45/5h | 15-150/5h | 35-285/5h | 15-160/5h | 350-3K/5h |
+| Pro ($100) | $100 | No limit | No limit | No limit | No limit | No limit |
+| Pro ($200) | $200 | No limit | No limit | No limit | No limit | No limit |
 
-Source: [Codex pricing and limits](https://developers.openai.com/codex/pricing), [GPT-5.6 in ChatGPT](https://help.openai.com/en/articles/11909943).
+OpenAI describes the five-hour range as dependent on task size, context, reasoning, tools, caching, and speed mode. The Pro plans do not publish a fixed request count and instead offer "5x" or "20x" Premium Pro capacity. Pro plans do not have five-hour limits.
+
+Source: [Codex pricing and limits](https://developers.openai.com/codex/pricing), [GPT-6 reference](https://openai.com/index/introducing-gpt-6-introducing-gpt-6-and-gpt-6-1a/).
 
 ### Claude
 

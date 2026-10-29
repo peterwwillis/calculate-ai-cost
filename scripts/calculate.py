@@ -27,7 +27,7 @@ CACHE_HIT_RATE = 0.85
 
 # Benchmark conversion for plans that publish credits or token allowances.
 # This is a current direct-API reference point, not a provider-specific quote.
-BENCHMARK_MODEL = "GPT-5.6 Terra"
+BENCHMARK_MODEL = "GPT-6.1 Terra"
 BENCHMARK_PROMPT_PRICE = 0.000002
 BENCHMARK_CACHED_PROMPT_PRICE = 0.0000002
 BENCHMARK_COMPLETION_PRICE = 0.000012
@@ -98,16 +98,22 @@ def get_subscriptions():
         {"name": "GitHub Copilot Pro+", "cost": 39.00, "benchmark_value_usd": 70.00, "quota_basis": "credit_allowance", "estimate": True, "source": "https://github.com/features/copilot/plans", "notes": "$70 monthly AI credits; request count varies by model and task"},
         {"name": "GitHub Copilot Max", "cost": 100.00, "benchmark_value_usd": 200.00, "quota_basis": "credit_allowance", "estimate": True, "source": "https://github.com/features/copilot/plans", "notes": "$200 monthly AI credits; request count varies by model and task"},
 
-        {"name": "ChatGPT Go", "cost": 8.00, "quota_basis": "variable_usage", "source": "https://developers.openai.com/codex/pricing", "notes": "GPT-5.6 Luna; no fixed Codex request count published"},
-        {"name": "ChatGPT Plus (GPT-5.6 Sol)", "cost": 20.00, "limit_per_5h": 10, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 10-100 local messages per 5h"},
-        {"name": "ChatGPT Plus (GPT-5.6 Terra)", "cost": 20.00, "limit_per_5h": 25, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 25-200 local messages per 5h"},
-        {"name": "ChatGPT Plus (GPT-5.6 Luna)", "cost": 20.00, "limit_per_5h": 250, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 250-2,000 local messages per 5h"},
-        {"name": "ChatGPT Pro $100 (GPT-5.6 Sol, 5x)", "cost": 100.00, "limit_per_5h": 50, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 50-500 local messages per 5h"},
-        {"name": "ChatGPT Pro $100 (GPT-5.6 Terra, 5x)", "cost": 100.00, "limit_per_5h": 125, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 125-1,000 local messages per 5h"},
-        {"name": "ChatGPT Pro $100 (GPT-5.6 Luna, 5x)", "cost": 100.00, "limit_per_5h": 1250, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 1,250-10,000 local messages per 5h"},
-        {"name": "ChatGPT Pro $200 (GPT-5.6 Sol, 20x)", "cost": 200.00, "limit_per_5h": 200, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 200-2,000 local messages per 5h"},
-        {"name": "ChatGPT Pro $200 (GPT-5.6 Terra, 20x)", "cost": 200.00, "limit_per_5h": 500, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 500-4,000 local messages per 5h"},
-        {"name": "ChatGPT Pro $200 (GPT-5.6 Luna, 20x)", "cost": 200.00, "limit_per_5h": 5000, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 5,000-40,000 local messages per 5h"},
+        {"name": "ChatGPT Go", "cost": 8.00, "quota_basis": "variable_usage", "source": "https://developers.openai.com/codex/pricing", "notes": "GPT-6 Luna at Standard speed in the desktop app, subject to rollout"},
+        {"name": "ChatGPT Plus (GPT-6 Sol)", "cost": 20.00, "limit_per_5h": 15, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 15-150 local messages per 5h"},
+        {"name": "ChatGPT Plus (GPT-6.1 Terra)", "cost": 20.00, "limit_per_5h": 35, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 35-285 local messages per 5h"},
+        {"name": "ChatGPT Plus (GPT-6.1 Sol)", "cost": 20.00, "limit_per_5h": 15, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 15-160 local messages per 5h"},
+        {"name": "ChatGPT Plus (GPT-6.1 Luna)", "cost": 20.00, "limit_per_5h": 350, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 350-3,000 local messages per 5h"},
+        {"name": "ChatGPT Plus (GPT-6 Astra)", "cost": 20.00, "limit_per_5h": 5, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 5-45 local messages per 5h"},
+        {"name": "ChatGPT Pro ($100) (GPT-6 Astra)", "cost": 100.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 5x Pro usage"},
+        {"name": "ChatGPT Pro ($100) (GPT-6 Sol)", "cost": 100.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 5x Pro usage"},
+        {"name": "ChatGPT Pro ($100) (GPT-6.1 Terra)", "cost": 100.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 5x Pro usage"},
+        {"name": "ChatGPT Pro ($100) (GPT-6.1 Sol)", "cost": 100.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 5x Pro usage"},
+        {"name": "ChatGPT Pro ($100) (GPT-6.1 Luna)", "cost": 100.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 5x Pro usage"},
+        {"name": "ChatGPT Pro ($200) (GPT-6 Astra)", "cost": 200.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 20x Pro usage"},
+        {"name": "ChatGPT Pro ($200) (GPT-6 Sol)", "cost": 200.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 20x Pro usage"},
+        {"name": "ChatGPT Pro ($200) (GPT-6.1 Terra)", "cost": 200.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 20x Pro usage"},
+        {"name": "ChatGPT Pro ($200) (GPT-6.1 Sol)", "cost": 200.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 20x Pro usage"},
+        {"name": "ChatGPT Pro ($200) (GPT-6.1 Luna)", "cost": 200.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 20x Pro usage"},
         {"name": "ChatGPT Plus (GPT-5.5)", "cost": 20.00, "limit_per_5h": 15, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 15-80 local messages per 5h"},
         {"name": "ChatGPT Pro $100 (GPT-5.5, 5x)", "cost": 100.00, "limit_per_5h": 75, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 75-400 local messages per 5h"},
         {"name": "ChatGPT Pro $200 (GPT-5.5, 20x)", "cost": 200.00, "limit_per_5h": 300, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 300-1,600 local messages per 5h"},
