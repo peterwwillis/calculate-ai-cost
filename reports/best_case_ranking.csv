@@ -1,0 +1,550 @@
+Rank,Type,Solution,Provider,Monthly Cost ($),Best-case Cost per Request ($),Best-case Tokens per $,Best-case vs 85% Benchmark (x),Cache Price Source,Notes
+1,Subscription,Awan LLM Pro (small models),Awan LLM,20.00,0.000011,"5,545,454,545",,,Small-model quota; 100 requests/minute
+2,Subscription,Awan LLM Pro (medium models),Awan LLM,20.00,0.000023,"2,652,173,913",,,Medium-model quota; 100 requests/minute
+3,Subscription,Awan LLM Pro (large models),Awan LLM,20.00,0.000030,"2,033,333,333",,,Large-model quota; 100 requests/minute
+4,Subscription,Awan LLM Plus (small models),Awan LLM,10.00,0.000045,"1,355,555,556",,,Small-model quota; 50 requests/minute
+5,Subscription,Awan LLM Core (small models),Awan LLM,5.00,0.000045,"1,355,555,556",,,Small-model quota; 20 requests/minute
+6,Subscription,OpenCode Go (MiMo-V2.5),OpenCode,10.00,0.000066,"1,092,280,000",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+7,Subscription,Awan LLM Plus (medium models),Awan LLM,10.00,0.000076,"802,631,579",,,Medium-model quota; 50 requests/minute
+8,Subscription,Awan LLM Core (medium models),Awan LLM,5.00,0.000076,"802,631,579",,,Medium-model quota; 20 requests/minute
+9,API,DeepSeek: DeepSeek V4 Flash 0731,deepseek,,0.000218,"279,611,294",2.77,published,API with 100% cache-hit benchmark request
+10,Subscription,OpenCode Go (DeepSeek V4 Flash),OpenCode,10.00,0.000265,"272,235,600",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+11,Subscription,Awan LLM Plus (large models),Awan LLM,10.00,0.000227,"268,722,467",,,Large-model quota; 50 requests/minute
+12,API,Nex AGI: Nex-N2.5-Mini,nex-agi,,0.000250,"244,000,000",1.81,published,API with 100% cache-hit benchmark request
+13,Subscription,Synthetic Big (GLM-4.7-Flash),Synthetic,90.00,0.000250,"243,902,400",,,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
+14,Subscription,Synthetic Big (gpt-oss-120b),Synthetic,90.00,0.000250,"243,902,400",,,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
+15,Subscription,Synthetic Standard (GLM-4.7-Flash),Synthetic,30.00,0.000250,"243,902,400",,,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
+16,Subscription,Synthetic Standard (gpt-oss-120b),Synthetic,30.00,0.000250,"243,902,400",,,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
+17,Subscription,Synthetic Go (GLM-4.7-Flash),Synthetic,9.00,0.000250,"243,898,333",,,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
+18,Subscription,Synthetic Go (gpt-oss-120b),Synthetic,9.00,0.000250,"243,898,333",,,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
+19,API,inclusionAI: Ling 3.0 Flash,inclusionai,,0.000315,"193,650,794",1.48,published,API with 100% cache-hit benchmark request
+20,API,Meta: Muse Spark 1.2 Contributor,meta,,0.000320,"190,625,000",3.76,published,API with 100% cache-hit benchmark request
+21,API,Meta: Muse Spark 1.3 Contributor,meta,,0.000320,"190,625,000",3.76,published,API with 100% cache-hit benchmark request
+22,API,OpenAI: GPT-5 Nano (batch),openai,,0.000350,"174,285,714",1.58,published,API with 100% cache-hit benchmark request
+23,API,Inception: Mercury 2.5,inception,,0.000390,"156,410,256",1.83,published,API with 100% cache-hit benchmark request
+24,API,DeepSeek: DeepSeek V4.1 Flash (batch),deepseek,,0.000390,"156,410,256",2.06,published,API with 100% cache-hit benchmark request
+25,Subscription,OpenCode Go (Hy3),OpenCode,10.00,0.000465,"156,143,750",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+26,API,Xiaomi: MiMo-V2.5,xiaomi,,0.000391,"156,010,230",3.68,published,API with 100% cache-hit benchmark request
+27,Subscription,BytePlus Pro,BytePlus,50.00,0.000417,"146,282,974",,,Current Coding Plan quota; approximately 5x Lite
+28,Subscription,BytePlus Lite,BytePlus,10.00,0.000417,"146,282,974",,,Current Coding Plan quota; approximately 5-15 model calls per user prompt
+29,Subscription,OpenCode Go (MiMo-V2.5-Pro),OpenCode,10.00,0.000613,"141,964,850",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+30,API,Xiaomi: MiMo-V2.6-Flash,xiaomi,,0.000448,"136,160,714",3.76,published,API with 100% cache-hit benchmark request
+31,Subscription,OpenCode Go (Qwen3.7 Plus),OpenCode,10.00,0.000463,"124,610,400",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+32,API,Qwen: Qwen3.7 Flash,qwen,,0.000490,"124,489,796",1.44,published,API with 100% cache-hit benchmark request
+33,API,Upstage: Solar Mini 4,upstage,,0.000500,"122,000,000",1.81,published,API with 100% cache-hit benchmark request
+34,API,Mistral: Ministral 3 8B 2512 (batch),mistralai,,0.000525,"116,190,476",2.16,published,API with 100% cache-hit benchmark request
+35,API,Anthropic: Claude Haiku 5.5 (batch),anthropic,,0.000550,"110,909,091",1.74,published,API with 100% cache-hit benchmark request
+36,API,OpenAI: GPT-6 Luna (batch),openai,,0.000550,"110,909,091",1.74,published,API with 100% cache-hit benchmark request
+37,API,OpenAI: GPT-6 Luna Pro (batch),openai,,0.000550,"110,909,091",1.74,published,API with 100% cache-hit benchmark request
+38,Subscription,Alibaba Cloud Studio Pro,Alibaba Cloud,50.00,0.000556,"109,712,230",,,Each query may consume multiple model calls; Lite is no longer available to new subscribers
+39,API,IBM: Granite 4.0 Micro,ibm-granite,,0.000622,"98,070,740",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+40,API,OpenAI: gpt-oss-20b,openai,,0.000630,"96,825,397",1.13,published,API with 100% cache-hit benchmark request
+41,Subscription,OpenCode Go (MiniMax M2.7),OpenCode,10.00,0.000588,"94,222,500",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+42,Subscription,OpenCode Go (Qwen3.6 Plus),OpenCode,10.00,0.000613,"94,034,700",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+43,Subscription,OpenCode Go (MiniMax M3),OpenCode,10.00,0.000625,"90,720,000",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+44,Subscription,Synthetic Big (DeepSeek-V4.1-Flash),Synthetic,90.00,0.000677,"90,089,544",,,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
+45,Subscription,Synthetic Big (DeepSeek-V4.1-Flash-1017),Synthetic,90.00,0.000677,"90,089,544",,,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
+46,Subscription,Synthetic Standard (DeepSeek-V4.1-Flash),Synthetic,30.00,0.000677,"90,088,867",,,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
+47,Subscription,Synthetic Standard (DeepSeek-V4.1-Flash-1017),Synthetic,30.00,0.000677,"90,088,867",,,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
+48,Subscription,Synthetic Go (DeepSeek-V4.1-Flash),Synthetic,9.00,0.000677,"90,083,444",,,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
+49,Subscription,Synthetic Go (DeepSeek-V4.1-Flash-1017),Synthetic,9.00,0.000677,"90,083,444",,,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
+50,Subscription,StepFun Flash Max,StepFun,99.00,0.000696,"87,585,162",,,40B monthly credits; old request-based Coding Plan replaced by Token Plan
+51,API,OpenAI: GPT-5 Nano,openai,,0.000700,"87,142,857",1.58,published,API with 100% cache-hit benchmark request
+52,API,Mistral: Ministral 3 3B 2512,mistralai,,0.000700,"87,142,857",2.16,published,API with 100% cache-hit benchmark request
+53,API,Poolside: Laguna S 2.1,poolside,,0.000720,"84,722,222",2.01,published,API with 100% cache-hit benchmark request
+54,API,Mistral: Mistral Small 4 (batch),mistralai,,0.000750,"81,333,333",1.81,published,API with 100% cache-hit benchmark request
+55,API,Xiaomi: MiMo-V2.5-Pro,xiaomi,,0.000777,"78,507,079",4.49,published,API with 100% cache-hit benchmark request
+56,API,Z.ai: GLM 5.3 Flash (batch),z-ai,,0.000780,"78,205,128",1.46,published,API with 100% cache-hit benchmark request
+57,API,DeepSeek: DeepSeek V4.1 Flash 1017,deepseek,,0.000780,"78,205,128",2.70,published,API with 100% cache-hit benchmark request
+58,API,OpenAI: gpt-oss-20b (batch),openai,,0.000832,"73,317,308",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+59,API,Mistral: Mistral Nemo,mistralai,,0.000900,"67,777,778",1.15,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+60,API,inclusionAI: Ling 3.0 Flash VL,inclusionai,,0.000900,"67,777,778",1.48,published,API with 100% cache-hit benchmark request
+61,API,Mistral: Voxtral Small 24B 2507,mistralai,,0.000900,"67,777,778",1.90,published,API with 100% cache-hit benchmark request
+62,API,OpenAI: GPT-4.1 Nano (batch),openai,,0.000950,"64,210,526",1.36,published,API with 100% cache-hit benchmark request
+63,API,Inception: Mercury 3,inception,,0.000950,"64,210,526",1.85,published,API with 100% cache-hit benchmark request
+64,API,Google: Gemini 2.5 Flash Lite,google,,0.001000,"61,000,000",1.81,published,API with 100% cache-hit benchmark request
+65,API,Meta: Llama 3.2 1B Instruct,meta-llama,,0.001011,"60,336,301",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+66,Subscription,StepFun Flash Pro,StepFun,29.00,0.001020,"59,799,525",,,8B monthly credits; old request-based Coding Plan replaced by Token Plan
+67,API,OpenAI: gpt-oss-120b (batch),openai,,0.001024,"59,570,312",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+68,API,Mistral: Ministral 3 8B 2512,mistralai,,0.001050,"58,095,238",2.16,published,API with 100% cache-hit benchmark request
+69,API,DeepSeek: DeepSeek V4 Flash Vision Exp,deepseek,,0.001058,"57,634,165",2.77,published,API with 100% cache-hit benchmark request
+70,API,DeepSeek Direct: deepseek-v4-flash (off-peak),Direct,,0.001080,"56,481,481",2.77,published (direct),API with 100% cache-hit benchmark request
+71,API,Xiaomi: MiMo-V2.6-Pro,xiaomi,,0.001086,"56,169,429",4.58,published,API with 100% cache-hit benchmark request
+72,API,Anthropic: Claude Haiku 5.5,anthropic,,0.001100,"55,454,545",1.74,published,API with 100% cache-hit benchmark request
+73,API,Anthropic: Claude Haiku Latest,~anthropic,,0.001100,"55,454,545",1.74,published,API with 100% cache-hit benchmark request
+74,API,OpenAI: GPT Luna Latest,~openai,,0.001100,"55,454,545",1.74,published,API with 100% cache-hit benchmark request
+75,API,OpenAI: GPT-6 Luna,openai,,0.001100,"55,454,545",1.74,published,API with 100% cache-hit benchmark request
+76,API,OpenAI: GPT-6 Luna Pro,openai,,0.001100,"55,454,545",1.74,published,API with 100% cache-hit benchmark request
+77,API,inclusionAI: Ling 3.1 Flash,inclusionai,,0.001125,"54,222,222",1.48,published,API with 100% cache-hit benchmark request
+78,API,Z.ai: GLM Flash Latest,~z-ai,,0.001129,"54,039,688",1.00,published,API with 100% cache-hit benchmark request
+79,Subscription,"ChatGPT Pro $200 (GPT-5.6 Luna, 20x)",ChatGPT,200.00,0.001136,"53,680,000",,,"Published range: 5,000-40,000 local messages per 5h"
+80,API,IBM: Granite 4.2 8B,ibm-granite,,0.001150,"53,043,478",1.35,published,API with 100% cache-hit benchmark request
+81,API,Nex AGI: Nex-N2.5-Pro,nex-agi,,0.001150,"53,043,478",1.47,published,API with 100% cache-hit benchmark request
+82,Subscription,OpenCode Go (GPT-5.6 Luna),OpenCode,10.00,0.000976,"52,500,500",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+83,API,Amazon: Nova Micro 1.0,amazon,,0.001190,"51,260,504",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+84,API,OpenAI: GPT-5.6 Luna (batch),openai,,0.001200,"50,833,333",1.67,published,API with 100% cache-hit benchmark request
+85,API,OpenAI: GPT-5.6 Luna Pro (batch),openai,,0.001200,"50,833,333",1.67,published,API with 100% cache-hit benchmark request
+86,API,OpenAI: GPT-5.4 Nano (batch),openai,,0.001225,"49,795,918",1.66,published,API with 100% cache-hit benchmark request
+87,API,Google: Gemma 3 4B,google,,0.001250,"48,800,000",1.14,published,API with 100% cache-hit benchmark request
+88,API,Sao10K: Llama 3 8B Lunaris,sao10k,,0.001250,"48,800,000",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+89,API,DeepSeek: DeepSeek V4 Flash 0423,deepseek,,0.001274,"47,880,691",1.51,published,API with 100% cache-hit benchmark request
+90,API,Cohere: Command R7B (12-2024),cohere,,0.001275,"47,843,137",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+91,API,Mistral: Codestral 2508 (batch),mistralai,,0.001350,"45,185,185",1.90,published,API with 100% cache-hit benchmark request
+92,API,Mistral: Ministral 3 14B 2512,mistralai,,0.001400,"43,571,429",2.16,published,API with 100% cache-hit benchmark request
+93,Subscription,OpenCode Go (DeepSeek V4 Pro),OpenCode,10.00,0.001923,"43,180,800",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+94,API,Qwen: Qwen3.8 Flash,qwen,,0.001430,"42,657,343",1.84,published,API with 100% cache-hit benchmark request
+95,API,Qwen: Qwen3.8 Omni Flash,qwen,,0.001430,"42,657,343",1.84,published,API with 100% cache-hit benchmark request
+96,API,Tencent: Hy-MT2-1.8B,tencent,,0.001497,"40,748,163",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+97,API,Google: Gemini 3.1 Flash Lite (batch),google,,0.001500,"40,666,667",1.67,published,API with 100% cache-hit benchmark request
+98,API,MiniMax: MiniMax M3.1 Flash,minimax,,0.001500,"40,666,667",1.81,published,API with 100% cache-hit benchmark request
+99,API,Mistral: Mistral Small 4,mistralai,,0.001500,"40,666,667",1.81,published,API with 100% cache-hit benchmark request
+100,API,Upstage: Solar Pro 3,upstage,,0.001500,"40,666,667",1.81,published,API with 100% cache-hit benchmark request
+101,API,Meituan: LongCat 2.0,meituan,,0.001560,"39,102,564",2.70,published,API with 100% cache-hit benchmark request
+102,API,Meta: Llama 3.1 8B Instruct,meta-llama,,0.001580,"38,607,595",1.14,published,API with 100% cache-hit benchmark request
+103,API,Mistral: Mistral Small 3,mistralai,,0.001580,"38,607,595",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+104,Subscription,OpenCode Go (Kimi K2.7 Code),OpenCode,10.00,0.001481,"37,847,250",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+105,API,Google: Gemma 3 12B,google,,0.001650,"36,969,697",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+106,API,NVIDIA: Nemotron 3.5 Super VL,nvidia,,0.001700,"35,882,353",1.69,published,API with 100% cache-hit benchmark request
+107,API,OpenAI: GPT-5 Mini (batch),openai,,0.001750,"34,857,143",1.58,published,API with 100% cache-hit benchmark request
+108,Subscription,StepFun Flash Plus,StepFun,9.99,0.001757,"34,718,443",,,1.6B monthly credits; old request-based Coding Plan replaced by Token Plan
+109,Subscription,Kimi Moderato,Kimi,19.00,0.001799,"33,903,158",,,"Approximate lower-tier Kimi Code estimate; 60 shared monthly agent credits; Code docs publish roughly 300-1,2…"
+110,Subscription,Synthetic Big (GLM-5.3-Flash),Synthetic,90.00,0.001800,"33,897,700",,,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
+111,Subscription,Synthetic Standard (GLM-5.3-Flash),Synthetic,30.00,0.001800,"33,897,700",,,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
+112,Subscription,Synthetic Go (GLM-5.3-Flash),Synthetic,9.00,0.001800,"33,895,667",,,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
+113,API,Mistral: Saba,mistralai,,0.001800,"33,888,889",1.90,published,API with 100% cache-hit benchmark request
+114,API,DeepSeek: DeepSeek V4 Flash Latest,~deepseek,,0.001849,"32,983,670",1.07,published,API with 100% cache-hit benchmark request
+115,API,Meta: Llama 3.2 3B Instruct,meta-llama,,0.001862,"32,760,473",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+116,Subscription,Synthetic Big (Nemotron-3-Super-120B),Synthetic,90.00,0.001891,"32,257,478",,,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
+117,Subscription,Synthetic Standard (Nemotron-3-Super-120B),Synthetic,30.00,0.001891,"32,256,800",,,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
+118,Subscription,Synthetic Go (Nemotron-3-Super-120B),Synthetic,9.00,0.001891,"32,255,444",,,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
+119,Subscription,OpenCode Go (Kimi K2.6),OpenCode,10.00,0.001739,"32,240,250",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+120,API,DeepSeek: DeepSeek Flash Latest,~deepseek,,0.001900,"32,105,263",1.02,published,API with 100% cache-hit benchmark request
+121,API,DeepSeek: DeepSeek V4.1 Flash,deepseek,,0.001900,"32,105,263",1.02,published,API with 100% cache-hit benchmark request
+122,API,OpenAI: GPT-4.1 Nano,openai,,0.001900,"32,105,263",1.36,published,API with 100% cache-hit benchmark request
+123,API,Poolside: Laguna XS 2.1,poolside,,0.001920,"31,770,833",1.14,published,API with 100% cache-hit benchmark request
+124,API,Inference.net: Schematron V2 Turbo,inference-net,,0.001950,"31,282,051",1.00,published,API with 100% cache-hit benchmark request
+125,API,Amazon: Nova Lite 1.0,amazon,,0.002040,"29,901,961",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+126,API,NVIDIA: Nemotron 3 Nano 30B A3B,nvidia,,0.002040,"29,901,961",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+127,API,DeepSeek: DeepSeek V3.2,deepseek,,0.002100,"29,047,619",2.08,published,API with 100% cache-hit benchmark request
+128,API,Google: Gemini 3.5 Flash Lite (batch),google,,0.002150,"28,372,093",1.57,published,API with 100% cache-hit benchmark request
+129,API,DeepSeek Direct: deepseek-v4-flash (peak),Direct,,0.002160,"28,240,741",2.77,published (direct),API with 100% cache-hit benchmark request
+130,API,LiquidAI: LFM2.5-24B-A2B,liquid,,0.002200,"27,727,273",1.10,published,API with 100% cache-hit benchmark request
+131,API,Mistral: Mistral Medium 3.1 (batch),mistralai,,0.002200,"27,727,273",1.74,published,API with 100% cache-hit benchmark request
+132,API,Qwen: Qwen3.5-Flash,qwen,,0.002210,"27,601,810",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+133,API,Z.ai: GLM 4.7 Flash,z-ai,,0.002215,"27,539,503",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+134,Subscription,Kimi Allegretto,Kimi,39.00,0.002216,"27,528,205",,,Approximate Kimi Code estimate; 150 shared monthly agent credits; quota is shared with Kimi membership
+135,API,Microsoft: Phi 4,microsoft,,0.002240,"27,232,143",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+136,API,Inception: Mercury 2,inception,,0.002250,"27,111,111",1.90,published,API with 100% cache-hit benchmark request
+137,API,Mistral: Mistral Large 3 2512 (batch),mistralai,,0.002250,"27,111,111",1.90,published,API with 100% cache-hit benchmark request
+138,Subscription,"ChatGPT Pro $100 (GPT-5.6 Luna, 5x)",ChatGPT,100.00,0.002273,"26,840,000",,,"Published range: 1,250-10,000 local messages per 5h"
+139,Subscription,ChatGPT Plus (GPT-5.6 Luna),ChatGPT,20.00,0.002273,"26,840,000",,,"Published range: 250-2,000 local messages per 5h"
+140,API,Z.ai: GLM 5.3 Flash,z-ai,,0.002300,"26,521,739",1.47,published,API with 100% cache-hit benchmark request
+141,API,Z.ai: GLM 4.5 Air,z-ai,,0.002350,"25,957,447",1.40,published,API with 100% cache-hit benchmark request
+142,API,Qwen: Qwen3 Coder 30B A3B Instruct,qwen,,0.002380,"25,630,252",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+143,API,Upstage: Solar Pro 4,upstage,,0.002400,"25,416,667",1.45,published,API with 100% cache-hit benchmark request
+144,API,OpenAI: GPT-5.6 Luna,openai,,0.002400,"25,416,667",1.67,published,API with 100% cache-hit benchmark request
+145,API,OpenAI: GPT-5.6 Luna Pro,openai,,0.002400,"25,416,667",1.67,published,API with 100% cache-hit benchmark request
+146,API,Mistral: Mistral Small 3.2 24B,mistralai,,0.002450,"24,897,959",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+147,API,OpenAI: GPT-5.4 Nano,openai,,0.002450,"24,897,959",1.66,published,API with 100% cache-hit benchmark request
+148,API,Google: Gemma 4 26B A4B ,google,,0.002475,"24,646,465",1.11,published,API with 100% cache-hit benchmark request
+149,API,Tencent: Hy3,tencent,,0.002508,"24,322,169",1.36,published,API with 100% cache-hit benchmark request
+150,API,MythoMax 13B,gryphe,,0.002510,"24,302,789",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+151,API,Tencent: Hy-MT2-30B-A3B,tencent,,0.002515,"24,254,473",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+152,API,Tencent: Hy-MT2-7B,tencent,,0.002515,"24,254,473",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+153,API,ByteDance Seed: Seed 1.6 Flash,bytedance-seed,,0.002550,"23,921,569",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+154,API,OpenAI: GPT-4o-mini (batch),openai,,0.002550,"23,921,569",1.13,published,API with 100% cache-hit benchmark request
+155,API,OpenAI: gpt-oss-safeguard-20b,openai,,0.002550,"23,921,569",1.13,published,API with 100% cache-hit benchmark request
+156,API,NVIDIA: Nemotron 3.5 Lightning,nvidia,,0.002600,"23,461,538",1.10,published,API with 100% cache-hit benchmark request
+157,API,Qwen: Qwen3 32B,qwen,,0.002680,"22,761,194",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+158,Subscription,OpenCode Go (GLM-5.1),OpenCode,10.00,0.002326,"22,725,500",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+159,Subscription,OpenCode Go (GLM-5.2),OpenCode,10.00,0.002326,"22,725,500",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+160,API,Mistral: Codestral 2508,mistralai,,0.002700,"22,592,593",1.90,published,API with 100% cache-hit benchmark request
+161,API,PrismML: Ternary Bonsai 2 27B,prism-ml,,0.002750,"22,181,818",1.12,published,API with 100% cache-hit benchmark request
+162,API,Google: Gemma 3 27B,google,,0.002750,"22,181,818",1.13,published,API with 100% cache-hit benchmark request
+163,API,MiniMax: MiniMax M2.5,minimax,,0.002750,"22,181,818",1.79,published,API with 100% cache-hit benchmark request
+164,API,Qwen: Qwen3 30B A3B Instruct 2507,qwen,,0.003000,"20,333,333",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+165,API,Google: Gemini 3.1 Flash Lite,google,,0.003000,"20,333,333",1.68,published,API with 100% cache-hit benchmark request
+166,API,Google: Gemini 3.1 Flash Lite Preview,google,,0.003000,"20,333,333",1.68,published,API with 100% cache-hit benchmark request
+167,API,MiniMax: MiniMax M2-her,minimax,,0.003000,"20,333,333",1.81,published,API with 100% cache-hit benchmark request
+168,API,MiniMax: MiniMax M2.1,minimax,,0.003000,"20,333,333",1.81,published,API with 100% cache-hit benchmark request
+169,API,Reka Edge,rekaai,,0.003100,"19,677,419",1.15,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+170,API,Qwen: Qwen2.5 7B Instruct,qwen,,0.003200,"19,062,500",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+171,API,Reka Flash 3,rekaai,,0.003200,"19,062,500",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+172,API,Inference.net: Schematron V2 Small,inference-net,,0.003230,"18,885,449",1.00,published,API with 100% cache-hit benchmark request
+173,API,Qwen: Qwen3 235B A22B Instruct 2507,qwen,,0.003250,"18,769,231",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+174,API,Meta: Llama 4 Scout,meta-llama,,0.003300,"18,484,848",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+175,API,StepFun: Step 3.5 Flash,stepfun,,0.003300,"18,484,848",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+176,API,DeepSeek Direct: deepseek-v4-pro (off-peak),Direct,,0.003300,"18,484,848",2.74,published (direct),API with 100% cache-hit benchmark request
+177,API,DeepSeek: DeepSeek V4 Pro 0813,deepseek,,0.003300,"18,484,848",2.74,published,API with 100% cache-hit benchmark request
+178,API,Qwen: Qwen3 Coder Flash,qwen,,0.003315,"18,401,207",1.42,published,API with 100% cache-hit benchmark request
+179,API,Meta: Llama 3.3 70B Instruct,meta-llama,,0.003320,"18,373,494",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+180,API,ByteDance Seed: Seed-2.0-Mini,bytedance-seed,,0.003400,"17,941,176",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+181,API,OpenAI: GPT-5 Mini,openai,,0.003500,"17,428,571",1.58,published,API with 100% cache-hit benchmark request
+182,API,Qwen: Qwen3.6 27B,qwen,,0.003500,"17,428,571",1.58,published,API with 100% cache-hit benchmark request
+183,Subscription,Kimi Allegro,Kimi,99.00,0.003516,"17,351,111",,,Approximate Kimi Code estimate; 360 shared monthly agent credits; quota is shared with Kimi membership
+184,API,StepFun: Step 3.7 Flash,stepfun,,0.003550,"17,183,099",1.41,published,API with 100% cache-hit benchmark request
+185,API,DeepSeek: DeepSeek V4 Pro 0423,deepseek,,0.003571,"17,081,208",2.18,published,API with 100% cache-hit benchmark request
+186,API,Meta: Muse Glimmer 30B,meta,,0.003600,"16,944,444",1.65,published,API with 100% cache-hit benchmark request
+187,API,Meta: Llama 4 Maverick,meta-llama,,0.003652,"16,700,890",1.34,published,API with 100% cache-hit benchmark request
+188,API,Qwen: Qwen3 Next 80B A3B Instruct,qwen,,0.003800,"16,052,632",1.11,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+189,API,OpenAI: GPT-4.1 Mini (batch),openai,,0.003800,"16,052,632",1.36,published,API with 100% cache-hit benchmark request
+190,API,OpenAI: GPT-5.1-Codex-Mini,openai,,0.003800,"16,052,632",1.52,published,API with 100% cache-hit benchmark request
+191,API,Qwen: Qwen3 14B,qwen,,0.003840,"15,885,417",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+192,API,Qwen: Qwen-Plus,qwen,,0.003900,"15,641,026",1.48,published,API with 100% cache-hit benchmark request
+193,API,Z.ai: GLM 4.6V,z-ai,,0.003900,"15,641,026",1.58,published,API with 100% cache-hit benchmark request
+194,API,Qwen: Qwen3.6 35B A3B,qwen,,0.003950,"15,443,038",1.11,published,API with 100% cache-hit benchmark request
+195,API,Qwen: Qwen3.5-35B-A3B,qwen,,0.004000,"15,250,000",1.20,published,API with 100% cache-hit benchmark request
+196,API,Reflection: Beam 1.0 501B A23B,reflection,,0.004000,"15,250,000",1.45,published,API with 100% cache-hit benchmark request
+197,API,Qwen: Qwen3 30B A3B,qwen,,0.004100,"14,878,049",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+198,API,Google: Gemini 3.6 Flash (batch),google,,0.004125,"14,787,879",1.74,published,API with 100% cache-hit benchmark request
+199,API,Google: Gemini 3.7 Flash (batch),google,,0.004125,"14,787,879",1.74,published,API with 100% cache-hit benchmark request
+200,API,Google: Gemini 3.8 Flash (batch),google,,0.004125,"14,787,879",1.74,published,API with 100% cache-hit benchmark request
+201,API,Tencent: Hy3 preview,tencent,,0.004200,"14,523,810",1.26,published,API with 100% cache-hit benchmark request
+202,API,Google: Gemini 2.5 Flash,google,,0.004300,"14,186,047",1.57,published,API with 100% cache-hit benchmark request
+203,API,Google: Gemini 3.5 Flash Lite,google,,0.004300,"14,186,047",1.57,published,API with 100% cache-hit benchmark request
+204,API,Google: Nano Banana (Gemini 2.5 Flash Image),google,,0.004300,"14,186,047",1.57,published,API with 100% cache-hit benchmark request
+205,API,Arcee AI: Trinity Large Thinking,arcee-ai,,0.004400,"13,863,636",1.39,published,API with 100% cache-hit benchmark request
+206,API,Mistral: Devstral 2 2512,mistralai,,0.004400,"13,863,636",1.74,published,API with 100% cache-hit benchmark request
+207,API,Mistral: Mistral Medium 3,mistralai,,0.004400,"13,863,636",1.74,published,API with 100% cache-hit benchmark request
+208,API,Mistral: Mistral Medium 3.1,mistralai,,0.004400,"13,863,636",1.74,published,API with 100% cache-hit benchmark request
+209,Subscription,Z.ai Max (GLM-5.3 benchmark),Z.ai,160.00,0.004489,"13,589,275",,,"28,000/140,000 credits; request estimate uses GLM-5.3 and peak multipliers"
+210,API,OpenAI: GPT-5.4 Mini (batch),openai,,0.004500,"13,555,556",1.68,published,API with 100% cache-hit benchmark request
+211,API,Mistral: Mistral Large 3 2512,mistralai,,0.004500,"13,555,556",1.90,published,API with 100% cache-hit benchmark request
+212,Subscription,Synthetic Big (Qwen3.8-27B),Synthetic,90.00,0.004679,"13,037,733",,,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
+213,Subscription,Synthetic Standard (Qwen3.8-27B),Synthetic,30.00,0.004679,"13,037,733",,,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
+214,Subscription,Synthetic Go (Qwen3.8-27B),Synthetic,9.00,0.004680,"13,033,667",,,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
+215,Subscription,Kimi Vivace,Kimi,199.00,0.004711,"12,947,940",,,Approximate upper-tier Kimi Code estimate; 720 shared monthly agent credits; quota is shared with Kimi member…
+216,Subscription,Z.ai Pro (GLM-5.3 benchmark),Z.ai,72.00,0.004713,"12,942,167",,,"12,000/60,000 credits; request estimate uses GLM-5.3 and peak multipliers"
+217,Subscription,"ChatGPT Pro $200 (GPT-5.4-mini, 20x)",ChatGPT,200.00,0.004735,"12,883,200",,,"Published range: 1,200-7,000 local messages per 5h"
+218,API,Tencent: Hunyuan A13B Instruct,tencent,,0.004770,"12,788,260",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+219,API,MiniMax: MiniMax M2.7,minimax,,0.004800,"12,708,333",1.45,published,API with 100% cache-hit benchmark request
+220,API,MiniMax: MiniMax M3,minimax,,0.004800,"12,708,333",1.45,published,API with 100% cache-hit benchmark request
+221,Subscription,Regolo Scale,Regolo,352.00,0.004880,"12,499,974",,,"EUR 319/month; 200M tokens/day and up to 6B tokens/month, before VAT"
+222,Subscription,StepFun Flash Mini,StepFun,6.99,0.004917,"12,404,765",,,400M monthly credits; old request-based Coding Plan replaced by Token Plan
+223,API,Qwen: Qwen3 Coder Next,qwen,,0.005000,"12,200,000",1.09,published,API with 100% cache-hit benchmark request
+224,API,Pareto 26.10,unbiased,,0.005000,"12,200,000",2.39,published,API with 100% cache-hit benchmark request
+225,API,Pareto Latest,~unbiased,,0.005000,"12,200,000",2.39,published,API with 100% cache-hit benchmark request
+226,API,Tencent: Hy4 preview,tencent,,0.005021,"12,148,974",2.42,published,API with 100% cache-hit benchmark request
+227,API,Cohere: Command R (08-2024),cohere,,0.005100,"11,960,784",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+228,API,OpenAI: GPT-4o-mini,openai,,0.005100,"11,960,784",1.13,published,API with 100% cache-hit benchmark request
+229,API,OpenAI: GPT-4o-mini (2024-07-18),openai,,0.005100,"11,960,784",1.13,published,API with 100% cache-hit benchmark request
+230,API,OpenAI: gpt-oss-120b,openai,,0.005100,"11,960,784",1.13,published,API with 100% cache-hit benchmark request
+231,API,Qwen: Qwen3 VL 30B A3B Instruct,qwen,,0.005100,"11,960,784",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+232,API,Qwen: Qwen3.7 Plus,qwen,,0.005120,"11,914,062",1.45,published,API with 100% cache-hit benchmark request
+233,Subscription,Regolo Pro,Regolo,186.00,0.005157,"11,827,769",,,"EUR 169/month; 100M tokens/day and up to 3B tokens/month, before VAT"
+234,API,Qwen: Qwen3.5-9B,qwen,,0.005350,"11,401,869",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+235,Subscription,OpenCode Go (Qwen3.7 Max),OpenCode,10.00,0.005917,"11,258,780",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+236,Subscription,Regolo Boost,Regolo,98.00,0.005435,"11,224,000",,,"EUR 89/month; 50M tokens/day and up to 1.5B tokens/month, before VAT"
+237,API,Anthropic: Claude Haiku 4.5 (batch),anthropic,,0.005500,"11,090,909",1.74,published,API with 100% cache-hit benchmark request
+238,API,Meta: Llama Guard 4 12B,meta-llama,,0.005580,"10,931,900",1.15,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+239,API,Qwen: Qwen3 Next 80B A3B Thinking,qwen,,0.005700,"10,701,754",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+240,Subscription,Regolo Core,Regolo,43.00,0.005961,"10,232,395",,,"EUR 39/month; 20M tokens/day and up to 600M tokens/month, before VAT"
+241,API,Perceptron: Perceptron Mk1,perceptron,,0.006000,"10,166,667",1.11,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+242,API,Perceptron: Perceptron Mk1.5,perceptron,,0.006000,"10,166,667",1.11,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+243,API,Google: Gemini 3 Flash Preview,google,,0.006000,"10,166,667",1.68,published,API with 100% cache-hit benchmark request
+244,API,Z.ai: GLM 5.3,z-ai,,0.006080,"10,032,895",1.00,published,API with 100% cache-hit benchmark request
+245,API,Z.ai: GLM Latest,~z-ai,,0.006080,"10,032,895",1.00,published,API with 100% cache-hit benchmark request
+246,API,ByteDance: UI-TARS 7B ,bytedance,,0.006200,"9,838,710",1.00,published,API with 100% cache-hit benchmark request
+247,API,NVIDIA: Nemotron 3.5 Content Safety,nvidia,,0.006200,"9,838,710",1.15,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+248,API,Google: Gemma 4 31B,google,,0.006400,"9,531,250",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+249,API,Elorian: Glimpse,elorian,,0.006600,"9,242,424",1.74,published,API with 100% cache-hit benchmark request
+250,API,DeepSeek Direct: deepseek-v4-pro (peak),Direct,,0.006600,"9,242,424",2.74,published (direct),API with 100% cache-hit benchmark request
+251,API,Z.ai: GLM 5.3 FlashX,z-ai,,0.006650,"9,172,932",1.38,published,API with 100% cache-hit benchmark request
+252,API,Qwen: Qwen3.6 Flash,qwen,,0.006750,"9,037,037",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+253,API,Venice: Uncensored,cognitivecomputations,,0.006900,"8,840,580",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+254,API,Qwen: Qwen3 Coder 480B A35B,qwen,,0.007000,"8,714,286",1.26,published,API with 100% cache-hit benchmark request
+255,Subscription,Z.ai Lite (GLM-5.3 benchmark),Z.ai,18.00,0.007078,"8,617,944",,,"2,000/10,000 credits; request estimate uses GLM-5.3 and peak multipliers"
+256,API,MiniMax: MiniMax-01,minimax,,0.007100,"8,591,549",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+257,API,Thinking Machines: Inkling Small,thinkingmachines,,0.007200,"8,472,222",1.44,published,API with 100% cache-hit benchmark request
+258,Subscription,Synthetic Big (GLM-5.3),Synthetic,90.00,0.007381,"8,264,144",,,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
+259,Subscription,Synthetic Standard (GLM-5.3),Synthetic,30.00,0.007382,"8,263,467",,,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
+260,Subscription,Synthetic Go (GLM-5.3),Synthetic,9.00,0.007383,"8,262,111",,,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
+261,API,OpenAI: GPT-4.1 Mini,openai,,0.007600,"8,026,316",1.36,published,API with 100% cache-hit benchmark request
+262,API,DeepSeek: DeepSeek V3 0324,deepseek,,0.007740,"7,881,137",1.21,published,API with 100% cache-hit benchmark request
+263,API,Qwen: Qwen3.7 Plus (batch),qwen,,0.007820,"7,800,512",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+264,API,Qwen: Qwen3 VL 235B A22B Instruct,qwen,,0.007900,"7,721,519",1.13,published,API with 100% cache-hit benchmark request
+265,API,Qwen: Qwen3.8 27B,qwen,,0.007900,"7,721,519",1.13,published,API with 100% cache-hit benchmark request
+266,API,Z.ai: GLM 4.7,z-ai,,0.007920,"7,702,020",1.50,published,API with 100% cache-hit benchmark request
+267,API,Qwen: Qwen3 VL 8B Instruct,qwen,,0.007950,"7,672,956",1.15,published,API with 100% cache-hit benchmark request
+268,API,Z.ai: GLM 5.3 (batch),z-ai,,0.008000,"7,625,000",1.39,published,API with 100% cache-hit benchmark request
+269,API,Anthropic: Claude Sonnet 5.5 (batch),anthropic,,0.008000,"7,625,000",2.07,published,API with 100% cache-hit benchmark request
+270,API,Google: Gemini 4 Argon (batch),google,,0.008000,"7,625,000",2.07,published,API with 100% cache-hit benchmark request
+271,API,OpenAI: GPT-6.1 Sol (batch),openai,,0.008000,"7,625,000",2.07,published,API with 100% cache-hit benchmark request
+272,API,OpenAI: GPT-6.1 Sol Pro (batch),openai,,0.008000,"7,625,000",2.07,published,API with 100% cache-hit benchmark request
+273,API,OpenAI: GPT-3.5 Turbo (batch),openai,,0.008250,"7,393,939",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+274,API,Google: Gemini 3.6 Flash,google,,0.008250,"7,393,939",1.74,published,API with 100% cache-hit benchmark request
+275,API,Google: Gemini 3.7 Flash,google,,0.008250,"7,393,939",1.74,published,API with 100% cache-hit benchmark request
+276,API,Google: Gemini Flash Latest,~google,,0.008250,"7,393,939",1.74,published,API with 100% cache-hit benchmark request
+277,API,Z.ai: GLM 4.5V,z-ai,,0.008400,"7,261,905",1.53,published,API with 100% cache-hit benchmark request
+278,API,DeepSeek: DeepSeek V3.2 Exp,deepseek,,0.008510,"7,168,038",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+279,API,MiniMax: MiniMax M2,minimax,,0.008670,"7,035,755",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+280,API,StepFun: Step 5 Preview,stepfun,,0.008700,"7,011,494",1.93,published,API with 100% cache-hit benchmark request
+281,API,DeepSeek: DeepSeek V3.1,deepseek,,0.008750,"6,971,429",1.12,published,API with 100% cache-hit benchmark request
+282,API,OpenAI: GPT-5 (batch),openai,,0.008750,"6,971,429",1.58,published,API with 100% cache-hit benchmark request
+283,API,OpenAI: GPT-5.1 (batch),openai,,0.008750,"6,971,429",1.58,published,API with 100% cache-hit benchmark request
+284,API,DeepSeek: DeepSeek V3,deepseek,,0.008751,"6,970,871",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+285,API,Z.ai: GLM 4.6,z-ai,,0.008800,"6,931,818",1.45,published,API with 100% cache-hit benchmark request
+286,API,Z.ai: GLM 4.5,z-ai,,0.008800,"6,931,818",1.50,published,API with 100% cache-hit benchmark request
+287,API,Z.ai: GLM 5.2,z-ai,,0.008980,"6,792,873",1.00,published,API with 100% cache-hit benchmark request
+288,API,Google: Gemini 3 Flash Preview (batch),google,,0.009000,"6,777,778",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+289,API,Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image),google,,0.009000,"6,777,778",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+290,API,Google: Gemini 3.5 Flash (batch),google,,0.009000,"6,777,778",1.67,published,API with 100% cache-hit benchmark request
+291,API,OpenAI: GPT Mini Latest,~openai,,0.009000,"6,777,778",1.67,published,API with 100% cache-hit benchmark request
+292,API,OpenAI: GPT-5.4 Mini,openai,,0.009000,"6,777,778",1.67,published,API with 100% cache-hit benchmark request
+293,API,Google: Gemini 3.8 Flash,google,,0.009075,"6,721,763",1.74,published,API with 100% cache-hit benchmark request
+294,API,DeepSeek: DeepSeek V3.1 Terminus,deepseek,,0.009100,"6,703,297",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+295,API,Qwen: Qwen3.5 Plus 2026-02-15,qwen,,0.009360,"6,517,094",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+296,Subscription,"ChatGPT Pro $100 (GPT-5.4-mini, 5x)",ChatGPT,100.00,0.009470,"6,441,600",,,"Published range: 300-1,750 local messages per 5h"
+297,Subscription,ChatGPT Plus (GPT-5.4-mini),ChatGPT,20.00,0.009470,"6,441,600",,,Published range: 60-350 local messages per 5h
+298,API,ByteDance Seed: Seed 1.6,bytedance-seed,,0.009500,"6,421,053",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+299,API,ByteDance Seed: Seed-2.0-Lite,bytedance-seed,,0.009500,"6,421,053",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+300,API,TheDrummer: Cydonia 24B V4.1,thedrummer,,0.009500,"6,421,053",1.14,published,API with 100% cache-hit benchmark request
+301,API,NVIDIA: Nemotron 3 Ultra,nvidia,,0.009600,"6,354,167",1.45,published,API with 100% cache-hit benchmark request
+302,API,Qwen: Qwen3 VL 30B A3B Thinking,qwen,,0.009700,"6,288,660",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+303,Subscription,Charm Hyper Shred Diet,Charm Hyper,10.00,0.010152,"6,008,955",,,$10/month; 180 Hypercredits/week (≈$9.00 inference/week); 100 credits per 5-hour window; 2 concurrent request…
+304,API,OpenAI: o4 Mini (batch),openai,,0.010450,"5,837,321",1.36,published,API with 100% cache-hit benchmark request
+305,API,Cohere: Command A+,cohere,,0.010500,"5,809,524",1.13,published,API with 100% cache-hit benchmark request
+306,Subscription,OpenCode Go (GLM-5.3),OpenCode,10.00,0.009259,"5,707,800",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+307,API,Qwen: Qwen3.5 Plus 2026-04-20,qwen,,0.010800,"5,648,148",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+308,API,Xiaomi: MiMo-V2.6-Pro-UltraSpeed,xiaomi,,0.010860,"5,616,943",4.58,published,API with 100% cache-hit benchmark request
+309,API,Anthropic: Claude Haiku 4.5,anthropic,,0.011000,"5,545,455",1.74,published,API with 100% cache-hit benchmark request
+310,API,Anthropic: Claude Sonnet 5 (batch),anthropic,,0.011000,"5,545,455",1.74,published,API with 100% cache-hit benchmark request
+311,API,OpenAI: GPT-6 Sol (batch),openai,,0.011000,"5,545,455",1.74,published,API with 100% cache-hit benchmark request
+312,API,OpenAI: GPT-6 Sol Pro (batch),openai,,0.011000,"5,545,455",1.74,published,API with 100% cache-hit benchmark request
+313,API,Mistral: Mistral Small 3.1 24B,mistralai,,0.011085,"5,502,932",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+314,API,ReMM SLERP 13B,undi95,,0.011150,"5,470,852",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+315,API,Qwen2.5 72B Instruct,qwen,,0.011200,"5,446,429",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+316,Subscription,OpenCode Go (Qwen3.8 Max),OpenCode,10.00,0.012346,"5,396,220",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+317,Subscription,"ChatGPT Pro $200 (GPT-5.6 Terra, 20x)",ChatGPT,200.00,0.011364,"5,368,000",,,"Published range: 500-4,000 local messages per 5h"
+318,API,NVIDIA: Nemotron 3 Super,nvidia,,0.011400,"5,350,877",1.12,published,API with 100% cache-hit benchmark request
+319,API,Amazon: Nova 2 Lite,amazon,,0.011500,"5,304,348",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+320,API,Moondream: Moondream 3 Preview,moondream,,0.011500,"5,304,348",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+321,API,Moondream: Moondream 3.1,moondream,,0.011500,"5,304,348",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+322,API,MoonshotAI: Kimi K2.5,moonshotai,,0.011500,"5,304,348",1.27,published,API with 100% cache-hit benchmark request
+323,API,MoonshotAI: Kimi K2 Thinking,moonshotai,,0.011500,"5,304,348",1.35,published,API with 100% cache-hit benchmark request
+324,API,SpaceXAI: Grok 4.3 (batch),x-ai,,0.011600,"5,258,621",1.65,published,API with 100% cache-hit benchmark request
+325,API,Qwen: Qwen3.6 Plus,qwen,,0.011700,"5,213,675",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+326,API,OpenAI: GPT-5.6 Terra (batch),openai,,0.012000,"5,083,333",1.68,published,API with 100% cache-hit benchmark request
+327,API,OpenAI: GPT-5.6 Terra Pro (batch),openai,,0.012000,"5,083,333",1.68,published,API with 100% cache-hit benchmark request
+328,API,AionLabs: Aion 3.5 Mini,aion-labs,,0.012200,"5,000,000",1.38,published,API with 100% cache-hit benchmark request
+329,API,AionLabs: Aion-3.0-Mini,aion-labs,,0.012200,"5,000,000",1.38,published,API with 100% cache-hit benchmark request
+330,API,OpenAI: GPT-5.2 (batch),openai,,0.012250,"4,979,592",1.58,published,API with 100% cache-hit benchmark request
+331,API,MoonshotAI: Kimi K2.7 Code,moonshotai,,0.012350,"4,939,271",1.38,published,API with 100% cache-hit benchmark request
+332,API,Meta: Llama 3.1 70B Instruct,meta-llama,,0.012400,"4,919,355",1.15,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+333,API,TheDrummer: UnslopNemo 12B,thedrummer,,0.012400,"4,919,355",1.15,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+334,API,MoonshotAI: Kimi K2.6,moonshotai,,0.012410,"4,915,391",1.36,published,API with 100% cache-hit benchmark request
+335,API,Mistral: Mistral Large 4,mistralai,,0.012580,"4,848,967",1.87,published,API with 100% cache-hit benchmark request
+336,API,Mancer: Weaver (alpha),mancer,,0.012750,"4,784,314",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+337,API,Sakana: Sakana Namazu,sakana,,0.013000,"4,692,308",1.55,published,API with 100% cache-hit benchmark request
+338,API,Meta: Muse Spark 1.1,meta,,0.013250,"4,603,774",1.75,published,API with 100% cache-hit benchmark request
+339,API,Meta: Muse Spark 1.2,meta,,0.013250,"4,603,774",1.75,published,API with 100% cache-hit benchmark request
+340,API,Meta: Muse Spark 1.3,meta,,0.013250,"4,603,774",1.75,published,API with 100% cache-hit benchmark request
+341,API,Meta: Muse Spark Open,meta,,0.013250,"4,603,774",1.75,published,API with 100% cache-hit benchmark request
+342,API,AionLabs: Aion-2.0,aion-labs,,0.013600,"4,485,294",1.40,published,API with 100% cache-hit benchmark request
+343,Subscription,OpenCode Go (Grok 4.5),OpenCode,10.00,0.016667,"4,369,200",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+344,API,SpaceXAI: Grok Build 0.1,x-ai,,0.014000,"4,357,143",1.51,published,API with 100% cache-hit benchmark request
+345,Subscription,"ChatGPT Pro $200 (GPT-5.4, 20x)",ChatGPT,200.00,0.014205,"4,294,400",,,"Published range: 400-2,000 local messages per 5h"
+346,API,Thinking Machines: Inkling,thinkingmachines,,0.014250,"4,280,702",1.52,published,API with 100% cache-hit benchmark request
+347,API,SpaceXAI: Grok 4.20,x-ai,,0.014500,"4,206,897",1.65,published,API with 100% cache-hit benchmark request
+348,API,SpaceXAI: Grok 4.20 Multi-Agent,x-ai,,0.014500,"4,206,897",1.65,published,API with 100% cache-hit benchmark request
+349,API,SpaceXAI: Grok 4.3,x-ai,,0.014500,"4,206,897",1.65,published,API with 100% cache-hit benchmark request
+350,Subscription,Charm Hyper Shred Classic,Charm Hyper,20.00,0.014618,"4,172,886",,,$20/month; 250 Hypercredits/week (≈$12.50 inference/week); 150 credits per 5-hour window; 3 concurrent reques…
+351,API,OpenAI: GPT-5.4 (batch),openai,,0.015000,"4,066,667",1.68,published,API with 100% cache-hit benchmark request
+352,API,DeepSeek: DeepSeek Pro Latest,~deepseek,,0.015200,"4,013,158",1.00,published,API with 100% cache-hit benchmark request
+353,API,Qwen: Qwen3.5-122B-A10B,qwen,,0.015200,"4,013,158",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+354,API,Z.ai: GLM 5,z-ai,,0.015200,"4,013,158",1.47,published,API with 100% cache-hit benchmark request
+355,API,TheDrummer: Skyfall 36B V2,thedrummer,,0.015800,"3,860,759",1.17,published,API with 100% cache-hit benchmark request
+356,Subscription,OpenCode Go (Kimi K3),OpenCode,10.00,0.020408,"3,814,650",,,Official model-specific typical-use request estimate; counts vary by model and token profile
+357,API,Anthropic: Claude Opus 5.5 (batch),anthropic,,0.016000,"3,812,500",2.07,published,API with 100% cache-hit benchmark request
+358,API,Anthropic: Claude Sonnet 5.5,anthropic,,0.016000,"3,812,500",2.07,published,API with 100% cache-hit benchmark request
+359,API,Anthropic: Claude Sonnet Latest,~anthropic,,0.016000,"3,812,500",2.07,published,API with 100% cache-hit benchmark request
+360,API,Google: Gemini 4 Argon,google,,0.016000,"3,812,500",2.07,published,API with 100% cache-hit benchmark request
+361,API,Google: Gemini Pro Latest,~google,,0.016000,"3,812,500",2.07,published,API with 100% cache-hit benchmark request
+362,API,OpenAI: GPT Sol Latest,~openai,,0.016000,"3,812,500",2.07,published,API with 100% cache-hit benchmark request
+363,API,OpenAI: GPT-6.1 Sol,openai,,0.016000,"3,812,500",2.07,published,API with 100% cache-hit benchmark request
+364,API,OpenAI: GPT-6.1 Sol Pro,openai,,0.016000,"3,812,500",2.07,published,API with 100% cache-hit benchmark request
+365,API,OpenAI: GPT-3.5 Turbo,openai,,0.016500,"3,696,970",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+366,API,Anthropic: Claude Sonnet 4.5 (batch),anthropic,,0.016500,"3,696,970",1.74,published,API with 100% cache-hit benchmark request
+367,API,Anthropic: Claude Sonnet 4.6 (batch),anthropic,,0.016500,"3,696,970",1.74,published,API with 100% cache-hit benchmark request
+368,API,Qwen: Qwen3 235B A22B Thinking 2507,qwen,,0.017000,"3,588,235",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+369,API,OpenAI: GPT-5 Image Mini,openai,,0.017000,"3,588,235",2.19,published,API with 100% cache-hit benchmark request
+370,API,ByteDance Seed: Seed 2.1 Turbo,bytedance-seed,,0.017500,"3,485,714",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+371,API,Google: Gemini 2.5 Pro,google,,0.017500,"3,485,714",1.58,published,API with 100% cache-hit benchmark request
+372,API,Google: Gemini 2.5 Pro Preview 06-05,google,,0.017500,"3,485,714",1.58,published,API with 100% cache-hit benchmark request
+373,API,OpenAI: GPT-5,openai,,0.017500,"3,485,714",1.58,published,API with 100% cache-hit benchmark request
+374,API,OpenAI: GPT-5.1,openai,,0.017500,"3,485,714",1.58,published,API with 100% cache-hit benchmark request
+375,API,OpenAI: GPT-5.1-Codex-Max,openai,,0.017500,"3,485,714",1.58,published,API with 100% cache-hit benchmark request
+376,API,OpenAI: GPT-5.1-Codex,openai,,0.017800,"3,426,966",1.57,published,API with 100% cache-hit benchmark request
+377,API,ByteDance Seed: Seed-2.0-Code,bytedance-seed,,0.018000,"3,388,889",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+378,API,Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview),google,,0.018000,"3,388,889",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+379,API,Google: Nano Banana 2 (Gemini 3.1 Flash Image),google,,0.018000,"3,388,889",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+380,API,Google: Gemini 3.5 Flash,google,,0.018000,"3,388,889",1.67,published,API with 100% cache-hit benchmark request
+381,API,Mistral Large,mistralai,,0.018000,"3,388,889",1.90,published,API with 100% cache-hit benchmark request
+382,API,Mistral Large 2407,mistralai,,0.018000,"3,388,889",1.90,published,API with 100% cache-hit benchmark request
+383,API,Mistral: Mixtral 8x22B Instruct,mistralai,,0.018000,"3,388,889",1.90,published,API with 100% cache-hit benchmark request
+384,API,Qwen: Qwen3.5-27B,qwen,,0.018360,"3,322,440",1.00,published,API with 100% cache-hit benchmark request
+385,API,Z.ai: GLM 5 Turbo,z-ai,,0.018400,"3,315,217",1.47,published,API with 100% cache-hit benchmark request
+386,API,Z.ai: GLM 5V Turbo,z-ai,,0.018400,"3,315,217",1.47,published,API with 100% cache-hit benchmark request
+387,API,MiniMax: MiniMax M1,minimax,,0.018700,"3,262,032",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+388,API,OpenAI: o3 Mini (batch),openai,,0.018700,"3,262,032",1.13,published,API with 100% cache-hit benchmark request
+389,Subscription,"ChatGPT Pro $200 (GPT-5.5, 20x)",ChatGPT,200.00,0.018939,"3,220,800",,,"Published range: 300-1,600 local messages per 5h"
+390,API,OpenAI: GPT-4.1 (batch),openai,,0.019000,"3,210,526",1.36,published,API with 100% cache-hit benchmark request
+391,API,OpenAI: o3 (batch),openai,,0.019000,"3,210,526",1.36,published,API with 100% cache-hit benchmark request
+392,API,MoonshotAI: Kimi K2 0711,moonshotai,,0.019400,"3,144,330",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+393,API,Z.ai: GLM 5.1,z-ai,,0.020000,"3,050,000",1.51,published,API with 100% cache-hit benchmark request
+394,Subscription,DevPass Max,DevPass,179.00,0.020100,"3,034,826",,,2x provider-rate usage; 15% weekly frontier fair-use allowance
+395,Subscription,GitHub Copilot Max,GitHub Copilot,100.00,0.020100,"3,034,826",,,$200 monthly AI credits; request count varies by model and task
+396,Subscription,DevPass Pro,DevPass,79.00,0.020100,"3,034,826",,,2x provider-rate usage; 12% weekly frontier fair-use allowance
+397,Subscription,DevPass Lite,DevPass,29.00,0.020100,"3,034,826",,,2x provider-rate usage; 10% weekly frontier fair-use allowance
+398,API,Google: Gemma 2 27B,google,,0.020150,"3,027,295",1.15,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+399,API,OpenAI: GPT Audio Mini,openai,,0.020400,"2,990,196",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+400,API,MoonshotAI: Kimi K2 0905,moonshotai,,0.020500,"2,975,610",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+401,API,Qwen2.5 Coder 32B Instruct,qwen,,0.020800,"2,932,692",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+402,API,OpenAI: o4 Mini,openai,,0.020900,"2,918,660",1.36,published,API with 100% cache-hit benchmark request
+403,API,OpenAI: o4 Mini High,openai,,0.020900,"2,918,660",1.36,published,API with 100% cache-hit benchmark request
+404,API,Qwen: Qwen3.8 2.4T A95B,qwen,,0.021000,"2,904,762",1.75,published,API with 100% cache-hit benchmark request
+405,API,Qwen: Qwen3.8 Max (0902),qwen,,0.021000,"2,904,762",1.75,published,API with 100% cache-hit benchmark request
+406,API,Sakana: Fugu Max,sakana,,0.021000,"2,904,762",1.75,published,API with 100% cache-hit benchmark request
+407,API,Qwen: Qwen3.5 397B A17B,qwen,,0.021600,"2,824,074",1.08,published,API with 100% cache-hit benchmark request
+408,API,Nous: Hermes 3 70B Instruct,nousresearch,,0.021700,"2,811,060",1.15,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+409,API,Anthropic: Claude Sonnet 5,anthropic,,0.022000,"2,772,727",1.74,published,API with 100% cache-hit benchmark request
+410,API,MoonshotAI: Kimi K3.1 Pro,moonshotai,,0.022000,"2,772,727",1.74,published,API with 100% cache-hit benchmark request
+411,API,OpenAI: GPT-5.6 Sol (batch),openai,,0.022000,"2,772,727",1.74,published,API with 100% cache-hit benchmark request
+412,API,OpenAI: GPT-5.6 Sol Pro (batch),openai,,0.022000,"2,772,727",1.74,published,API with 100% cache-hit benchmark request
+413,API,OpenAI: GPT-6 Sol,openai,,0.022000,"2,772,727",1.74,published,API with 100% cache-hit benchmark request
+414,API,OpenAI: GPT-6 Sol Pro,openai,,0.022000,"2,772,727",1.74,published,API with 100% cache-hit benchmark request
+415,API,Qwen: Qwen3.7 Max,qwen,,0.022125,"2,757,062",1.48,published,API with 100% cache-hit benchmark request
+416,Subscription,GitHub Copilot Pro+,GitHub Copilot,39.00,0.022397,"2,723,562",,,$70 monthly AI credits; request count varies by model and task
+417,API,Pareto 26.9,unbiased,,0.022500,"2,711,111",1.90,published,API with 100% cache-hit benchmark request
+418,Subscription,Awan LLM Core (large models),Awan LLM,5.00,0.022727,"2,684,032",,,Large-model quota; 20 requests/minute
+419,Subscription,"ChatGPT Pro $100 (GPT-5.6 Terra, 5x)",ChatGPT,100.00,0.022727,"2,684,000",,,"Published range: 125-1,000 local messages per 5h"
+420,Subscription,ChatGPT Plus (GPT-5.6 Terra),ChatGPT,20.00,0.022727,"2,684,000",,,Published range: 25-200 local messages per 5h
+421,Subscription,Charm Hyper Shred Energy,Charm Hyper,50.00,0.022841,"2,670,647",,,$50/month; 400 Hypercredits/week (≈$20.00 inference/week); 250 credits per 5-hour window; 4 concurrent reques…
+422,API,DeepSeek: R1 0528,deepseek,,0.023150,"2,634,989",1.06,published,API with 100% cache-hit benchmark request
+423,API,MoonshotAI: Kimi K3,moonshotai,,0.023400,"2,606,838",1.01,published,API with 100% cache-hit benchmark request
+424,API,Writer: Palmyra X5,writer,,0.024000,"2,541,667",1.11,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+425,API,SpaceXAI: Grok 4.5,x-ai,,0.024000,"2,541,667",1.64,published,API with 100% cache-hit benchmark request
+426,API,Google: Gemini 3.1 Pro Preview,google,,0.024000,"2,541,667",1.68,published,API with 100% cache-hit benchmark request
+427,API,Google: Gemini 3.1 Pro Preview Custom Tools,google,,0.024000,"2,541,667",1.68,published,API with 100% cache-hit benchmark request
+428,API,Google: Nano Banana Pro (Gemini 3 Pro Image Preview),google,,0.024000,"2,541,667",1.68,published,API with 100% cache-hit benchmark request
+429,API,Google: Nano Banana Pro (Gemini 3 Pro Image),google,,0.024000,"2,541,667",1.68,published,API with 100% cache-hit benchmark request
+430,API,OpenAI: GPT Terra Latest,~openai,,0.024000,"2,541,667",1.68,published,API with 100% cache-hit benchmark request
+431,API,OpenAI: GPT-5.6 Terra,openai,,0.024000,"2,541,667",1.68,published,API with 100% cache-hit benchmark request
+432,API,OpenAI: GPT-5.6 Terra Pro,openai,,0.024000,"2,541,667",1.68,published,API with 100% cache-hit benchmark request
+433,API,OpenAI: GPT-5.2,openai,,0.024500,"2,489,796",1.58,published,API with 100% cache-hit benchmark request
+434,API,OpenAI: GPT-5.2 Chat,openai,,0.024500,"2,489,796",1.58,published,API with 100% cache-hit benchmark request
+435,API,OpenAI: GPT-5.2-Codex,openai,,0.024500,"2,489,796",1.58,published,API with 100% cache-hit benchmark request
+436,API,OpenAI: GPT-5.3-Codex,openai,,0.024500,"2,489,796",1.58,published,API with 100% cache-hit benchmark request
+437,API,Qwen: Qwen2.5 VL 72B Instruct,qwen,,0.025000,"2,440,000",1.14,published,API with 100% cache-hit benchmark request
+438,API,MoonshotAI: Kimi K3 (batch),moonshotai,,0.025080,"2,432,217",1.74,published,API with 100% cache-hit benchmark request
+439,API,Morph: Morph V3 Fast,morph,,0.025200,"2,420,635",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+440,Subscription,Synthetic Big (Kimi-K3),Synthetic,90.00,0.025438,"2,397,978",,,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
+441,Subscription,Synthetic Standard (Kimi-K3),Synthetic,30.00,0.025445,"2,397,300",,,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
+442,Subscription,Synthetic Go (Kimi-K3),Synthetic,9.00,0.025496,"2,392,556",,,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
+443,API,AionLabs: Aion-RP 1.0 (8B),aion-labs,,0.025600,"2,382,812",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+444,API,Mistral: Mistral Medium 3.5 (batch),mistralai,,0.026250,"2,323,810",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+445,API,Sao10K: Llama 3.1 Euryale 70B v2.2,sao10k,,0.026350,"2,314,991",1.15,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+446,Subscription,Charm Hyper Shred Nitro,Charm Hyper,100.00,0.026482,"2,303,433",,,$100/month; 690 Hypercredits/week (≈$34.50 inference/week); 400 credits per 5-hour window; 8 concurrent reque…
+447,API,Relace: Relace Apply 3,relace,,0.026750,"2,280,374",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+448,Subscription,GitHub Copilot Pro,GitHub Copilot,10.00,0.026800,"2,276,119",,,$15 monthly AI credits; request count varies by model and task
+449,API,Amazon: Nova Pro 1.0,amazon,,0.027200,"2,242,647",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+450,API,Anthropic: Claude Opus 4.5 (batch),anthropic,,0.027500,"2,218,182",1.74,published,API with 100% cache-hit benchmark request
+451,API,Anthropic: Claude Opus 4.6 (batch),anthropic,,0.027500,"2,218,182",1.74,published,API with 100% cache-hit benchmark request
+452,API,Anthropic: Claude Opus 4.7 (batch),anthropic,,0.027500,"2,218,182",1.74,published,API with 100% cache-hit benchmark request
+453,API,Anthropic: Claude Opus 4.8 (batch),anthropic,,0.027500,"2,218,182",1.74,published,API with 100% cache-hit benchmark request
+454,API,Anthropic: Claude Opus 5 (batch),anthropic,,0.027500,"2,218,182",1.74,published,API with 100% cache-hit benchmark request
+455,Subscription,"ChatGPT Pro $200 (GPT-5.6 Sol, 20x)",ChatGPT,200.00,0.028409,"2,147,200",,,"Published range: 200-2,000 local messages per 5h"
+456,Subscription,"ChatGPT Pro $100 (GPT-5.4, 5x)",ChatGPT,100.00,0.028409,"2,147,200",,,Published range: 100-500 local messages per 5h
+457,Subscription,ChatGPT Plus (GPT-5.4),ChatGPT,20.00,0.028409,"2,147,200",,,Published range: 20-100 local messages per 5h
+458,API,Morph: Morph V3 Large,morph,,0.028900,"2,110,727",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+459,API,OpenAI: GPT-5.4,openai,,0.030000,"2,033,333",1.68,published,API with 100% cache-hit benchmark request
+460,API,OpenAI: GPT-5.5 (batch),openai,,0.030000,"2,033,333",1.68,published,API with 100% cache-hit benchmark request
+461,Subscription,Charm Hyper Shred Animal,Charm Hyper,200.00,0.030455,"2,002,985",,,"$200/month; 1,200 Hypercredits/week (≈$60.00 inference/week); 700 credits per 5-hour window; 12 concurrent re…"
+462,API,Nous: Hermes 3 405B Instruct,nousresearch,,0.031000,"1,967,742",1.15,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+463,API,Perplexity: Sonar,perplexity,,0.031000,"1,967,742",1.15,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+464,API,OpenAI: GPT-3.5 Turbo (older v0613),openai,,0.032000,"1,906,250",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+465,API,Anthropic: Claude Opus 5.5,anthropic,,0.032000,"1,906,250",2.07,published,API with 100% cache-hit benchmark request
+466,API,Anthropic: Claude Opus Latest,~anthropic,,0.032000,"1,906,250",2.07,published,API with 100% cache-hit benchmark request
+467,API,Meta: Muse Wonder,meta,,0.032000,"1,906,250",2.07,published,API with 100% cache-hit benchmark request
+468,API,Anthropic: Claude Fable 5.1 (batch),anthropic,,0.032500,"1,876,923",2.35,published,API with 100% cache-hit benchmark request
+469,API,Nous: Hermes 4 405B,nousresearch,,0.033000,"1,848,485",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+470,API,Relace: Relace Search,relace,,0.033000,"1,848,485",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+471,API,Anthropic: Claude Sonnet 4.5,anthropic,,0.033000,"1,848,485",1.74,published,API with 100% cache-hit benchmark request
+472,API,Anthropic: Claude Sonnet 4.6,anthropic,,0.033000,"1,848,485",1.74,published,API with 100% cache-hit benchmark request
+473,API,Fireworks: Ember-1,fireworks,,0.033000,"1,848,485",1.74,published,API with 100% cache-hit benchmark request
+474,API,Google: Gemini 3.1 Pro Preview (batch),google,,0.036000,"1,694,444",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+475,API,SpaceXAI: Grok 4.6,x-ai,,0.036000,"1,694,444",1.38,published,API with 100% cache-hit benchmark request
+476,API,SpaceXAI: Grok 4.7,x-ai,,0.036000,"1,694,444",1.38,published,API with 100% cache-hit benchmark request
+477,API,xAI: Grok Latest,~x-ai,,0.036000,"1,694,444",1.38,published,API with 100% cache-hit benchmark request
+478,API,OpenAI: o3 Mini,openai,,0.037400,"1,631,016",1.13,published,API with 100% cache-hit benchmark request
+479,API,OpenAI: o3 Mini High,openai,,0.037400,"1,631,016",1.13,published,API with 100% cache-hit benchmark request
+480,API,MoonshotAI: Kimi Latest,~moonshotai,,0.037680,"1,618,896",1.00,published,API with 100% cache-hit benchmark request
+481,Subscription,"ChatGPT Pro $100 (GPT-5.5, 5x)",ChatGPT,100.00,0.037879,"1,610,400",,,Published range: 75-400 local messages per 5h
+482,Subscription,ChatGPT Plus (GPT-5.5),ChatGPT,20.00,0.037879,"1,610,400",,,Published range: 15-80 local messages per 5h
+483,API,OpenAI: GPT-4.1,openai,,0.038000,"1,605,263",1.36,published,API with 100% cache-hit benchmark request
+484,API,OpenAI: o3,openai,,0.038000,"1,605,263",1.36,published,API with 100% cache-hit benchmark request
+485,Subscription,routing.run Basic,routing.run,10.00,0.040200,"1,517,413",,,$10/month includes $10 routing credit; usage-based with no fixed request quota
+486,API,Qwen: Qwen3.8 Max Prime,qwen,,0.042000,"1,452,381",1.75,published,API with 100% cache-hit benchmark request
+487,API,Z.ai: GLM 5.3 Prime,z-ai,,0.042400,"1,438,679",1.48,published,API with 100% cache-hit benchmark request
+488,API,OpenAI: GPT-4o (batch),openai,,0.042500,"1,435,294",1.13,published,API with 100% cache-hit benchmark request
+489,API,OpenAI: GPT-5.6 Sol,openai,,0.044000,"1,386,364",1.74,published,API with 100% cache-hit benchmark request
+490,API,OpenAI: GPT-5.6 Sol Pro,openai,,0.044000,"1,386,364",1.74,published,API with 100% cache-hit benchmark request
+491,API,OpenAI: GPT-3.5 Turbo Instruct,openai,,0.047000,"1,297,872",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+492,API,Amazon: Nova Premier 1.0,amazon,,0.050000,"1,220,000",1.34,published,API with 100% cache-hit benchmark request
+493,API,AionLabs: Aion 3.5,aion-labs,,0.051000,"1,196,078",1.40,published,API with 100% cache-hit benchmark request
+494,API,AionLabs: Aion-3.0,aion-labs,,0.051000,"1,196,078",1.40,published,API with 100% cache-hit benchmark request
+495,API,Google: Nano Banana 2.1,google,,0.052500,"1,161,905",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+496,API,Mistral: Mistral Medium 3.5,mistralai,,0.052500,"1,161,905",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+497,API,Anthropic: Claude Fable 5 (batch),anthropic,,0.055000,"1,109,091",1.74,published,API with 100% cache-hit benchmark request
+498,API,Anthropic: Claude Opus 4.5,anthropic,,0.055000,"1,109,091",1.74,published,API with 100% cache-hit benchmark request
+499,API,Anthropic: Claude Opus 4.6,anthropic,,0.055000,"1,109,091",1.74,published,API with 100% cache-hit benchmark request
+500,API,Anthropic: Claude Opus 4.7,anthropic,,0.055000,"1,109,091",1.74,published,API with 100% cache-hit benchmark request
+501,API,Anthropic: Claude Opus 4.8,anthropic,,0.055000,"1,109,091",1.74,published,API with 100% cache-hit benchmark request
+502,API,Anthropic: Claude Opus 5,anthropic,,0.055000,"1,109,091",1.74,published,API with 100% cache-hit benchmark request
+503,API,OpenAI: GPT-6 Astra (batch),openai,,0.055000,"1,109,091",1.74,published,API with 100% cache-hit benchmark request
+504,API,OpenAI: GPT-6 Astra Pro (batch),openai,,0.055000,"1,109,091",1.74,published,API with 100% cache-hit benchmark request
+505,Subscription,"ChatGPT Pro $100 (GPT-5.6 Sol, 5x)",ChatGPT,100.00,0.056818,"1,073,600",,,Published range: 50-500 local messages per 5h
+506,Subscription,ChatGPT Plus (GPT-5.6 Sol),ChatGPT,20.00,0.056818,"1,073,600",,,Published range: 10-100 local messages per 5h
+507,API,OpenAI: GPT Chat Latest,openai,,0.060000,"1,016,667",1.68,published,API with 100% cache-hit benchmark request
+508,API,OpenAI: GPT-5.5,openai,,0.060000,"1,016,667",1.68,published,API with 100% cache-hit benchmark request
+509,API,Sakana: Fugu Ultra,sakana,,0.060000,"1,016,667",1.68,published,API with 100% cache-hit benchmark request
+510,API,Sakana: Fugu Ultra v2,sakana,,0.060000,"1,016,667",1.68,published,API with 100% cache-hit benchmark request
+511,Subscription,Baidu Comate Personal Flagship,Baidu Comate,41.53,0.060401,"1,009,863",,,CNY 299/month with CNY 199 agent credits; USD values use 7.2 CNY/USD
+512,API,Anthropic: Claude Fable 5.1,anthropic,,0.065000,"938,462",2.35,published,API with 100% cache-hit benchmark request
+513,API,Anthropic: Claude Fable Latest,~anthropic,,0.065000,"938,462",2.35,published,API with 100% cache-hit benchmark request
+514,API,Perplexity: Sonar Deep Research,perplexity,,0.068000,"897,059",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+515,API,Perplexity: Sonar Reasoning Pro,perplexity,,0.068000,"897,059",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+516,Subscription,Baidu Comate Personal Professional,Baidu Comate,13.89,0.073091,"834,510",,,CNY 100/month with CNY 55 agent credits; USD values use 7.2 CNY/USD
+517,API,Magnum v4 72B,anthracite-org,,0.080000,"762,500",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+518,API,Anthropic: Claude Opus 4.1 (batch),anthropic,,0.082500,"739,394",1.74,published,API with 100% cache-hit benchmark request
+519,API,Cohere: Command A,cohere,,0.085000,"717,647",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+520,API,Cohere: Command R+ (08-2024),cohere,,0.085000,"717,647",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+521,API,OpenAI: GPT Audio,openai,,0.085000,"717,647",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+522,API,OpenAI: GPT-4o,openai,,0.085000,"717,647",1.13,published,API with 100% cache-hit benchmark request
+523,API,OpenAI: GPT-4o (2024-08-06),openai,,0.085000,"717,647",1.13,published,API with 100% cache-hit benchmark request
+524,API,OpenAI: GPT-4o (2024-11-20),openai,,0.085000,"717,647",1.13,published,API with 100% cache-hit benchmark request
+525,API,OpenAI: GPT-5 Image,openai,,0.085000,"717,647",1.93,published,API with 100% cache-hit benchmark request
+526,API,OpenAI: GPT-3.5 Turbo 16k,openai,,0.094000,"648,936",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+527,API,Perplexity: Sonar Pro,perplexity,,0.105000,"580,952",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+528,API,Perplexity: Sonar Pro Search,perplexity,,0.105000,"580,952",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+529,API,Anthropic: Claude Fable 5,anthropic,,0.110000,"554,545",1.74,published,API with 100% cache-hit benchmark request
+530,API,OpenAI: GPT Astra Latest,~openai,,0.110000,"554,545",1.74,published,API with 100% cache-hit benchmark request
+531,API,OpenAI: GPT-6 Astra,openai,,0.110000,"554,545",1.74,published,API with 100% cache-hit benchmark request
+532,API,OpenAI: GPT-6 Astra Pro,openai,,0.110000,"554,545",1.74,published,API with 100% cache-hit benchmark request
+533,API,OpenAI: GPT-5.4 Image 2,openai,,0.135000,"451,852",1.40,published,API with 100% cache-hit benchmark request
+534,API,OpenAI: GPT-4 Turbo (batch),openai,,0.165000,"369,697",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+535,API,OpenAI: GPT-4o (2024-05-13),openai,,0.165000,"369,697",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+536,API,Anthropic: Claude Opus 4.1,anthropic,,0.165000,"369,697",1.74,published,API with 100% cache-hit benchmark request
+537,API,OpenAI: GPT-5 Pro (batch),openai,,0.285000,"214,035",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+538,API,OpenAI: GPT-4 Turbo,openai,,0.330000,"184,848",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+539,API,OpenAI: GPT-5.2 Pro (batch),openai,,0.399000,"152,882",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+540,API,OpenAI: o1,openai,,0.510000,"119,608",1.13,published,API with 100% cache-hit benchmark request
+541,API,OpenAI: GPT-5.4 Pro (batch),openai,,0.540000,"112,963",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+542,API,OpenAI: GPT-5.5 Pro (batch),openai,,0.540000,"112,963",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+543,API,OpenAI: GPT-5 Pro,openai,,0.570000,"107,018",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+544,API,OpenAI: o3 Pro,openai,,0.680000,"89,706",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+545,API,OpenAI: GPT-5.2 Pro,openai,,0.798000,"76,441",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+546,API,OpenAI: GPT-4,openai,,0.960000,"63,542",1.14,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+547,API,OpenAI: GPT-5.4 Pro,openai,,1.080000,"56,481",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+548,API,OpenAI: GPT-5.5 Pro,openai,,1.080000,"56,481",1.12,assumed 0.5x prompt,API with 100% cache-hit benchmark request
+549,API,OpenAI: o1-pro,openai,,5.100000,"11,961",1.13,assumed 0.5x prompt,API with 100% cache-hit benchmark request

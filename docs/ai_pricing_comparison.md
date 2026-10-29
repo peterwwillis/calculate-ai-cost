@@ -2,7 +2,7 @@
 
 Reviewed: **2026-08-17**
 
-This document records the current pricing and quota evidence used by `calculate.py`. The calculator distinguishes finite published request quotas from model-dependent benchmark estimates. See [README.md](./README.md) for the formulas and assumptions.
+This document records the current pricing and quota evidence used by `scripts/calculate.py`. The calculator distinguishes finite published request quotas from model-dependent benchmark estimates. See [README.md](../README.md) for the formulas and assumptions.
 
 ## API Model Pricing
 
@@ -306,7 +306,7 @@ Source: [Featherless plans](https://featherless.ai/docs/plans), [concurrency lim
 
 ### DevPass
 
-The local `devpass.md` snapshot describes a $3 provider-rate usage multiplier:
+The local `docs/devpass.md` snapshot describes a $3 provider-rate usage multiplier:
 
 | Plan | Monthly price | Stated provider-rate value |
 | :--- | ---: | ---: |

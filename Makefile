@@ -1,6 +1,10 @@
+.PHONY: calculate reports test
 
 calculate:
-	./calculate.py
+	python3 scripts/calculate.py
+
+reports: subscription_vs_api_comparison.csv
+	python3 scripts/make_reports.py
 
 test:
-	python -m unittest -v
+	cd scripts && python -m unittest -v

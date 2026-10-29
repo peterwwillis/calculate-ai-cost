@@ -1,0 +1,31 @@
+Budget ($),Kind,Rank in Tier,Solution,Monthly Cost ($),Benchmark Monthly Tokens,Monthly Requests,Cost per Request ($),Estimate,Notes
+10,Subscription,1,OpenCode Go (MiMo-V2.5),10.00,"10,922,800,000","150,400",0.000066,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
+10,Subscription,2,OpenCode Go (DeepSeek V4 Flash),10.00,"2,722,356,000","37,800",0.000265,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
+10,Subscription,3,Synthetic Go (GLM-4.7-Flash),9.00,"2,195,085,000","35,985",0.000250,yes,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
+10,API (pay-per-use),1,Nex AGI: Nex-N2.5-Mini,10.00,"1,346,578,366","22,075",0.000453,no,OpenRouter cached model pricing
+10,API (pay-per-use),2,inclusionAI: Ling 3.0 Flash,10.00,"1,309,012,876","21,459",0.000466,no,OpenRouter cached model pricing
+10,API (pay-per-use),3,OpenAI: GPT-5 Nano (batch),10.00,"1,103,074,141","18,083",0.000553,no,OpenRouter cached model pricing
+20,Subscription,1,OpenCode Go (MiMo-V2.5),10.00,"10,922,800,000","150,400",0.000066,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
+20,Subscription,2,OpenCode Go (DeepSeek V4 Flash),10.00,"2,722,356,000","37,800",0.000265,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
+20,Subscription,3,Synthetic Go (GLM-4.7-Flash),9.00,"2,195,085,000","35,985",0.000250,yes,"Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset i…"
+20,API (pay-per-use),1,Nex AGI: Nex-N2.5-Mini,20.00,"2,693,156,733","44,150",0.000453,no,OpenRouter cached model pricing
+20,API (pay-per-use),2,inclusionAI: Ling 3.0 Flash,20.00,"2,618,025,751","42,918",0.000466,no,OpenRouter cached model pricing
+20,API (pay-per-use),3,OpenAI: GPT-5 Nano (batch),20.00,"2,206,148,282","36,166",0.000553,no,OpenRouter cached model pricing
+50,Subscription,1,OpenCode Go (MiMo-V2.5),10.00,"10,922,800,000","150,400",0.000066,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
+50,Subscription,2,Synthetic Standard (GLM-4.7-Flash),30.00,"7,317,072,000","119,952",0.000250,yes,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
+50,Subscription,3,Synthetic Standard (gpt-oss-120b),30.00,"7,317,072,000","119,952",0.000250,yes,"Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full…"
+50,API (pay-per-use),1,Nex AGI: Nex-N2.5-Mini,50.00,"6,732,891,832","110,375",0.000453,no,OpenRouter cached model pricing
+50,API (pay-per-use),2,inclusionAI: Ling 3.0 Flash,50.00,"6,545,064,378","107,296",0.000466,no,OpenRouter cached model pricing
+50,API (pay-per-use),3,OpenAI: GPT-5 Nano (batch),50.00,"5,515,370,705","90,416",0.000553,no,OpenRouter cached model pricing
+100,Subscription,1,Synthetic Big (GLM-4.7-Flash),90.00,"21,951,216,000","359,856",0.000250,yes,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
+100,Subscription,2,Synthetic Big (gpt-oss-120b),90.00,"21,951,216,000","359,856",0.000250,yes,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
+100,Subscription,3,OpenCode Go (MiMo-V2.5),10.00,"10,922,800,000","150,400",0.000066,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
+100,API (pay-per-use),1,Nex AGI: Nex-N2.5-Mini,100.00,"13,465,783,664","220,751",0.000453,no,OpenRouter cached model pricing
+100,API (pay-per-use),2,inclusionAI: Ling 3.0 Flash,100.00,"13,090,128,755","214,592",0.000466,no,OpenRouter cached model pricing
+100,API (pay-per-use),3,OpenAI: GPT-5 Nano (batch),100.00,"11,030,741,410","180,832",0.000553,no,OpenRouter cached model pricing
+200,Subscription,1,Synthetic Big (GLM-4.7-Flash),90.00,"21,951,216,000","359,856",0.000250,yes,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
+200,Subscription,2,Synthetic Big (gpt-oss-120b),90.00,"21,951,216,000","359,856",0.000250,yes,"Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full re…"
+200,Subscription,3,OpenCode Go (MiMo-V2.5),10.00,"10,922,800,000","150,400",0.000066,yes,Official model-specific typical-use request estimate; counts vary by model and token profile
+200,API (pay-per-use),1,Nex AGI: Nex-N2.5-Mini,200.00,"26,931,567,329","441,501",0.000453,no,OpenRouter cached model pricing
+200,API (pay-per-use),2,inclusionAI: Ling 3.0 Flash,200.00,"26,180,257,511","429,185",0.000466,no,OpenRouter cached model pricing
+200,API (pay-per-use),3,OpenAI: GPT-5 Nano (batch),200.00,"22,061,482,821","361,664",0.000553,no,OpenRouter cached model pricing

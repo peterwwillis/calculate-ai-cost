@@ -2,7 +2,7 @@
 
 ## Overview
 
-`calculate.py` compares AI subscription plans with direct API pricing for a heavy coding-agent workload. It reads the cached OpenRouter model catalog and writes [subscription_vs_api_comparison.csv](./subscription_vs_api_comparison.csv).
+`scripts/calculate.py` compares AI subscription plans with direct API pricing for a heavy coding-agent workload. It reads the cached OpenRouter model catalog and writes [subscription_vs_api_comparison.csv](./subscription_vs_api_comparison.csv); `scripts/make_reports.py` derives small decision-support CSVs into [reports/](./reports).
 
 The comparison now separates three cases:
 
@@ -126,7 +126,7 @@ benchmark_cost = (uncached_input * $0.000002)
                 + (1,000 * $0.000012)
 ```
 
-The benchmark is useful for scale comparisons, but it is not a provider guarantee. Change the token assumptions in `calculate.py` to model a different agent workload.
+The benchmark is useful for scale comparisons, but it is not a provider guarantee. Change the token assumptions in `scripts/calculate.py` to model a different agent workload.
 
 ### Conservative Worst Case
 
@@ -186,6 +186,6 @@ This repository and its contents are licensed under [the MIT license](./LICENSE)
 
 ## Notes on Efficient LLM Use
 
-* [Optimizing API Usage](./Optimizing_API_Usage.md)
-* [How AI Agents Optimize Cost](./How_AI_Agents_Optimize_Cost.md)
+* [Optimizing API Usage](./docs/Optimizing_API_Usage.md)
+* [How AI Agents Optimize Cost](./docs/How_AI_Agents_Optimize_Cost.md)
 * [Prompt best practice](https://platform.kimi.ai/docs/guide/prompt-best-practice)

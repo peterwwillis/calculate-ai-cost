@@ -6,8 +6,10 @@ import csv
 import time
 import urllib.request
 
-CACHE_FILE = "openrouter_cache.json"
-CSV_OUTPUT_FILE = "subscription_vs_api_comparison.csv"
+# Outputs live at the repo root regardless of the caller's working directory.
+ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CACHE_FILE = os.path.join(ROOT_DIR, "openrouter_cache.json")
+CSV_OUTPUT_FILE = os.path.join(ROOT_DIR, "subscription_vs_api_comparison.csv")
 CACHE_MAX_AGE_DAYS = 7
 
 # Assumptions for "Usable Requests" figure
