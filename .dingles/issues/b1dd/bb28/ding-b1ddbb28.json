@@ -1,7 +1,7 @@
 {
   "id": "ding-b1ddbb28",
   "title": "Add evroc pricing plans",
-  "description": "Website: https://evroc.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://evroc.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:25.221631913Z",
-  "updated_at": "2026-12-02T18:06:47.150108483Z",
-  "version": 2,
-  "hash": "b49ff33c7ca3290275da922c7948c8e3e46720489b903573a752212e24a2173e"
+  "updated_at": "2026-12-02T18:38:11.840875299Z",
+  "version": 3,
+  "hash": "5bdcfa425081886fbaa38b1ce82cc61b1e9832c0e4d10764a0ab4c19040aecea"
 }
