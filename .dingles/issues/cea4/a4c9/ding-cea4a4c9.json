@@ -1,7 +1,7 @@
 {
   "id": "ding-cea4a4c9",
   "title": "Process new inference providers from the pricing backlog",
-  "description": "The Provider Backlog section of ai_pricing_comparison.md lists every inference provider named on the pages in new-providers-to-add.txt. This epic covers the 167 that the calculator does not track yet, one child ticket per provider.\n\nThe children are deliberately thin: a website and a pointer to .agents/skills/add-pricing-provider/SKILL.md. The conventions that apply to all of them (never invent a request count, close anything that is not a per-token LLM provider, work in batches of about 10) live in that skill, so there is only one copy to keep current.\n\nThe provider's description, sources and the page that named it are in the Provider Backlog table of ai_pricing_comparison.md, not in the ticket.\n\nSuggested loop: `dingles ready` -\u003e claim 10 -\u003e read the skill, README.md and calculate.py once -\u003e process the batch -\u003e close each ticket.\n",
+  "description": "The Provider Backlog in provider_backlog.md lists every inference provider named on the pages in new-providers-to-add.txt. This epic covers the 167 that the calculator does not track yet, one child ticket per provider.\n\nThe children are deliberately thin: a website and a pointer to .agents/skills/add-pricing-provider/SKILL.md. The conventions that apply to all of them (read pages as text never raw HTML, never invent a request count, close anything that is not a per-token LLM provider, single-quote close reasons) live in that skill, so there is only one copy to keep current.\n\nThe provider description, sources and the page that named it are in provider_backlog.md, not in the ticket.\n\nSuggested loop: `dingles ready` -\u003e claim 5 to 10 -\u003e read the skill, README.md and calculate.py once -\u003e process the batch -\u003e close each ticket.",
   "type": "epic",
   "priority": 1,
   "status": "open",
@@ -9,7 +9,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:41:54.239537315Z",
-  "updated_at": "2026-12-02T18:08:39.777644872Z",
-  "version": 2,
-  "hash": "2b5f38a635328b5882126d7a0a313ab1959a6c9555247c204bf32f7e8c6fbb13"
+  "updated_at": "2026-12-02T18:39:55.103202278Z",
+  "version": 3,
+  "hash": "6ad9d40c0d6924b4ce70a1ce9e57cb913df97f2b1e4c0028fcb1aef21a0d7e7b"
 }
