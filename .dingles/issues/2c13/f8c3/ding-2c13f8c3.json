@@ -1,7 +1,7 @@
 {
   "id": "ding-2c13f8c3",
   "title": "Add ImgAPI pricing plans",
-  "description": "Website: https://imgapi.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://imgapi.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:42.240815981Z",
-  "updated_at": "2026-12-02T18:07:07.248263938Z",
-  "version": 2,
-  "hash": "d14f98dd68cf40253434eed43a00cdda301493fa6706ea5264760ddd1b089e39"
+  "updated_at": "2026-12-02T18:38:29.31710989Z",
+  "version": 3,
+  "hash": "61197fd6fd683415a97ea84fefe82a5abff40a82e5d9f713e211a5e71d666338"
 }
