@@ -1,7 +1,7 @@
 {
   "id": "ding-6322cda5",
   "title": "Add Runcrate pricing plans",
-  "description": "Website: https://runcrate.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://runcrate.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:33.099521023Z",
-  "updated_at": "2026-12-02T18:08:11.21295703Z",
-  "version": 2,
-  "hash": "a1b6587199e77e998779e76db2a31f0ab8a22a03d78a81c05023a85c21bdd713"
+  "updated_at": "2026-12-02T18:39:21.878811853Z",
+  "version": 3,
+  "hash": "87ef94f181a46e52bb21bb83ad216c8ab72d15f69be4acba54592fa29d4cc1f7"
 }
