@@ -1,7 +1,7 @@
 {
   "id": "ding-064d1b54",
   "title": "Add FlexAI pricing plans",
-  "description": "Website: https://flex.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://flex.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:29.664481929Z",
-  "updated_at": "2026-12-02T18:06:52.282763601Z",
-  "version": 2,
-  "hash": "a2ee0079d8b6e015849b010fda029449b30c8f086a418c050b29953a028318e4"
+  "updated_at": "2026-12-02T18:38:16.459566269Z",
+  "version": 3,
+  "hash": "485daf5490292d514648330f842db8d0561ad185ffb4fce97997c14a79e1f071"
 }
