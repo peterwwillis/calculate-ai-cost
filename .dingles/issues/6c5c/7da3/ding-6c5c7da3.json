@@ -11,9 +11,9 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:20.438663219Z",
-  "updated_at": "2026-12-02T18:23:55.259603349Z",
-  "closed_at": "2026-12-02T18:23:55.259603138Z",
-  "closed_reason": "Added Phoenix Grove Taster (.99/month, 470M tokens), Basic (2.95/month, 1.9B tokens), and Pro (4.95/month, 3.7B tokens) to calculate.py, README.md, and ai_pricing_comparison.md as token-based benchmark providers with Flash models (DeepSeek V4.1 Flash, Hunyuan Hy4 Flash, GLM 5.3 Flash, MiMo V2.6 Flash) and banking allowances.",
-  "version": 4,
-  "hash": "039b29ba32aa2774534f0e167e34e955115c466fab24b7a6e31de616344e1d1c"
+  "updated_at": "2026-12-02T18:36:54.572077218Z",
+  "closed_at": "2026-12-02T18:36:54.572077087Z",
+  "closed_reason": "Added Phoenix Grove Taster (3.99 USD/month, 470M tokens), Basic (12.95 USD/month, 1.9B tokens) and Pro (24.95 USD/month, 3.7B tokens) as token-based benchmark plans.",
+  "version": 5,
+  "hash": "045add95b5fd5aeab22a3d9406fc57df0b7c638b107a9bdbc275cc4a527b9ac1"
 }
