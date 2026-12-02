@@ -1,7 +1,7 @@
 {
   "id": "ding-b9caea78",
   "title": "Add Wafer pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: Wafer\nWebsite: https://www.wafer.ai/\nWhat it is: Inference provider, strong on DeepSeek tokens\nNamed on: amcompute.com/inference-providers, opper.ai/providers, subconscious.dev provider pages\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://www.wafer.ai/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:53.542591536Z",
-  "updated_at": "2026-12-02T17:43:53.542591536Z",
-  "version": 1,
-  "hash": "96aae93f17fc9999bf04e585dc077ede8e589e3d6b7f7c81a1afd7a453b63fad"
+  "updated_at": "2026-12-02T18:08:33.912055102Z",
+  "version": 2,
+  "hash": "b3b98dba4cac04d8e6486ae57ae80179835b253874ad57bed3035edcafa81f50"
 }
