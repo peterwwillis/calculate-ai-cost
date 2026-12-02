@@ -1,7 +1,7 @@
 {
   "id": "ding-9c62a816",
   "title": "Add Krea pricing plans",
-  "description": "Website: https://www.krea.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.krea.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:52.448613855Z",
-  "updated_at": "2026-12-02T18:07:20.921539418Z",
-  "version": 2,
-  "hash": "397367cd1434969223228418a9dc84e92e47245668a60e3befe656d1c7be680a"
+  "updated_at": "2026-12-02T18:38:40.152564094Z",
+  "version": 3,
+  "hash": "366366bd86723e9ed207ae7a3a5163387cdced8eb004a350f1acbe313b40af9d"
 }
