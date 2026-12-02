@@ -1,7 +1,7 @@
 {
   "id": "ding-cb9c2c17",
   "title": "Add Devin pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: Devin\nWebsite: https://devin.ai\nWhat it is: Autonomous coding agent with session quotas\nNamed on: nicomanet.com 100 subscriptions\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://devin.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:20.171261715Z",
-  "updated_at": "2026-12-02T17:42:20.171261715Z",
-  "version": 1,
-  "hash": "6301ad6c028e128d17674ad52c7a0175ba0a2484fec983ab3bb070c94b63fde5"
+  "updated_at": "2026-12-02T18:06:41.045462584Z",
+  "version": 2,
+  "hash": "09a82dad03767d5825aca67bec78ec69df5aed5be899eb0bac36111982beb2b8"
 }
