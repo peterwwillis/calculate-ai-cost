@@ -1,7 +1,7 @@
 {
   "id": "ding-ae4b6542",
   "title": "Add inference.net pricing plans",
-  "description": "Website: https://inference.net\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://inference.net\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:45.936739058Z",
-  "updated_at": "2026-12-02T18:07:12.537490878Z",
-  "version": 2,
-  "hash": "7b20f98d5d61ba3a62d9c25fd013c3a88d93906b7ffebfff3658d6dfb0fc32d0"
+  "updated_at": "2026-12-02T18:38:33.07014924Z",
+  "version": 3,
+  "hash": "e3b51413e00e9ffacefabaac54c719ef0f99a3421747c44db98948a70a988ceb"
 }
