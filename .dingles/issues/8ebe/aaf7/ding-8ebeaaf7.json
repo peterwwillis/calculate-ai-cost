@@ -4,14 +4,16 @@
   "description": "Website: https://chutes.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "assignee": "peterw",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:10.75166561Z",
-  "updated_at": "2026-12-02T20:37:23.16524635Z",
-  "version": 6,
-  "hash": "b6bfc914cf0a03df150195be303ff7379e454139d1fbaaa392e1bf2d4b0d7503"
+  "updated_at": "2026-12-02T20:53:44.788075194Z",
+  "closed_at": "2026-12-02T20:53:44.788075044Z",
+  "closed_reason": "No subscription to add. The pricing page states monthly plans are no longer sold; usage is pay-as-you-go per token. Recorded under Removed From Ranking in ai_pricing_comparison.md.",
+  "version": 7,
+  "hash": "701aa012e13209e13815c9047298a7df4fd532f462b64792f9fb8d835fd1a895"
 }
