@@ -1,7 +1,7 @@
 {
   "id": "ding-d9bf6875",
   "title": "Add Berget AI pricing plans",
-  "description": "Website: https://berget.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://berget.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:03.622927937Z",
-  "updated_at": "2026-12-02T18:06:21.050366017Z",
-  "version": 2,
-  "hash": "916c859fcb1141fb66239e8b077051ed2beb5355fd9d5c4a8a26c57d376d5a3c"
+  "updated_at": "2026-12-02T18:37:45.762434499Z",
+  "version": 3,
+  "hash": "369d4e5133bdbabd18648842d2b849dd30267100702733cca3dac43b577117da"
 }
