@@ -4,13 +4,15 @@
   "description": "Website: https://openscale.so\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:13.616936605Z",
-  "updated_at": "2026-12-02T18:39:01.98510709Z",
-  "version": 3,
-  "hash": "23a9a6be667048c266489e61d359f728b40bb939fd0041ce7bacef9864fc3b15"
+  "updated_at": "2026-12-02T21:20:41.457500347Z",
+  "closed_at": "2026-12-02T21:20:41.457500016Z",
+  "closed_reason": "Added OpenScale Forge (from 25 USD, variable allowance) and OpenScale Unlimited (from 39 USD, unlimited tokens). Both are entry prices.",
+  "version": 4,
+  "hash": "f12fbbd1e1a348a3848726416e763aaaa01a5127a4983130a93b2ddaebdd1879"
 }
