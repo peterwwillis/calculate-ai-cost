@@ -1,7 +1,7 @@
 {
   "id": "ding-598959e0",
   "title": "Add Melious pricing plans",
-  "description": "Website: https://melious.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://melious.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:59.019213247Z",
-  "updated_at": "2026-12-02T18:07:28.875131174Z",
-  "version": 2,
-  "hash": "cb5e2cc1ca0e9565ef9b37b53f99f5cc9f31c4b7366e47a4a4a781f982cb40a8"
+  "updated_at": "2026-12-02T18:38:47.286143972Z",
+  "version": 3,
+  "hash": "f93e0552d49528bc4e425c81f26a69bc424b0ac0358af00edf58bb34dc08a7b0"
 }
