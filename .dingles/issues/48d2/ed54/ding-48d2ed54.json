@@ -1,7 +1,7 @@
 {
   "id": "ding-48d2ed54",
   "title": "Add Qwen and QwenCloud pricing plans",
-  "description": "Website: https://www.qwencloud.com/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.qwencloud.com/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:26.360111427Z",
-  "updated_at": "2026-12-02T18:08:02.658318626Z",
-  "version": 2,
-  "hash": "b0565eefb2be01f17c71b2ace85d151b533d5e4830a77a7a591f087f6901a963"
+  "updated_at": "2026-12-02T18:39:15.029728968Z",
+  "version": 3,
+  "hash": "445d46f0275f266a72cd9e2d3779042ffe67eb4347ccaf7ee9f8b852390e20d2"
 }
