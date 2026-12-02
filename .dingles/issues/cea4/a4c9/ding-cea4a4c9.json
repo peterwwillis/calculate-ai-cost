@@ -1,0 +1,15 @@
+{
+  "id": "ding-cea4a4c9",
+  "title": "Process new inference providers from the pricing backlog",
+  "description": "The Provider Backlog section of ai_pricing_comparison.md lists every inference provider named on the pages in new-providers-to-add.txt. This epic covers the 167 that the calculator does not track yet, one child ticket per provider.\n\nEach child follows the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md): fetch the pricing page, extract each plan (name, monthly USD cost, limit type, limit value, notes), update calculate.py, README.md and ai_pricing_comparison.md, then run python calculate.py to confirm the CSV output.\n\nRules that apply to every child:\n- Never invent a request count. If a provider publishes credits, tokens, concurrency or a compute budget instead of requests, record that basis and say so.\n- If a provider turns out not to serve per-token LLM inference (image, video, speech or decision models only, or shut down), close its ticket with the reason instead of adding it.\n- Keep the 20 providers already documented in ai_pricing_comparison.md out of this epic; they need plan refreshes, not first-time additions.\n",
+  "type": "epic",
+  "priority": 1,
+  "status": "open",
+  "tags": [
+    "provider-backlog"
+  ],
+  "created_at": "2026-12-02T17:41:54.239537315Z",
+  "updated_at": "2026-12-02T17:41:54.239537315Z",
+  "version": 1,
+  "hash": "ffaa9457ab74467608bba8bcf84693fe14a4436ad91f72814840aefc90ba7737"
+}
