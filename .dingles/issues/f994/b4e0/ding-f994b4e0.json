@@ -1,7 +1,7 @@
 {
   "id": "ding-f994b4e0",
   "title": "Add AIMLAPI pricing plans",
-  "description": "Website: https://aimlapi.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://aimlapi.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:41:56.153330884Z",
-  "updated_at": "2026-12-02T18:06:10.68157639Z",
-  "version": 2,
-  "hash": "d5be9ace25316c7cdf430541b3865a05678b4830a6dc11068e0566b47ea7df45"
+  "updated_at": "2026-12-02T18:37:36.857614361Z",
+  "version": 3,
+  "hash": "0f660ef2643abb1634ea67c4adc084ae917f180c50347addbd30960e412bbc54"
 }
