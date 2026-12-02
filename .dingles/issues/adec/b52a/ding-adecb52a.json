@@ -1,7 +1,7 @@
 {
   "id": "ding-adecb52a",
   "title": "Add Ionstream pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: Ionstream\nWebsite: https://ionstream.ai\nWhat it is: GPU cloud serving open models\nNamed on: amcompute.com/inference-providers\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://ionstream.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:47.455516266Z",
-  "updated_at": "2026-12-02T17:42:47.455516266Z",
-  "version": 1,
-  "hash": "fccc222b8ab498e70364450c7e4eefeec5f65951d3fc97700342a91e398f1ba6"
+  "updated_at": "2026-12-02T18:07:14.45714852Z",
+  "version": 2,
+  "hash": "55eb858b7942cbef59688dff72a54b30efa13b271bdc9eeb1ec016d5a168f112"
 }
