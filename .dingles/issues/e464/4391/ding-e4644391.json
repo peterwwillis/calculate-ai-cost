@@ -1,7 +1,7 @@
 {
   "id": "ding-e4644391",
   "title": "Add Ant Digital pricing plans",
-  "description": "Website: https://www.antdigital.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.antdigital.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:41:59.548481195Z",
-  "updated_at": "2026-12-02T18:06:15.55449112Z",
-  "version": 2,
-  "hash": "7aff3ee84c3e8ac2a1a2cfd219ebe1cc044da02a661634d17e8cb078243d55ce"
+  "updated_at": "2026-12-02T18:37:40.840260966Z",
+  "version": 3,
+  "hash": "f9dd5e38dd7bfa479854346479d264fc758cb7f0dc40b89431eb6d537b91fc08"
 }
