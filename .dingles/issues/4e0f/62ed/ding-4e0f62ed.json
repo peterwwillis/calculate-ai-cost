@@ -1,7 +1,7 @@
 {
   "id": "ding-4e0f62ed",
   "title": "Add Yolo-Auto pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: Yolo-Auto\nWebsite: https://yolo-auto.com\nWhat it is: Flat-rate Qwen3.8-27B endpoint for coding agents\nNamed on: tokenplans.dev, nicomanet.com 100 subscriptions, yolo-auto.com\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://yolo-auto.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:57.4746162Z",
-  "updated_at": "2026-12-02T17:43:57.4746162Z",
-  "version": 1,
-  "hash": "c71edc32e03a1db9141282c456a45c1a014ab12dbeb76145e7aa75f2fa50e19d"
+  "updated_at": "2026-12-02T18:08:38.076355569Z",
+  "version": 2,
+  "hash": "848721feebcacbd0a00ecf69c3fce20e74e4b20f8f461d91923af32bf8623a29"
 }
