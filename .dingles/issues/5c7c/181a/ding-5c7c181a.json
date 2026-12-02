@@ -1,7 +1,7 @@
 {
   "id": "ding-5c7c181a",
   "title": "Add GMI Cloud pricing plans",
-  "description": "Website: https://www.gmicloud.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.gmicloud.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:34.934998877Z",
-  "updated_at": "2026-12-02T18:06:58.631160654Z",
-  "version": 2,
-  "hash": "8c688bd419e57808ac08e927fd8db3d3dca9d38d7b8b0f62326b546d883db7ea"
+  "updated_at": "2026-12-02T18:38:21.806305853Z",
+  "version": 3,
+  "hash": "f1b49943f0b0178a902fe34e6ab787eac7bf74ce020ffbb1f9b9e5175e361f01"
 }
