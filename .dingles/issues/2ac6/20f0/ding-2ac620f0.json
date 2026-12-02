@@ -1,7 +1,7 @@
 {
   "id": "ding-2ac620f0",
   "title": "Add Decision Models pricing plans",
-  "description": "Website: https://decisionmodels.io\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://decisionmodels.io\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:18.071609377Z",
-  "updated_at": "2026-12-02T18:06:38.430866365Z",
-  "version": 2,
-  "hash": "3f50e5ed0f6bd3c38bc30a37668cd21c962496b36ff1df6afbbd0606dbb53193"
+  "updated_at": "2026-12-02T18:38:02.897178039Z",
+  "version": 3,
+  "hash": "5b80057cb7ba30aeac43a945441405c97a2bde7f535d2ecfa514131adbb5055d"
 }
