@@ -1,7 +1,7 @@
 {
   "id": "ding-e10f55d2",
   "title": "Add Particle AI pricing plans",
-  "description": "Website: https://particle.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://particle.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:18.198632706Z",
-  "updated_at": "2026-12-02T18:07:53.425574451Z",
-  "version": 2,
-  "hash": "0004d90b4201b1e4e0ad602e8ab98137e21cffc99c2b842f30d2c76ec39bd77a"
+  "updated_at": "2026-12-02T18:39:06.699316914Z",
+  "version": 3,
+  "hash": "bd26fa79f8822feb9bad45dd6b45e236f9fac0ad0f1e3fe1076b30a351b18c0a"
 }
