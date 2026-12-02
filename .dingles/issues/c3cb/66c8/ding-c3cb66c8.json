@@ -1,7 +1,7 @@
 {
   "id": "ding-c3cb66c8",
   "title": "Add Pruna pricing plans",
-  "description": "Website: https://www.pruna.ai/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.pruna.ai/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:25.653475834Z",
-  "updated_at": "2026-12-02T18:08:01.722359216Z",
-  "version": 2,
-  "hash": "69279a7d245160bb213f82250c4ccafd787904dd20c92f936b65f78ce7e72ae6"
+  "updated_at": "2026-12-02T18:39:14.285736591Z",
+  "version": 3,
+  "hash": "105ee72cac2498f86896b31c77846b4c38a5babd92604706207cbff098657d0c"
 }
