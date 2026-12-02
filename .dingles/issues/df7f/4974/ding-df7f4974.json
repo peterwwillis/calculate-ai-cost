@@ -1,0 +1,16 @@
+{
+  "id": "ding-df7f4974",
+  "title": "Add VEED pricing plans",
+  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: VEED\nWebsite: https://www.veed.io\nWhat it is: Video creation tools with hosted models\nNamed on: opper.ai/providers\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "type": "task",
+  "priority": 2,
+  "status": "open",
+  "parent": "ding-cea4a4c9",
+  "tags": [
+    "provider-backlog"
+  ],
+  "created_at": "2026-12-02T17:43:51.104484573Z",
+  "updated_at": "2026-12-02T17:43:51.104484573Z",
+  "version": 1,
+  "hash": "e3683de6be6799d605f79cdb4526282d6bc0f9edaa8542d57d3f1f000c0b4a79"
+}
