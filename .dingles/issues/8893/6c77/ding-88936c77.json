@@ -1,7 +1,7 @@
 {
   "id": "ding-88936c77",
   "title": "Add Capriole AI pricing plans",
-  "description": "Website: https://www.capriole.ai/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.capriole.ai/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:07.841857548Z",
-  "updated_at": "2026-12-02T18:06:26.441793881Z",
-  "version": 2,
-  "hash": "fae3ea618b0127f86bd007e159bee6982e689863f964f12a94f61019fcd49ae2"
+  "updated_at": "2026-12-02T18:37:51.156244702Z",
+  "version": 3,
+  "hash": "fb9e7c2d60c61c74b7dae777ed62f84f47cb4529dcc3d3089c68b0c6f194ef8a"
 }
