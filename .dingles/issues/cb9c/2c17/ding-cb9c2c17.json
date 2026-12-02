@@ -4,13 +4,15 @@
   "description": "Website: https://devin.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:20.171261715Z",
-  "updated_at": "2026-12-02T18:38:06.051644332Z",
-  "version": 3,
-  "hash": "a18ebba360b8dff62a7607598eebc22d226c50b816ba9a0643adcb23f9935cb4"
+  "updated_at": "2026-12-02T21:06:16.395894804Z",
+  "closed_at": "2026-12-02T21:06:16.395894453Z",
+  "closed_reason": "Added Devin Free, Pro, Max and Teams on a session-quota basis with no request count. Enterprise is quote-only.",
+  "version": 4,
+  "hash": "bead3dbf112e2237936be136d98102c9891269d5d77c587aa0a20cce23caabff"
 }
