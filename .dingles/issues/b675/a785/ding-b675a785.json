@@ -1,0 +1,16 @@
+{
+  "id": "ding-b675a785",
+  "title": "Add QuiverAI pricing plans",
+  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: QuiverAI\nWebsite: https://quiver.ai\nWhat it is: Text-to-SVG vector generation models\nNamed on: inferencehub.org/providers\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "type": "task",
+  "priority": 2,
+  "status": "open",
+  "parent": "ding-cea4a4c9",
+  "tags": [
+    "provider-backlog"
+  ],
+  "created_at": "2026-12-02T17:43:27.143113845Z",
+  "updated_at": "2026-12-02T17:43:27.143113845Z",
+  "version": 1,
+  "hash": "42e201b24250e029bd64391afd083605d0dead9644904d3e6502c1f17e0b17ad"
+}
