@@ -1,7 +1,7 @@
 {
   "id": "ding-d2d29edd",
   "title": "Add Lyceum pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: Lyceum\nWebsite: https://lyceum.technology\nWhat it is: German EU host, 17 open models, serverless and dedicated GPUs\nNamed on: opper.ai/providers\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://lyceum.technology\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:56.049772857Z",
-  "updated_at": "2026-12-02T17:42:56.049772857Z",
-  "version": 1,
-  "hash": "f0fc751dd65e84dada6d3d64ca470b373e8d58f240ff24a1a0e14a8d4ae4a0cc"
+  "updated_at": "2026-12-02T18:07:25.421934978Z",
+  "version": 2,
+  "hash": "45e720d1c1091a191cd0f23f44feb66ba7eea017604030d6b22558f53cf2ddb3"
 }
