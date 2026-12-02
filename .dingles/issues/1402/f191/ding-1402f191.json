@@ -1,7 +1,7 @@
 {
   "id": "ding-1402f191",
   "title": "Add Thinking Machines pricing plans",
-  "description": "Website: https://thinkingmachines.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://thinkingmachines.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:47.26251603Z",
-  "updated_at": "2026-12-02T18:08:27.027137271Z",
-  "version": 2,
-  "hash": "5de6e8a3358edc23557bc65cda109eddde222ae4982e381914cde4d681ac314e"
+  "updated_at": "2026-12-02T18:39:36.390514024Z",
+  "version": 3,
+  "hash": "27b0171328a38d0acf4d873b038f430a830ca1bd9a86778d4e4a02f95878d0bc"
 }
