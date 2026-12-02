@@ -1,7 +1,7 @@
 {
   "id": "ding-ef94c25d",
   "title": "Add Pearl Research pricing plans",
-  "description": "Website: https://pearlresearch.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://pearlresearch.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:18.930063191Z",
-  "updated_at": "2026-12-02T18:07:54.3831831Z",
-  "version": 2,
-  "hash": "a3d779d15349238695645ffafc87c04880fe66b68543719f56bf155454976449"
+  "updated_at": "2026-12-02T18:39:07.481668808Z",
+  "version": 3,
+  "hash": "daf7814536ca3ab6dc4d341bfb45a29a2edd9ce962d9351407f56c14f7a9a172"
 }
