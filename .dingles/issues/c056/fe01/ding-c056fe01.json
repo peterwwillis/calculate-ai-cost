@@ -1,7 +1,7 @@
 {
   "id": "ding-c056fe01",
   "title": "Add Experiential Labs pricing plans",
-  "description": "Website: https://www.experientiallabs.ai/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.experientiallabs.ai/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:25.920256648Z",
-  "updated_at": "2026-12-02T18:06:47.965817818Z",
-  "version": 2,
-  "hash": "2c69a9a44849996a97a1cd55d5b616166151155c8605b7ac38efde74108a80e0"
+  "updated_at": "2026-12-02T18:38:12.600804883Z",
+  "version": 3,
+  "hash": "b23479b5827e8e8d63644f0fa6c0b0c155ae192230d6ab926e2e45a372f4260b"
 }
