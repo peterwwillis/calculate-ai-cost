@@ -1,7 +1,7 @@
 {
   "id": "ding-5169d47c",
   "title": "Add Atlas Cloud pricing plans",
-  "description": "Website: https://www.atlascloud.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.atlascloud.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:01.531231594Z",
-  "updated_at": "2026-12-02T18:06:18.340740915Z",
-  "version": 2,
-  "hash": "1114ab4a9d25a2a654311bd132d29d283492be7bf2bc1a2f0fd422034f26049f"
+  "updated_at": "2026-12-02T18:37:43.28190866Z",
+  "version": 3,
+  "hash": "93017d674f75d601e56b8e1f51e756ae7c17e2720489b5461f7a853002afc99e"
 }
