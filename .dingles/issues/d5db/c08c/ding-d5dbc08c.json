@@ -1,7 +1,7 @@
 {
   "id": "ding-d5dbc08c",
   "title": "Add Modular (ModelRun) pricing plans",
-  "description": "Website: https://www.modular.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.modular.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:01.9655306Z",
-  "updated_at": "2026-12-02T18:07:32.059908491Z",
-  "version": 2,
-  "hash": "de150642a8564a6530037fb82ae8ce914adf8ee2b2388fcc5324157ca0d0a3ad"
+  "updated_at": "2026-12-02T18:38:50.283046633Z",
+  "version": 3,
+  "hash": "7806f5b0ba921491bab599975c973c52fc71b6d2b0efb17afc96c78c6f2329c5"
 }
