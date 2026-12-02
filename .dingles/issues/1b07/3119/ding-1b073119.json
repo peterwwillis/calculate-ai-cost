@@ -1,7 +1,7 @@
 {
   "id": "ding-1b073119",
   "title": "Add Xiaomi MiMo pricing plans",
-  "description": "Website: https://mimo.xiaomi.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://mimo.xiaomi.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:56.734217926Z",
-  "updated_at": "2026-12-02T18:08:37.256357383Z",
-  "version": 2,
-  "hash": "98c3f6830bdbb5d6540afba4aa2255251370ae81653cfe7fa7135ca6d7298028"
+  "updated_at": "2026-12-02T18:39:45.985442783Z",
+  "version": 3,
+  "hash": "71a09b9d0318772d91e9f8cd4172ddc1dcc5a5bef71cd6ca433d4b8ab3f9fd53"
 }
