@@ -4,13 +4,15 @@
   "description": "Website: https://akashml.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:41:56.826404925Z",
-  "updated_at": "2026-12-02T18:37:37.680851623Z",
-  "version": 3,
-  "hash": "eb79d1018071cab5c590d762ca130c0c14853735d9cb310373d19673ee4832ee"
+  "updated_at": "2026-12-02T21:31:22.204358281Z",
+  "closed_at": "2026-12-02T21:31:22.204358001Z",
+  "closed_reason": "No subscription: per-token model rates only, plus a workload cost calculator whose $143/$615 output is not a plan price.",
+  "version": 4,
+  "hash": "948669260e6a99b6a337b0faab3d0c39e7354a033d7060a9ae644a0ac51fbfbc"
 }
