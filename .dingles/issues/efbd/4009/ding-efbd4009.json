@@ -4,14 +4,16 @@
   "description": "Website: https://cline.bot\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "assignee": "peterw",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:12.157832886Z",
-  "updated_at": "2026-12-02T20:37:24.794779512Z",
-  "version": 6,
-  "hash": "ff11985c1d52d694585bb32bc654f303d11d1d8ba97d1db31cb8d3c0e935858c"
+  "updated_at": "2026-12-02T22:25:22.101092356Z",
+  "closed_at": "2026-12-02T22:25:22.101092096Z",
+  "closed_reason": "Added ClinePass at 9.99; quotas are relative multiples with no absolute number.",
+  "version": 7,
+  "hash": "7e72b279d79abb196f4340469d49df7709f67148b749e1808db5e9970fcf0043"
 }
