@@ -4,16 +4,14 @@
   "description": "Website: https://chutes.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "closed",
+  "status": "open",
   "assignee": "peterw",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:10.75166561Z",
-  "updated_at": "2026-12-02T18:48:05.756114886Z",
-  "closed_at": "2026-12-02T18:48:05.756114575Z",
-  "closed_reason": "Chutes is a pay-per-token inference provider; no fixed subscription plans available",
-  "version": 5,
-  "hash": "c21f7e6bce29387a6c0027d9905fba9295dfb538d7e87baab092f58becf52e43"
+  "updated_at": "2026-12-02T20:37:23.16524635Z",
+  "version": 6,
+  "hash": "b6bfc914cf0a03df150195be303ff7379e454139d1fbaaa392e1bf2d4b0d7503"
 }
