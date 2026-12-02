@@ -4,13 +4,14 @@
   "description": "Website: https://portal.nousresearch.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "in_progress",
+  "assignee": "peterw",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:09.730501282Z",
-  "updated_at": "2026-12-02T18:38:58.870855699Z",
-  "version": 3,
-  "hash": "e74e4de6685eec2d8101b136a40d4de18a2189f293c7ecca0e9c2a5d4b52b694"
+  "updated_at": "2026-12-02T18:47:32.747426007Z",
+  "version": 4,
+  "hash": "5d698052561f88c919c3f3d2be107ef01252928083674d042862016183a3366c"
 }
