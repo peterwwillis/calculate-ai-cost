@@ -1,7 +1,7 @@
 {
   "id": "ding-804c64d3",
   "title": "Add Sonilo pricing plans",
-  "description": "Website: https://sonilo.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://sonilo.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:42.060469414Z",
-  "updated_at": "2026-12-02T18:08:21.154106184Z",
-  "version": 2,
-  "hash": "c0ee47c954c1743737e6df30791cf15300af59e255f9396d8a10d970603fc3c5"
+  "updated_at": "2026-12-02T18:39:31.146011518Z",
+  "version": 3,
+  "hash": "7e4ef118f06647eebe192d4772661644d5e8f99fad2eac4cc469be8e82073249"
 }
