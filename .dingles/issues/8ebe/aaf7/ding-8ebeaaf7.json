@@ -1,7 +1,7 @@
 {
   "id": "ding-8ebeaaf7",
   "title": "Add Chutes pricing plans",
-  "description": "Website: https://chutes.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://chutes.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:10.75166561Z",
-  "updated_at": "2026-12-02T18:06:29.747051152Z",
-  "version": 2,
-  "hash": "caaeb0c5c91813ac6b20b3a37bd74eb30f43ec1b675f4d7543c1bcf508b545b6"
+  "updated_at": "2026-12-02T18:37:54.559687972Z",
+  "version": 3,
+  "hash": "32e55e5fae72934102dd55ff6e4d24ac36f2a73a9bf6c5960fddd289aca1b7bb"
 }
