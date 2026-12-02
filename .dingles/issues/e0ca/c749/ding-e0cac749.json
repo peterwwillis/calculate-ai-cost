@@ -1,7 +1,7 @@
 {
   "id": "ding-e0cac749",
   "title": "Add Baseten pricing plans",
-  "description": "Website: https://www.baseten.co\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.baseten.co\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:02.936982651Z",
-  "updated_at": "2026-12-02T18:06:20.167315279Z",
-  "version": 2,
-  "hash": "e9ce75d704d03aed2849106aacf5f7441ffa6823ab3271d089f48c0e35338463"
+  "updated_at": "2026-12-02T18:37:44.967615636Z",
+  "version": 3,
+  "hash": "6d326dc88f34252a297f59d7d3ab34d33698e404534311bce0f060b11e01a288"
 }
