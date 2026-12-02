@@ -1,7 +1,7 @@
 {
   "id": "ding-461452a4",
   "title": "Add Crusoe pricing plans",
-  "description": "Website: https://www.crusoe.ai/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.crusoe.ai/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:16.651206094Z",
-  "updated_at": "2026-12-02T18:06:36.662233089Z",
-  "version": 2,
-  "hash": "5610f7b01dc175ef9a6667e909a172199320cc77914e74e3fa2bd13d7cedcf2a"
+  "updated_at": "2026-12-02T18:38:01.401246744Z",
+  "version": 3,
+  "hash": "f038e4296e40127b391499285e7137df846df29b2a9177644eb7efd1abf11b47"
 }
