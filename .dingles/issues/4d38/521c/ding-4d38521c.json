@@ -1,7 +1,7 @@
 {
   "id": "ding-4d38521c",
   "title": "Add KIE AI pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: KIE AI\nWebsite: https://kie.ai\nWhat it is: Aggregator for chat, image, video and music models\nNamed on: inferencehub.org/providers\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://kie.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:49.622446615Z",
-  "updated_at": "2026-12-02T17:42:49.622446615Z",
-  "version": 1,
-  "hash": "7362c595ea9e72667c9303ef89ab7eb1260d85e1549ed9e44ece8a48de75a9ac"
+  "updated_at": "2026-12-02T18:07:17.064409149Z",
+  "version": 2,
+  "hash": "523b3e4b8f944041b0c3f115047d74f08f79eeacfa27f9dc53e17a7cb09a3598"
 }
