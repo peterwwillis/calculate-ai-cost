@@ -1,7 +1,7 @@
 {
   "id": "ding-6c5c7da3",
   "title": "Add Phoenix Grove pricing plans",
-  "description": "Website: https://pgsgrove.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://pgsgrove.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "closed",
@@ -11,9 +11,9 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:20.438663219Z",
-  "updated_at": "2026-12-02T18:36:54.572077218Z",
+  "updated_at": "2026-12-02T18:39:08.988925163Z",
   "closed_at": "2026-12-02T18:36:54.572077087Z",
   "closed_reason": "Added Phoenix Grove Taster (3.99 USD/month, 470M tokens), Basic (12.95 USD/month, 1.9B tokens) and Pro (24.95 USD/month, 3.7B tokens) as token-based benchmark plans.",
-  "version": 5,
-  "hash": "045add95b5fd5aeab22a3d9406fc57df0b7c638b107a9bdbc275cc4a527b9ac1"
+  "version": 6,
+  "hash": "a65cb4d7b965f7ce12cdc568c4ee5a5a0c3f832d1acbdaadcc30df668da8e30d"
 }
