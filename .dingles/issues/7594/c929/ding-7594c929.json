@@ -1,7 +1,7 @@
 {
   "id": "ding-7594c929",
   "title": "Add SCX pricing plans",
-  "description": "Website: https://scx.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://scx.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:39.097536892Z",
-  "updated_at": "2026-12-02T18:08:17.748798833Z",
-  "version": 2,
-  "hash": "a161d984c422877e866e0416ee4a28e435d89167ec50a816ce6139b305798f38"
+  "updated_at": "2026-12-02T18:39:28.008862125Z",
+  "version": 3,
+  "hash": "e165d103cc80ffeee27789abdba6ba1e521a0dfb284c49a7e538ff3ddff62f07"
 }
