@@ -1,7 +1,7 @@
 {
   "id": "ding-eff61ee9",
   "title": "Add General Compute pricing plans",
-  "description": "Website: https://www.generalcompute.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.generalcompute.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:31.909434223Z",
-  "updated_at": "2026-12-02T18:06:55.148411487Z",
-  "version": 2,
-  "hash": "98e9167be5ea26b1ab61024cab4ca6daf0e0090948b8e001561a5acddd4dc220"
+  "updated_at": "2026-12-02T18:38:18.835536512Z",
+  "version": 3,
+  "hash": "08b72d1bb69ea495020c9afc59e84a075789a101a92fa92a9773d0b69d6a7b89"
 }
