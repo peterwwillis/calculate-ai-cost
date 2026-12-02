@@ -1,7 +1,7 @@
 {
   "id": "ding-e8bd7c02",
   "title": "Add Google Gemini and Vertex AI pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: Google Gemini and Vertex AI\nWebsite: https://ai.google.dev\nWhat it is: Gemini API, AI Studio and Vertex AI\nNamed on: opper.ai/providers, inferencehub.org/providers, nicomanet.com 100 subscriptions, subconscious.dev provider pages, standardcompute.com/unlimited-llm-api, openference.com/pricing\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://ai.google.dev\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:35.64723461Z",
-  "updated_at": "2026-12-02T17:42:35.64723461Z",
-  "version": 1,
-  "hash": "a655ba8717365b419b62d359a6037d1997e3b529f65bc1cfe2f7eaa6248e17fb"
+  "updated_at": "2026-12-02T18:06:59.466713429Z",
+  "version": 2,
+  "hash": "8ea03b9cd6129b542330c71e9ff0c10ea9d577fcf930a1a0c3d4774cb3385d9b"
 }
