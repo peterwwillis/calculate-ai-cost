@@ -1,7 +1,7 @@
 {
   "id": "ding-0423f7d2",
   "title": "Add Sference pricing plans",
-  "description": "Website: https://sference.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://sference.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:39.8248006Z",
-  "updated_at": "2026-12-02T18:08:18.6737835Z",
-  "version": 2,
-  "hash": "ef7532e24f07e98301b1d4cba6db85624512740a42306210fe6536b3bd303afb"
+  "updated_at": "2026-12-02T18:39:28.77707983Z",
+  "version": 3,
+  "hash": "3c7bcecee63578625c611f564e54aba4b6abd40522f9b76f98e1857d99aa2e23"
 }
