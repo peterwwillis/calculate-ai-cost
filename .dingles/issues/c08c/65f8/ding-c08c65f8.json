@@ -1,7 +1,7 @@
 {
   "id": "ding-c08c65f8",
   "title": "Add Liquid AI pricing plans",
-  "description": "Website: https://www.liquid.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.liquid.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:53.926208399Z",
-  "updated_at": "2026-12-02T18:07:22.657669945Z",
-  "version": 2,
-  "hash": "fbf927de93dcf0c49d9ac86424a9c362fb0f7df4d0b35f7d21daa59b94cc5bd6"
+  "updated_at": "2026-12-02T18:38:41.751806153Z",
+  "version": 3,
+  "hash": "fed9b0260827a61aba48f4dafca27517519c318a6d4e5ba55a2b7fdfe8d9ad4b"
 }
