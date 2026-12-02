@@ -4,13 +4,15 @@
   "description": "Website: https://friendli.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:30.365042087Z",
-  "updated_at": "2026-12-02T18:38:17.252022503Z",
-  "version": 3,
-  "hash": "a96220447c09c4ad7bc5ce125860c29c6d3b46ff2c095498bc965748dd07d646"
+  "updated_at": "2026-12-02T21:31:23.491502133Z",
+  "closed_at": "2026-12-02T21:31:23.491501972Z",
+  "closed_reason": "No subscription: per-token serverless rates and per-GPU-hour dedicated capacity. Enterprise is a custom framework, not a fixed plan.",
+  "version": 4,
+  "hash": "78f66b50f2c6ee25ead8b7e9e10ee91aada962fd55a3f68e15ebdab4f10972ce"
 }
