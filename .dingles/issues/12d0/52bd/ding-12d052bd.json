@@ -1,7 +1,7 @@
 {
   "id": "ding-12d052bd",
   "title": "Add Novita AI pricing plans",
-  "description": "Website: https://novita.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://novita.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:10.530885957Z",
-  "updated_at": "2026-12-02T18:07:41.363579108Z",
-  "version": 2,
-  "hash": "0fc1a672d1f53bae42cecf6e4e61874f32ae564b1e7e8ccbddbd64b7493a1e25"
+  "updated_at": "2026-12-02T18:38:59.653455322Z",
+  "version": 3,
+  "hash": "1dfcb456f385df4d777b5a66a7fc6e9bf7efddd4631802ae2e5af8a331f6c0a6"
 }
