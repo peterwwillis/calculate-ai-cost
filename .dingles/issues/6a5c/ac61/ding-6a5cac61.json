@@ -1,7 +1,7 @@
 {
   "id": "ding-6a5cac61",
   "title": "Add Roo Code pricing plans",
-  "description": "Website: https://roomote.dev/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://roomote.dev/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:31.638135723Z",
-  "updated_at": "2026-12-02T18:08:09.522699567Z",
-  "version": 2,
-  "hash": "57841ec6716e55254275dbba17bdbd1351c11792a87d05418d9d6405779bb176"
+  "updated_at": "2026-12-02T18:39:20.352355206Z",
+  "version": 3,
+  "hash": "20bee430e11c6175a5b7ef7e6d3f5e220ea73028badf38ed7f3e61b8075da2ca"
 }
