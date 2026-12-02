@@ -1,7 +1,7 @@
 {
   "id": "ding-4d38521c",
   "title": "Add KIE AI pricing plans",
-  "description": "Website: https://kie.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://kie.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:49.622446615Z",
-  "updated_at": "2026-12-02T18:07:17.064409149Z",
-  "version": 2,
-  "hash": "523b3e4b8f944041b0c3f115047d74f08f79eeacfa27f9dc53e17a7cb09a3598"
+  "updated_at": "2026-12-02T18:38:36.968188063Z",
+  "version": 3,
+  "hash": "53ff49cf34aa8e54723030ab0acfb7eb3c6c1ab769e292c6138c0fd17bef6cce"
 }
