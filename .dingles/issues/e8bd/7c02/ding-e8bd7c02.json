@@ -1,7 +1,7 @@
 {
   "id": "ding-e8bd7c02",
   "title": "Add Google Gemini and Vertex AI pricing plans",
-  "description": "Website: https://ai.google.dev\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://ai.google.dev\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:35.64723461Z",
-  "updated_at": "2026-12-02T18:06:59.466713429Z",
-  "version": 2,
-  "hash": "8ea03b9cd6129b542330c71e9ff0c10ea9d577fcf930a1a0c3d4774cb3385d9b"
+  "updated_at": "2026-12-02T18:38:22.536112505Z",
+  "version": 3,
+  "hash": "567ff15450361dc1297d058b08df30b6da19274740753b0dcce9287b185d0700"
 }
