@@ -1,7 +1,7 @@
 {
   "id": "ding-52d483c8",
   "title": "Add xAI (Grok) pricing plans",
-  "description": "Website: https://x.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://x.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:55.926250103Z",
-  "updated_at": "2026-12-02T18:08:36.361481959Z",
-  "version": 2,
-  "hash": "ff6e55a4df6cd631d81e265bba8fd7e94a3877ab8639c7e1384c87114f304fd8"
+  "updated_at": "2026-12-02T18:39:45.249392636Z",
+  "version": 3,
+  "hash": "75cf2881a0c1d50cbd39f8f709698ae5b96767b8d676051d7e0e0b0beb4d8325"
 }
