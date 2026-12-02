@@ -1,7 +1,7 @@
 {
   "id": "ding-412d5156",
   "title": "Add Synap by Linkrra pricing plans",
-  "description": "Website: https://synap402.com/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://synap402.com/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:44.265514568Z",
-  "updated_at": "2026-12-02T18:08:23.685428631Z",
-  "version": 2,
-  "hash": "2d51cf1f1f9c4bb7b189f6793727f3200bedd24c1d904bbcb2528ee6ff46cf61"
+  "updated_at": "2026-12-02T18:39:33.397220944Z",
+  "version": 3,
+  "hash": "70d2ffd38bf1dcde92d82d89d597831f55adc83ce007015df3c5073d44a83da4"
 }
