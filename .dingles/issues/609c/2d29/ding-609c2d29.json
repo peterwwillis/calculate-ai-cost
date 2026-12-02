@@ -4,13 +4,15 @@
   "description": "Website: https://claudin.io\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:11.450131022Z",
-  "updated_at": "2026-12-02T18:37:55.846062229Z",
-  "version": 3,
-  "hash": "2d3446e09e8b345e5eb4637a6b96cefd812f877830c12adbbcab6cc2059c5216"
+  "updated_at": "2026-12-02T22:25:15.772475326Z",
+  "closed_at": "2026-12-02T22:25:15.772475165Z",
+  "closed_reason": "Added DeepSeek Pro (15, 17 USD credit) and DeepSeek Ultra (49, 56 USD credit).",
+  "version": 4,
+  "hash": "e74dec2bf24c645df36472f0a2482ddc7fae966366f52cd04b738bdf37116090"
 }
