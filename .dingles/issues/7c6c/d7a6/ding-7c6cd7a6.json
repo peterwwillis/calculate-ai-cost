@@ -1,7 +1,7 @@
 {
   "id": "ding-7c6cd7a6",
   "title": "Add Friendli AI pricing plans",
-  "description": "Website: https://friendli.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://friendli.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:30.365042087Z",
-  "updated_at": "2026-12-02T18:06:53.173136654Z",
-  "version": 2,
-  "hash": "7c78c148a45444b6c2658f8612408c96081fa207787d8d2da0152949a17dcdd8"
+  "updated_at": "2026-12-02T18:38:17.252022503Z",
+  "version": 3,
+  "hash": "a96220447c09c4ad7bc5ce125860c29c6d3b46ff2c095498bc965748dd07d646"
 }
