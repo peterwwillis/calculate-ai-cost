@@ -1,7 +1,7 @@
 {
   "id": "ding-d2d29edd",
   "title": "Add Lyceum pricing plans",
-  "description": "Website: https://lyceum.technology\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://lyceum.technology\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:56.049772857Z",
-  "updated_at": "2026-12-02T18:07:25.421934978Z",
-  "version": 2,
-  "hash": "45e720d1c1091a191cd0f23f44feb66ba7eea017604030d6b22558f53cf2ddb3"
+  "updated_at": "2026-12-02T18:38:44.182587663Z",
+  "version": 3,
+  "hash": "4d5fe3220d3acbc682e8a197d016bb1ed53e453d6877d76b46aeca61d1892815"
 }
