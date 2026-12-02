@@ -4,14 +4,16 @@
   "description": "Website: https://ozore.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "assignee": "peterw",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:15.852763845Z",
-  "updated_at": "2026-12-02T18:19:01.359220073Z",
-  "version": 3,
-  "hash": "91b75d594c468349fbdb01113d0fc3ea8c278de904007f25fe69ddea0df90ac8"
+  "updated_at": "2026-12-02T18:21:41.341650861Z",
+  "closed_at": "2026-12-02T18:21:41.341650701Z",
+  "closed_reason": "Added Ozore Basic (0/month for 0 in credits) and Ozore Pro (5/month for 0 in credits) to calculate.py, README, and ai_pricing_comparison.md as credit-based benchmark providers with model-specific 25-35% discounts off maker rates.",
+  "version": 4,
+  "hash": "80945e3f18be74ff27c239bce571e0463f793d8caac4595bce6e959f5ce8727f"
 }
