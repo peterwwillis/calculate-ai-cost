@@ -1,7 +1,7 @@
 {
   "id": "ding-9c95eee9",
   "title": "Add CommandCode pricing plans",
-  "description": "Website: https://commandcode.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://commandcode.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:14.434938157Z",
-  "updated_at": "2026-12-02T18:06:34.174798051Z",
-  "version": 2,
-  "hash": "b5a43a55980ef8d3373e767a2792cdef8624b90b31cbf1ccf72f37a14efd9127"
+  "updated_at": "2026-12-02T18:37:59.113687533Z",
+  "version": 3,
+  "hash": "f6022575bb4790c42220daf77a74fef180ad71a1c82383787c5ec79d65013c9a"
 }
