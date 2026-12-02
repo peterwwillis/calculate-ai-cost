@@ -1,7 +1,7 @@
 {
   "id": "ding-cdee49c3",
   "title": "Add Kinovi pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: Kinovi\nWebsite: https://www.kinovi.com/\nWhat it is: Pay-as-you-go video, image and audio API\nNamed on: inferencehub.org/providers\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://www.kinovi.com/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:50.356309143Z",
-  "updated_at": "2026-12-02T17:42:50.356309143Z",
-  "version": 1,
-  "hash": "71eedea8ff49ba8e23ea49126450f2ca9da9c10cf0c5a104495cfdf055574a37"
+  "updated_at": "2026-12-02T18:07:18.071918072Z",
+  "version": 2,
+  "hash": "7292615996eac3776af005730628ca0cfe7d35967035899bf7414a8d585455f6"
 }
