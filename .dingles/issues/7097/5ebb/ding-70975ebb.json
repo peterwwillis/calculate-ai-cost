@@ -1,7 +1,7 @@
 {
   "id": "ding-70975ebb",
   "title": "Add PopNow pricing plans",
-  "description": "Website: https://popnow.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://popnow.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:23.423032991Z",
-  "updated_at": "2026-12-02T18:07:59.255609794Z",
-  "version": 2,
-  "hash": "7e2324f5e8cc9aaeb2f318be0d444ef4693df52554fc7bd65e6183e596aeccb0"
+  "updated_at": "2026-12-02T18:39:12.065965179Z",
+  "version": 3,
+  "hash": "940f02e7a1c450d85a8daaa67abc25f67bddd4b8afeffa8436da4359c4356d31"
 }
