@@ -1,7 +1,7 @@
 {
   "id": "ding-22d91f7e",
   "title": "Add HeyGen pricing plans",
-  "description": "Website: https://www.heygen.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.heygen.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:40.012604232Z",
-  "updated_at": "2026-12-02T18:07:04.562125633Z",
-  "version": 2,
-  "hash": "72f262faf00e1a84854ae24010b2ae004e17968f665da354c9b45d1362d25932"
+  "updated_at": "2026-12-02T18:38:27.051356342Z",
+  "version": 3,
+  "hash": "2dbdb66d2e838ff8fe76b9ef175ae26212a559f070f152c1004d055725b3e7df"
 }
