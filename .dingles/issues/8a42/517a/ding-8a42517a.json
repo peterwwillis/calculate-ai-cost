@@ -1,7 +1,7 @@
 {
   "id": "ding-8a42517a",
   "title": "Add Inception pricing plans",
-  "description": "Website: https://www.inceptionlabs.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.inceptionlabs.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:42.972579248Z",
-  "updated_at": "2026-12-02T18:07:08.130229457Z",
-  "version": 2,
-  "hash": "1922b18888b675b9500d184196033921341a32d52e96876dc0059a9963af1c5b"
+  "updated_at": "2026-12-02T18:38:30.056732686Z",
+  "version": 3,
+  "hash": "e9a9f84d4d149a8a66c4346d76a68c739ce53c6a08b37429aadd1cf4e1bf82bd"
 }
