@@ -1,7 +1,7 @@
 {
   "id": "ding-3871ca47",
   "title": "Add TypeSafe AI pricing plans",
-  "description": "Website: https://typesafe.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://typesafe.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:48.812369087Z",
-  "updated_at": "2026-12-02T18:08:28.715817824Z",
-  "version": 2,
-  "hash": "a8304193834fd7b61a6cb3d43fa27d47749243e0f3ec5d21ee4e28a0c59c94da"
+  "updated_at": "2026-12-02T18:39:38.314903755Z",
+  "version": 3,
+  "hash": "7dc0bbfe6378d430e42b9a50cc6b1d29fd005754904e76835a3873bf04ddeac2"
 }
