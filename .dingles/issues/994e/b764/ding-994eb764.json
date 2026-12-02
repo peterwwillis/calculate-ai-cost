@@ -4,16 +4,14 @@
   "description": "Website: https://musecode.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "closed",
+  "status": "open",
   "assignee": "peterw",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:05.735925389Z",
-  "updated_at": "2026-12-02T18:47:49.411061622Z",
-  "closed_at": "2026-12-02T18:47:49.411061502Z",
-  "closed_reason": "Muse Code pricing page is dynamically generated JavaScript; unable to fetch pricing details",
-  "version": 6,
-  "hash": "a6e861bbd3d41628d8d5990cd4c976b4a25e3a2d771ba7ab552063a319437a1a"
+  "updated_at": "2026-12-02T20:37:19.815618618Z",
+  "version": 7,
+  "hash": "cca9b81bb1be9a3eaf362a3c898399a5b3c03f2e69311a976f6b97993f9b06d9"
 }
