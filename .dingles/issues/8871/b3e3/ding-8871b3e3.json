@@ -4,13 +4,15 @@
   "description": "Website: https://venice.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:52.010610192Z",
-  "updated_at": "2026-12-02T18:39:41.484981723Z",
-  "version": 3,
-  "hash": "3e5a29f5ea4d4d319758993fa107c94064521c402efee072ed6c43791fcbbb2c"
+  "updated_at": "2026-12-02T21:44:34.311610512Z",
+  "closed_at": "2026-12-02T21:44:34.311610401Z",
+  "closed_reason": "Added Venice AI Free, Pro (18, 100 credits), Pro Plus (68, 7500 credits) and Max (200, 22500 credits); credits are 100 to the dollar per the page.",
+  "version": 4,
+  "hash": "45c5204f4ed22d7d417a3d2dcd5cbe7bf9eaeafc1153e24adaf52c1171c5f94c"
 }
