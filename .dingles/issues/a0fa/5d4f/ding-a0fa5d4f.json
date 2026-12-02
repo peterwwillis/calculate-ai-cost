@@ -1,7 +1,7 @@
 {
   "id": "ding-a0fa5d4f",
   "title": "Add fal pricing plans",
-  "description": "Website: https://fal.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://fal.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:27.421467389Z",
-  "updated_at": "2026-12-02T18:06:49.645267948Z",
-  "version": 2,
-  "hash": "afc79438649be7aa725b52b13ce96b889caeda0d73416954a0196398631ccf18"
+  "updated_at": "2026-12-02T18:38:14.152943501Z",
+  "version": 3,
+  "hash": "574e82d8f0755c8036c45302fb6b9eec440e4bd2daf45c55ab12907330a17a20"
 }
