@@ -1,7 +1,7 @@
 {
   "id": "ding-baae6ea3",
   "title": "Add Arli AI pricing plans",
-  "description": "Website: https://www.arliai.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.arliai.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:00.855715877Z",
-  "updated_at": "2026-12-02T18:06:17.446194073Z",
-  "version": 2,
-  "hash": "e16ba863a947390c0d35c936909f9133677d3ecf621b46021fbf6be3b0bcbb81"
+  "updated_at": "2026-12-02T18:37:42.456349489Z",
+  "version": 3,
+  "hash": "20d93d3d651ff0ae971e6d932e7f8919e3861a2cb8237f8ae26a555bfa3a21d6"
 }
