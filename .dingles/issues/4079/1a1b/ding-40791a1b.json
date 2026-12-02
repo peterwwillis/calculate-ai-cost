@@ -1,7 +1,7 @@
 {
   "id": "ding-40791a1b",
   "title": "Add Tencent Cloud (Hunyuan) pricing plans",
-  "description": "Website: https://www.tencentcloud.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.tencentcloud.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:45.037874103Z",
-  "updated_at": "2026-12-02T18:08:24.477215058Z",
-  "version": 2,
-  "hash": "d8296424be1a3616b54231219aec1a82a305f2ea739eba08a4154c680d066272"
+  "updated_at": "2026-12-02T18:39:34.154169584Z",
+  "version": 3,
+  "hash": "fa6e4b2fdd00e9485257ce4cc80a6e1b1146ed15adb64a775f35e486b45bfbb6"
 }
