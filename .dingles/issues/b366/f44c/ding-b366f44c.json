@@ -1,7 +1,7 @@
 {
   "id": "ding-b366f44c",
   "title": "Add Munito AI pricing plans",
-  "description": "Website: https://munito.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://munito.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:05.052684875Z",
-  "updated_at": "2026-12-02T18:07:35.532534805Z",
-  "version": 2,
-  "hash": "9c4885cd8d55741feca4b02a2aff1dd7326c1a87c262e12ccca70fc3f0b8f811"
+  "updated_at": "2026-12-02T18:38:53.330494715Z",
+  "version": 3,
+  "hash": "85d9a16ee4c581727f0c156e8ab0ec47c95b2c30abe561d242c5718de3339a5f"
 }
