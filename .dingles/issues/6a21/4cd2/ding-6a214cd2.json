@@ -1,7 +1,7 @@
 {
   "id": "ding-6a214cd2",
   "title": "Add Poe pricing plans",
-  "description": "Website: https://poe.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://poe.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:21.930226687Z",
-  "updated_at": "2026-12-02T18:07:57.66524334Z",
-  "version": 2,
-  "hash": "be6a3938f6a4f63f23e381e6651fb89961ecc1a7f028b76d62f37964517e0558"
+  "updated_at": "2026-12-02T18:39:10.540723125Z",
+  "version": 3,
+  "hash": "eba6f841e359af6d8c05196725f6c23e2898af742ce40651af54680220bbbfb8"
 }
