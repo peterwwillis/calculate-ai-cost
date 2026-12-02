@@ -1,7 +1,7 @@
 {
   "id": "ding-795b7e2d",
   "title": "Add Azure / Microsoft Foundry pricing plans",
-  "description": "Website: https://ai.azure.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://ai.azure.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:02.2208617Z",
-  "updated_at": "2026-12-02T18:06:19.176028817Z",
-  "version": 2,
-  "hash": "bfc22fc7abd263dc068c9ecb4188e043369003c538f29df9051413a7bdf43f44"
+  "updated_at": "2026-12-02T18:37:44.172185243Z",
+  "version": 3,
+  "hash": "4fc06eed22b642abab0dda619331b94ac8dd85a90ecb5e6a987fcface4e847eb"
 }
