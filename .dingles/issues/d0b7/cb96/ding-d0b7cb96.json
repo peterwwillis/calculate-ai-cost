@@ -1,7 +1,7 @@
 {
   "id": "ding-d0b7cb96",
   "title": "Add OVHcloud pricing plans",
-  "description": "Website: https://www.ovhcloud.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.ovhcloud.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:15.147720923Z",
-  "updated_at": "2026-12-02T18:07:49.736546372Z",
-  "version": 2,
-  "hash": "849cb3ff0470ce66459b367022864264c1197bbda919bf9f84ca633c831ab238"
+  "updated_at": "2026-12-02T18:39:03.60103975Z",
+  "version": 3,
+  "hash": "c7978c911d2fb1f35ae76952db47349ffe0f44fcab2e687293f78b3afb75c7a9"
 }
