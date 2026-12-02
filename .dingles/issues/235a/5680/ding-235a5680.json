@@ -1,7 +1,7 @@
 {
   "id": "ding-235a5680",
   "title": "Add Modal pricing plans",
-  "description": "Website: https://modal.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://modal.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:01.228808807Z",
-  "updated_at": "2026-12-02T18:07:31.265156216Z",
-  "version": 2,
-  "hash": "7665cc57366afc8c1a82fa001c59b6ef69a59347528e2d170b3a367842a4bb64"
+  "updated_at": "2026-12-02T18:38:49.539092744Z",
+  "version": 3,
+  "hash": "ab0ab9f5bf677e4a5cfe9ca6975ac039309828652111d775a70a47977d348bc4"
 }
