@@ -1,7 +1,7 @@
 {
   "id": "ding-e95e41ec",
   "title": "Add NanoGPT pricing plans",
-  "description": "Website: https://nano-gpt.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://nano-gpt.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:06.527992543Z",
-  "updated_at": "2026-12-02T18:07:37.21907791Z",
-  "version": 2,
-  "hash": "4f6914896c44402e30f810a442d14fe3c994169b97798dd5e4e8c375cd5272fa"
+  "updated_at": "2026-12-02T18:38:55.681516416Z",
+  "version": 3,
+  "hash": "e4adfe3eeeb1a9a260cf5c40f83b664a586be4dc9a4b12c6061984033901e76b"
 }
