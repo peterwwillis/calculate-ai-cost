@@ -1,7 +1,7 @@
 {
   "id": "ding-8dd35826",
   "title": "Add Multiverse Computing (CompactifAI) pricing plans",
-  "description": "Website: https://multiversecomputing.com/compactifai/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://multiversecomputing.com/compactifai/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:04.317456646Z",
-  "updated_at": "2026-12-02T18:07:34.648162254Z",
-  "version": 2,
-  "hash": "d95afc3678f6484de1923e3ff73c615e45b762c86544703b897272da600d5a63"
+  "updated_at": "2026-12-02T18:38:52.543499888Z",
+  "version": 3,
+  "hash": "64c2b847ae2e16946672339a2bb0c5e0f1190aaf9a626761df3534d054eb3f3f"
 }
