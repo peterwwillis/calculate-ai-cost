@@ -4,13 +4,14 @@
   "description": "Website: https://nano-gpt.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "in_progress",
+  "assignee": "peterw",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:06.527992543Z",
-  "updated_at": "2026-12-02T18:38:55.681516416Z",
-  "version": 3,
-  "hash": "e4adfe3eeeb1a9a260cf5c40f83b664a586be4dc9a4b12c6061984033901e76b"
+  "updated_at": "2026-12-02T18:46:01.001289815Z",
+  "version": 4,
+  "hash": "bf2d69ba2cf71442df6e78e71c44251bc25ee1ddc9634c2d35db9940760b1180"
 }
