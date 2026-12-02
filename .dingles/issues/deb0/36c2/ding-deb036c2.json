@@ -1,7 +1,7 @@
 {
   "id": "ding-deb036c2",
   "title": "Add GitHub Copilot pricing plans",
-  "description": "Website: https://github.com/features/copilot\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://github.com/features/copilot\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:34.176519029Z",
-  "updated_at": "2026-12-02T18:06:57.772317087Z",
-  "version": 2,
-  "hash": "0bd425aae3b398983c73085e1a2a27e3dec00286cc8f20192dfaa42ef6b86289"
+  "updated_at": "2026-12-02T18:38:21.046887618Z",
+  "version": 3,
+  "hash": "c9a23ec49a4666fdfbe851f176a84f481d79c4fb24259e33bae23483114c15ae"
 }
