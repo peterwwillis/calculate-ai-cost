@@ -1,7 +1,7 @@
 {
   "id": "ding-9e541b9e",
   "title": "Add Nebius Token Factory pricing plans",
-  "description": "Website: https://nebius.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://nebius.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:07.322595454Z",
-  "updated_at": "2026-12-02T18:07:38.067951292Z",
-  "version": 2,
-  "hash": "c79e1100c8846f6ce9df93dba280483fedc526c1fc8b9ef53327fec00e0bc434"
+  "updated_at": "2026-12-02T18:38:56.489045206Z",
+  "version": 3,
+  "hash": "da197a5ce8273817724b815f1f3dce1a46f277bbdc06c79845230a5864d1b403"
 }
