@@ -1,7 +1,7 @@
 {
   "id": "ding-efbd4009",
   "title": "Add Cline pricing plans",
-  "description": "Website: https://cline.bot\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://cline.bot\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:12.157832886Z",
-  "updated_at": "2026-12-02T18:06:31.48442155Z",
-  "version": 2,
-  "hash": "b324a605126194a2729f31cf89392541e4a0614c9a14a0c7f324e92ea2c34876"
+  "updated_at": "2026-12-02T18:37:56.665323215Z",
+  "version": 3,
+  "hash": "e24420d51952abb4b7442ec8141919e1b7b1fa76393cff5dc05520c22f2956cb"
 }
