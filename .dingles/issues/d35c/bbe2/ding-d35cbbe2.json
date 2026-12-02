@@ -4,13 +4,15 @@
   "description": "Website: https://tokenharbor.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:48.035709343Z",
-  "updated_at": "2026-12-02T18:39:37.185243014Z",
-  "version": 3,
-  "hash": "ac67700f995875c4d68ec09b5dcefcaa2d402d5479b5a96b68e2f307f521bf60"
+  "updated_at": "2026-12-02T21:31:21.409984292Z",
+  "closed_at": "2026-12-02T21:31:21.409984132Z",
+  "closed_reason": "Added Token Harbor Free, Agent Pass (1.99, 10 USD usage), Office Pass (9.99, 35 USD) and Frontier Pass (99, 180 USD) as credit allowances released weekly.",
+  "version": 4,
+  "hash": "ae353044ae05cad52466d5ad94f10c6821d83fd605ab09b90d506816f7d9e1b7"
 }
