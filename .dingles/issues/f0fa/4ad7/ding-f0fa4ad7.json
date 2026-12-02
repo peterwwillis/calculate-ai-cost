@@ -1,7 +1,7 @@
 {
   "id": "ding-f0fa4ad7",
   "title": "Add deeprelay pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: deeprelay\nWebsite: https://deeprelay.ai\nWhat it is: Flat monthly token allowance over a small open-model set\nNamed on: deeprelay.ai/pricing\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://deeprelay.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:19.471811891Z",
-  "updated_at": "2026-12-02T17:42:19.471811891Z",
-  "version": 1,
-  "hash": "541879157d4a96e813468a4c4682cab63f5cd41718da0111bb1fb850784dad17"
+  "updated_at": "2026-12-02T18:06:40.217131218Z",
+  "version": 2,
+  "hash": "e7ed3be59635cccc0ef014016c5681198e44ee8daa42ca8f124dbe70bd0baa35"
 }
