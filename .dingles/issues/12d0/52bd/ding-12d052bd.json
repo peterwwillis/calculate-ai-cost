@@ -4,13 +4,15 @@
   "description": "Website: https://novita.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:10.530885957Z",
-  "updated_at": "2026-12-02T18:38:59.653455322Z",
-  "version": 3,
-  "hash": "1dfcb456f385df4d777b5a66a7fc6e9bf7efddd4631802ae2e5af8a331f6c0a6"
+  "updated_at": "2026-12-02T21:44:35.916345217Z",
+  "closed_at": "2026-12-02T21:44:35.916345046Z",
+  "closed_reason": "No subscription: per-token Model APIs, hourly GPUs and per-second sandboxes. Page states \"No plans, no lock-ins, no hidden costs.\"",
+  "version": 4,
+  "hash": "87d62950524648e709eca161db9cdeb19c2fdf3af1ed0cafedd247edd8ae9ae1"
 }
