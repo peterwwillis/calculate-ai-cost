@@ -1,7 +1,7 @@
 {
   "id": "ding-daa969b0",
   "title": "Add Hugging Face Inference Providers pricing plans",
-  "description": "Website: https://huggingface.co\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://huggingface.co\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:41.530827771Z",
-  "updated_at": "2026-12-02T18:07:06.336880129Z",
-  "version": 2,
-  "hash": "aa1d98a74795b1106f6d48057000b6a586b21559bb5bd08b681a16bc3c24edd7"
+  "updated_at": "2026-12-02T18:38:28.588666468Z",
+  "version": 3,
+  "hash": "25e49473673f7f1bfbe1c463127e52665b145a4c1aff19ee3ff3bdeccb5dad28"
 }
