@@ -1,7 +1,7 @@
 {
   "id": "ding-77972008",
   "title": "Add Morph pricing plans",
-  "description": "Website: https://www.morphllm.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.morphllm.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:02.705442942Z",
-  "updated_at": "2026-12-02T18:07:32.848167249Z",
-  "version": 2,
-  "hash": "22ba07e8270c4743bb9208ac141f9e43ee790d8ebc2f325dd6f966191bffc8d7"
+  "updated_at": "2026-12-02T18:38:51.016530635Z",
+  "version": 3,
+  "hash": "51113be19d379ff30ed30d29447e086cf5fed120dbf3fd7cfc7cf74c5a11180b"
 }
