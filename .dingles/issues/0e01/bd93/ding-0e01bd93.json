@@ -4,14 +4,16 @@
   "description": "Website: https://unlimitedai.sh\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "assignee": "peterw",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:49.555800906Z",
-  "updated_at": "2026-12-02T20:37:26.407038132Z",
-  "version": 6,
-  "hash": "e0c13c605941b78b4a7f660e12e8bdbe0b9e5303fa372d1c74e1cb1faa2698e1"
+  "updated_at": "2026-12-02T20:53:43.989568025Z",
+  "closed_at": "2026-12-02T20:53:43.989567795Z",
+  "closed_reason": "Added 18 Models (100 USD per 28 days, 8 sessions), All 29 Models (300, 16 sessions), Enterprise (1000, 32 sessions, 150 req/min) and Cyber Ultra (1800, unlimited). The 24-hour passes and the reseller licence are documented in ai_pricing_comparison.md but not priced as monthly plans.",
+  "version": 7,
+  "hash": "abe35804563cff4583b19e5d2464e96542b90fb217ff52b2f305c4e2f40808fd"
 }
