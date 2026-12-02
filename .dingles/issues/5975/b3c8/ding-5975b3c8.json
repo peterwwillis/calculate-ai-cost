@@ -1,7 +1,7 @@
 {
   "id": "ding-5975b3c8",
   "title": "Add Silk Compute pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: Silk Compute\nWebsite: https://silkcompute.com\nWhat it is: Abliterated and uncensored open models\nNamed on: tokenplans.dev\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://silkcompute.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:40.563495565Z",
-  "updated_at": "2026-12-02T17:43:40.563495565Z",
-  "version": 1,
-  "hash": "a3eb0b5418e1bc73c6508cd17f7e7dce1ae6f5da0782b2c5d22e3cb56e806f41"
+  "updated_at": "2026-12-02T18:08:19.457644683Z",
+  "version": 2,
+  "hash": "92b0f40d81d6293b2e5ed4017a389b8460aea4a785e87c6fd83f569f6808e596"
 }
