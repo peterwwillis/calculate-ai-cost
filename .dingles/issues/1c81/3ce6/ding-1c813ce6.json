@@ -4,13 +4,15 @@
   "description": "Website: https://plugsky.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:21.216491413Z",
-  "updated_at": "2026-12-02T18:39:09.776443123Z",
-  "version": 3,
-  "hash": "3b441b3fee44483c8ce8212967ec18cd36b0faba88ecddca8c94659c4b4233c8"
+  "updated_at": "2026-12-02T22:25:19.72394552Z",
+  "closed_at": "2026-12-02T22:25:19.72394534Z",
+  "closed_reason": "Added Plugsky Free, Hobby, Starter, Builder and Scale.",
+  "version": 4,
+  "hash": "5d928647eed3528c5944845c00a3486cf95b214d49d78c2a635d0911cda9d931"
 }
