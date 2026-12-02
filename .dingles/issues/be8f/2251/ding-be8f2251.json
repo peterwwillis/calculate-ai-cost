@@ -1,7 +1,7 @@
 {
   "id": "ding-be8f2251",
   "title": "Add Keln pricing plans",
-  "description": "Website: https://keln.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://keln.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:48.866886512Z",
-  "updated_at": "2026-12-02T18:07:16.223237699Z",
-  "version": 2,
-  "hash": "f60a25c1f1c8fcc1f33c6ab89efde6d5a757d465dabc7fe73f2931a78bb10612"
+  "updated_at": "2026-12-02T18:38:36.182947076Z",
+  "version": 3,
+  "hash": "0e67c6864ee62af3f99724a054da753e725a723a01dd1dd37da402681b6db42f"
 }
