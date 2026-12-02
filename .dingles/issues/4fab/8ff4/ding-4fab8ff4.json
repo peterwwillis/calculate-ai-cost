@@ -1,7 +1,7 @@
 {
   "id": "ding-4fab8ff4",
   "title": "Add Fireworks AI pricing plans",
-  "description": "Website: https://fireworks.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://fireworks.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:28.232699038Z",
-  "updated_at": "2026-12-02T18:06:50.51789474Z",
-  "version": 2,
-  "hash": "4990952107a30e8c53147749fae880035ce45853f6d24e077ee4b6f771f5d0e9"
+  "updated_at": "2026-12-02T18:38:14.940852812Z",
+  "version": 3,
+  "hash": "10ead463a4b3d6636998c27e8901c53f996459d37dc4af81f93d51cd8bdcf9e6"
 }
