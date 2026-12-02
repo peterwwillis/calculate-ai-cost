@@ -4,16 +4,14 @@
   "description": "Website: https://unlimitedai.sh\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "closed",
+  "status": "open",
   "assignee": "peterw",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:49.555800906Z",
-  "updated_at": "2026-12-02T18:52:20.689477296Z",
-  "closed_at": "2026-12-02T18:52:20.689477096Z",
-  "closed_reason": "UnlimitedAI pricing page fetched successfully, but file edits encountered errors; 28-day unlimited access to 29 frontier models at $100/28 days and $300/28 days remains pending",
-  "version": 5,
-  "hash": "021391e666e50475e229bab0bcdd7d8af7c5aef7150f4f1165b9f0574bf856fd"
+  "updated_at": "2026-12-02T20:37:26.407038132Z",
+  "version": 6,
+  "hash": "e0c13c605941b78b4a7f660e12e8bdbe0b9e5303fa372d1c74e1cb1faa2698e1"
 }
