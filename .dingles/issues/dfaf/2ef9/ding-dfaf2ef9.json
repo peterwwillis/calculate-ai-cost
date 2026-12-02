@@ -1,7 +1,7 @@
 {
   "id": "ding-dfaf2ef9",
   "title": "Add Infermatic pricing plans",
-  "description": "Website: https://infermatic.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://infermatic.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:45.164353823Z",
-  "updated_at": "2026-12-02T18:07:11.720943602Z",
-  "version": 2,
-  "hash": "cec34f7d128297c4657d4661d3ec6bb3dc49f9023dccac24bd8b2e9d9e7a86fe"
+  "updated_at": "2026-12-02T18:38:32.337152118Z",
+  "version": 3,
+  "hash": "54c7c9b13ee414d6eb36022b43b0366862b3ff826eb9df9c7d726beeb7031da2"
 }
