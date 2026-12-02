@@ -1,7 +1,7 @@
 {
   "id": "ding-84783f1f",
   "title": "Add Greenference pricing plans",
-  "description": "Website: https://greenference.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://greenference.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:36.349646213Z",
-  "updated_at": "2026-12-02T18:07:00.278939417Z",
-  "version": 2,
-  "hash": "291f7c7fe01fa0aba200b387f58657280ae382219fc11e11a081133655e54aa7"
+  "updated_at": "2026-12-02T18:38:23.274161666Z",
+  "version": 3,
+  "hash": "15c33102e7650eafe2422f952cf5aac18ab0710465ae177d8ee0c7bcdd53ffd2"
 }
