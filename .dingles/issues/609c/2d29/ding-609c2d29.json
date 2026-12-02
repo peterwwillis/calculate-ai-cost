@@ -1,7 +1,7 @@
 {
   "id": "ding-609c2d29",
   "title": "Add Claudinio pricing plans",
-  "description": "Website: https://claudin.io\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://claudin.io\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:11.450131022Z",
-  "updated_at": "2026-12-02T18:06:30.657613947Z",
-  "version": 2,
-  "hash": "b43ab6f1070192e75dd73363cc3b6a8295a08abb1396972bb98924ddee011735"
+  "updated_at": "2026-12-02T18:37:55.846062229Z",
+  "version": 3,
+  "hash": "2d3446e09e8b345e5eb4637a6b96cefd812f877830c12adbbcab6cc2059c5216"
 }
