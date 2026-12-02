@@ -4,13 +4,15 @@
   "description": "Website: https://yolo-auto.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:57.4746162Z",
-  "updated_at": "2026-12-02T18:39:46.800731549Z",
-  "version": 3,
-  "hash": "05820040c5f815cbe8a98abc6f66cf9604897146458678911def652b3b49b4d2"
+  "updated_at": "2026-12-02T22:25:20.480329741Z",
+  "closed_at": "2026-12-02T22:25:20.48032957Z",
+  "closed_reason": "Added Yolo-Auto Builder (19), Pro (39) and Fleet (99) with approximate daily token allowances.",
+  "version": 4,
+  "hash": "c1530d48790d957d32a16deeaa5c5a45ba4e87726094721823cdcb62aa9f8b12"
 }
