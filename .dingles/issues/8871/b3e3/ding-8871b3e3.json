@@ -1,7 +1,7 @@
 {
   "id": "ding-8871b3e3",
   "title": "Add Venice AI pricing plans",
-  "description": "Website: https://venice.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://venice.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:52.010610192Z",
-  "updated_at": "2026-12-02T18:08:32.266917905Z",
-  "version": 2,
-  "hash": "ac597e4676323041c2ce9bb6eae4fface541f20158eef814bbd5d7c82f530d48"
+  "updated_at": "2026-12-02T18:39:41.484981723Z",
+  "version": 3,
+  "hash": "3e5a29f5ea4d4d319758993fa107c94064521c402efee072ed6c43791fcbbb2c"
 }
