@@ -1,7 +1,7 @@
 {
   "id": "ding-1551863e",
   "title": "Add DeepInfra pricing plans",
-  "description": "Website: https://deepinfra.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://deepinfra.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:18.771741748Z",
-  "updated_at": "2026-12-02T18:06:39.332257803Z",
-  "version": 2,
-  "hash": "f3cdab0e86eee9728a51c526c9824aa1404764351c7c6a385a6d8bb741b21a85"
+  "updated_at": "2026-12-02T18:38:04.169014087Z",
+  "version": 3,
+  "hash": "42bcea32248453cf65251072243a9eb49f8ccea6461e6862a7d26641af1b505b"
 }
