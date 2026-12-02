@@ -1,7 +1,7 @@
 {
   "id": "ding-2b5230c3",
   "title": "Add Luma AI pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: Luma AI\nWebsite: https://lumalabs.ai\nWhat it is: Ray video and Photon image models\nNamed on: inferencehub.org/providers\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://lumalabs.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:54.663087857Z",
-  "updated_at": "2026-12-02T17:42:54.663087857Z",
-  "version": 1,
-  "hash": "48b431b1520712e49c6c397b69b9f0ac9f732f48eeb1fab9ab3048ca0e50c618"
+  "updated_at": "2026-12-02T18:07:23.53630741Z",
+  "version": 2,
+  "hash": "f174bab443c9c3c2404cc05771aeaab5bc46cc92af85b30e86914fbc921613f5"
 }
