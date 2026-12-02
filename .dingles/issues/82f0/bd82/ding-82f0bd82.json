@@ -1,7 +1,7 @@
 {
   "id": "ding-82f0bd82",
   "title": "Add Tenstorrent pricing plans",
-  "description": "Website: https://tenstorrent.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://tenstorrent.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:46.519369371Z",
-  "updated_at": "2026-12-02T18:08:26.158006161Z",
-  "version": 2,
-  "hash": "b3ba2fe03991f13d4768588ae9650b7d8a31b3c7daf27533014000825cce0e03"
+  "updated_at": "2026-12-02T18:39:35.669321426Z",
+  "version": 3,
+  "hash": "699f636df81feb0f462dad0f7517e7e71865a4ea669827ec79e0bf566c67554a"
 }
