@@ -1,7 +1,7 @@
 {
   "id": "ding-d2b9a32a",
   "title": "Add Infron pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: Infron\nWebsite: https://infron.ai\nWhat it is: Router over official cloud partners at pass-through prices\nNamed on: inferencehub.org/providers, subconscious.dev provider pages\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://infron.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:46.729141295Z",
-  "updated_at": "2026-12-02T17:42:46.729141295Z",
-  "version": 1,
-  "hash": "17274c193ec3fb1aecf786b5067037704ab9369fe5bb88f8d8aa4c19d9d85cce"
+  "updated_at": "2026-12-02T18:07:13.555445078Z",
+  "version": 2,
+  "hash": "11ac7b8ae528a198a958ab7a436ff80f09dc3b15f9a26c7b655cc996fb3201f1"
 }
