@@ -1,7 +1,7 @@
 {
   "id": "ding-5318b224",
   "title": "Add WaveSpeed AI pricing plans",
-  "description": "Website: https://wavespeed.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://wavespeed.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:54.329331075Z",
-  "updated_at": "2026-12-02T18:08:34.757798921Z",
-  "version": 2,
-  "hash": "99ce64e026f93cee54fbb655314cc866c105ce9dd946e4f9f3f1d557c6b7998f"
+  "updated_at": "2026-12-02T18:39:43.688133825Z",
+  "version": 3,
+  "hash": "5ccae38105f6a4f7afb82740277a0241c3dc640c23651333cfc682018b3cef0a"
 }
