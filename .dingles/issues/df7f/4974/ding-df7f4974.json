@@ -1,7 +1,7 @@
 {
   "id": "ding-df7f4974",
   "title": "Add VEED pricing plans",
-  "description": "Website: https://www.veed.io\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.veed.io\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:51.104484573Z",
-  "updated_at": "2026-12-02T18:08:31.326895267Z",
-  "version": 2,
-  "hash": "fc28724736995176001767dd7facdd674dc9f7f5545085ff4afc095778a6a18d"
+  "updated_at": "2026-12-02T18:39:40.687308221Z",
+  "version": 3,
+  "hash": "ae6beb3aed9c55e759a8c65314eba2d2fe98dd4896db6ec151632744ec632916"
 }
