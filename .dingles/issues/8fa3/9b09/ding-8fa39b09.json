@@ -1,7 +1,7 @@
 {
   "id": "ding-8fa39b09",
   "title": "Add Sail Research pricing plans",
-  "description": "Website: https://www.sailresearch.com/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.sailresearch.com/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:36.153764254Z",
-  "updated_at": "2026-12-02T18:08:14.364241951Z",
-  "version": 2,
-  "hash": "f05c600f26d255bc5c1d5467d8f972a8196b3d2619631868c5f0f9094cfb6328"
+  "updated_at": "2026-12-02T18:39:24.942655434Z",
+  "version": 3,
+  "hash": "b637b3651ba3774f109452fb951d95e683740336df647694a7ec0088d02a02c3"
 }
