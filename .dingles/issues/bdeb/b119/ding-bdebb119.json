@@ -1,7 +1,7 @@
 {
   "id": "ding-bdebb119",
   "title": "Add MakerNice pricing plans",
-  "description": "Website: https://makernice.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://makernice.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:57.521022834Z",
-  "updated_at": "2026-12-02T18:07:27.126121618Z",
-  "version": 2,
-  "hash": "995aa91de713f713e9233b15e20159e913068e882deeaa4d44d017d3ff0c9539"
+  "updated_at": "2026-12-02T18:38:45.769507907Z",
+  "version": 3,
+  "hash": "684fa2d6c6683b2a9feadfa8e6aee88f90f96db020133c2267098c86f00177ae"
 }
