@@ -1,7 +1,7 @@
 {
   "id": "ding-2939c7ea",
   "title": "Add Luminal pricing plans",
-  "description": "Website: https://www.luminal.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.luminal.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:55.353702708Z",
-  "updated_at": "2026-12-02T18:07:24.529486079Z",
-  "version": 2,
-  "hash": "d89d9a683a4e04cd0e21e70fbe621fdddfdd02e743f03fc378c63a1da287ac5b"
+  "updated_at": "2026-12-02T18:38:43.36850852Z",
+  "version": 3,
+  "hash": "261f06fc5161570af2bd348ffb91b05ad42ab0ded28f36b5090c1205a0e5468f"
 }
