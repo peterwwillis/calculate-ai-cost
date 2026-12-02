@@ -1,7 +1,7 @@
 {
   "id": "ding-fd9749f4",
   "title": "Add CheapestInference pricing plans",
-  "description": "Website: https://cheapestinference.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://cheapestinference.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:10.048265671Z",
-  "updated_at": "2026-12-02T18:06:28.871549507Z",
-  "version": 2,
-  "hash": "2c2cb8d13bd036fc190d125af039c4779b1918e925c94753c8eb558403416b27"
+  "updated_at": "2026-12-02T18:37:53.66333857Z",
+  "version": 3,
+  "hash": "0d4a94b61a4d058e2069513672946d3626fffe6aef1fa80f1684fb44d0dec314"
 }
