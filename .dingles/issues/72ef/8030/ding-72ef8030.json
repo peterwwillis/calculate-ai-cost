@@ -1,7 +1,7 @@
 {
   "id": "ding-72ef8030",
   "title": "Add Voyage AI pricing plans",
-  "description": "Website: https://www.voyageai.com/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.voyageai.com/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:52.754826076Z",
-  "updated_at": "2026-12-02T18:08:33.069193442Z",
-  "version": 2,
-  "hash": "708de20ad355880d7bd3b2082f8f22905d75f5562d698f9b81314bbec00a66d4"
+  "updated_at": "2026-12-02T18:39:42.220088926Z",
+  "version": 3,
+  "hash": "25e8c5d18c3d442feec977b4811f8a6ecd4f65f3ba36d776bfa5e6b8692f32de"
 }
