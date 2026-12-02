@@ -1,7 +1,7 @@
 {
   "id": "ding-ac2d9865",
   "title": "Add Arcee AI pricing plans",
-  "description": "Website: https://www.arcee.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.arcee.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:00.228257229Z",
-  "updated_at": "2026-12-02T18:06:16.422711828Z",
-  "version": 2,
-  "hash": "28d88b303b9bb162b32f0696b8b83fa3aed499fc54e874520aa1054651be0c2c"
+  "updated_at": "2026-12-02T18:37:41.667941169Z",
+  "version": 3,
+  "hash": "5fdedd52bd2fb5fd68cd548971be0c7668908c235e133320144bc39fe0d7ac1c"
 }
