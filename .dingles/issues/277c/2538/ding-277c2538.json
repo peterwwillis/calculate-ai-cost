@@ -1,7 +1,7 @@
 {
   "id": "ding-277c2538",
   "title": "Add Mistral AI pricing plans",
-  "description": "Website: https://mistral.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://mistral.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:00.515370668Z",
-  "updated_at": "2026-12-02T18:07:30.46311644Z",
-  "version": 2,
-  "hash": "217fbea8c17f0e6f278024ee3ec43a04b023a65d6cecedfbf3f234fb1bc6f666"
+  "updated_at": "2026-12-02T18:38:48.788625563Z",
+  "version": 3,
+  "hash": "19decc9d00e3f3f9512831ccb324f12ee391188404b0a842dc44bf89286f9c6d"
 }
