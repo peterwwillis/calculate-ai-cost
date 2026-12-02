@@ -9,8 +9,16 @@
   "tags": [
     "provider-backlog"
   ],
+  "comments": [
+    {
+      "id": "cmt-a0fe70ed",
+      "author": "peterw",
+      "body": "Blocked, not closed. cursor.com/pricing 308-redirects to grok.com/pricing and serves Grok plans with no Cursor pricing. Grok data recorded under ding-52d483c8. Needs a Cursor-owned price list.",
+      "created_at": "2026-12-02T22:25:26.17296659Z"
+    }
+  ],
   "created_at": "2026-12-02T17:42:17.373086327Z",
-  "updated_at": "2026-12-02T18:38:02.158135651Z",
-  "version": 3,
-  "hash": "ed701a30268548df1e83dd84a61bb08093c5974938fb41370219aacf94b35c01"
+  "updated_at": "2026-12-02T22:25:26.172967601Z",
+  "version": 4,
+  "hash": "a34a13bf21754692eee159e8d54d43242711a6720ad33e39c2fe72a8d55e1c38"
 }
