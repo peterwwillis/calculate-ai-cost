@@ -1,7 +1,7 @@
 {
   "id": "ding-b03aa026",
   "title": "Add EmpirioLabs pricing plans",
-  "description": "Website: https://empiriolabs.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://empiriolabs.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:23.756174988Z",
-  "updated_at": "2026-12-02T18:06:45.371456798Z",
-  "version": 2,
-  "hash": "7476664e06e14e0180a3204d3578775eebe49de1d67e221c825be88771de9678"
+  "updated_at": "2026-12-02T18:38:10.048127159Z",
+  "version": 3,
+  "hash": "8deb9f939390fafa59cfa271da55a04804a2be90d7a459a11fba6686ff8509b1"
 }
