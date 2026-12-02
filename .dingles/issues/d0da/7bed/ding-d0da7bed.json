@@ -4,13 +4,15 @@
   "description": "Website: https://www.cerebras.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:08.625405292Z",
-  "updated_at": "2026-12-02T18:37:52.054417229Z",
-  "version": 3,
-  "hash": "c3362ea78b0be30417df8db483982e6c9a0ad6f22bf9ff390108a38a419b043c"
+  "updated_at": "2026-12-02T22:25:24.568975337Z",
+  "closed_at": "2026-12-02T22:25:24.568975217Z",
+  "closed_reason": "No subscription: self-serve pay-as-you-go with a free credit, Enterprise quoted.",
+  "version": 4,
+  "hash": "4b4dc7c3f4e3a9cba2b8a371095ad3b30057d063adcd51c7a93998ad1fb562d2"
 }
