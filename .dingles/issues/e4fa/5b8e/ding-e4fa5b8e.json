@@ -1,7 +1,7 @@
 {
   "id": "ding-e4fa5b8e",
   "title": "Add Muapi pricing plans",
-  "description": "Website: https://muapi.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://muapi.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:03.546057984Z",
-  "updated_at": "2026-12-02T18:07:33.731512865Z",
-  "version": 2,
-  "hash": "ddb367a2faa68e98d74569ccff8e7ad9c38d028b5db27442cc70dd3bd7674f0f"
+  "updated_at": "2026-12-02T18:38:51.758291833Z",
+  "version": 3,
+  "hash": "d6206ee9b9ffaa96ec6d69bd57ccc211d2577200f52ebf5aa19ae38eaffb5b69"
 }
