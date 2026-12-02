@@ -1,7 +1,7 @@
 {
   "id": "ding-7e6667f1",
   "title": "Add Nextbit pricing plans",
-  "description": "Website: https://nextbit.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://nextbit.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:08.113091515Z",
-  "updated_at": "2026-12-02T18:07:38.952783808Z",
-  "version": 2,
-  "hash": "1db83e0185571c1f9af61944e35667ebe37ed147b11503eb626cd88b6421af07"
+  "updated_at": "2026-12-02T18:38:57.291565706Z",
+  "version": 3,
+  "hash": "f540fb2afef54544eeff69194b13a754af56ed09e7e7feca6bde2fbd1b39e676"
 }
