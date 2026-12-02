@@ -1,7 +1,7 @@
 {
   "id": "ding-1c6b48da",
   "title": "Add Reka AI pricing plans",
-  "description": "Website: https://reka.ai/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://reka.ai/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:28.610505218Z",
-  "updated_at": "2026-12-02T18:08:05.169402153Z",
-  "version": 2,
-  "hash": "57005d326f52eb82c89549e0523b1b070515195694e6c366a8ec2548d01bbb96"
+  "updated_at": "2026-12-02T18:39:17.354655868Z",
+  "version": 3,
+  "hash": "532c8e39667b66e29b2d329d15d93bddea1f0f302405e3963202d7c258a397f0"
 }
