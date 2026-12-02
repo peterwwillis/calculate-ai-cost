@@ -1,0 +1,16 @@
+{
+  "id": "ding-e0cac749",
+  "title": "Add Baseten pricing plans",
+  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: Baseten\nWebsite: https://www.baseten.co\nWhat it is: Serverless Model APIs plus dedicated GPUs\nNamed on: amcompute.com/inference-providers, greenpt.com best US inference providers, inferencehub.org/providers, subconscious.dev provider pages\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "type": "task",
+  "priority": 1,
+  "status": "open",
+  "parent": "ding-cea4a4c9",
+  "tags": [
+    "provider-backlog"
+  ],
+  "created_at": "2026-12-02T17:42:02.936982651Z",
+  "updated_at": "2026-12-02T17:42:02.936982651Z",
+  "version": 1,
+  "hash": "c5a2b6e8763838c627e4d63362d9a7568843c4fa458fd8eb1297c92096ad5f97"
+}
