@@ -1,7 +1,7 @@
 {
   "id": "ding-122540d3",
   "title": "Add TensorX pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: TensorX\nWebsite: https://tensorx.ai\nWhat it is: EU sovereign inference\nNamed on: opper.ai/providers\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://tensorx.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:45.803235117Z",
-  "updated_at": "2026-12-02T17:43:45.803235117Z",
-  "version": 1,
-  "hash": "c12fa1bad6f654b3c02a60e3ca2caf5ee5e3fdc8e296382f41b3e8134bfcfc02"
+  "updated_at": "2026-12-02T18:08:25.288052971Z",
+  "version": 2,
+  "hash": "fb2148e70e4d558e9daefca7133cd0d95239306a0d18af49af0be2024aa985d3"
 }
