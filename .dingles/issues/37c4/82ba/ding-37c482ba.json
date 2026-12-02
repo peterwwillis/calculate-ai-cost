@@ -1,7 +1,7 @@
 {
   "id": "ding-37c482ba",
   "title": "Add Pareto Inference pricing plans",
-  "description": "Website: https://paretoinference.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://paretoinference.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:17.440495142Z",
-  "updated_at": "2026-12-02T18:07:52.526045221Z",
-  "version": 2,
-  "hash": "e506d18fb0adc861360d8058798b0193cc3bfdaaefbda1479e26276a0bc207c2"
+  "updated_at": "2026-12-02T18:39:05.958816557Z",
+  "version": 3,
+  "hash": "de2137cdd37a55a9028a45dcf713d20275b417f2f8165ff487acc5e095d3f3d7"
 }
