@@ -1,7 +1,7 @@
 {
   "id": "ding-ff4107a6",
   "title": "Add Bolt.new pricing plans",
-  "description": "Website: https://bolt.new\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://bolt.new\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:05.677385617Z",
-  "updated_at": "2026-12-02T18:06:23.762010248Z",
-  "version": 2,
-  "hash": "63fd427d15b09365cad3ca48d188a21c90958223a1834dd90b09788972673958"
+  "updated_at": "2026-12-02T18:37:48.103242295Z",
+  "version": 3,
+  "hash": "df42497e2b312b8018a31f41cf4b22f74a1a5540712e1378111b0ca589d4b247"
 }
