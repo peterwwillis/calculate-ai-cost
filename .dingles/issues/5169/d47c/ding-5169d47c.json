@@ -4,13 +4,15 @@
   "description": "Website: https://www.atlascloud.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:01.531231594Z",
-  "updated_at": "2026-12-02T18:37:43.28190866Z",
-  "version": 3,
-  "hash": "93017d674f75d601e56b8e1f51e756ae7c17e2720489b5461f7a853002afc99e"
+  "updated_at": "2026-12-02T21:44:33.519982161Z",
+  "closed_at": "2026-12-02T21:44:33.519982041Z",
+  "closed_reason": "Added Atlas Cloud Starter (10), Lite (20), Plus (50), Max (100), Ultra (200) and Enterprise (500) with weekly point ceilings; points are token-weighted so no request count is claimed.",
+  "version": 4,
+  "hash": "08d93a4301b2aa08478b8c3ac7cb825c39e71f40153678156e6435406b82fb38"
 }
