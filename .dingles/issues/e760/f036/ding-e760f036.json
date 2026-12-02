@@ -1,7 +1,7 @@
 {
   "id": "ding-e760f036",
   "title": "Add Amp pricing plans",
-  "description": "Website: https://ampcode.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://ampcode.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:41:58.851809422Z",
-  "updated_at": "2026-12-02T18:06:14.649266401Z",
-  "version": 2,
-  "hash": "83508699964da993e93e18f6665303d0191c7668b9a0b5ba69895cb4961d8a9d"
+  "updated_at": "2026-12-02T18:37:40.035589886Z",
+  "version": 3,
+  "hash": "431e58372034509ef23626d3a85ec71243d291ed26b5523bb67f8ae1b27dc2f4"
 }
