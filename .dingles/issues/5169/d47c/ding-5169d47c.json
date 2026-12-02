@@ -1,7 +1,7 @@
 {
   "id": "ding-5169d47c",
   "title": "Add Atlas Cloud pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: Atlas Cloud\nWebsite: https://www.atlascloud.ai\nWhat it is: Aggregator with routing across 300+ models\nNamed on: inferencehub.org/providers\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://www.atlascloud.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:01.531231594Z",
-  "updated_at": "2026-12-02T17:42:01.531231594Z",
-  "version": 1,
-  "hash": "038d80d26c9725db2f6f7b32c2cf03b53cb14fb72b62582fef669e690bd9a6ed"
+  "updated_at": "2026-12-02T18:06:18.340740915Z",
+  "version": 2,
+  "hash": "1114ab4a9d25a2a654311bd132d29d283492be7bf2bc1a2f0fd422034f26049f"
 }
