@@ -1,7 +1,7 @@
 {
   "id": "ding-fa46d273",
   "title": "Add Giotto pricing plans",
-  "description": "Website: https://giotto.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://giotto.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:33.407520276Z",
-  "updated_at": "2026-12-02T18:06:56.925293566Z",
-  "version": 2,
-  "hash": "fd16674456954de84773e395fc3d29b960ca4946a562d0a4bef7f90bcf4b4572"
+  "updated_at": "2026-12-02T18:38:20.29058652Z",
+  "version": 3,
+  "hash": "7670a5831b5bba661f373ba95d58dbaa7c5d43d618de21d2210bc40b4ee24247"
 }
