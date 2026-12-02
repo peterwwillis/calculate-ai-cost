@@ -4,13 +4,15 @@
   "description": "Website: https://www.siliconflow.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:41.301565403Z",
-  "updated_at": "2026-12-02T18:39:30.339181717Z",
-  "version": 3,
-  "hash": "52543b33aea860cc95eab600b8503d8e43c44059d0658d9effb86ed964439d10"
+  "updated_at": "2026-12-02T21:06:17.280655601Z",
+  "closed_at": "2026-12-02T21:06:17.280655441Z",
+  "closed_reason": "No subscription to add: SiliconFlow prices every model per token or per image. Noted in the per-token paragraph of ai_pricing_comparison.md.",
+  "version": 4,
+  "hash": "4ff2cd7caaa5f94d0607c2b3d1e2b53b141cc3beb66bad62351ed0303ad4eec5"
 }
