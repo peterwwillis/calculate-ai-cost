@@ -1,7 +1,7 @@
 {
   "id": "ding-de3b1c50",
   "title": "Add Aleph Alpha pricing plans",
-  "description": "Website: https://aleph-alpha.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://aleph-alpha.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:41:57.557476903Z",
-  "updated_at": "2026-12-02T18:06:12.6302632Z",
-  "version": 2,
-  "hash": "91784c12722287d4bba15017df959062041350fb2f5d322ed592f676e09aa7ff"
+  "updated_at": "2026-12-02T18:37:38.458021601Z",
+  "version": 3,
+  "hash": "ddc7d30699c8d3fa6adb1d0534eaf9602ced591edbbaf97749c1633c5865b3b3"
 }
