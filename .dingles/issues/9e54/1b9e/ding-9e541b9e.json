@@ -9,8 +9,16 @@
   "tags": [
     "provider-backlog"
   ],
+  "comments": [
+    {
+      "id": "cmt-88530b91",
+      "author": "peterw",
+      "body": "Blocked, not closed. Nebius Token Factory publishes no readable price table: nebius.com/prices renders an empty Token Factory section, /services/token-factory has no table, and docs.nebius.com/studio/pricing renders navigation only, in a browser too. Numbers appear to be behind the console. Needs a source we can read before this can be priced.",
+      "created_at": "2026-12-02T21:20:42.224603057Z"
+    }
+  ],
   "created_at": "2026-12-02T17:43:07.322595454Z",
-  "updated_at": "2026-12-02T18:38:56.489045206Z",
-  "version": 3,
-  "hash": "da197a5ce8273817724b815f1f3dce1a46f277bbdc06c79845230a5864d1b403"
+  "updated_at": "2026-12-02T21:20:42.224604259Z",
+  "version": 4,
+  "hash": "e21a1ac9630a31f44b64128ff37ef19e44f6db51cb3c5ab56b62ac018e2df92c"
 }
