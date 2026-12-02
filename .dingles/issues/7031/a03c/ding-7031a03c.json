@@ -1,7 +1,7 @@
 {
   "id": "ding-7031a03c",
   "title": "Add PoYo pricing plans",
-  "description": "Website: https://poyo.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://poyo.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:24.211329826Z",
-  "updated_at": "2026-12-02T18:08:00.059792214Z",
-  "version": 2,
-  "hash": "7e67bb20d6b742ba6d81fd80798cfeac58d46e9068a3fab2a7740087786eb2d9"
+  "updated_at": "2026-12-02T18:39:12.822005395Z",
+  "version": 3,
+  "hash": "77ef989f64a828af5a308c42e978b356884c0f920974acab9411d1d684a759c7"
 }
