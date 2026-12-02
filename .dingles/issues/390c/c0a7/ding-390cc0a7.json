@@ -1,7 +1,7 @@
 {
   "id": "ding-390cc0a7",
   "title": "Add Cursor pricing plans",
-  "description": "Website: https://cursor.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://cursor.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:17.373086327Z",
-  "updated_at": "2026-12-02T18:06:37.523533297Z",
-  "version": 2,
-  "hash": "c59e923599ad425fe5c20b3d1bd181cea63719dbf577a3a62f7598a471433394"
+  "updated_at": "2026-12-02T18:38:02.158135651Z",
+  "version": 3,
+  "hash": "ed701a30268548df1e83dd84a61bb08093c5974938fb41370219aacf94b35c01"
 }
