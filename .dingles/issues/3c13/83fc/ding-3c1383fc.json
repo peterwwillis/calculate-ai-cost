@@ -1,7 +1,7 @@
 {
   "id": "ding-3c1383fc",
   "title": "Add Scaleway pricing plans",
-  "description": "Website: https://www.scaleway.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.scaleway.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:38.354225928Z",
-  "updated_at": "2026-12-02T18:08:16.919804782Z",
-  "version": 2,
-  "hash": "fed73f3e634ac4e633637557a85efc16993466a51c6a7c3424355a6138f85c6b"
+  "updated_at": "2026-12-02T18:39:27.193464015Z",
+  "version": 3,
+  "hash": "9f89109c7f1ec826d6006513695516022aab6ab091b54ecab740b5166cea9c50"
 }
