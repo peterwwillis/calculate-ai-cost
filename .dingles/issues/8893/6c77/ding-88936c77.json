@@ -4,14 +4,16 @@
   "description": "Website: https://www.capriole.ai/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "assignee": "peterw",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:07.841857548Z",
-  "updated_at": "2026-12-02T18:48:11.078293609Z",
-  "version": 4,
-  "hash": "ce26abf29620f837731af70d4ec1bf83fe2ec9a4a68d323fdf5ae5f847a877ea"
+  "updated_at": "2026-12-02T18:48:24.73680272Z",
+  "closed_at": "2026-12-02T18:48:24.736802559Z",
+  "closed_reason": "Capriole AI pricing page is not publicly available; appears to be a limited access service",
+  "version": 5,
+  "hash": "0cafdd4847d3ba07c9d854e55774617f16636d3f353103ef340b0efc4bde7c19"
 }
