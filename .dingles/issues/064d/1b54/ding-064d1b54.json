@@ -1,7 +1,7 @@
 {
   "id": "ding-064d1b54",
   "title": "Add FlexAI pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: FlexAI\nWebsite: https://flex.ai\nWhat it is: French AI infrastructure and inference\nNamed on: opper.ai/providers\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://flex.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:29.664481929Z",
-  "updated_at": "2026-12-02T17:42:29.664481929Z",
-  "version": 1,
-  "hash": "89463f2ece2284a28680fc76b9e6ba56360c1e949f805536bf96539e2362c90c"
+  "updated_at": "2026-12-02T18:06:52.282763601Z",
+  "version": 2,
+  "hash": "a2ee0079d8b6e015849b010fda029449b30c8f086a418c050b29953a028318e4"
 }
