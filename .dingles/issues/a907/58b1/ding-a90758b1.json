@@ -1,7 +1,7 @@
 {
   "id": "ding-a90758b1",
   "title": "Add Helmcode pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: Helmcode\nWebsite: https://helmcode.com\nWhat it is: Flat rate per API key, EU data, zero logs\nNamed on: helmcode.com/pricing\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://helmcode.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:39.23175968Z",
-  "updated_at": "2026-12-02T17:42:39.23175968Z",
-  "version": 1,
-  "hash": "01d52d0e3f4193e93b3bac9d695c38bba4ab7b26bcae8a7ca77c8ebca9e609dd"
+  "updated_at": "2026-12-02T18:07:03.727573392Z",
+  "version": 2,
+  "hash": "d46aeb63e844739f94afc41e7eb4566b68302952b07024c34a1925f5eaaf38e9"
 }
