@@ -1,7 +1,7 @@
 {
   "id": "ding-4e0f62ed",
   "title": "Add Yolo-Auto pricing plans",
-  "description": "Website: https://yolo-auto.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://yolo-auto.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:57.4746162Z",
-  "updated_at": "2026-12-02T18:08:38.076355569Z",
-  "version": 2,
-  "hash": "848721feebcacbd0a00ecf69c3fce20e74e4b20f8f461d91923af32bf8623a29"
+  "updated_at": "2026-12-02T18:39:46.800731549Z",
+  "version": 3,
+  "hash": "05820040c5f815cbe8a98abc6f66cf9604897146458678911def652b3b49b4d2"
 }
