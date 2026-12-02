@@ -4,13 +4,15 @@
   "description": "Website: https://www.coralbricks.ai/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:15.139221441Z",
-  "updated_at": "2026-12-02T18:37:59.883053432Z",
-  "version": 3,
-  "hash": "6c85328c16ee1aebdbbe6da644220b18e49096677c999a3b811db6674fba5c2a"
+  "updated_at": "2026-12-02T22:25:16.57012476Z",
+  "closed_at": "2026-12-02T22:25:16.5701246Z",
+  "closed_reason": "Added Coral Bricks Unlimited at 9.99 USD: unlimited tokens, one request at a time.",
+  "version": 4,
+  "hash": "4983ffea2377ae18e89ff1e2cc98d81e23004bd001d5d1fb572029ae1aafe462"
 }
