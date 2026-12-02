@@ -1,7 +1,7 @@
 {
   "id": "ding-35750f9e",
   "title": "Add Black Forest Labs pricing plans",
-  "description": "Website: https://bfl.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://bfl.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:04.955726854Z",
-  "updated_at": "2026-12-02T18:06:22.755934144Z",
-  "version": 2,
-  "hash": "3a6c554d18788d49f6ceaf7e5e1788be0606deb30b54be595535a028728f7e06"
+  "updated_at": "2026-12-02T18:37:47.338883728Z",
+  "version": 3,
+  "hash": "4b93dfd048e6b90473408a5f12b0b1ac2468ba25dcbcea3b0e59a9b5eadbfa53"
 }
