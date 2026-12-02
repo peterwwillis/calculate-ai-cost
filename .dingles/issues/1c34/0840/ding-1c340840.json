@@ -1,7 +1,7 @@
 {
   "id": "ding-1c340840",
   "title": "Add AIReiter pricing plans",
-  "description": "Website: https://aireiter.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://aireiter.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:41:55.54415294Z",
-  "updated_at": "2026-12-02T18:06:09.761705399Z",
-  "version": 2,
-  "hash": "583a664a2c3fd9d721c27231131a8221432f5f93e9f33ce09fd808553351babf"
+  "updated_at": "2026-12-02T18:37:36.0664011Z",
+  "version": 3,
+  "hash": "ed16b3c8b96ed22e0228999620a0880d053bd808e7ed379a7b3b6b7b50f5b011"
 }
