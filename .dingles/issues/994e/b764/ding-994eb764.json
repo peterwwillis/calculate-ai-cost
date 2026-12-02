@@ -4,13 +4,14 @@
   "description": "Website: https://musecode.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "in_progress",
+  "assignee": "peterw",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:05.735925389Z",
-  "updated_at": "2026-12-02T18:38:54.656959032Z",
-  "version": 3,
-  "hash": "a09fbe82a9ee8acb20ca9fad1f15425c896e7d53488915eb71b95fc6c6ac1bc2"
+  "updated_at": "2026-12-02T18:45:27.132954964Z",
+  "version": 4,
+  "hash": "406075074b13da607a2ddeffa70e7b386d8891d8c0fe2796040e8d333d282bbe"
 }
