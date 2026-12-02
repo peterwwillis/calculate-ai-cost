@@ -1,7 +1,7 @@
 {
   "id": "ding-90576d14",
   "title": "Add StreamLake pricing plans",
-  "description": "Website: https://www.streamlake.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.streamlake.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:42.796771718Z",
-  "updated_at": "2026-12-02T18:08:22.039149955Z",
-  "version": 2,
-  "hash": "7c05d332dc06069ab11ac1d17e26b95126f3f4db03b5faa12cf7389869bb6486"
+  "updated_at": "2026-12-02T18:39:31.908646626Z",
+  "version": 3,
+  "hash": "3d0d878c1d427503ef287d0ee79b2551ca0bd1a0c41a95cff03e9aa649ac0468"
 }
