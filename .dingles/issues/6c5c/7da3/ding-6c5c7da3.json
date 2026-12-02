@@ -4,14 +4,16 @@
   "description": "Website: https://pgsgrove.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "assignee": "peterw",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:20.438663219Z",
-  "updated_at": "2026-12-02T18:21:46.286502334Z",
-  "version": 3,
-  "hash": "6bf0b91c0aa6f26543e5540e0be0fb2e74fdf99a07a79242b584282e6e89d53f"
+  "updated_at": "2026-12-02T18:23:55.259603349Z",
+  "closed_at": "2026-12-02T18:23:55.259603138Z",
+  "closed_reason": "Added Phoenix Grove Taster (.99/month, 470M tokens), Basic (2.95/month, 1.9B tokens), and Pro (4.95/month, 3.7B tokens) to calculate.py, README.md, and ai_pricing_comparison.md as token-based benchmark providers with Flash models (DeepSeek V4.1 Flash, Hunyuan Hy4 Flash, GLM 5.3 Flash, MiMo V2.6 Flash) and banking allowances.",
+  "version": 4,
+  "hash": "039b29ba32aa2774534f0e167e34e955115c466fab24b7a6e31de616344e1d1c"
 }
