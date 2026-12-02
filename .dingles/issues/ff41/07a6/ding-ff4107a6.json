@@ -1,7 +1,7 @@
 {
   "id": "ding-ff4107a6",
   "title": "Add Bolt.new pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: Bolt.new\nWebsite: https://bolt.new\nWhat it is: App builder that includes model access\nNamed on: nicomanet.com 100 subscriptions\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://bolt.new\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:05.677385617Z",
-  "updated_at": "2026-12-02T17:42:05.677385617Z",
-  "version": 1,
-  "hash": "cab3c4f12766567a5456eae0d5724c3a97b956ce28493da723d410b41c55b10d"
+  "updated_at": "2026-12-02T18:06:23.762010248Z",
+  "version": 2,
+  "hash": "63fd427d15b09365cad3ca48d188a21c90958223a1834dd90b09788972673958"
 }
