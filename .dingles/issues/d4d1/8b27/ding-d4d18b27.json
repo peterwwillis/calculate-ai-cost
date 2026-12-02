@@ -4,13 +4,15 @@
   "description": "Website: https://relace.ai/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:29.31862367Z",
-  "updated_at": "2026-12-02T18:39:18.111854103Z",
-  "version": 3,
-  "hash": "2327b1ea673608affe8f997e918dd88dab7c95dec68f2b0d69f00383750c39f2"
+  "updated_at": "2026-12-02T21:44:36.719100019Z",
+  "closed_at": "2026-12-02T21:44:36.719099859Z",
+  "closed_reason": "No subscription: \"All models are billed per token, pay as you go, with no subscription or minimum.\"",
+  "version": 4,
+  "hash": "04ffaf50e85563c91d34195774eff7279bf17820ed1ec04e51122a94126254ad"
 }
