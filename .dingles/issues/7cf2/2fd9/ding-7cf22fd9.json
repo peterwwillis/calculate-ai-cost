@@ -11,9 +11,9 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:15.852763845Z",
-  "updated_at": "2026-12-02T18:21:41.341650861Z",
-  "closed_at": "2026-12-02T18:21:41.341650701Z",
-  "closed_reason": "Added Ozore Basic (0/month for 0 in credits) and Ozore Pro (5/month for 0 in credits) to calculate.py, README, and ai_pricing_comparison.md as credit-based benchmark providers with model-specific 25-35% discounts off maker rates.",
-  "version": 4,
-  "hash": "80945e3f18be74ff27c239bce571e0463f793d8caac4595bce6e959f5ce8727f"
+  "updated_at": "2026-12-02T18:36:53.750448636Z",
+  "closed_at": "2026-12-02T18:36:53.750448496Z",
+  "closed_reason": "Added Ozore Basic (10 USD/month for 20 USD credit) and Ozore Pro (35 USD/month for 70 USD credit) as credit-based benchmark plans.",
+  "version": 5,
+  "hash": "eaa81569ef3e029e08db90090e2111baf79c6a00ab9f0a45ce4ccbd168489704"
 }
