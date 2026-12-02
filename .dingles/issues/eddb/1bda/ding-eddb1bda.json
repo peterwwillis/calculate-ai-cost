@@ -4,13 +4,15 @@
   "description": "Website: https://canopywave.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:07.151289775Z",
-  "updated_at": "2026-12-02T18:37:50.368904241Z",
-  "version": 3,
-  "hash": "5aa6cfbd5d7b937f88664bb08c79619a035fbbca8e33b0576e474596d196a49d"
+  "updated_at": "2026-12-02T22:25:14.212375198Z",
+  "closed_at": "2026-12-02T22:25:14.212375018Z",
+  "closed_reason": "Added Unlimited 50M (15.99), 200M (59.99) and 500M (159.99) high-speed token allowances; unlimited beyond at low priority.",
+  "version": 4,
+  "hash": "0d6d7b6a23975679c003bdbec29fc79e2410e1122508cea730c0f99e42dca67d"
 }
