@@ -1,7 +1,7 @@
 {
   "id": "ding-462e0eba",
   "title": "Add Nous Portal pricing plans",
-  "description": "Website: https://portal.nousresearch.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://portal.nousresearch.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:09.730501282Z",
-  "updated_at": "2026-12-02T18:07:40.581287412Z",
-  "version": 2,
-  "hash": "ed4f5c8e2515b94264d83a270098ebf2328414b44745b1092ff5a94424257cb0"
+  "updated_at": "2026-12-02T18:38:58.870855699Z",
+  "version": 3,
+  "hash": "e74e4de6685eec2d8101b136a40d4de18a2189f293c7ecca0e9c2a5d4b52b694"
 }
