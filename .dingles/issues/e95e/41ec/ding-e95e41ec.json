@@ -4,14 +4,16 @@
   "description": "Website: https://nano-gpt.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "in_progress",
+  "status": "closed",
   "assignee": "peterw",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:06.527992543Z",
-  "updated_at": "2026-12-02T18:46:01.001289815Z",
-  "version": 4,
-  "hash": "bf2d69ba2cf71442df6e78e71c44251bc25ee1ddc9634c2d35db9940760b1180"
+  "updated_at": "2026-12-02T18:47:26.071040813Z",
+  "closed_at": "2026-12-02T18:47:26.071040682Z",
+  "closed_reason": "Added NanoGPT Pro ($12/mo) with 60M input tokens/week; pay-as-you-go options also available",
+  "version": 5,
+  "hash": "17b470898bee744b0ef9e410a0afd5ccbdf4832dacb56581a85955f22106b8ca"
 }
