@@ -1,7 +1,7 @@
 {
   "id": "ding-505da33d",
   "title": "Add Higgsfield pricing plans",
-  "description": "Website: https://higgsfield.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://higgsfield.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:40.754706827Z",
-  "updated_at": "2026-12-02T18:07:05.450987907Z",
-  "version": 2,
-  "hash": "0043848b0edb55c98eff69a141245799f61550ff90a26c80bf229463c321fad1"
+  "updated_at": "2026-12-02T18:38:27.853013665Z",
+  "version": 3,
+  "hash": "bc7f55a8e2c84a5d8d3a03b1ef3c3619849c557585ca5386e425467127745bc6"
 }
