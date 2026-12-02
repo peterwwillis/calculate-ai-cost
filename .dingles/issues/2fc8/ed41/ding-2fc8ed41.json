@@ -1,7 +1,7 @@
 {
   "id": "ding-2fc8ed41",
   "title": "Add Recraft pricing plans",
-  "description": "Website: https://www.recraft.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.recraft.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:27.867362626Z",
-  "updated_at": "2026-12-02T18:08:04.365988292Z",
-  "version": 2,
-  "hash": "2dba7e8785875fd719e4022e171901cc8c86f4fc351fa714bfbf19b0eaa15b55"
+  "updated_at": "2026-12-02T18:39:16.556778089Z",
+  "version": 3,
+  "hash": "fe9f96d4df7ff013adf1d2c0f80a4ff6ae3e3074c6dfd344354fde6aa1cde175"
 }
