@@ -1,7 +1,7 @@
 {
   "id": "ding-6a6f309c",
   "title": "Add Leap pricing plans",
-  "description": "Website: https://www.tryleap.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.tryleap.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:53.213011615Z",
-  "updated_at": "2026-12-02T18:07:21.757881824Z",
-  "version": 2,
-  "hash": "544d065f591735650a8384fab6e7f682e7da397a90523b8ec59f750ea89c5adb"
+  "updated_at": "2026-12-02T18:38:40.956571676Z",
+  "version": 3,
+  "hash": "83630475841eb1cf5521080c9682f379a97b19bf202d556b029e6ae422c19a36"
 }
