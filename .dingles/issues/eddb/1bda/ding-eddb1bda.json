@@ -1,7 +1,7 @@
 {
   "id": "ding-eddb1bda",
   "title": "Add Canopy Wave pricing plans",
-  "description": "Website: https://canopywave.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://canopywave.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:07.151289775Z",
-  "updated_at": "2026-12-02T18:06:25.529453973Z",
-  "version": 2,
-  "hash": "865296e3281e1fdc6f155d24d700a8dab920ab132b6d5cbaeb3bd5e9810ddaa8"
+  "updated_at": "2026-12-02T18:37:50.368904241Z",
+  "version": 3,
+  "hash": "5aa6cfbd5d7b937f88664bb08c79619a035fbbca8e33b0576e474596d196a49d"
 }
