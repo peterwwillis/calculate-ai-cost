@@ -1,7 +1,7 @@
 {
   "id": "ding-b01f839e",
   "title": "Add Kiro pricing plans",
-  "description": "Website: https://kiro.dev\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://kiro.dev\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:51.042057864Z",
-  "updated_at": "2026-12-02T18:07:19.037104115Z",
-  "version": 2,
-  "hash": "3361f00a26567c33eea44675d0fc167fc564a91c3c03eac46f2b29bbb571ce9c"
+  "updated_at": "2026-12-02T18:38:38.538811296Z",
+  "version": 3,
+  "hash": "ca5af02428aa33c686a0dfd2645e9ee264c068bf5f42d53be65680ec74920e92"
 }
