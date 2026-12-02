@@ -1,7 +1,7 @@
 {
   "id": "ding-efe72728",
   "title": "Add Perplexity pricing plans",
-  "description": "Website: https://www.perplexity.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.perplexity.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:19.705847653Z",
-  "updated_at": "2026-12-02T18:07:55.255985267Z",
-  "version": 2,
-  "hash": "2a67bf49da433f077cade9b89267cd8e5bc8d9167235edaa9dba5468acadb042"
+  "updated_at": "2026-12-02T18:39:08.232836346Z",
+  "version": 3,
+  "hash": "34f617498ecffcdc84a8e682f87fab794831811f8d2c40f2c25f860ca9ea4685"
 }
