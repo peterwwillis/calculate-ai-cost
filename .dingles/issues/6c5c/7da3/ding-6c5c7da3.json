@@ -4,13 +4,14 @@
   "description": "Website: https://pgsgrove.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "in_progress",
+  "assignee": "peterw",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:20.438663219Z",
-  "updated_at": "2026-12-02T18:07:56.081498611Z",
-  "version": 2,
-  "hash": "b3a35c8c7a5a419426cbf314e0e370b20650b9b60901a92ecf485bc397dd256c"
+  "updated_at": "2026-12-02T18:21:46.286502334Z",
+  "version": 3,
+  "hash": "6bf0b91c0aa6f26543e5540e0be0fb2e74fdf99a07a79242b584282e6e89d53f"
 }
