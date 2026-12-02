@@ -1,7 +1,7 @@
 {
   "id": "ding-2f9497e7",
   "title": "Add Runway pricing plans",
-  "description": "Website: https://runway.com/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://runway.com/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:34.633294722Z",
-  "updated_at": "2026-12-02T18:08:12.766882056Z",
-  "version": 2,
-  "hash": "91a5a1512baa19b3c44d81eb3d860ae04c243fb86cbb2ab1e9b98847234fc536"
+  "updated_at": "2026-12-02T18:39:23.383062475Z",
+  "version": 3,
+  "hash": "18ff52d60b71302c9e8399e6a23b400f73b0b1c9455e71cb06c04c076604d519"
 }
