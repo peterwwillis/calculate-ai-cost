@@ -1,7 +1,7 @@
 {
   "id": "ding-f0fa4ad7",
   "title": "Add deeprelay pricing plans",
-  "description": "Website: https://deeprelay.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://deeprelay.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:19.471811891Z",
-  "updated_at": "2026-12-02T18:06:40.217131218Z",
-  "version": 2,
-  "hash": "e7ed3be59635cccc0ef014016c5681198e44ee8daa42ca8f124dbe70bd0baa35"
+  "updated_at": "2026-12-02T18:38:05.242194552Z",
+  "version": 3,
+  "hash": "2fecd51637770a666e943af113ecd879df7154332ca90b426a089d0dd415def5"
 }
