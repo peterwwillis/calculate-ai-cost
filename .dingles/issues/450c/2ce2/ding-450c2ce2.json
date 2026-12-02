@@ -1,7 +1,7 @@
 {
   "id": "ding-450c2ce2",
   "title": "Add Genspark pricing plans",
-  "description": "Website: https://www.genspark.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.genspark.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:32.664797953Z",
-  "updated_at": "2026-12-02T18:06:56.063419483Z",
-  "version": 2,
-  "hash": "a1e2508044e98ae2c7dd0c3244e27d84aa42dfd10b22dc0ad5b7ad0d88130135"
+  "updated_at": "2026-12-02T18:38:19.564343132Z",
+  "version": 3,
+  "hash": "b66989cbe429a5650b110d4d86fc574c0b35c0a53e6146350a429661ac569626"
 }
