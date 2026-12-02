@@ -1,7 +1,7 @@
 {
   "id": "ding-35750f9e",
   "title": "Add Black Forest Labs pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: Black Forest Labs\nWebsite: https://bfl.ai\nWhat it is: FLUX image generation models\nNamed on: inferencehub.org/providers\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://bfl.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:04.955726854Z",
-  "updated_at": "2026-12-02T17:42:04.955726854Z",
-  "version": 1,
-  "hash": "345ac50f738ca2e376a7b6555671b98b995e38b60309b156b4e8bace867f7b85"
+  "updated_at": "2026-12-02T18:06:22.755934144Z",
+  "version": 2,
+  "hash": "3a6c554d18788d49f6ceaf7e5e1788be0606deb30b54be595535a028728f7e06"
 }
