@@ -1,7 +1,7 @@
 {
   "id": "ding-231f9c08",
   "title": "Add Amazon Bedrock pricing plans",
-  "description": "Website: https://aws.amazon.com/bedrock/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://aws.amazon.com/bedrock/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:41:58.23783904Z",
-  "updated_at": "2026-12-02T18:06:13.606787705Z",
-  "version": 2,
-  "hash": "f613945ce1974f1c3c297ebf828af6bca434fdc011a4b75901223ecc186fbde4"
+  "updated_at": "2026-12-02T18:37:39.236772427Z",
+  "version": 3,
+  "hash": "9a8f9158eb690663a93c72ebb7726d3acb63cc3d15f79d220dce577f1a008e37"
 }
