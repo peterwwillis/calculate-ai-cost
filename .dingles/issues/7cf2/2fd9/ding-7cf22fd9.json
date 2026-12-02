@@ -1,7 +1,7 @@
 {
   "id": "ding-7cf22fd9",
   "title": "Add Ozore pricing plans",
-  "description": "Website: https://ozore.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://ozore.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "closed",
@@ -11,9 +11,9 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:15.852763845Z",
-  "updated_at": "2026-12-02T18:36:53.750448636Z",
+  "updated_at": "2026-12-02T18:39:04.362822016Z",
   "closed_at": "2026-12-02T18:36:53.750448496Z",
   "closed_reason": "Added Ozore Basic (10 USD/month for 20 USD credit) and Ozore Pro (35 USD/month for 70 USD credit) as credit-based benchmark plans.",
-  "version": 5,
-  "hash": "eaa81569ef3e029e08db90090e2111baf79c6a00ab9f0a45ce4ccbd168489704"
+  "version": 6,
+  "hash": "4b9a359fd7a1aae6f9163d1d0de01e4180b7221420df2253853375e090ae98a8"
 }
