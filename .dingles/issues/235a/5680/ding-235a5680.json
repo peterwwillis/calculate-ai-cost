@@ -1,7 +1,7 @@
 {
   "id": "ding-235a5680",
   "title": "Add Modal pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: Modal\nWebsite: https://modal.com\nWhat it is: Per-GPU-second platform and shared endpoints\nNamed on: amcompute.com/inference-providers, opper.ai/providers, inferencehub.org/providers, subconscious.dev provider pages\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://modal.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:01.228808807Z",
-  "updated_at": "2026-12-02T17:43:01.228808807Z",
-  "version": 1,
-  "hash": "785c2bda1b06c00b1e0e59d0cbb9076347c484493653360cb0f4b1f93381e069"
+  "updated_at": "2026-12-02T18:07:31.265156216Z",
+  "version": 2,
+  "hash": "7665cc57366afc8c1a82fa001c59b6ef69a59347528e2d170b3a367842a4bb64"
 }
