@@ -1,7 +1,7 @@
 {
   "id": "ding-12de6277",
   "title": "Add Reson8 pricing plans",
-  "description": "Website: https://www.reson8.dev\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.reson8.dev\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:30.126022175Z",
-  "updated_at": "2026-12-02T18:08:06.849338731Z",
-  "version": 2,
-  "hash": "cb7f83811ffc5fa63352aad94b2f410e02e3cd94ece3c123f8620eccd7cdfcd7"
+  "updated_at": "2026-12-02T18:39:18.834132117Z",
+  "version": 3,
+  "hash": "f84a972d41ded5d9a2a42dbd8d1a9eaa9917e78a8035585a75bf2969de56b772"
 }
