@@ -1,7 +1,7 @@
 {
   "id": "ding-1af37c6d",
   "title": "Add Subconscious pricing plans",
-  "description": "Website: https://www.subconscious.dev\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.subconscious.dev\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:43.529586955Z",
-  "updated_at": "2026-12-02T18:08:22.874257097Z",
-  "version": 2,
-  "hash": "8d33258bddf19994cab493c34e00e82ed6365f17a6bb5b84681eb0f4f8d1827d"
+  "updated_at": "2026-12-02T18:39:32.636666246Z",
+  "version": 3,
+  "hash": "9c16c97c8f5c0ac352aa6e247bf110eb1f2022d5a6bf6f6b4841d0a5d2d7b915"
 }
