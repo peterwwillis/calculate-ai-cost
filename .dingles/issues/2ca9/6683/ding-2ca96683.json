@@ -1,7 +1,7 @@
 {
   "id": "ding-2ca96683",
   "title": "Add Nodion pricing plans",
-  "description": "Website: https://www.nodion.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.nodion.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:09.005122134Z",
-  "updated_at": "2026-12-02T18:07:39.758189392Z",
-  "version": 2,
-  "hash": "a13690a6bec42d15402f215d1a15a07185fc8516b90bf1ee8cffe83bef42117c"
+  "updated_at": "2026-12-02T18:38:58.104654881Z",
+  "version": 3,
+  "hash": "1bf373b1223436db72ecd6431e2b5e09b52b5a1e8487e3986bf95ba629d51311"
 }
