@@ -1,7 +1,7 @@
 {
   "id": "ding-fcfa799a",
   "title": "Add Manus pricing plans",
-  "description": "Website: https://manus.im\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://manus.im\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:58.259920156Z",
-  "updated_at": "2026-12-02T18:07:27.979403793Z",
-  "version": 2,
-  "hash": "e410f0a5f0c7fd519886711f6d40e9dcc989074c36b3c6fb6606bf80f7c3dade"
+  "updated_at": "2026-12-02T18:38:46.501298378Z",
+  "version": 3,
+  "hash": "c2d546f42937bbb7520f3c369cb3eda180e949089aedde85687376cd8fc5ee37"
 }
