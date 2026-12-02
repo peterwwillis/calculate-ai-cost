@@ -1,7 +1,7 @@
 {
   "id": "ding-7be22b11",
   "title": "Add Coral Bricks pricing plans",
-  "description": "Website: https://www.coralbricks.ai/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.coralbricks.ai/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:15.139221441Z",
-  "updated_at": "2026-12-02T18:06:35.130727087Z",
-  "version": 2,
-  "hash": "61554c7c72404dcd23d929706c586d2e23498b1f255a03336a23e56b97630548"
+  "updated_at": "2026-12-02T18:37:59.883053432Z",
+  "version": 3,
+  "hash": "6c85328c16ee1aebdbbe6da644220b18e49096677c999a3b811db6674fba5c2a"
 }
