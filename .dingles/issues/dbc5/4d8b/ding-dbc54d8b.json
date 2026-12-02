@@ -1,7 +1,7 @@
 {
   "id": "ding-dbc54d8b",
   "title": "Add Runware pricing plans",
-  "description": "Website: https://runware.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://runware.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:35.43402924Z",
-  "updated_at": "2026-12-02T18:08:13.560114555Z",
-  "version": 2,
-  "hash": "4a475ed21d31d5cbe6e466853966c04d981958875699015f3285e1d1dfc2c73a"
+  "updated_at": "2026-12-02T18:39:24.141901272Z",
+  "version": 3,
+  "hash": "5e6c76a7337c13b1680e557d9a0756eed57b8b8698d6b41ab2bd3598e487ed5d"
 }
