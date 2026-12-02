@@ -1,7 +1,7 @@
 {
   "id": "ding-cdee49c3",
   "title": "Add Kinovi pricing plans",
-  "description": "Website: https://www.kinovi.com/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.kinovi.com/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:50.356309143Z",
-  "updated_at": "2026-12-02T18:07:18.071918072Z",
-  "version": 2,
-  "hash": "7292615996eac3776af005730628ca0cfe7d35967035899bf7414a8d585455f6"
+  "updated_at": "2026-12-02T18:38:37.75008695Z",
+  "version": 3,
+  "hash": "42c7518d598f6dff671d920bc0ac84740f8ec889ad4cfd47e2ca4d00c10339e0"
 }
