@@ -1,7 +1,7 @@
 {
   "id": "ding-070844b0",
   "title": "Add OpenScale pricing plans",
-  "description": "Website: https://openscale.so\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://openscale.so\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:13.616936605Z",
-  "updated_at": "2026-12-02T18:07:47.646580099Z",
-  "version": 2,
-  "hash": "5e6e670d1707e3599376b24f8299decbd9e28615c159f0c11bf9c355885eb004"
+  "updated_at": "2026-12-02T18:39:01.98510709Z",
+  "version": 3,
+  "hash": "23a9a6be667048c266489e61d359f728b40bb939fd0041ce7bacef9864fc3b15"
 }
