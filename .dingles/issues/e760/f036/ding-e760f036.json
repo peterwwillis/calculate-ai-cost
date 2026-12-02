@@ -4,13 +4,15 @@
   "description": "Website: https://ampcode.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:41:58.851809422Z",
-  "updated_at": "2026-12-02T18:37:40.035589886Z",
-  "version": 3,
-  "hash": "431e58372034509ef23626d3a85ec71243d291ed26b5523bb67f8ae1b27dc2f4"
+  "updated_at": "2026-12-02T21:06:15.589902993Z",
+  "closed_at": "2026-12-02T21:06:15.589902823Z",
+  "closed_reason": "Added Amp Hobby (0) and Amp Individual (20, 45,000 host orb minutes). Megawatt and Gigawatt prices are sign-in only; recorded as a caveat.",
+  "version": 4,
+  "hash": "9999303260ea07967df5ad414f98ec653b59243ba4c956a88ca4a66cf7b6115f"
 }
