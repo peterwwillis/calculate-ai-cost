@@ -1,7 +1,7 @@
 {
   "id": "ding-adecb52a",
   "title": "Add Ionstream pricing plans",
-  "description": "Website: https://ionstream.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://ionstream.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:47.455516266Z",
-  "updated_at": "2026-12-02T18:07:14.45714852Z",
-  "version": 2,
-  "hash": "55eb858b7942cbef59688dff72a54b30efa13b271bdc9eeb1ec016d5a168f112"
+  "updated_at": "2026-12-02T18:38:34.642749508Z",
+  "version": 3,
+  "hash": "6bc5565c78f793292cf146d9e440c01404936c3c79a78744b812e7a42539ae68"
 }
