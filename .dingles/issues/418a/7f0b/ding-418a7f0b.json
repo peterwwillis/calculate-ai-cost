@@ -1,7 +1,7 @@
 {
   "id": "ding-418a7f0b",
   "title": "Add Open Inference pricing plans",
-  "description": "Website: https://www.openinference.ai/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.openinference.ai/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:12.744156607Z",
-  "updated_at": "2026-12-02T18:07:46.74738387Z",
-  "version": 2,
-  "hash": "da01f7110d15c3e8a798ca17145a463679d014f6f1d9b6d0424e8fd7b6e791fb"
+  "updated_at": "2026-12-02T18:39:01.194379584Z",
+  "version": 3,
+  "hash": "1850a1c8b003c33c0cf8d8ab57e5e6143b4b1ce4e3e64ab799983c71cb8a8d5e"
 }
