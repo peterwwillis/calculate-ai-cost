@@ -1,7 +1,7 @@
 {
   "id": "ding-57dfc62d",
   "title": "Add AkashML pricing plans",
-  "description": "Website: https://akashml.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://akashml.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:41:56.826404925Z",
-  "updated_at": "2026-12-02T18:06:11.567063107Z",
-  "version": 2,
-  "hash": "40f5918c98bb61484dc31e3e713fdb07122239ea5798a76b92192a1c2071923e"
+  "updated_at": "2026-12-02T18:37:37.680851623Z",
+  "version": 3,
+  "hash": "eb79d1018071cab5c590d762ca130c0c14853735d9cb310373d19673ee4832ee"
 }
