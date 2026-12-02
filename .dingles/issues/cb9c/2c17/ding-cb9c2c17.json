@@ -1,7 +1,7 @@
 {
   "id": "ding-cb9c2c17",
   "title": "Add Devin pricing plans",
-  "description": "Website: https://devin.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://devin.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:20.171261715Z",
-  "updated_at": "2026-12-02T18:06:41.045462584Z",
-  "version": 2,
-  "hash": "09a82dad03767d5825aca67bec78ec69df5aed5be899eb0bac36111982beb2b8"
+  "updated_at": "2026-12-02T18:38:06.051644332Z",
+  "version": 3,
+  "hash": "a18ebba360b8dff62a7607598eebc22d226c50b816ba9a0643adcb23f9935cb4"
 }
