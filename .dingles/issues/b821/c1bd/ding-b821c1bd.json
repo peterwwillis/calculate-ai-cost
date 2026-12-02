@@ -1,7 +1,7 @@
 {
   "id": "ding-b821c1bd",
   "title": "Add ZenMux pricing plans",
-  "description": "Website: https://zenmux.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://zenmux.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:58.255088334Z",
-  "updated_at": "2026-12-02T18:08:38.942613106Z",
-  "version": 2,
-  "hash": "d0418ceb6662eb3fe5281475e9b39c4cef36fa98165969555a7dea736a10283b"
+  "updated_at": "2026-12-02T18:39:47.536183083Z",
+  "version": 3,
+  "hash": "6e61b21f12563f542c31d1f88cb237b069e0b81234ad94cef5bbe4047883d891"
 }
