@@ -1,7 +1,7 @@
 {
   "id": "ding-0e01bd93",
   "title": "Add UnlimitedAI pricing plans",
-  "description": "Website: https://unlimitedai.sh\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://unlimitedai.sh\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:49.555800906Z",
-  "updated_at": "2026-12-02T18:08:29.521954242Z",
-  "version": 2,
-  "hash": "dc00a4f7f2e097b6eece08bec09bd0d100831bdf962802000c41b897fb6ba0d7"
+  "updated_at": "2026-12-02T18:39:39.114170019Z",
+  "version": 3,
+  "hash": "08dd7d25bf7566cd6e15768913b720e8c3315b49963df8d9f443dff0a56a31ab"
 }
