@@ -1,7 +1,7 @@
 {
   "id": "ding-2ac620f0",
   "title": "Add Decision Models pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: Decision Models\nWebsite: https://decisionmodels.io\nWhat it is: German company; EU-tier decision model API, Jev-compatible\nNamed on: opper.ai/providers\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://decisionmodels.io\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:18.071609377Z",
-  "updated_at": "2026-12-02T17:42:18.071609377Z",
-  "version": 1,
-  "hash": "9d15e8356a45cd8a1f248487ffba96d9e90b030295a01adb5a77ea3406783906"
+  "updated_at": "2026-12-02T18:06:38.430866365Z",
+  "version": 2,
+  "hash": "3f50e5ed0f6bd3c38bc30a37668cd21c962496b36ff1df6afbbd0606dbb53193"
 }
