@@ -1,7 +1,7 @@
 {
   "id": "ding-00a4f464",
   "title": "Add SambaNova pricing plans",
-  "description": "Website: https://sambanova.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://sambanova.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:37.643818628Z",
-  "updated_at": "2026-12-02T18:08:16.073184685Z",
-  "version": 2,
-  "hash": "c0dcfcd1ddf26dfaa43ae8ede77e93d79142163cba2861692baec6ce2649ac0c"
+  "updated_at": "2026-12-02T18:39:26.452140694Z",
+  "version": 3,
+  "hash": "37efd295abd1b2d4ff2888a9d756fb3e2d37fd3bf0eb5f1f9089a4fa52ab7c4a"
 }
