@@ -1,7 +1,7 @@
 {
   "id": "ding-b675a785",
   "title": "Add QuiverAI pricing plans",
-  "description": "Website: https://quiver.ai\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://quiver.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:27.143113845Z",
-  "updated_at": "2026-12-02T18:08:03.526662452Z",
-  "version": 2,
-  "hash": "53fa9ececd97008e578f7cd097b2191eb086ac51488949e7598cf545b66496be"
+  "updated_at": "2026-12-02T18:39:15.777950171Z",
+  "version": 3,
+  "hash": "9a23216eb076de31c0ded20e99b8c8942b99a769fa79695e8e312e58476971cb"
 }
