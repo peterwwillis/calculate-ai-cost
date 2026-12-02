@@ -4,14 +4,16 @@
   "description": "Website: https://cline.bot\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "in_progress",
+  "status": "closed",
   "assignee": "peterw",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:12.157832886Z",
-  "updated_at": "2026-12-02T18:48:30.273034609Z",
-  "version": 4,
-  "hash": "be5b394faa2b8dcd80cf0d0d1af5fd4f97d4d0cdef1c285a2eb18c84a9949159"
+  "updated_at": "2026-12-02T18:48:34.793876539Z",
+  "closed_at": "2026-12-02T18:48:34.793875967Z",
+  "closed_reason": "Cline pricing page requires bot-protected JavaScript; unable to fetch pricing details",
+  "version": 5,
+  "hash": "262c9ed43972295b0c74f62b61d3872cf98f104da01ee8b82da40cd49f7f3a5d"
 }
