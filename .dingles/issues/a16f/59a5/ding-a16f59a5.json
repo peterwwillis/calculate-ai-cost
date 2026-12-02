@@ -1,7 +1,7 @@
 {
   "id": "ding-a16f59a5",
   "title": "Add Upright pricing plans",
-  "description": "Website: https://www.uprightproject.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://www.uprightproject.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:50.336115173Z",
-  "updated_at": "2026-12-02T18:08:30.439947936Z",
-  "version": 2,
-  "hash": "0c5bd3cdb6146e1728ee402180eef38556eb20ac4ddfeaddd79c78120d762a89"
+  "updated_at": "2026-12-02T18:39:39.900807787Z",
+  "version": 3,
+  "hash": "8a68e4abb5f88f332379f28e8c6fcafc6c3ee7a5aa11d432938d7a4e45079c6b"
 }
