@@ -1,7 +1,7 @@
 {
   "id": "ding-5975b3c8",
   "title": "Add Silk Compute pricing plans",
-  "description": "Website: https://silkcompute.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://silkcompute.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:40.563495565Z",
-  "updated_at": "2026-12-02T18:08:19.457644683Z",
-  "version": 2,
-  "hash": "92b0f40d81d6293b2e5ed4017a389b8460aea4a785e87c6fd83f569f6808e596"
+  "updated_at": "2026-12-02T18:39:29.53880973Z",
+  "version": 3,
+  "hash": "9dd65fe95618ad33041245abec20de3d800ba71d3823045e6abee58e3d7c448f"
 }
