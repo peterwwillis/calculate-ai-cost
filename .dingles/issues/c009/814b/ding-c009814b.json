@@ -1,7 +1,7 @@
 {
   "id": "ding-c009814b",
   "title": "Add Openference pricing plans",
-  "description": "Website: https://openference.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://openference.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:11.261526617Z",
-  "updated_at": "2026-12-02T18:07:45.56470175Z",
-  "version": 2,
-  "hash": "fd0f4221d43cc1c6b5338249dc7796898f02bbdb797f42e7b3efde3951641716"
+  "updated_at": "2026-12-02T18:39:00.39893076Z",
+  "version": 3,
+  "hash": "1b5c969fbdfb4f86ea8b7dbb1e0c1145c3b4c3dcbc462cf2b986e530168fff7e"
 }
