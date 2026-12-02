@@ -4,14 +4,16 @@
   "description": "Website: https://charm.land/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "assignee": "peterw",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:09.335267786Z",
-  "updated_at": "2026-12-02T18:44:23.296576502Z",
-  "version": 4,
-  "hash": "2e297af64f012bbd0d36e9a019e0da8701d93c3ee640bdf2efdc12b0d7a6c611"
+  "updated_at": "2026-12-02T18:47:41.479291975Z",
+  "closed_at": "2026-12-02T18:47:41.479291815Z",
+  "closed_reason": "Charm Hyper pricing page requires bot-protected JavaScript; unable to fetch pricing details",
+  "version": 5,
+  "hash": "0991dfe59dc0fdc1d95fd32317e9c73ad9041076f7fd041e8acfb77bdbf07a50"
 }
