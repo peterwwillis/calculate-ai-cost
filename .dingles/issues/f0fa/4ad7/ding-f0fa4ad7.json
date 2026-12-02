@@ -4,13 +4,15 @@
   "description": "Website: https://deeprelay.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:19.471811891Z",
-  "updated_at": "2026-12-02T18:38:05.242194552Z",
-  "version": 3,
-  "hash": "2fecd51637770a666e943af113ecd879df7154332ca90b426a089d0dd415def5"
+  "updated_at": "2026-12-02T22:25:17.368568712Z",
+  "closed_at": "2026-12-02T22:25:17.368568542Z",
+  "closed_reason": "Added deeprelay Base (0.99) and Plus (4.99) with monthly and weekly token caps.",
+  "version": 4,
+  "hash": "720626d8fb185a4ad25e7fa454e30112194fa07c31cd1cd7be94a831424c03e2"
 }
