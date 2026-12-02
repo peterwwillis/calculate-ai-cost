@@ -1,7 +1,7 @@
 {
   "id": "ding-994eb764",
   "title": "Add Muse Code pricing plans",
-  "description": "Website: https://musecode.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://musecode.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:05.735925389Z",
-  "updated_at": "2026-12-02T18:07:36.370492063Z",
-  "version": 2,
-  "hash": "9a07aa523852c93fef429927aaf03d8e1ebad5397a33a2bc1dc05ad817240f94"
+  "updated_at": "2026-12-02T18:38:54.656959032Z",
+  "version": 3,
+  "hash": "a09fbe82a9ee8acb20ca9fad1f15425c896e7d53488915eb71b95fc6c6ac1bc2"
 }
