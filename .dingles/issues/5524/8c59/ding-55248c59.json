@@ -1,7 +1,7 @@
 {
   "id": "ding-55248c59",
   "title": "Add ElevenLabs pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: ElevenLabs\nWebsite: https://elevenlabs.io\nWhat it is: Speech, music and sound-effect models\nNamed on: opper.ai/providers, inferencehub.org/providers\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://elevenlabs.io\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:23.065150925Z",
-  "updated_at": "2026-12-02T17:42:23.065150925Z",
-  "version": 1,
-  "hash": "c9d363252d73ae17740e6b1caa89eed5a396f9a4dc5ce131efc23cdb46848243"
+  "updated_at": "2026-12-02T18:06:44.559266921Z",
+  "version": 2,
+  "hash": "771f12e782092d688c23db7200eb5e6e211381bc0cefdd169c5c04138585e1e7"
 }
