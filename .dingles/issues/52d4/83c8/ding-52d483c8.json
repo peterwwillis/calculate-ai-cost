@@ -4,13 +4,15 @@
   "description": "Website: https://x.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:55.926250103Z",
-  "updated_at": "2026-12-02T18:39:45.249392636Z",
-  "version": 3,
-  "hash": "75cf2881a0c1d50cbd39f8f709698ae5b96767b8d676051d7e0e0b0beb4d8325"
+  "updated_at": "2026-12-02T22:25:21.262690056Z",
+  "closed_at": "2026-12-02T22:25:21.262689936Z",
+  "closed_reason": "Added Grok Free, Plus, Premium, Super, Ultra and three Teams seat tiers from grok.com/pricing.",
+  "version": 4,
+  "hash": "101b1a2f93e38bb779af1acf50bf32d26c66a7c3266dadf5c0a22a224f78da81"
 }
