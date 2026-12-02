@@ -1,7 +1,7 @@
 {
   "id": "ding-4c82dc82",
   "title": "Add Meta (Muse and Llama) pricing plans",
-  "description": "Website: https://ai.meta.com\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://ai.meta.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:59.76581207Z",
-  "updated_at": "2026-12-02T18:07:29.669579044Z",
-  "version": 2,
-  "hash": "d8edc3feb821091d337dc7568bb9552f8f14e66802a624ffab76d06ae067d8f4"
+  "updated_at": "2026-12-02T18:38:48.030768065Z",
+  "version": 3,
+  "hash": "e43cb148e63cd1ba5c7e9f2b1cc50ffa7b149493e0df4b48bc6246a87c2f7ad4"
 }
