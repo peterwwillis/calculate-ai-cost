@@ -1,7 +1,7 @@
 {
   "id": "ding-412d5156",
   "title": "Add Synap by Linkrra pricing plans",
-  "description": "Provider backlog entry from ai_pricing_comparison.md.\n\nProvider: Synap by Linkrra\nWebsite: https://synap402.com/\nWhat it is: Small open models at 4-bit, prepaid credits\nNamed on: inferencehub.org/providers\n\nFollow the add-pricing-provider skill (.agents/skills/add-pricing-provider/SKILL.md):\n1. Fetch the pricing page and any limits or docs page.\n2. For each plan record the name, the monthly USD cost, the limit type (per_5h, daily or monthly), the limit value and short notes.\n3. If the provider publishes no fixed request quota, record the published basis (credits, tokens, concurrency, compute budget) and do not invent a request count.\n4. Add the plans to calculate.py get_subscriptions(), the table in README.md and a section in ai_pricing_comparison.md.\n5. Run python calculate.py and confirm the CSV output includes the new rows.\n6. If it turns out not to be a per-token LLM provider (image, video, speech or decision models only, or shut down), close this ticket with the reason instead of adding it.\n",
+  "description": "Website: https://synap402.com/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:44.265514568Z",
-  "updated_at": "2026-12-02T17:43:44.265514568Z",
-  "version": 1,
-  "hash": "a46e1381d3e2747242a6847e10daee56f29ed9f9b7f3ca053f5932ce909c59a5"
+  "updated_at": "2026-12-02T18:08:23.685428631Z",
+  "version": 2,
+  "hash": "2d51cf1f1f9c4bb7b189f6793727f3200bedd24c1d904bbcb2528ee6ff46cf61"
 }
