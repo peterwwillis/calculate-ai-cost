@@ -4,13 +4,15 @@
   "description": "Website: https://openference.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:11.261526617Z",
-  "updated_at": "2026-12-02T18:39:00.39893076Z",
-  "version": 3,
-  "hash": "1b5c969fbdfb4f86ea8b7dbb1e0c1145c3b4c3dcbc462cf2b986e530168fff7e"
+  "updated_at": "2026-12-02T22:25:18.888599117Z",
+  "closed_at": "2026-12-02T22:25:18.888598937Z",
+  "closed_reason": "Added Openference Minion (20, 60 USD usage) and Boss (80, 160 USD usage).",
+  "version": 4,
+  "hash": "e49dffb7a2ee3303be22416345bf2c3ab1f4bba031064277dabc3af7cb1879b1"
 }
