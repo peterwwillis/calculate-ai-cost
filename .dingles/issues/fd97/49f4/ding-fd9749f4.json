@@ -4,13 +4,15 @@
   "description": "Website: https://cheapestinference.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:10.048265671Z",
-  "updated_at": "2026-12-02T18:37:53.66333857Z",
-  "version": 3,
-  "hash": "0d4a94b61a4d058e2069513672946d3626fffe6aef1fa80f1684fb44d0dec314"
+  "updated_at": "2026-12-02T22:25:14.985292242Z",
+  "closed_at": "2026-12-02T22:25:14.985292051Z",
+  "closed_reason": "Added 9 plans: Core/Frontier/Flagship pools x three 8-hour blocks, 22 to 220 USD; unlimited tokens inside the block.",
+  "version": 4,
+  "hash": "9402c0a1c64e506fcca9f2a616f046589969a28e5d5726786d9a483bffad09a1"
 }
