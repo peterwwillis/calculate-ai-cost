@@ -1,7 +1,7 @@
 {
   "id": "ding-71a6f80e",
   "title": "Add Factory Droid pricing plans",
-  "description": "Website: https://factory.com/\nBacklog row: ai_pricing_comparison.md, Provider Backlog\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
+  "description": "Website: https://factory.com/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
   "status": "open",
@@ -10,7 +10,7 @@
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:26.670077609Z",
-  "updated_at": "2026-12-02T18:06:48.762494195Z",
-  "version": 2,
-  "hash": "3b6f4ded74d24df642b3c1676e84a74b6852da75544c4677df78ca11671e5278"
+  "updated_at": "2026-12-02T18:38:13.384478329Z",
+  "version": 3,
+  "hash": "8b333a30dd5ac834e36b06d23f19656fdee66936db2f12c402e70e6b2e84a985"
 }
