@@ -4,13 +4,15 @@
   "description": "Website: https://factory.com/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:26.670077609Z",
-  "updated_at": "2026-12-02T18:38:13.384478329Z",
-  "version": 3,
-  "hash": "8b333a30dd5ac834e36b06d23f19656fdee66936db2f12c402e70e6b2e84a985"
+  "updated_at": "2026-12-03T00:21:47.289499934Z",
+  "closed_at": "2026-12-03T00:21:47.289499774Z",
+  "closed_reason": "Added Free, Pro (20), Plus (100), Max (200) and Teams (60 plus 40 per individual); no credit counts published.",
+  "version": 4,
+  "hash": "0fe7be16ecf6755b476f5bf9bd0910803c080723198ab44f7d9e4ee829552517"
 }
