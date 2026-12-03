@@ -4,14 +4,16 @@
   "description": "Website: https://charm.land/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "assignee": "peterw",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:09.335267786Z",
-  "updated_at": "2026-12-02T20:37:19.01484367Z",
-  "version": 6,
-  "hash": "a85c52dfbcd42181227e4b451bbc25a3737beb99d4cfa2683a0b0bd4f1a72781"
+  "updated_at": "2026-12-03T00:21:52.885791841Z",
+  "closed_at": "2026-12-03T00:21:52.885791551Z",
+  "closed_reason": "Added five Shred tiers (10 to 200) with 180 to 1200 Hypercredits a week and 2 to 12 concurrent units.",
+  "version": 7,
+  "hash": "b1086207926e42840b441eb8370e49756884a409c39bb61e529f75059aa61118"
 }
