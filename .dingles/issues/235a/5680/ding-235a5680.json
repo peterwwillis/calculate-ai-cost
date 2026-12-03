@@ -4,13 +4,15 @@
   "description": "Website: https://modal.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:01.228808807Z",
-  "updated_at": "2026-12-02T18:38:49.539092744Z",
-  "version": 3,
-  "hash": "ab0ab9f5bf677e4a5cfe9ca6975ac039309828652111d775a70a47977d348bc4"
+  "updated_at": "2026-12-03T00:21:50.400152252Z",
+  "closed_at": "2026-12-03T00:21:50.400152081Z",
+  "closed_reason": "Added Modal Starter (0, 30 USD credit) and Team (250, 100 USD credit).",
+  "version": 4,
+  "hash": "dbecb9a4be23cf288ca12ad95dede25de62c4396bcce6fbecda18539471a0c5e"
 }
