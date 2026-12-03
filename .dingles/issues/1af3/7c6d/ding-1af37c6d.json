@@ -4,13 +4,15 @@
   "description": "Website: https://www.subconscious.dev\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:43.529586955Z",
-  "updated_at": "2026-12-02T18:39:32.636666246Z",
-  "version": 3,
-  "hash": "9c16c97c8f5c0ac352aa6e247bf110eb1f2022d5a6bf6f6b4841d0a5d2d7b915"
+  "updated_at": "2026-12-03T00:21:55.285209326Z",
+  "closed_at": "2026-12-03T00:21:55.285209166Z",
+  "closed_reason": "Added Base (1000), Team (5000) and Heavy (10000) with 5000 to 50000 USD of usage and 100 to 1000 concurrent requests.",
+  "version": 4,
+  "hash": "ee5e9123ed4041d53feae5aa0494ee0be6b884db444e0e5503f5d72cbb3d9aca"
 }
