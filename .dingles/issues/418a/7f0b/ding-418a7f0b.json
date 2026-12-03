@@ -4,13 +4,15 @@
   "description": "Website: https://www.openinference.ai/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:12.744156607Z",
-  "updated_at": "2026-12-02T18:39:01.194379584Z",
-  "version": 3,
-  "hash": "1850a1c8b003c33c0cf8d8ab57e5e6143b4b1ce4e3e64ab799983c71cb8a8d5e"
+  "updated_at": "2026-12-03T00:22:01.476376231Z",
+  "closed_at": "2026-12-03T00:22:01.476375941Z",
+  "closed_reason": "No new plans: no pricing page; points at OpenRouter.",
+  "version": 4,
+  "hash": "ebd97a37bcc4e1f2ffd3435ec7e0fe6fa0900049bb9b905db80d57c9d704298f"
 }
