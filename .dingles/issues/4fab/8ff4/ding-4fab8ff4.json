@@ -4,13 +4,15 @@
   "description": "Website: https://fireworks.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:28.232699038Z",
-  "updated_at": "2026-12-02T18:38:14.940852812Z",
-  "version": 3,
-  "hash": "10ead463a4b3d6636998c27e8901c53f996459d37dc4af81f93d51cd8bdcf9e6"
+  "updated_at": "2026-12-03T00:21:48.885514171Z",
+  "closed_at": "2026-12-03T00:21:48.8855139Z",
+  "closed_reason": "Added Nexus Pro (8) and Nexus Team (10/seat); the per-token Platform stays pay-as-you-go and is not a plan.",
+  "version": 4,
+  "hash": "bf14aede8ea1410ab8de287496db8507bc4a74033b7ff5349e75ad4cb6c19325"
 }
