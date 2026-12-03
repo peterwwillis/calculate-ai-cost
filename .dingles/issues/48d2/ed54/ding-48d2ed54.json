@@ -4,13 +4,15 @@
   "description": "Website: https://www.qwencloud.com/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:26.360111427Z",
-  "updated_at": "2026-12-02T18:39:15.029728968Z",
-  "version": 3,
-  "hash": "445d46f0275f266a72cd9e2d3779042ffe67eb4347ccaf7ee9f8b852390e20d2"
+  "updated_at": "2026-12-03T00:21:51.215968786Z",
+  "closed_at": "2026-12-03T00:21:51.215968616Z",
+  "closed_reason": "Added Qwen Cloud Lite, Essential, Standard and Pro with monthly credits; struck list prices used, promo noted.",
+  "version": 4,
+  "hash": "b461eec556a0dadade7b1bdec87bd319624bf51769b6385ff41b65657ad08be5"
 }
