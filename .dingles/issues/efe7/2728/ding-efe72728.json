@@ -4,13 +4,15 @@
   "description": "Website: https://www.perplexity.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:19.705847653Z",
-  "updated_at": "2026-12-02T18:39:08.232836346Z",
-  "version": 3,
-  "hash": "34f617498ecffcdc84a8e682f87fab794831811f8d2c40f2c25f860ca9ea4685"
+  "updated_at": "2026-12-03T00:21:56.018017009Z",
+  "closed_at": "2026-12-03T00:21:56.018016839Z",
+  "closed_reason": "Added Free, Pro (17), Max (167), Education Pro (9) and two Enterprise seat tiers, all billed yearly.",
+  "version": 4,
+  "hash": "6cea38d15cb9eb125b9f72b8553912e60faf3dcb751a09f8ea4953fa91d7809a"
 }
