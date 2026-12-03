@@ -4,13 +4,15 @@
   "description": "Website: https://www.genspark.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:32.664797953Z",
-  "updated_at": "2026-12-02T18:38:19.564343132Z",
-  "version": 3,
-  "hash": "b66989cbe429a5650b110d4d86fc574c0b35c0a53e6146350a429661ac569626"
+  "updated_at": "2026-12-03T00:21:45.762191554Z",
+  "closed_at": "2026-12-03T00:21:45.762191263Z",
+  "closed_reason": "Added Free, Plus (19.99), Pro (199.99) and Team (35/seat) with monthly credits.",
+  "version": 4,
+  "hash": "01a1db067b6f08fff7c5aeb4676aacc0d9a46f55c89991b08b3dbf2d72358541"
 }
