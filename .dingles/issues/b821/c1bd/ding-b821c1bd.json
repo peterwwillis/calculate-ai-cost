@@ -4,13 +4,15 @@
   "description": "Website: https://zenmux.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:58.255088334Z",
-  "updated_at": "2026-12-02T18:39:47.536183083Z",
-  "version": 3,
-  "hash": "6e61b21f12563f542c31d1f88cb237b069e0b81234ad94cef5bbe4047883d891"
+  "updated_at": "2026-12-03T00:21:44.08841509Z",
+  "closed_at": "2026-12-03T00:21:44.08841498Z",
+  "closed_reason": "Added Free, Starter (20), Max (100) and Ultra (200) with Flow credit worth 5.44 to 480.40 USD.",
+  "version": 4,
+  "hash": "37a075ff9bc066c3409418a48840314d5b15e1d9ed891eab5f67db6d76b784b5"
 }
