@@ -4,13 +4,15 @@
   "description": "Website: https://mimo.xiaomi.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:56.734217926Z",
-  "updated_at": "2026-12-02T18:39:45.985442783Z",
-  "version": 3,
-  "hash": "71a09b9d0318772d91e9f8cd4172ddc1dcc5a5bef71cd6ca433d4b8ab3f9fd53"
+  "updated_at": "2026-12-03T00:21:52.061988701Z",
+  "closed_at": "2026-12-03T00:21:52.06198853Z",
+  "closed_reason": "Added MiMo Token Plan Lite, Standard, Pro and Max with 4.1B to 82B monthly credits.",
+  "version": 4,
+  "hash": "2b10d93200a319a351142a981f45f73f368786b4fff14c3c262ca64d5859e82c"
 }
