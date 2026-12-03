@@ -4,13 +4,15 @@
   "description": "Website: https://www.experientiallabs.ai/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:25.920256648Z",
-  "updated_at": "2026-12-02T18:38:12.600804883Z",
-  "version": 3,
-  "hash": "b23479b5827e8e8d63644f0fa6c0b0c155ae192230d6ab926e2e45a372f4260b"
+  "updated_at": "2026-12-03T00:21:54.489599038Z",
+  "closed_at": "2026-12-03T00:21:54.489598878Z",
+  "closed_reason": "Added Free, Pro (20), Max (200) and Ultra (2000) with included usage equal to the price.",
+  "version": 4,
+  "hash": "238f61cafaf6884045052fab621299dae92b43d0ecf507d90f614a73d2593fb7"
 }
