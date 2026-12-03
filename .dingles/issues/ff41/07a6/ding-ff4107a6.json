@@ -4,13 +4,15 @@
   "description": "Website: https://bolt.new\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:05.677385617Z",
-  "updated_at": "2026-12-02T18:37:48.103242295Z",
-  "version": 3,
-  "hash": "df42497e2b312b8018a31f41cf4b22f74a1a5540712e1378111b0ca589d4b247"
+  "updated_at": "2026-12-03T00:21:46.505209682Z",
+  "closed_at": "2026-12-03T00:21:46.505209392Z",
+  "closed_reason": "Added Free, Pro (25) and Teams (30/member) on a token basis.",
+  "version": 4,
+  "hash": "73901100b6edf0941fa2acf69971ceef4ced00fb7ef00be76ba77b523ddfbdb0"
 }
