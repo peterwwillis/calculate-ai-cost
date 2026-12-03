@@ -4,13 +4,15 @@
   "description": "Website: https://cohere.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:13.718977162Z",
-  "updated_at": "2026-12-02T18:37:58.369117379Z",
-  "version": 3,
-  "hash": "daeba7825430a139a0305371b5553149c569a8edce944856e1840fbc91734f4b"
+  "updated_at": "2026-12-03T00:21:56.798573937Z",
+  "closed_at": "2026-12-03T00:21:56.798573777Z",
+  "closed_reason": "No new plans: pay-as-you-go API with custom enterprise.",
+  "version": 4,
+  "hash": "bc564f4aae47d03038862e95ed5efa00c6a481c5cd6f6297b88046a48b933a23"
 }
