@@ -4,13 +4,15 @@
   "description": "Website: https://deepinfra.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:18.771741748Z",
-  "updated_at": "2026-12-02T18:38:04.169014087Z",
-  "version": 3,
-  "hash": "42bcea32248453cf65251072243a9eb49f8ccea6461e6862a7d26641af1b505b"
+  "updated_at": "2026-12-03T00:21:57.587369516Z",
+  "closed_at": "2026-12-03T00:21:57.587369416Z",
+  "closed_reason": "No new plans: pay-per-token only.",
+  "version": 4,
+  "hash": "02b9942e094b87560295f893f5c2fdcbf1b374632f6cf20eb38940222fade072"
 }
