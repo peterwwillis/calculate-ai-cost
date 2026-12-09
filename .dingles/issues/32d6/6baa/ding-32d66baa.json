@@ -4,13 +4,15 @@
   "description": "Website: https://e2x.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:21.570208885Z",
-  "updated_at": "2026-12-02T18:38:07.668063445Z",
-  "version": 3,
-  "hash": "0b39a7368e72bd68cf6c5eb0d7ed705ea412fc3bee97b4c7be6d42c287a67aeb"
+  "updated_at": "2026-12-09T06:02:28.579129595Z",
+  "closed_at": "2026-12-09T06:02:28.579129415Z",
+  "closed_reason": "Not an LLM provider: image and video API with no monthly plans.",
+  "version": 4,
+  "hash": "e20e0c01775e1bdeb88a5d9f4683b438f8f2cb8da07042a589bb033a4b00cc1c"
 }
