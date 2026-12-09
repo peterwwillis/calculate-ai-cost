@@ -4,13 +4,15 @@
   "description": "Website: https://www.morphllm.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:02.705442942Z",
-  "updated_at": "2026-12-02T18:38:51.016530635Z",
-  "version": 3,
-  "hash": "51113be19d379ff30ed30d29447e086cf5fed120dbf3fd7cfc7cf74c5a11180b"
+  "updated_at": "2026-12-09T06:02:14.296677085Z",
+  "closed_at": "2026-12-09T06:02:14.296676924Z",
+  "closed_reason": "Added Morph Ultra at 200 USD with unlimited Kimi and DeepSeek coding models; availability fluctuates.",
+  "version": 4,
+  "hash": "ad82716c261980b12ce7cc6f8faf82f2dfacedb482c672a3159d040c7775a529"
 }
