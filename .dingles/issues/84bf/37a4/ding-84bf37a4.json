@@ -4,13 +4,15 @@
   "description": "Website: https://www.digitalocean.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:20.834279606Z",
-  "updated_at": "2026-12-02T18:38:06.864850192Z",
-  "version": 3,
-  "hash": "f333e289ed049bb13571932edc2e567a0aa5e8db0398d25fd3870bfd458e2fd7"
+  "updated_at": "2026-12-09T06:02:09.709188117Z",
+  "closed_at": "2026-12-09T06:02:09.709187956Z",
+  "closed_reason": "Added DigitalOcean Agent Droplets Pro (50) and Team (200) as agent-usage discounts.",
+  "version": 4,
+  "hash": "d2e92eedd3e7ccd4f8946934e3bef4d65ff0207e33d97850c6089c1dd07be96c"
 }
