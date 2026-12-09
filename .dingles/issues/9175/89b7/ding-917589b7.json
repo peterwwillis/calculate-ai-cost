@@ -4,13 +4,15 @@
   "description": "Website: https://stream.camelai.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:06.446673238Z",
-  "updated_at": "2026-12-02T18:37:49.266146194Z",
-  "version": 3,
-  "hash": "36e50c239aef662d14fe7ce836b8b28c06836aac78efeb92f660823d4dfa00a1"
+  "updated_at": "2026-12-09T06:02:32.319248334Z",
+  "closed_at": "2026-12-09T06:02:32.319248183Z",
+  "closed_reason": "Service is shutting down: subscriptions no longer renew and new signups are closed.",
+  "version": 4,
+  "hash": "1dd5f7925b17111604a3a844552dd2e6589216968797f10ddfe6ea81d7901980"
 }
