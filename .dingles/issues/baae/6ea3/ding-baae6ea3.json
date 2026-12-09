@@ -4,13 +4,15 @@
   "description": "Website: https://www.arliai.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:00.855715877Z",
-  "updated_at": "2026-12-02T18:37:42.456349489Z",
-  "version": 3,
-  "hash": "20d93d3d651ff0ae971e6d932e7f8919e3861a2cb8237f8ae26a555bfa3a21d6"
+  "updated_at": "2026-12-09T06:02:07.472321844Z",
+  "closed_at": "2026-12-09T06:02:07.472321524Z",
+  "closed_reason": "Added Arli AI Core (15), Plus (20), Pro (30) and Max (160) on a concurrency basis.",
+  "version": 4,
+  "hash": "91282f4b0cc4eb658d88f78f67087fd7a854cbb9adfbc1e663670c3d14c78e14"
 }
