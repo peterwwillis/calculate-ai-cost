@@ -4,13 +4,15 @@
   "description": "Website: https://greenpt.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:37.047269535Z",
-  "updated_at": "2026-12-02T18:38:24.054784119Z",
-  "version": 3,
-  "hash": "7be8d92efc9683357a82805cc032b9b18745af9a020a0a8f3a4c3039cb886639"
+  "updated_at": "2026-12-09T06:02:11.31186456Z",
+  "closed_at": "2026-12-09T06:02:11.311864389Z",
+  "closed_reason": "Added GreenPT Starter (5), Pro (20), Pro Max (57) on the energy basis plus Teams per seat.",
+  "version": 4,
+  "hash": "831a10ec26f6623081ad787aa43ab8cc2b656d8cd349c4f7433c277bade5b747"
 }
