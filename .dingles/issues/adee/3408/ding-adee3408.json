@@ -4,13 +4,15 @@
   "description": "Website: https://geodd.io\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:31.111839203Z",
-  "updated_at": "2026-12-02T18:38:18.088888507Z",
-  "version": 3,
-  "hash": "f32c10a262b076200142efbcae760bdaaaf128286db66efd033e4b51423d457b"
+  "updated_at": "2026-12-09T06:02:18.149886295Z",
+  "closed_at": "2026-12-09T06:02:18.149886125Z",
+  "closed_reason": "No subscription: usage-based; the 290 USD figure is a workload calculator output.",
+  "version": 4,
+  "hash": "33ad058fae0a17a669f5f316dac2a63fc71d4a57c6db519ea31c5d683a4aa29b"
 }
