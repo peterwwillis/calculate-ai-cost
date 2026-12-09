@@ -4,13 +4,15 @@
   "description": "Website: https://www.tryleap.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:53.213011615Z",
-  "updated_at": "2026-12-02T18:38:40.956571676Z",
-  "version": 3,
-  "hash": "83630475841eb1cf5521080c9682f379a97b19bf202d556b029e6ae422c19a36"
+  "updated_at": "2026-12-09T06:02:13.531378487Z",
+  "closed_at": "2026-12-09T06:02:13.531378377Z",
+  "closed_reason": "Added Leap Plus (20), Pro (50), Scale (149) and Agency (299); credit allowance is published only for annual billing.",
+  "version": 4,
+  "hash": "8894eaf898b6f171410685dab8b8905131f3c996848e96e259d1a0a672aaf1a7"
 }
