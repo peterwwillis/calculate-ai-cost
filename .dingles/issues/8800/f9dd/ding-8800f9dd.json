@@ -4,13 +4,15 @@
   "description": "Website: https://entrim.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:24.446603397Z",
-  "updated_at": "2026-12-02T18:38:11.05435344Z",
-  "version": 3,
-  "hash": "bf5920c8c84713b2b2ff5f2194e599ced46bf6d046173a65177a9a08476833d0"
+  "updated_at": "2026-12-09T06:02:10.481579512Z",
+  "closed_at": "2026-12-09T06:02:10.481579251Z",
+  "closed_reason": "Added eight Entrim plans: Qwen 3.8 and Gemma 4 at 1x, 2x, 4x and 8x concurrency, 49 to 249 USD, read from a browser render.",
+  "version": 4,
+  "hash": "9b44146dfcde4f898f73172a315308347a58902282207762e22548530954b024"
 }
