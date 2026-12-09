@@ -4,13 +4,15 @@
   "description": "Website: https://inference.net\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:45.936739058Z",
-  "updated_at": "2026-12-02T18:38:33.07014924Z",
-  "version": 3,
-  "hash": "e3b51413e00e9ffacefabaac54c719ef0f99a3421747c44db98948a70a988ceb"
+  "updated_at": "2026-12-09T06:02:12.062451302Z",
+  "closed_at": "2026-12-09T06:02:12.062451142Z",
+  "closed_reason": "Added Inference Pass Starter (20), Pro (100) and Fleet (200) with per-model turn ranges.",
+  "version": 4,
+  "hash": "7167d1c1b8e701eebb7176657b686282c1990fe44cbc8387396b6a009934abba"
 }
