@@ -4,13 +4,15 @@
   "description": "Website: https://www.wafer.ai/\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:43:53.542591536Z",
-  "updated_at": "2026-12-02T18:39:42.957495137Z",
-  "version": 3,
-  "hash": "ed816d85e5435f398b729e73ef60a8d02ac3d3cc41a3abd210133c1ebb225134"
+  "updated_at": "2026-12-09T06:02:24.04250665Z",
+  "closed_at": "2026-12-09T06:02:24.042506429Z",
+  "closed_reason": "No subscription: pay-as-you-go serverless; dedicated capacity is behind a login.",
+  "version": 4,
+  "hash": "332835496685b0cfab295cae6dc650d05ca5bd80dce7f45dd63ed3d3d2af5fc1"
 }
