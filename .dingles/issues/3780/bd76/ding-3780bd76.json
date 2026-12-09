@@ -4,13 +4,15 @@
   "description": "Website: https://www.coreweave.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:15.922043281Z",
-  "updated_at": "2026-12-02T18:38:00.665817393Z",
-  "version": 3,
-  "hash": "e29849697c9f17f2812aa809c26a6f413c1f7cefc73b093d21b89dbd61c4c6c1"
+  "updated_at": "2026-12-09T06:02:08.974359631Z",
+  "closed_at": "2026-12-09T06:02:08.97435934Z",
+  "closed_reason": "Added CoreWeave Forge Free and Forge Pro from 60 USD; the classic price list is hourly consumption, not a plan.",
+  "version": 4,
+  "hash": "ec64b89532f8094d5794932b1deeedb5715ef9ded1574686c397bd237813f8ec"
 }
