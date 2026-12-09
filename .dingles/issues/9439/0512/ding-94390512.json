@@ -4,13 +4,15 @@
   "description": "Website: https://jarvislabs.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:48.159552482Z",
-  "updated_at": "2026-12-02T18:38:35.372971555Z",
-  "version": 3,
-  "hash": "e91e2681b033616e68552625e6dcc0b1396315d1276eee55c6c1d648eed73d4d"
+  "updated_at": "2026-12-09T06:02:16.624342727Z",
+  "closed_at": "2026-12-09T06:02:16.624342566Z",
+  "closed_reason": "No subscription: tokens by the million, GPUs by the second.",
+  "version": 4,
+  "hash": "33ab1950b70623f7fc1c4cf6162c70b56dad2c5943944baea1f117297ca08410"
 }
