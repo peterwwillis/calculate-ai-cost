@@ -4,13 +4,15 @@
   "description": "Website: https://kie.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:49.622446615Z",
-  "updated_at": "2026-12-02T18:38:36.968188063Z",
-  "version": 3,
-  "hash": "53ff49cf34aa8e54723030ab0acfb7eb3c6c1ab769e292c6138c0fd17bef6cce"
+  "updated_at": "2026-12-09T06:02:23.319662953Z",
+  "closed_at": "2026-12-09T06:02:23.319662833Z",
+  "closed_reason": "No subscription: credits are pay-as-you-go and never expire.",
+  "version": 4,
+  "hash": "e3b9b844c07249e9f4ba8d1d9477734ae544342c830cda1d800ee20ff7567741"
 }
