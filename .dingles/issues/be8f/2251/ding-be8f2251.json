@@ -4,13 +4,15 @@
   "description": "Website: https://keln.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:48.866886512Z",
-  "updated_at": "2026-12-02T18:38:36.182947076Z",
-  "version": 3,
-  "hash": "0e67c6864ee62af3f99724a054da753e725a723a01dd1dd37da402681b6db42f"
+  "updated_at": "2026-12-09T06:02:22.366466377Z",
+  "closed_at": "2026-12-09T06:02:22.366466217Z",
+  "closed_reason": "No subscription: fixed per-token pricing with prepaid credit.",
+  "version": 4,
+  "hash": "5a895c7469e0b4906413092d38100f4087aeb9b27e61bb81ddb5ce3910feb185"
 }
