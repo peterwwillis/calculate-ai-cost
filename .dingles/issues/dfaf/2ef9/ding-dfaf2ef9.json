@@ -4,13 +4,15 @@
   "description": "Website: https://infermatic.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:45.164353823Z",
-  "updated_at": "2026-12-02T18:38:32.337152118Z",
-  "version": 3,
-  "hash": "54c7c9b13ee414d6eb36022b43b0366862b3ff826eb9df9c7d726beeb7031da2"
+  "updated_at": "2026-12-09T06:02:12.778203498Z",
+  "closed_at": "2026-12-09T06:02:12.778203327Z",
+  "closed_reason": "Added Infermatic Free, Essential (9), Standard (16), Plus (20) and Pro (49).",
+  "version": 4,
+  "hash": "daa87942d30044e77167ddc5b3936d34fde71322c5e038597903b42f795b7022"
 }
