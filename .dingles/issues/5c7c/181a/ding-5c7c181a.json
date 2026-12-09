@@ -4,13 +4,15 @@
   "description": "Website: https://www.gmicloud.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:34.934998877Z",
-  "updated_at": "2026-12-02T18:38:21.806305853Z",
-  "version": 3,
-  "hash": "f1b49943f0b0178a902fe34e6ab787eac7bf74ce020ffbb1f9b9e5175e361f01"
+  "updated_at": "2026-12-09T06:02:18.874937794Z",
+  "closed_at": "2026-12-09T06:02:18.874937694Z",
+  "closed_reason": "No subscription: the public list is GPU-hour hardware rates; model rates are console-gated.",
+  "version": 4,
+  "hash": "d5146b4ec0a0063e9fce47809927f5ad2db43dc3ca113cc8512159e894236f47"
 }
