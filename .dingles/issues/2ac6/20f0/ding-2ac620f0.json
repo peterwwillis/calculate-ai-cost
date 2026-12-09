@@ -4,13 +4,15 @@
   "description": "Website: https://decisionmodels.io\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:18.071609377Z",
-  "updated_at": "2026-12-02T18:38:02.897178039Z",
-  "version": 3,
-  "hash": "5b80057cb7ba30aeac43a945441405c97a2bde7f535d2ecfa514131adbb5055d"
+  "updated_at": "2026-12-09T06:02:31.591553407Z",
+  "closed_at": "2026-12-09T06:02:31.591553246Z",
+  "closed_reason": "Not an LLM provider: decision and classification API priced per token.",
+  "version": 4,
+  "hash": "bb45e180ee628909f4432dced1898c6d0b5c333699ff3cf36154b0a5945ea635"
 }
