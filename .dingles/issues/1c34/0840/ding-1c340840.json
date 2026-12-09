@@ -4,13 +4,15 @@
   "description": "Website: https://aireiter.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:41:55.54415294Z",
-  "updated_at": "2026-12-02T18:37:36.0664011Z",
-  "version": 3,
-  "hash": "ed16b3c8b96ed22e0228999620a0880d053bd808e7ed379a7b3b6b7b50f5b011"
+  "updated_at": "2026-12-09T06:02:06.669051286Z",
+  "closed_at": "2026-12-09T06:02:06.669051185Z",
+  "closed_reason": "Added AIReiter Go (10), Plus (30) and Pro (100) with 60, 200 and 500 USD monthly allowances.",
+  "version": 4,
+  "hash": "48ba12d8013c8644c0bffd15969d141ae37a36c23ab5ee974b1355a31faca65b"
 }
