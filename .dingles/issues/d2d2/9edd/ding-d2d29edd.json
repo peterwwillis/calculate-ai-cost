@@ -4,13 +4,15 @@
   "description": "Website: https://lyceum.technology\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:56.049772857Z",
-  "updated_at": "2026-12-02T18:38:44.182587663Z",
-  "version": 3,
-  "hash": "4d5fe3220d3acbc682e8a197d016bb1ed53e453d6877d76b46aeca61d1892815"
+  "updated_at": "2026-12-09T06:02:21.104971571Z",
+  "closed_at": "2026-12-09T06:02:21.104971411Z",
+  "closed_reason": "No subscription: per-token inference and per-second GPUs.",
+  "version": 4,
+  "hash": "490fc9f1c5cbf9cc003477aa6630ae554d230aae0ec9c36a7761a0d92665a7d0"
 }
