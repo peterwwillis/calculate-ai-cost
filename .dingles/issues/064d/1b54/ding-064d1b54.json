@@ -4,13 +4,15 @@
   "description": "Website: https://flex.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:29.664481929Z",
-  "updated_at": "2026-12-02T18:38:16.459566269Z",
-  "version": 3,
-  "hash": "485daf5490292d514648330f842db8d0561ad185ffb4fce97997c14a79e1f071"
+  "updated_at": "2026-12-09T06:02:17.41837899Z",
+  "closed_at": "2026-12-09T06:02:17.41837883Z",
+  "closed_reason": "No subscription: usage-priced per token, per image and per character.",
+  "version": 4,
+  "hash": "2c5ff99e99ccca1bb02dbd08947d2621bc1e44cbe76527d5b023abec81a4e1a8"
 }
