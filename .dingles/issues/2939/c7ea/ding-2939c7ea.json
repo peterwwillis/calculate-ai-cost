@@ -4,13 +4,15 @@
   "description": "Website: https://www.luminal.com\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:55.353702708Z",
-  "updated_at": "2026-12-02T18:38:43.36850852Z",
-  "version": 3,
-  "hash": "261f06fc5161570af2bd348ffb91b05ad42ab0ded28f36b5090c1205a0e5468f"
+  "updated_at": "2026-12-09T06:02:20.380831471Z",
+  "closed_at": "2026-12-09T06:02:20.38083136Z",
+  "closed_reason": "No subscription: pay as you go with no minimum commitment.",
+  "version": 4,
+  "hash": "6d012e0cd66cd3361829e346898a1a1928cbbaff3ba6e218f92fe8da63685963"
 }
