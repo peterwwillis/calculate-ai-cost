@@ -4,13 +4,15 @@
   "description": "Website: https://www.liquid.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:53.926208399Z",
-  "updated_at": "2026-12-02T18:38:41.751806153Z",
-  "version": 3,
-  "hash": "fed9b0260827a61aba48f4dafca27517519c318a6d4e5ba55a2b7fdfe8d9ad4b"
+  "updated_at": "2026-12-09T06:02:19.631219667Z",
+  "closed_at": "2026-12-09T06:02:19.631219507Z",
+  "closed_reason": "No subscription: pay per token with a 2 USD free credit.",
+  "version": 4,
+  "hash": "159b05b0ae666cf7101cff402d15491e399015baed0f889f46c623b3046a6f1e"
 }
