@@ -4,13 +4,15 @@
   "description": "Website: https://berget.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:03.622927937Z",
-  "updated_at": "2026-12-02T18:37:45.762434499Z",
-  "version": 3,
-  "hash": "369d4e5133bdbabd18648842d2b849dd30267100702733cca3dac43b577117da"
+  "updated_at": "2026-12-09T06:02:08.213605065Z",
+  "closed_at": "2026-12-09T06:02:08.213604955Z",
+  "closed_reason": "Added Berget Trial, Starter, Team, Enterprise and three Berget Code seat tiers, EUR converted to USD at 0.92115.",
+  "version": 4,
+  "hash": "366c5e0d2f5fe013ee161c3fdf0db5e14b2df391fcdba55f91b82367ddbabfa7"
 }
