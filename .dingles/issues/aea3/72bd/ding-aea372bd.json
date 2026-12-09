@@ -4,13 +4,15 @@
   "description": "Website: https://abliteration.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:41:54.925423401Z",
-  "updated_at": "2026-12-02T18:37:35.283975851Z",
-  "version": 3,
-  "hash": "6c78b53235eac168c19f1b8d8ee851edadcd98adeb1c4bed8a9352f320e28aad"
+  "updated_at": "2026-12-09T06:02:05.940350987Z",
+  "closed_at": "2026-12-09T06:02:05.940350807Z",
+  "closed_reason": "Added Abliteration Developer (20), Growth (50) and Scale (200) as monthly credit bundles with 2.5%, 5% and 10% discounts.",
+  "version": 4,
+  "hash": "c2f1936f91387bba8896567841b0c25c4bfdb4b0fdb00119d8ce676ebbadda80"
 }
