@@ -4,13 +4,15 @@
   "description": "Website: https://fal.ai\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 1,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:27.421467389Z",
-  "updated_at": "2026-12-02T18:38:14.152943501Z",
-  "version": 3,
-  "hash": "574e82d8f0755c8036c45302fb6b9eec440e4bd2daf45c55ab12907330a17a20"
+  "updated_at": "2026-12-09T06:02:26.318845737Z",
+  "closed_at": "2026-12-09T06:02:26.318845566Z",
+  "closed_reason": "Not an LLM provider: video, image, audio and 3D model rates.",
+  "version": 4,
+  "hash": "6ccc8d1537e0e8861d0efd20dbd7746e8ccc1fdbf8ae5ccd6eb826f9b5419a26"
 }
