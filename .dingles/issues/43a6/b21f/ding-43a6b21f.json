@@ -4,13 +4,15 @@
   "description": "Website: https://fish.audio\nBacklog row: provider_backlog.md\nInstructions: .agents/skills/add-pricing-provider/SKILL.md\n",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "parent": "ding-cea4a4c9",
   "tags": [
     "provider-backlog"
   ],
   "created_at": "2026-12-02T17:42:28.952385827Z",
-  "updated_at": "2026-12-02T18:38:15.686261381Z",
-  "version": 3,
-  "hash": "ffdf6886d1bead490d92c787f27ed79f6fb5d0fc4aeaebb49ffc049e47d30a1c"
+  "updated_at": "2026-12-09T06:02:30.882412646Z",
+  "closed_at": "2026-12-09T06:02:30.882412365Z",
+  "closed_reason": "Not an LLM provider: speech and voice cloning.",
+  "version": 4,
+  "hash": "ff512664da924489b379095279b241659fa1b501d80d0cfb59fb70c0ef40774f"
 }
