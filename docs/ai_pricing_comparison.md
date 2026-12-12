@@ -281,7 +281,7 @@ Personal plans (billed per month):
 
 Team plans are the same tiers billed per user per month ($30 / $40 / $70 / $120 / $220) and are always Zero Data Retention (ZDR). Prepaid Hypercredit bundles start at $5, never expire, are always ZDR, and stack on top of a subscription; auto top-up is available.
 
-The free tier is now Pay As You Go: no fixed subscription credit allocation — you buy prepaid bundles or enable auto top-up. Because there is no published fixed request quota, the Free tier is tracked but not ranked by request cost. The paid plans are converted to benchmark request estimates using the weekly inference value (60,000-input/1,000-output-token workload, ≈$0.0402/request benchmark).
+There is no free tier. Pay As You Go is prepaid-only: no subscription and no free credit allocation — you spend Hypercredits you buy (from $5) and can enable auto top-up. Because it carries no fixed allowance or published request quota, it is not tracked as a subscription row. The paid plans are converted to benchmark request estimates using the weekly inference value (60,000-input/1,000-output-token workload, ≈$0.0402/request benchmark).
 
 Because credit consumption varies by model and token count, these are estimates, not provider-published request quotas.
 
@@ -363,4 +363,4 @@ Source: [Awan LLM pricing](https://awanllm.com/pricing), [Awan LLM models](https
 
 ## Removed From Ranking
 
-BlackBox no longer advertises the former $10 individual subscription; its current pricing is enterprise committed token spend. Cerebras currently advertises Free Trial, Developer, and Enterprise inference access rather than the previously listed $50/$200 Code subscriptions, and the old plans were sold out. Those plans are not included in the current calculator.
+BlackBox no longer advertises the former $10 individual subscription; its current pricing is enterprise committed token spend. Cerebras currently advertises Free Trial, Developer, and Enterprise inference access rather than the previously listed $50/$200 Code subscriptions, and the old plans were sold out. Charm Hyper no longer offers a free tier; Pay As You Go is prepaid-only, so the former Free (Pay As You Go) row was removed. Those plans are not included in the current calculator.

@@ -88,6 +88,8 @@ class SubscriptionDataTests(unittest.TestCase):
         self.assertNotIn("Cerebras Code Pro", names)
         self.assertNotIn("Synthetic 5-Pack", names)
         self.assertNotIn("Synthetic 10-Pack", names)
+        self.assertNotIn("Charm Hyper Free (Pay As You Go)", names)
+        self.assertFalse([n for n in names if n.startswith("Charm Hyper Free")])
 
 
 if __name__ == "__main__":

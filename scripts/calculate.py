@@ -329,16 +329,6 @@ def get_subscriptions():
             "limit_per_5h": credits_5h,
             "concurrent_units": concurrent,
         })
-    # Free tier is now Pay As You Go: no fixed subscription credit allocation; buy prepaid
-    # bundles from $5 or enable auto top-up. No honest request denominator, so not ranked.
-    subscriptions.append({
-        "name": "Charm Hyper Free (Pay As You Go)",
-        "cost": 0.00,
-        "quota_basis": "variable_usage",
-        "source": "https://hyper.charm.land/docs/plans-billing.html",
-        "notes": "No fixed subscription credit allocation; spend prepaid Hypercredits purchased from $5 (never expire, always ZDR, no rate limits). No published request quota.",
-    })
-
     return subscriptions
 
 def calculate_api_cost_per_request(pricing):
