@@ -1,62 +1,60 @@
 Solution,Monthly Cost ($),Plan Capacity (Benchmark Requests/mo),Break-even Requests vs Same-model API,Beats Same-model API at Full Capacity
 ChatGPT Plus (GPT-6 Astra),20.00,176,209,no
 OpenCode Go (Grok 4.5),10.00,600,254,yes
-Synthetic Go (Kimi-K3),9.00,353,290,yes
 OpenCode Go (Qwen3.7 Max),10.00,"1,690",305,yes
-OpenCode Go (Kimi K3),10.00,490,322,yes
-OpenCode Go (GLM-5.1),10.00,"4,300",330,yes
+Synthetic Go (Kimi-K3),9.00,353,334,yes
+OpenCode Go (Kimi K3),10.00,490,372,yes
 ChatGPT Plus (GPT-5.5),20.00,528,398,yes
+OpenCode Go (MiniMax M2.7),10.00,"17,000",444,yes
+OpenCode Go (GLM-5.1),10.00,"4,300",493,yes
 OpenCode Go (Kimi K2.6),10.00,"5,750",591,yes
-OpenCode Go (Kimi K2.7 Code),10.00,"6,750",633,yes
+OpenCode Go (Kimi K2.7 Code),10.00,"6,750",595,yes
 OpenCode Go (Qwen3.6 Plus),10.00,"16,300",760,yes
 ChatGPT Plus (GPT-5.4),20.00,704,796,no
-OpenCode Go (MiMo-V2.5-Pro),10.00,"16,300",908,yes
-Synthetic Standard (Kimi-K3),30.00,"1,179",967,yes
-OpenCode Go (MiMo-V2.5),10.00,"150,400","1,033",yes
 ChatGPT Plus (GPT-6 Sol),20.00,528,"1,047",no
 OpenCode Go (DeepSeek V4 Pro),10.00,"5,200","1,106",yes
+Synthetic Standard (Kimi-K3),30.00,"1,179","1,115",yes
 ChatGPT Plus (GPT-6.1 Sol),20.00,528,"1,208",no
-OpenCode Go (Qwen3.7 Plus),10.00,"21,600","1,347",yes
-OpenCode Go (GLM-5.2),10.00,"4,300","1,368",yes
-OpenCode Go (MiniMax M2.7),10.00,"17,000","1,437",yes
-OpenCode Go (MiniMax M3),10.00,"16,000","1,437",yes
+OpenCode Go (GLM-5.2),10.00,"4,300","1,621",yes
 Synthetic Go (GLM-5.3),9.00,"1,219","1,624",no
-OpenCode Go (GLM-5.3),10.00,"1,080","1,804",no
+Synthetic Go (Qwen3.8-27B),9.00,"1,923","1,642",yes
+OpenCode Go (GLM-5.3),10.00,"1,080","1,805",no
+OpenCode Go (MiniMax M3),10.00,"16,000","1,930",yes
+OpenCode Go (Qwen3.7 Plus),10.00,"21,600","1,941",yes
 "ChatGPT Pro $100 (GPT-5.5, 5x)",100.00,"2,640","1,990",yes
-Synthetic Go (DeepSeek-V4.1-Flash-1017),9.00,"13,291","2,140",yes
 ChatGPT Plus (GPT-6.1 Terra),20.00,"1,232","2,417",no
 ChatGPT Plus (GPT-5.4-mini),20.00,"2,112","2,653",no
-Synthetic Big (Kimi-K3),90.00,"3,538","2,902",yes
-OpenCode Go (Hy3),10.00,"21,500","2,942",yes
-Z.ai Lite (GLM-5.3 benchmark),18.00,"2,543","3,247",no
+Z.ai Lite (GLM-5.3 benchmark),18.00,"2,543","3,249",no
+Synthetic Big (Kimi-K3),90.00,"3,538","3,344",yes
 Synthetic Go (GLM-4.7-Flash),9.00,"35,985","3,619",yes
 "ChatGPT Pro $200 (GPT-5.5, 20x)",200.00,"10,560","3,980",yes
 "ChatGPT Pro $100 (GPT-5.4, 5x)",100.00,"3,520","3,980",no
 OpenCode Go (GPT-5.6 Luna),10.00,"10,250","4,975",yes
-Synthetic Go (Qwen3.8-27B),9.00,"1,923","5,000",no
-OpenCode Go (DeepSeek V4 Flash),10.00,"37,800","5,184",yes
-Synthetic Standard (GLM-5.3),30.00,"4,064","5,412",no
-Synthetic Standard (DeepSeek-V4.1-Flash-1017),30.00,"44,306","7,133",yes
+OpenCode Go (DeepSeek V4 Flash),10.00,"37,800","5,241",yes
+Synthetic Standard (GLM-5.3),30.00,"4,064","5,414",no
+Synthetic Standard (Qwen3.8-27B),30.00,"6,412","5,474",yes
 Synthetic Go (gpt-oss-120b),9.00,"35,985","7,779",yes
-Synthetic Go (GLM-5.3-Flash),9.00,"5,001","7,895",no
 "ChatGPT Pro $200 (GPT-5.4, 20x)",200.00,"14,080","7,960",yes
 Synthetic Go (DeepSeek-V4.1-Flash),9.00,"13,291","11,194",yes
 Synthetic Standard (GLM-4.7-Flash),30.00,"119,952","12,063",yes
-Z.ai Pro (GLM-5.3 benchmark),72.00,"15,276","12,989",yes
+Synthetic Go (GLM-5.3-Flash),9.00,"5,001","12,262",no
+Z.ai Pro (GLM-5.3 benchmark),72.00,"15,276","12,994",yes
 "ChatGPT Pro $100 (GPT-5.4-mini, 5x)",100.00,"10,560","13,266",no
-Synthetic Big (GLM-5.3),90.00,"12,193","16,237",no
-Synthetic Standard (Qwen3.8-27B),30.00,"6,412","16,667",no
-Synthetic Big (DeepSeek-V4.1-Flash-1017),90.00,"132,919","21,398",yes
+Synthetic Go (DeepSeek-V4.1-Flash-1017),9.00,"13,291","14,706",no
+Synthetic Big (GLM-5.3),90.00,"12,193","16,243",no
+Synthetic Big (Qwen3.8-27B),90.00,"19,236","16,423",yes
 Synthetic Standard (gpt-oss-120b),30.00,"119,952","25,929",yes
-Synthetic Standard (GLM-5.3-Flash),30.00,"16,671","26,316",no
 "ChatGPT Pro $200 (GPT-5.4-mini, 20x)",200.00,"42,240","26,532",yes
-Z.ai Max (GLM-5.3 benchmark),160.00,"35,644","28,865",yes
+Z.ai Max (GLM-5.3 benchmark),160.00,"35,644","28,876",yes
 Synthetic Big (GLM-4.7-Flash),90.00,"359,856","36,188",yes
 Synthetic Standard (DeepSeek-V4.1-Flash),30.00,"44,306","37,313",yes
-Synthetic Big (Qwen3.8-27B),90.00,"19,236","50,000",no
+Synthetic Standard (GLM-5.3-Flash),30.00,"16,671","40,872",no
+Synthetic Standard (DeepSeek-V4.1-Flash-1017),30.00,"44,306","49,020",no
 Synthetic Big (gpt-oss-120b),90.00,"359,856","77,787",yes
-Synthetic Big (GLM-5.3-Flash),90.00,"50,013","78,947",no
 Synthetic Big (DeepSeek-V4.1-Flash),90.00,"132,919","111,940",yes
+Synthetic Big (GLM-5.3-Flash),90.00,"50,013","122,616",no
+Synthetic Big (DeepSeek-V4.1-Flash-1017),90.00,"132,919","147,059",no
+OpenCode Go (MiMo-V2.5),10.00,"150,400",,
 StepFun Flash Max,99.00,"142,146",,
 Regolo Scale,352.00,"72,131",,
 Synthetic Big (Nemotron-3-Super-120B),90.00,"47,593",,
@@ -64,8 +62,10 @@ Kimi Vivace,199.00,"42,240",,
 Regolo Pro,186.00,"36,065",,
 StepFun Flash Pro,29.00,"28,429",,
 Kimi Allegro,99.00,"28,160",,
+OpenCode Go (Hy3),10.00,"21,500",,
 Regolo Boost,98.00,"18,032",,
 Kimi Allegretto,39.00,"17,600",,
+OpenCode Go (MiMo-V2.5-Pro),10.00,"16,300",,
 Synthetic Standard (Nemotron-3-Super-120B),30.00,"15,864",,
 ChatGPT Plus (GPT-6.1 Luna),20.00,"12,320",,
 Kimi Moderato,19.00,"10,560",,
