@@ -179,6 +179,16 @@ The CSV is sorted in this order:
 
 The extended columns include model name, quota basis, estimate flag, source URL, effective capacity, benchmark request and token capacity, conservative worst-case request and token capacity, usage budgets, credit/token/energy allowances, and notes. Blank cost-per-request cells mean that no defensible request comparison was available for that row.
 
+### How Ties Are Ordered in the Ranking Reports
+
+`reports/subscription_value_ranking.csv` and `reports/subscription_worst_case_ranking.csv` rank paid plans by value per dollar, then apply a 50-cent rule between neighbouring plans: a better rate only outranks a cheaper plan if it saves at least **$0.50 a month at that cheaper plan's price**.
+
+```text
+waste = cheaper_cost * (1 - cheaper_value / better_value)
+```
+
+Below $0.50 the two plans count as the same deal and the cheaper one is listed first. That is why a provider selling one rate at several tiers - Synthetic Go/Standard/Big, DevPass Lite/Pro/Max, BytePlus Lite/Pro - is represented by its entry tier instead of its most expensive one, and why `Best Deal for Provider` lands on the low tier. The threshold is `VALUE_TIE_WASTE_USD` in `scripts/make_reports.py`. Measuring it in monthly dollars keeps it self-scaling: it absorbs rounding artifacts such as Synthetic Go returning 99.998% of Standard's rate, without merging rates that genuinely differ.
+
 ## License
 
 This repository and its contents are licensed under [the MIT license](./LICENSE).

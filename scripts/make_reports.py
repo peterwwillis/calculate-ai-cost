@@ -28,6 +28,17 @@ WORKING_DAYS_PER_MONTH = 22
 HOURS_PER_WORKDAY = 8
 DAYS_PER_WEEK = 5  # 22 working days / 4.4 working weeks
 
+# Two neighbouring plans are treated as the same value when the better rate saves less
+# than this many dollars a month at the cheaper plan's price:
+#   waste = cheaper_cost * (1 - cheaper_value / better_value)
+# So "returns 99.998% of the best rate, which at $9/month is 2 hundredths of a cent" is a
+# tie and the cheaper plan is listed first, while a rate gap worth real money is not.
+# Measuring the window in monthly dollars keeps it self-scaling: it absorbs rounding
+# artifacts (Synthetic Go's 243,898,333 tokens/$ vs Standard's 243,902,400) and still
+# separates rates that genuinely differ, which a fixed percentage window does not
+# (a 33% window merges Synthetic with OpenCode Go, which really is 12% better per dollar).
+VALUE_TIE_WASTE_USD = 0.50
+
 COL = {
     "solution": "Solution",
     "type": "Type",
@@ -188,24 +199,54 @@ def subscription_ranking(rows, fields, label, allow_published_fallback, outfile,
         else:
             unranked.append(row)
 
-    def value_key(row):
-        return -(row["Tokens per $"] or row["Requests per $"] or 0)
+    def row_value(row):
+        return row["Tokens per $"] or row["Requests per $"] or 0
 
-    ranked.sort(key=value_key)
+    def row_cost(row):
+        return row["Monthly Cost ($)"] or 0
+
+    def near_tie(better, rival):
+        """True when the rival's weaker rate costs under VALUE_TIE_WASTE_USD a month.
+
+        The better plan returns vh tokens per dollar and the rival vl. Buying the
+        shortfall at the rival's own price costs cost * (1 - vl/vh) dollars a month,
+        which is what the better rate is actually worth. Below the threshold the two
+        plans are the same deal, so price decides.
+        """
+        vh, vl = row_value(better), row_value(rival)
+        if not vh or not vl:
+            return False
+        return row_cost(rival) * (1.0 - vl / vh) < VALUE_TIE_WASTE_USD
+
+    # Best value per dollar first, then by name for determinism.
+    ranked.sort(key=lambda r: (-row_value(r), r["Solution"]))
+
+    # Then let near-tied cheaper plans move up: when two neighbouring plans are within
+    # VALUE_TIE_WASTE_USD a month of each other, the cheaper one is listed first. A fixed
+    # sort key cannot express this because the tie window depends on the plan's price, so
+    # this is a small bubble pass over ~100 rows. It is what lets Synthetic Go ($9)
+    # represent the whole Go/Standard/Big rate instead of the $90 tier, DevPass Lite ($29)
+    # represent Lite/Pro/Max, and BytePlus Lite ($10) beat BytePlus Pro ($50) on a tie.
+    swapped = True
+    while swapped:
+        swapped = False
+        for i in range(len(ranked) - 1):
+            above, below = ranked[i], ranked[i + 1]
+            if row_cost(below) < row_cost(above) and near_tie(above, below):
+                ranked[i], ranked[i + 1] = below, above
+                swapped = True
+
     free.sort(key=lambda r: -(r["Monthly Requests"] or 0))
     unranked.sort(key=lambda r: r["Monthly Cost ($)"])
 
     best_tokens = max((r["Tokens per $"] for r in ranked if r["Tokens per $"]), default=None)
     best_requests = max((r["Requests per $"] for r in ranked if r["Requests per $"]), default=None)
 
+    # A provider's representative is the first row it appears in, which after the pass
+    # above is the cheapest plan that shares its best near-tied rate.
     provider_best = {}
     for i, row in enumerate(ranked, 1):
-        key = row["Provider"]
-        val = row["Tokens per $"] or row["Requests per $"] or 0
-        if key not in provider_best:
-            provider_best[key] = (i, val)
-        elif val > provider_best[key][1]:
-            provider_best[key] = (i, val)
+        provider_best.setdefault(row["Provider"], i)
 
     def base_row(row, solution_suffix=""):
         tokens_per_dollar = row.get("Tokens per $")
@@ -236,7 +277,7 @@ def subscription_ranking(rows, fields, label, allow_published_fallback, outfile,
     for i, row in enumerate(ranked, 1):
         out_row = base_row(row)
         out_row["Rank"] = i
-        out_row["Best Deal for Provider"] = "yes" if provider_best[row["Provider"]][0] == i else ""
+        out_row["Best Deal for Provider"] = "yes" if provider_best[row["Provider"]] == i else ""
         ordered = {"Rank": out_row.pop("Rank")}
         ordered.update(out_row)
         out.append(ordered)
