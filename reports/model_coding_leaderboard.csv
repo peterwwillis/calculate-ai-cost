@@ -40,14 +40,26 @@ Rank,Model,Tier,Coding Index,SWE-bench Verified (%),Terminal-Bench 4 (%),Evidenc
 39,Hy3,unranked,,,,C,0.58,,"OpenCode Go (21,500/mo)",Lineage estimate: one generation below Tencent Hy4 (index 60.7); Tencent Hunyuan 295B-A21B coding/agent model (Jul 2026)
 40,NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4,unranked,,,,C,,,"Synthetic Standard (15,864/mo); Synthetic Go (4,759/mo)",Lineage estimate below Nemotron 3 Ultra (index 45.0; SWE-bench Vals 69.0); NVFP4 quantized; no direct coding benchmark found
 41,Qwen3.7 Plus,unranked,,,,C,,,"OpenCode Go (21,600/mo)",Lineage estimate from Qwen3.6 Plus (index 59.0); Single FrontierCode result; value not published
-42,Charm Hyper Shred Classic (lineup not itemized),unranked,,,,D,,,Charm Hyper Shred Classic,All available models + Prism routing; lineup not itemized in calculator sources
-43,Charm Hyper Shred Diet (lineup not itemized),unranked,,,,D,,,Charm Hyper Shred Diet,All available models + Prism routing; lineup not itemized in calculator sources
-44,DevPass Lite (lineup not itemized),unranked,,,,D,,,DevPass Lite,Provider-rate metered access; lineup not itemized in calculator sources
-45,Featherless Chat (lineup not itemized),unranked,,,,D,,,Featherless Chat,Open-model catalog; lineup not itemized in calculator sources
-46,GitHub Copilot Pro (lineup not itemized),unranked,,,,D,,,GitHub Copilot Pro,Copilot multi-model lineup not itemized in calculator sources; $15 monthly credits
-47,Neuralwatt Basic (lineup not itemized),unranked,,,,D,,,Neuralwatt Basic,Energy-allowance plans (kWh); lineup not itemized in calculator sources
-48,Ollama Cloud Pro (lineup not itemized),unranked,,,,D,,,Ollama Cloud Pro,Model- and token-dependent usage; lineup not itemized in calculator sources
-49,Regolo Core (lineup not itemized),unranked,,,,D,,,Regolo Core,Token-allowance plans; lineup not itemized in calculator sources
-50,routing.run Basic (lineup not itemized),unranked,,,,D,,,routing.run Basic,$10 routing credit at live provider prices; lineup not itemized in calculator sources
-51,Seed-Code,unranked,,,,D,,,BytePlus Lite,No coding benchmark found; BytePlus ModelArk lineup
-52,Standard Compute Economy (lineup not itemized),unranked,,,,D,,,Standard Compute Economy,Smart-routed compute budget; lineup not itemized in calculator sources
+42,Awan LLM Core (lineup not itemized),unranked,,,,D,,,Awan LLM Core,Small/medium/large model pools; lineups not itemized in calculator sources
+43,Awan LLM Lite (lineup not itemized),unranked,,,,D,,,Awan LLM Lite,Free tier: 200 small
+44,Awan LLM Plus (lineup not itemized),unranked,,,,D,,,Awan LLM Plus,Small/medium/large model pools; lineups not itemized in calculator sources
+45,Awan LLM Pro (lineup not itemized),unranked,,,,D,,,Awan LLM Pro,Small/medium/large model pools; lineups not itemized in calculator sources
+46,Baidu Comate Personal Flagship (lineup not itemized),unranked,,,,D,,,Baidu Comate Personal Flagship,Agent-credit plan (CNY 199 monthly); lineup not itemized in calculator sources
+47,Baidu Comate Personal Professional (lineup not itemized),unranked,,,,D,,,Baidu Comate Personal Professional,Agent-credit plan (CNY 55 monthly); lineup not itemized in calculator sources
+48,Charm Hyper Shred Classic (lineup not itemized),unranked,,,,D,,,Charm Hyper Shred Classic,All available models + Prism routing; lineup not itemized in calculator sources
+49,Charm Hyper Shred Diet (lineup not itemized),unranked,,,,D,,,Charm Hyper Shred Diet,All available models + Prism routing; lineup not itemized in calculator sources
+50,Claude Free (lineup not itemized),unranked,,,,D,,,Claude Free,Free tier: variable usage of older Claude models; no published quota; no Claude Code
+51,DevPass Lite (lineup not itemized),unranked,,,,D,,,DevPass Lite,Provider-rate metered access; lineup not itemized in calculator sources
+52,Featherless Chat (lineup not itemized),unranked,,,,D,,,Featherless Chat,Open-model catalog; lineup not itemized in calculator sources
+53,GitHub Copilot Free (lineup not itemized),unranked,,,,D,,,GitHub Copilot Free,Free tier: 50 chat/agent requests plus 2
+54,GitHub Copilot Pro (lineup not itemized),unranked,,,,D,,,GitHub Copilot Pro,Copilot multi-model lineup not itemized in calculator sources; $15 monthly credits
+55,Neuralwatt Basic (lineup not itemized),unranked,,,,D,,,Neuralwatt Basic,Energy-allowance plan (2.35 kWh); lineup not itemized in calculator sources
+56,Ollama Cloud Pro (lineup not itemized),unranked,,,,D,,,Ollama Cloud Pro,Model- and token-dependent usage; lineup not itemized in calculator sources
+57,OpenRouter Free (lineup not itemized),unranked,,,,D,,,OpenRouter Free,Free tier: 50 free-model requests/day (1
+58,Regolo Core (lineup not itemized),unranked,,,,D,,,Regolo Core,Token-allowance plan (20M tokens/day); lineup not itemized in calculator sources
+59,routing.run Basic (lineup not itemized),unranked,,,,D,,,routing.run Basic,$10 routing credit at live provider prices; lineup not itemized in calculator sources
+60,Seed-Code,unranked,,,,D,,,BytePlus Lite,No coding benchmark found; BytePlus ModelArk lineup
+61,Standard Compute Economy (lineup not itemized),unranked,,,,D,,,Standard Compute Economy,Smart-routed compute budget; lineup not itemized in calculator sources
+62,StepFun Flash Mini (lineup not itemized),unranked,,,,D,,,StepFun Flash Mini,Token-credit plan (400M monthly credits); lineup not itemized in calculator sources
+63,StepFun Flash Plus (lineup not itemized),unranked,,,,D,,,StepFun Flash Plus,Token-credit plan (1.6B monthly credits); lineup not itemized in calculator sources
+64,StepFun Flash Pro (lineup not itemized),unranked,,,,D,,,StepFun Flash Pro,Token-credit plan (8B monthly credits); lineup not itemized in calculator sources

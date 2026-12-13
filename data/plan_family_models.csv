@@ -14,14 +14,29 @@ MiniMax Plus,20.00,MiniMax M2.7; MiniMax M3,MiniMax plans not itemized in calcul
 MiniMax Max,50.00,MiniMax M2.7; MiniMax M3,At the $50 budget edge
 Charm Hyper Shred Classic,20.00,,All available models + Prism routing; lineup not itemized in calculator sources
 Charm Hyper Shred Diet,10.00,,All available models + Prism routing; lineup not itemized in calculator sources
+Charm Hyper Shred Energy,50.00,,All available models + Prism routing; at the $50 budget edge
 Standard Compute Economy,39.00,,Smart-routed compute budget; lineup not itemized in calculator sources
 Alibaba Cloud Studio Pro,50.00,,Model-invocation coding plan; lineup not itemized in calculator sources; at the $50 budget edge
-Awan LLM Core; Awan LLM Plus; Awan LLM Pro,5.00-20.00,,Small/medium/large model pools; lineups not itemized in calculator sources
+Awan LLM Core,5.00,,Small/medium/large model pools; lineups not itemized in calculator sources
+Awan LLM Plus,10.00,,Small/medium/large model pools; lineups not itemized in calculator sources
+Awan LLM Pro,20.00,,Small/medium/large model pools; lineups not itemized in calculator sources
+Awan LLM Max,80.00,,Unlimited requests/day; over budget; listed for completeness only
 Featherless Chat,25.00,,Open-model catalog; lineup not itemized in calculator sources
 Ollama Cloud Pro,20.00,,Model- and token-dependent usage; lineup not itemized in calculator sources
-Neuralwatt Basic,20.00,,Energy-allowance plans (kWh); lineup not itemized in calculator sources
-Regolo Core,43.00,,Token-allowance plans; lineup not itemized in calculator sources
-StepFun Flash Mini; StepFun Flash Plus; StepFun Flash Pro,6.99-29.00,,Token-credit plans; lineup not itemized in calculator sources
-Baidu Comate Personal Professional; Baidu Comate Personal Flagship,13.89-41.53,,Agent-credit plans; lineup not itemized in calculator sources
+Neuralwatt Basic,20.00,,Energy-allowance plan (2.35 kWh); lineup not itemized in calculator sources
+Neuralwatt Standard,50.00,,Energy-allowance plan (6.25 kWh); at the $50 budget edge
+Regolo Core,43.00,,Token-allowance plan (20M tokens/day); lineup not itemized in calculator sources
+StepFun Flash Mini,6.99,,Token-credit plan (400M monthly credits); lineup not itemized in calculator sources
+StepFun Flash Plus,9.99,,Token-credit plan (1.6B monthly credits); lineup not itemized in calculator sources
+StepFun Flash Pro,29.00,,Token-credit plan (8B monthly credits); lineup not itemized in calculator sources
+StepFun Flash Max,99.00,,Token-credit plan (40B monthly credits); over budget; listed for completeness only
+Baidu Comate Personal Professional,13.89,,Agent-credit plan (CNY 55 monthly); lineup not itemized in calculator sources
+Baidu Comate Personal Flagship,41.53,,Agent-credit plan (CNY 199 monthly); lineup not itemized in calculator sources
 DevPass Lite,29.00,,Provider-rate metered access; lineup not itemized in calculator sources
+DevPass Pro,79.00,,Provider-rate metered access; over budget; listed for completeness only
+DevPass Max,179.00,,Provider-rate metered access; over budget; listed for completeness only
 routing.run Basic,10.00,,$10 routing credit at live provider prices; lineup not itemized in calculator sources
+Claude Free,0.00,,Free tier: variable usage of older Claude models; no published quota; no Claude Code
+GitHub Copilot Free,0.00,,Free tier: 50 chat/agent requests plus 2,000 completions per month
+OpenRouter Free,0.00,,Free tier: 50 free-model requests/day (1,000/day with $10 lifetime credits); free-model variants only
+Awan LLM Lite,0.00,,Free tier: 200 small, 10 medium, 10 large requests per day
