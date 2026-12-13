@@ -643,6 +643,397 @@ def rate_limit_bottlenecks_report(rows, outfile):
     return path, len(out)
 
 
+# --- Coding benchmark data -------------------------------------------------
+#
+# data/model_benchmarks.csv holds measured coding scores per model with an
+# evidence grade; data/plan_family_models.csv maps plans without per-model
+# rows in the master CSV to their model lineups. Sources and retrieval dates:
+# docs/research/coding-model-benchmarks.md. Update that doc first, then the
+# data files, then rerun `make reports`.
+#
+# Evidence grades:
+#   A - multi-board independent index (Vibe Coding Index, Dec 2026) or the
+#       official SWE-bench Verified board
+#   B - single independent or maker-published coding board
+#   C - lineage estimate from an adjacent measured model (always marked)
+#   D - no coding benchmark found (listed so the gap is visible, not hidden)
+#
+# Tier thresholds on the primary score (coding_index, else swe_verified, else
+# terminal_bench):
+#   frontier: index >= 74, or SWE-bench Verified >= 95, or Terminal-Bench >= 60
+#   strong:   index >= 63, or SWE-bench Verified >= 85
+#   capable:  index >= 50, or SWE-bench Verified >= 75
+#   budget:   any measured score below that
+BENCH_FILE = os.path.join(ROOT_DIR, "data", "model_benchmarks.csv")
+PLAN_FAMILY_FILE = os.path.join(ROOT_DIR, "data", "plan_family_models.csv")
+
+TIER_FRONTIER = (74, 95, 60)   # (index, swe_verified, terminal_bench)
+TIER_STRONG = (63, 85, 0)
+TIER_CAPABLE = (50, 75, 0)
+
+# Flash/value tier: cheap output AND a measured elite coding score.
+FLASH_OUTPUT_PRICE = 1.50   # $/Mtok ceiling
+FLASH_MIN_INDEX = 60
+FLASH_MIN_SWE = 85
+
+
+def load_model_benchmarks():
+    """Rows from data/model_benchmarks.csv, keyed by normalized model name."""
+    with open(BENCH_FILE, newline="", encoding="utf-8") as f:
+        bench = list(csv.DictReader(f))
+    by_key = {norm_model(b["model"]): b for b in bench}
+    return bench, by_key
+
+
+def load_plan_family_models():
+    """Plan families without per-model master rows -> their model lineups."""
+    out = []
+    with open(PLAN_FAMILY_FILE, newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            out.append({
+                "plan": r["plan"],
+                "cost": fnum(r["cost"]),
+                "models": [m.strip() for m in (r["models"] or "").split(";")
+                           if m.strip()],
+                "basis": r["basis"],
+            })
+    return out
+
+
+def bench_primary_score(b):
+    """The score a model ranks on: index, else SWE-bench, else Terminal-Bench."""
+    for k in ("coding_index", "swe_verified", "terminal_bench"):
+        v = fnum(b.get(k))
+        if v:
+            return v
+    return None
+
+
+def model_tier(b):
+    """frontier / strong / capable / budget / unranked, per the thresholds."""
+    idx = fnum(b.get("coding_index")) or 0
+    swe = fnum(b.get("swe_verified")) or 0
+    tb = fnum(b.get("terminal_bench")) or 0
+    if idx >= TIER_FRONTIER[0] or swe >= TIER_FRONTIER[1] or tb >= TIER_FRONTIER[2]:
+        return "frontier"
+    if idx >= TIER_STRONG[0] or swe >= TIER_STRONG[1]:
+        return "strong"
+    if idx >= TIER_CAPABLE[0] or swe >= TIER_CAPABLE[1]:
+        return "capable"
+    if idx or swe or tb:
+        return "budget"
+    return "unranked"
+
+
+def is_flash_model(b):
+    """True for the best-value cheap coders: cheap output + elite score."""
+    price = fnum(b.get("output_price"))
+    if price is None or price > FLASH_OUTPUT_PRICE:
+        return False
+    idx = fnum(b.get("coding_index")) or 0
+    swe = fnum(b.get("swe_verified")) or 0
+    return (swe >= FLASH_MIN_SWE) or (idx >= FLASH_MIN_INDEX and swe == 0)
+
+
+def collect_plan_models(rows, bench_by_key, families):
+    """Every sub-$50 plan -> its models with benchmark rows and capacities.
+
+    Named master rows (OpenCode Go, Synthetic, ChatGPT Plus per-model rows)
+    supply per-model capacities; data/plan_family_models.csv supplies the
+    lineups of plans the master CSV does not itemize.
+    """
+    subs = [r for r in rows if r[COL["type"]] == "Subscription"]
+    by_plan = {}
+
+    def add(plan, cost, model, capacity):
+        key = norm_model(model)
+        if not key:
+            return
+        entry = {"name": model, "bench": bench_by_key.get(key)}
+        if entry["bench"] is None:
+            entry["unmatched"] = True
+        if capacity:
+            entry["capacity"] = capacity
+        by_plan.setdefault(plan, {"cost": cost, "models": []})
+        if not any(norm_model(m["name"]) == key for m in by_plan[plan]["models"]):
+            by_plan[plan]["models"].append(entry)
+
+    for r in subs:
+        cost = fnum(r[COL["cost"]])
+        if cost is None or cost >= 50:
+            continue
+        plan = re.sub(r"\s*\([^)]*\)$", "", r[COL["solution"]]).strip()
+        model = r[COL["model"]].strip()
+        if not model:
+            m = re.search(r"\(([^)]*)\)", r[COL["solution"]])
+            model = m.group(1).strip() if m else ""
+        if not model:
+            continue
+        # plan-pool descriptors ("small models", "$10+ credits") are not model
+        # names; those lineups are listed in data/plan_family_models.csv instead
+        if re.fullmatch(r"(small|medium|large) models", model, flags=re.IGNORECASE) \
+                or "credits" in model.lower():
+            continue
+        # some rows carry the model plus a " benchmark" suffix (Z.ai Lite)
+        model = re.sub(r"\s+benchmark$", "", model, flags=re.IGNORECASE)
+        # unmatched models are still added (bench=None) so the leaderboard
+        # can flag them as a benchmark-refresh TODO
+        reqs = fnum(r[COL["b_req"]])
+        add(plan, cost, model, f"{reqs:,.0f}/mo" if reqs else "")
+
+    for fam in families:
+        if not fam["models"] or fam["cost"] is None or fam["cost"] >= 50:
+            continue
+        for model in fam["models"]:
+            # capacity from a master per-model row, else the plan-level row
+            capacity = ""
+            for r in subs:
+                sol = r[COL["solution"]]
+                if not sol.startswith(f"{fam['plan']} ("):
+                    continue
+                paren = re.search(r"\(([^)]*)\)", sol)
+                name_in_row = re.sub(r"\s+benchmark$", "", paren.group(1), flags=re.IGNORECASE)
+                if norm_model(name_in_row) == norm_model(model) and fnum(r[COL["b_req"]]):
+                    capacity = f"{fnum(r[COL['b_req']]):,.0f}/mo"
+                    break
+            if not capacity:
+                for r in subs:
+                    if r[COL["solution"]] == fam["plan"] and fnum(r[COL["b_req"]]):
+                        capacity = f"shared plan capacity {fnum(r[COL['b_req']]):,.0f}/mo"
+                        break
+            add(fam["plan"], fam["cost"], model, capacity)
+
+    return by_plan
+
+
+def model_coding_leaderboard_report(by_plan, bench_by_key, families, outfile):
+    """Report: every model on every sub-$50 subscription, with coding evidence.
+
+    Ranked by evidence grade (A before B before C before D), then by primary
+    score. Models with no coding benchmark stay visible as evidence D instead
+    of being dropped. Plans whose lineups are not itemized appear as D rows
+    named after the plan. Unmatched master-CSV models are printed to stdout as
+    a refresh TODO.
+    """
+    out_rows = []
+    for plan, info in by_plan.items():
+        for entry in info["models"]:
+            b = entry["bench"]
+            if b is None:
+                continue
+            offers = ""
+            for other, oinfo in by_plan.items():
+                caps = [m.get("capacity", "") for m in oinfo["models"]
+                        if norm_model(m["name"]) == norm_model(entry["name"])]
+                if caps:
+                    offers += ("; " if offers else "") + other + \
+                        (f" ({caps[0]})" if caps[0] else "")
+            out_rows.append({
+                "Model": b["model"],
+                "Tier": model_tier(b),
+                "Coding Index": b["coding_index"],
+                "SWE-bench Verified (%)": b["swe_verified"],
+                "Terminal-Bench 4 (%)": b["terminal_bench"],
+                "Evidence": b["evidence"],
+                "Output $/Mtok": b["output_price"],
+                "Cost per Solved Task ($)": b["cost_per_solved"],
+                "Offered On (sub-$50 plans)": offers,
+                "Basis / Notes": b["basis"] + ("; " + b["notes"] if b["notes"] else ""),
+            })
+
+    # plans whose lineups are not itemized: keep the gap visible
+    for fam in families:
+        if fam["models"] or fam["cost"] is None or fam["cost"] >= 50:
+            continue
+        out_rows.append({
+            "Model": fam["plan"] + " (lineup not itemized)",
+            "Tier": "unranked", "Coding Index": "", "SWE-bench Verified (%)": "",
+            "Terminal-Bench 4 (%)": "", "Evidence": "D", "Output $/Mtok": "",
+            "Cost per Solved Task ($)": "",
+            "Offered On (sub-$50 plans)": fam["plan"] if fam["cost"] < 50 else "",
+            "Basis / Notes": fam["basis"],
+        })
+
+    # merge duplicate per-plan rows into one row per model, deduping offers
+    merged = {}
+    for r in out_rows:
+        key = norm_model(r["Model"])
+        offers = r["Offered On (sub-$50 plans)"]
+        parts = [p.strip() for p in offers.split("; ") if p.strip()]
+        if key in merged:
+            have = {p for p in merged[key]["Offered On (sub-$50 plans)"].split("; ") if p}
+            new = [p for p in parts if p not in have]
+            if new:
+                joined = merged[key]["Offered On (sub-$50 plans)"]
+                merged[key]["Offered On (sub-$50 plans)"] = (
+                    (joined + "; " if joined else "") + "; ".join(new))
+        else:
+            r["Offered On (sub-$50 plans)"] = "; ".join(parts)
+            merged[key] = r
+    out_rows = list(merged.values())
+    ev_order = {"A": 0, "B": 1, "C": 2, "D": 3, "": 4}
+    out_rows.sort(key=lambda r: (
+        ev_order.get(r["Evidence"], 4),
+        -(bench_primary_score(r) or 0),
+        r["Model"].lower(),
+    ))
+
+    header = ["Rank", "Model", "Tier", "Coding Index", "SWE-bench Verified (%)",
+              "Terminal-Bench 4 (%)", "Evidence", "Output $/Mtok",
+              "Cost per Solved Task ($)", "Offered On (sub-$50 plans)",
+              "Basis / Notes"]
+    out = []
+    for i, r in enumerate(out_rows, 1):
+        row = {"Rank": i}
+        row.update(r)
+        out.append(row)
+
+    # refresh TODO: master-CSV models with no benchmark row
+    unmatched = sorted({m["name"] for info in by_plan.values()
+                        for m in info["models"] if m.get("unmatched")})
+    if unmatched:
+        print(f"NOTE: {len(unmatched)} subscription models lack benchmark rows "
+              f"in {os.path.basename(BENCH_FILE)} - add them on the next "
+              "benchmark refresh:")
+        for name in unmatched:
+            print(f"      - {name}")
+
+    path = write_report(outfile, header, out)
+    return path, len(out)
+
+
+def coding_picks_report(by_plan, outfile):
+    """Report: two coding plan suggestions under $50/month, computed.
+
+    Flash plan      - plans ranked by coverage of flash/value models (cheap
+                      output + elite measured coding score; is_flash_model).
+    Strongest plan  - plans ranked by coverage of frontier-tier models
+                      (model_tier == frontier), tie-broken by summed primary
+                      score, then price.
+    Combo under $50 - the strongest plan stacked with quantified frontier
+                      overflow, and the flash leader stacked likewise.
+
+    Every number comes from data/model_benchmarks.csv, the master CSV
+    capacities, or arithmetic on them; nothing is hand-listed per model.
+    """
+
+    def models_cell(entries, fmt):
+        parts = []
+        for m in entries:
+            b = m["bench"]
+            parts.append(fmt(m, b))
+        return "; ".join(parts)
+
+    def fmt_flash(m, b):
+        score = f"index {b['coding_index']}" if b["coding_index"] else (
+            f"Terminal-Bench {b['terminal_bench']}%" if b["terminal_bench"] else "no index")
+        s = f"{b['model']} ({score}"
+        if b["swe_verified"]:
+            s += f", SWE {b['swe_verified']}%"
+        s += ")"
+        if m.get("capacity"):
+            s += f": {m['capacity']}"
+        return s
+
+    def fmt_frontier(m, b):
+        return fmt_flash(m, b)
+
+    def capacity_number(cap):
+        m = re.match(r"([\d,]+)/mo", cap or "")
+        return float(m.group(1).replace(",", "")) if m else 0.0
+
+    plans = [(plan, info) for plan, info in by_plan.items()
+             if info["cost"] is not None and info["cost"] < 50]
+
+    flash_plans = []
+    for plan, info in plans:
+        flash = [m for m in info["models"] if m["bench"] and is_flash_model(m["bench"])]
+        if flash:
+            flash_plans.append((plan, info, flash))
+    flash_plans.sort(key=lambda p: (
+        -sum(capacity_number(m.get("capacity", "")) for m in p[2]),
+        p[1]["cost"], p[0]))
+
+    frontier_plans = []
+    for plan, info in plans:
+        frontier = [m for m in info["models"]
+                    if m["bench"] and model_tier(m["bench"]) == "frontier"]
+        if frontier:
+            frontier_plans.append((plan, info, frontier))
+    frontier_plans.sort(key=lambda p: (
+        -sum(bench_primary_score(m["bench"]) or 0 for m in p[2]),
+        -len(p[2]), p[1]["cost"], p[0]))
+
+    out = []
+
+    def add(section, pick, plan, cost, models, capacity, caveat):
+        out.append({
+            "Section": section, "Pick": str(pick), "Solution": plan,
+            "Monthly Cost ($)": f"${cost:,.0f}",
+            "Models and Benchmark Evidence": models,
+            "Monthly Capacity (master CSV)": capacity,
+            "Caveat / Notes": caveat,
+        })
+
+    for i, (plan, info, flash) in enumerate(flash_plans[:4], 1):
+        caps = [m.get("capacity", "") for m in flash]
+        add("Flash plan - best flash coding models", i, plan, info["cost"],
+            models_cell(flash, fmt_flash),
+            "; ".join(c for c in caps if c),
+            "flash/value models only: output <= $"
+            f"{FLASH_OUTPUT_PRICE:.2f}/Mtok with an elite measured coding score")
+
+    for i, (plan, info, frontier) in enumerate(frontier_plans[:6], 1):
+        add("Strongest plan - strongest coding models", i, plan, info["cost"],
+            models_cell(frontier, fmt_frontier),
+            "; ".join(m.get("capacity", "") for m in frontier
+                       if m.get("capacity")),
+            "frontier tier: coding index >= "
+            f"{TIER_FRONTIER[0]}, or SWE-bench Verified >= {TIER_FRONTIER[1]}%, "
+            f"or Terminal-Bench >= {TIER_FRONTIER[2]}%")
+
+    # combos: strongest leader + frontier overflow, and flash leader + the
+    # same; both must stay strictly under $50
+    if frontier_plans and flash_plans:
+        def best_overflow(exclude, budget_with):
+            """Highest-scored frontier plan with quantified capacity that fits."""
+            cands = [p for p in frontier_plans
+                     if p[0] not in exclude
+                     and any(m.get("capacity") for m in p[2])
+                     and budget_with + p[1]["cost"] < 50]
+            return cands[0] if cands else None
+
+        best_strongest = frontier_plans[0]
+        overflow = best_overflow({best_strongest[0]}, best_strongest[1]["cost"])
+        if overflow:
+            combo_models = [m["bench"]["model"] for m in overflow[2]
+                            if m.get("capacity")]
+            add("Combo under $50", 1,
+                f"{best_strongest[0]} + {overflow[0]}",
+                best_strongest[1]["cost"] + overflow[1]["cost"],
+                f"{best_strongest[0]} frontier models plus quantified overflow "
+                f"({', '.join(combo_models)})",
+                "; ".join(f"{m['bench']['model']} {m.get('capacity', '')}"
+                           for m in overflow[2] if m.get("capacity")),
+                "strongest plan plus measured frontier overflow within budget")
+        best_flash = flash_plans[0]
+        overflow2 = best_overflow({best_flash[0]}, best_flash[1]["cost"])
+        if overflow2:
+            add("Combo under $50", 2,
+                f"{best_flash[0]} + {overflow2[0]}",
+                best_flash[1]["cost"] + overflow2[1]["cost"],
+                f"{best_flash[0]} flash capacity plus frontier overflow "
+                f"({', '.join(m['bench']['model'] for m in overflow2[2])})",
+                "; ".join(f"{m['bench']['model']} {m.get('capacity', '')}"
+                           for m in overflow2[2] if m.get("capacity")),
+                "maximum measured coding throughput under $50")
+    header = ["Section", "Pick", "Solution", "Monthly Cost ($)",
+              "Models and Benchmark Evidence",
+              "Monthly Capacity (master CSV)", "Caveat / Notes"]
+    path = write_report(outfile, header, out)
+    return path, len(out)
+
+
 def write_report(name, header, rows):
     os.makedirs(REPORTS_DIR, exist_ok=True)
     path = os.path.join(REPORTS_DIR, name)
@@ -699,6 +1090,18 @@ def main():
     print(f"{path}: {n_rows} rows")
 
     path, n_rows = rate_limit_bottlenecks_report(rows, "rate_limit_bottlenecks.csv")
+    print(f"{path}: {n_rows} rows")
+
+    # coding benchmark data drives the leaderboard and the two plan suggestions
+    bench, bench_by_key = load_model_benchmarks()
+    families = load_plan_family_models()
+    by_plan = collect_plan_models(rows, bench_by_key, families)
+
+    path, n_rows = model_coding_leaderboard_report(
+        by_plan, bench_by_key, families, "model_coding_leaderboard.csv")
+    print(f"{path}: {n_rows} model rows")
+
+    path, n_rows = coding_picks_report(by_plan, "coding_subscription_picks.csv")
     print(f"{path}: {n_rows} rows")
 
 

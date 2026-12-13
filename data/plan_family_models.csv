@@ -1,0 +1,27 @@
+plan,cost,models,basis
+Claude Pro,20.00,Claude Opus 5.5; Claude Sonnet 5.5; Claude Fable 5.2,Claude pricing/plans: Pro includes Claude Code with Opus/Sonnet/Fable access; no published request quota
+ChatGPT Plus,20.00,GPT-6 Astra; GPT-6 Sol; GPT-6.1 Sol; GPT-6.1 Terra; GPT-6.1 Luna; GPT-5.5; GPT-5.4; GPT-5.4-mini,Master CSV per-model rows supply capacities; family list from those rows
+ChatGPT Go,8.00,GPT-6 Luna,Master CSV notes: GPT-6 Luna at Standard speed
+Kimi Moderato,19.00,Kimi K3.1 Pro; Kimi K3,Kimi Code docs (retrieved 2026-12-13): Plus/Moderato tier = k3.1-pro + k3 (retiring 2026-12-18); K3.1 Pro at 262K context
+Kimi Allegretto,39.00,Kimi K3.1 Pro,Kimi Code docs: Pro/Allegretto adds 1M context and Highspeed models
+Z.ai Lite,18.00,GLM-5.3,Master CSV Z.ai Lite benchmark row uses GLM-5.3
+BytePlus Lite,10.00,DeepSeek V4 Flash; DeepSeek V4 Pro; GLM-5.1; GLM-5.2; Kimi K2.5; Seed-Code,BytePlus ModelArk doc saved in docs/ (mainline coding models); quota is model invocations
+BytePlus Pro,50.00,DeepSeek V4 Flash; DeepSeek V4 Pro; GLM-5.1; GLM-5.2; Kimi K2.5; Seed-Code,BytePlus ModelArk doc; ~5x Lite quota; at the $50 budget edge
+GitHub Copilot Pro+,39.00,Copilot Fusion,GitHub docs: Fusion on paid plans; Max effort requires Pro+ or above; Claude/GPT models also available but lineup not itemized in calculator sources
+GitHub Copilot Pro,10.00,,Copilot multi-model lineup not itemized in calculator sources; $15 monthly credits
+GitHub Copilot Max,100.00,,Over budget; listed for completeness only
+MiniMax Plus,20.00,MiniMax M2.7; MiniMax M3,MiniMax plans not itemized in calculator sources; current-generation MiniMax coding models assumed
+MiniMax Max,50.00,MiniMax M2.7; MiniMax M3,At the $50 budget edge
+Charm Hyper Shred Classic,20.00,,All available models + Prism routing; lineup not itemized in calculator sources
+Charm Hyper Shred Diet,10.00,,All available models + Prism routing; lineup not itemized in calculator sources
+Standard Compute Economy,39.00,,Smart-routed compute budget; lineup not itemized in calculator sources
+Alibaba Cloud Studio Pro,50.00,,Model-invocation coding plan; lineup not itemized in calculator sources; at the $50 budget edge
+Awan LLM Core; Awan LLM Plus; Awan LLM Pro,5.00-20.00,,Small/medium/large model pools; lineups not itemized in calculator sources
+Featherless Chat,25.00,,Open-model catalog; lineup not itemized in calculator sources
+Ollama Cloud Pro,20.00,,Model- and token-dependent usage; lineup not itemized in calculator sources
+Neuralwatt Basic,20.00,,Energy-allowance plans (kWh); lineup not itemized in calculator sources
+Regolo Core,43.00,,Token-allowance plans; lineup not itemized in calculator sources
+StepFun Flash Mini; StepFun Flash Plus; StepFun Flash Pro,6.99-29.00,,Token-credit plans; lineup not itemized in calculator sources
+Baidu Comate Personal Professional; Baidu Comate Personal Flagship,13.89-41.53,,Agent-credit plans; lineup not itemized in calculator sources
+DevPass Lite,29.00,,Provider-rate metered access; lineup not itemized in calculator sources
+routing.run Basic,10.00,,$10 routing credit at live provider prices; lineup not itemized in calculator sources

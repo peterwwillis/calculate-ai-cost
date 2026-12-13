@@ -1,0 +1,44 @@
+model,coding_index,swe_verified,terminal_bench,output_price,cost_per_solved,evidence,basis,notes
+Claude Opus 5.5,84.6,,65.2,20.00,,A,Vibe Coding Index #2 (Dec 2026); official SWE-bench Verified board #1 (Kaggle/swebench.com Dec 2026); Terminal-Bench 4.1 65.8% (Claude Code max),Claude Pro and above
+Claude Sonnet 5.5,81.6,,64.1,10.00,,A,Vibe Coding Index #7; official SWE-bench Verified board #2; Terminal-Bench 4.1 63.9% (Claude Code max),Claude Pro and above
+Claude Fable 5.2,84.4,,65.2,40.00,,A,Vibe Coding Index #3; official SWE-bench Verified board top-5 (Fable 5.1); Terminal-Bench 4.1 65.8% (Claude Code max),Claude Pro and above
+GPT-6 Astra,81.0,,59.6,50.00,,A,Vibe Coding Index #8,Astra family leads Terminal-Bench at the 6.3 build (68.2% Codex max)
+GPT-6 Sol,67.5,,44.4,10.00,,A,Vibe Coding Index #23,
+GPT-6.1 Sol,76.6,,55.0,10.00,,A,Vibe Coding Index #12,
+GPT-6.1 Terra,74.3,,49.5,5.00,,A,Vibe Coding Index #16,
+GPT-6.1 Luna,,,,,,C,Lineage estimate from GPT-6 Luna (index 51.1) plus one generation,No index row published; ChatGPT Plus cheap tier
+GPT-5.5,66.9,,,30.00,,A,Vibe Coding Index #25,
+GPT-5.4,61.9,,,15.00,,A,Vibe Coding Index #37,
+GPT-5.4-mini,32.1,,,4.50,,A,Vibe Coding Index #95,
+GPT-6 Luna,51.1,,,0.50,,A,Vibe Coding Index #70,ChatGPT Go model
+GPT-5.6 Luna,48.6,93.0,11.6,1.20,0.04,A,Vibe Coding Index #77; SWE-bench Vals 93.0; $0.04 per solved task,Older generation; still a capable budget coder
+Kimi K3.1 Pro,75.1,,63.6,10.00,,A,Vibe Coding Index #14 (TB4 63.6%); DeepSWE v1.1 75.5% and Terminal-Bench 4.0 65.7% (vendor-run Claude-Code harness); top of AA Terminal-Bench 4.0,Moonshot flagship (Oct 2026); on Kimi Code Plus/Moderato and above
+Kimi K3,58.2,93.3,17.2,15.00,0.81,A,Vibe Coding Index #48; SWE-bench Vals 93.3; weak Terminal-Bench 4 (17.2%),Retiring from Kimi Code on 2026-12-18; mid-tier agentic
+Kimi K2.7 Code,56.5,78.2,,,0.35,A,Vibe Coding Index #54; SWE-bench Vals 78.2,
+Kimi K2.6,63.4,76.2,,,0.35,A,Vibe Coding Index #34; SWE-bench Vals 76.2,
+Kimi K2.5,55.5,70.0,,,0.24,A,Vibe Coding Index #59; SWE-bench Vals 70.0,BytePlus ModelArk lineup
+DeepSeek V4 Pro,51.9,96.4,14.1,3.96,0.10,A,Vibe Coding Index #67; SWE-bench Verified 96.4% (0813 build; independent boards #1 as of Dec 5 2026),SWE-bench elite but low multi-board index (weak Terminal-Bench 4); $0.10 per solved task
+DeepSeek V4 Flash,43.4,88.8,,0.27,0.01,A,Vibe Coding Index #84; SWE-bench Vals 88.8 (0731 build),Cheapest per solved task of 75 measured models
+DeepSeek V4.1 Flash-1017,63.0,,31.8,0.69,,A,Vibe Coding Index #35; SWE-bench Pro v2 (Hard) 89.7% #1 of 5; DeepSWE v1.1 74.2-77%,Best cheap coder of Dec 2026; DeepSeek claims it beats V4 Pro on coding (not independently reproduced)
+DeepSeek V4.1 Flash,50.3,,19.7,0.86,,A,Vibe Coding Index #73,Base V4.1 Flash build; the 1017 build scores higher
+GLM-5.3,65.7,95.4,,4.40,0.36,A,Vibe Coding Index #29; SWE-bench Vals 95.4,
+GLM-5.3-Flash,54.0,92.0,37.4,0.50,0.02,A,Vibe Coding Index #63; SWE-bench Vals 92.0; $0.02 per solved task,
+GLM-5.2,59.7,82.8,,4.40,0.86,A,Vibe Coding Index #43; SWE-bench Vals 82.8,
+GLM-5.1,63.5,76.4,,4.40,0.60,A,Vibe Coding Index #33; SWE-bench Vals 76.4,
+GLM-4.7,55.1,69.4,,,0.29,A,Vibe Coding Index #61; SWE-bench Vals 69.4,
+GLM-4.7-Flash,,59.2,,0.50,,B,Maker SWE-bench Verified 59.2 (model card Jan 2026),30B-A3B lightweight; older generation; capacity filler only
+Grok 4.5,47.2,86.6,8.6,6.00,0.62,A,Vibe Coding Index #79; SWE-bench Vals 86.6; Terminal-Bench 2.1 79.3 (older bench version),Mid-tier by Dec 2026 boards despite strong SWE-bench
+MiniMax M3,29.3,75.0,,,0.56,A,Vibe Coding Index #96; SWE-bench Vals 75.0; vendor SWE-bench Verified 80.5 + SWE-bench Pro 59.0 (Claude Code harness),Vendor scores higher than independent Vals run
+MiniMax M2.7,55.6,73.8,,1.80,0.64,A,Vibe Coding Index #58; SWE-bench Vals 73.8,
+MiMo-V2.5,,71.0,,2.00,,B,SWE-bench Vals 71.0,Retired from OpenRouter 2026-11-24
+MiMo-V2.5-Pro,,74.0,,,,B,SWE-bench Vals 74.0,Retired from OpenRouter 2026-11-24
+Qwen3.8 Max,64.1,85.6,,6.00,,A,Vibe Coding Index #32 (0902 build); SWE-bench Vals 85.6,
+Qwen3.7 Max,59.3,68.8,,4.42,4.69,A,Vibe Coding Index #44; SWE-bench Vals 68.8,
+Qwen3.7 Plus,,,,,,C,Lineage estimate from Qwen3.6 Plus (index 59.0),Single FrontierCode result; value not published
+Qwen3.6 Plus,59.0,73.4,,1.95,1.19,A,Vibe Coding Index #45; SWE-bench Vals 73.4,
+Qwen3.8-27B,72.2,86.0,,2.55,1.26,A,Vibe Coding Index #18; SWE-bench Vals 86.0,Strongest open-weight Qwen on the boards
+Hy3,,,,0.58,,C,Lineage estimate: one generation below Tencent Hy4 (index 60.7),Tencent Hunyuan 295B-A21B coding/agent model (Jul 2026)
+NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4,,,,,,C,Lineage estimate below Nemotron 3 Ultra (index 45.0; SWE-bench Vals 69.0),NVFP4 quantized; no direct coding benchmark found
+gpt-oss-120b,,62.4,,,0.55,B,Maker SWE-bench Verified 62.4 (high reasoning; model card corroborated),Open weights since Aug 2025; budget tier
+Copilot Fusion,,,71.2,,,B,Terminal-Bench 4.1 #1 at 71.2% (agent harness); AA Coding Agent Index #1 at ~1/3 the cost per task of Claude Code + Opus 5.5,Router not a model; Max effort requires Copilot Pro+ or above
+Seed-Code,,,,,,D,No coding benchmark found,BytePlus ModelArk lineup

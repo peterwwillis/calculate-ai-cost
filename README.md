@@ -189,6 +189,38 @@ waste = cheaper_cost * (1 - cheaper_value / better_value)
 
 Below $0.50 the two plans count as the same deal and the cheaper one is listed first. That is why a provider selling one rate at several tiers - Synthetic Go/Standard/Big, DevPass Lite/Pro/Max, BytePlus Lite/Pro - is represented by its entry tier instead of its most expensive one, and why `Best Deal for Provider` lands on the low tier. The threshold is `VALUE_TIE_WASTE_USD` in `scripts/make_reports.py`. Measuring it in monthly dollars keeps it self-scaling: it absorbs rounding artifacts such as Synthetic Go returning 99.998% of Standard's rate, without merging rates that genuinely differ.
 
+### Decision Reports
+
+`scripts/make_reports.py` derives the small CSVs in [reports/](./reports) from the master CSV:
+
+| Report | Question it answers |
+| :--- | :--- |
+| `coding_subscription_picks.csv` | Two coding plan suggestions under $50/month: one built on the best flash coding models, one on the strongest coding models? |
+| `model_coding_leaderboard.csv` | Every model on every sub-$50 subscription with its measured coding score, evidence grade, and tier? |
+| `docs/research/coding-model-benchmarks.md` | Measured coding benchmark comparison with sources, retrieval dates, and the update method |
+| `budget_tiers.csv` | Best options at fixed $0-$200 monthly budgets? |
+| `subscription_value_ranking.csv` | Which paid plan gives the most benchmark tokens per dollar? |
+| `subscription_worst_case_ranking.csv` | Same, under the conservative 50%-cache scenario? |
+| `model_value_ranking.csv` | For each model, which plan or API offers the best rate? |
+| `subscription_vs_api_break_even.csv` | At what monthly usage does a subscription beat same-model API pay-per-use? |
+| `best_case_ranking.csv` | Best-case cost per request (API with 100% cache hits vs fixed subscription quotas)? |
+| `rate_limit_bottlenecks.csv` | Which quota window (5-hour/weekly/monthly/daily) binds each plan? |
+
+Both coding reports are computed from versioned data files, not hand-written
+lists: [data/model_benchmarks.csv](./data/model_benchmarks.csv) holds each
+model's measured scores with an evidence grade (A multi-board index, B single
+board, C lineage estimate, D no data), and
+[data/plan_family_models.csv](./data/plan_family_models.csv) maps plans whose
+lineups the master CSV does not itemize. Grounding, sources, and the refresh
+procedure are in
+[docs/research/coding-model-benchmarks.md](./docs/research/coding-model-benchmarks.md)
+(retrieved 2026-12-13). When a new model appears on a subscription without a
+benchmark row, `make reports` prints a TODO naming it. The flash picks are the
+models with the cheapest measured cost per solved SWE-bench task (DeepSeek
+V4.1 Flash-1017, DeepSeek V4 Flash, GLM-5.3-Flash); the strongest picks are
+the frontier tier of the boards (Claude Opus 5.5 / Sonnet 5.5 / Fable 5.2,
+GPT-6.1 Sol/Terra, Kimi K3.1 Pro, Copilot Fusion, DeepSeek V4 Pro, GLM-5.3).
+
 ## License
 
 This repository and its contents are licensed under [the MIT license](./LICENSE).
