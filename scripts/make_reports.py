@@ -942,6 +942,17 @@ def coding_picks_report(by_plan, outfile):
         m = re.match(r"([\d,]+)/mo", cap or "")
         return float(m.group(1).replace(",", "")) if m else 0.0
 
+    def plan_capacity(models):
+        """Total capacity a plan's models represent.
+
+        Credit-metered plans (Charm, Kimi) share one plan-level capacity
+        across models; summing per-model values would double-count it, so
+        equal capacities count once. Per-model-quota plans (OpenCode,
+        Synthetic, ChatGPT Plus) have distinct values and sum normally.
+        """
+        vals = {capacity_number(m.get("capacity", "")) for m in models}
+        return sum(v for v in vals if v)
+
     plans = [(plan, info) for plan, info in by_plan.items()
              if info["cost"] is not None and info["cost"] < 50]
 
@@ -951,7 +962,7 @@ def coding_picks_report(by_plan, outfile):
         if flash:
             flash_plans.append((plan, info, flash))
     flash_plans.sort(key=lambda p: (
-        -sum(capacity_number(m.get("capacity", "")) for m in p[2]),
+        -plan_capacity(p[2]),
         p[1]["cost"], p[0]))
 
     frontier_plans = []
@@ -962,8 +973,7 @@ def coding_picks_report(by_plan, outfile):
             frontier_plans.append((plan, info, frontier))
     frontier_plans.sort(key=lambda p: (
         -sum(bench_primary_score(m["bench"]) or 0 for m in p[2]),
-        -len(p[2]), p[1]["cost"], p[0]))
-
+        -len(p[2]), p[1]["cost"], -plan_capacity(p[2]), p[0]))
     out = []
 
     def add(section, pick, plan, cost, models, capacity, caveat):
@@ -983,7 +993,7 @@ def coding_picks_report(by_plan, outfile):
             "flash/value models only: output <= $"
             f"{FLASH_OUTPUT_PRICE:.2f}/Mtok with an elite measured coding score")
 
-    for i, (plan, info, frontier) in enumerate(frontier_plans[:6], 1):
+    for i, (plan, info, frontier) in enumerate(frontier_plans[:8], 1):
         add("Strongest plan - strongest coding models", i, plan, info["cost"],
             models_cell(frontier, fmt_frontier),
             "; ".join(m.get("capacity", "") for m in frontier

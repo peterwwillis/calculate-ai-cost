@@ -91,6 +91,15 @@ Kimi K2.7 Code $0.35.
   OpenRouter on 2026-11-24.
 - **Hy3** is Tencent Hunyuan's 295B-A21B coding/agent model (Jul 2026); no
   direct coding score, so it carries a lineage estimate below Hy4 (index 60.7).
+- **Charm Hyper** correction (2026-12-13): earlier notes treated "all
+  available models" as no published lineup. Wrong - Charm publishes a
+  hand-picked coding catalog at hyper.charm.land/docs/models (public
+  /v1/models), with ~19-24 models on every Shred tier: Kimi K3, DeepSeek V4
+  Pro, DeepSeek V4.1 Flash-1017, DeepSeek V4 Flash, GLM-5.3, GLM-5.3-Flash,
+  GLM-5.2, Qwen3.8 Max, Qwen3.8-27B, Qwen3.7 Max/Plus, MiniMax M3, MiniMax
+  M2.7, Kimi K2.7 Code, gpt-oss-120b, plus Prism (router) and a few
+  unscored models. Both Shred tiers now carry the lineup in
+  data/plan_family_models.csv and rank in the plan suggestions.
 - Board disagreements are normal (harness and effort differ): the official
   SWE-bench board ranks Claude Opus 5.5 first, while independent Verified
   indexes can rank DeepSeek V4 Pro 0813 (96.4%) first. The data files keep
@@ -112,6 +121,7 @@ Kimi K2.7 Code $0.35.
 - DeepSeek V4.1 Flash-1017: <https://modelspike.com/model/deepseek/deepseek-v4-1-flash>, <https://spec-kitty.ai/blog/benchmarking-open-weight-models-swe-bench>
 - Copilot Fusion plans/effort: <https://docs.github.com/en/copilot/concepts/models/copilot-fusion>, <https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/>, independent check <https://sxz.io/github-copilot-fusion-first-on-coding-agent-index-1-5-point-lead-terminal-bench-max-not-on-pro/>
 - BytePlus ModelArk lineup (saved page in this repo): [docs/Subscription overview _ ModelArk _ BytePlus.html](../Subscription%20overview%20_%20ModelArk%20_%20BytePlus.html)
+- Charm Hyper catalog: <https://hyper.charm.land/docs/models>, third-party probes <https://tokenplans.dev/changelog/2026-11-15-hyper--models/> (19 models listed per tier), <https://models.dev/providers/hyper/>, <https://providers.dev/providers/hyper/>
 
 Caveat: Aider polyglot mirrors are stale in December 2026 (still led by GPT-5
 from Aug 2025), so they were not used. Benchmark scores say nothing about

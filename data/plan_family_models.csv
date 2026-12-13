@@ -12,8 +12,8 @@ GitHub Copilot Pro,10.00,,Copilot multi-model lineup not itemized in calculator 
 GitHub Copilot Max,100.00,,Over budget; listed for completeness only
 MiniMax Plus,20.00,MiniMax M2.7; MiniMax M3,MiniMax plans not itemized in calculator sources; current-generation MiniMax coding models assumed
 MiniMax Max,50.00,MiniMax M2.7; MiniMax M3,At the $50 budget edge
-Charm Hyper Shred Classic,20.00,,All available models + Prism routing; lineup not itemized in calculator sources
-Charm Hyper Shred Diet,10.00,,All available models + Prism routing; lineup not itemized in calculator sources
+Charm Hyper Shred Classic,20.00,DeepSeek V4 Pro; GLM-5.3; Kimi K3; Qwen3.8 Max; DeepSeek V4 Flash; DeepSeek V4.1 Flash-1017; GLM-5.3-Flash; GLM-5.2; Kimi K2.7 Code; Qwen3.8-27B; MiniMax M3; MiniMax M2.7; Qwen3.7 Max; Qwen3.7 Plus; gpt-oss-120b,Charm Hyper catalog (hyper.charm.land/docs/models; third-party probes 2026-11-15/12-11 list ~19-24 coding models on every Shred tier plus the Prism router). Rows here cover the catalog models with benchmark data; several more lack coding scores. Capacity is plan-level: 250 Hypercredits/week = $12.50/week of list-price inference
+Charm Hyper Shred Diet,10.00,DeepSeek V4 Pro; GLM-5.3; Kimi K3; Qwen3.8 Max; DeepSeek V4 Flash; DeepSeek V4.1 Flash-1017; GLM-5.3-Flash; GLM-5.2; Kimi K2.7 Code; Qwen3.8-27B; MiniMax M3; MiniMax M2.7; Qwen3.7 Max; Qwen3.7 Plus; gpt-oss-120b,Same Charm Hyper catalog on the entry tier; 180 Hypercredits/week = $9.00/week of list-price inference
 Charm Hyper Shred Energy,50.00,,All available models + Prism routing; at the $50 budget edge
 Standard Compute Economy,39.00,,Smart-routed compute budget; lineup not itemized in calculator sources
 Alibaba Cloud Studio Pro,50.00,,Model-invocation coding plan; lineup not itemized in calculator sources; at the $50 budget edge
