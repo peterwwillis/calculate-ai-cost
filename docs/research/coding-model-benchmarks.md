@@ -1,0 +1,118 @@
+# Coding model benchmarks (December 2026)
+
+Benchmarked comparison of coding models relevant to the subscriptions in
+[subscription_vs_api_comparison.csv](../../subscription_vs_api_comparison.csv),
+captured so plan recommendations are grounded in measured scores instead of
+release-date assumptions.
+
+Retrieved December 13, 2026 from the sources at the bottom. Scores go stale
+fast; re-verify before relying on them.
+
+## How this data is maintained (the update method)
+
+1. **Measurements live in data files, not in code:**
+   [data/model_benchmarks.csv](../../data/model_benchmarks.csv) (one row per
+   model: coding index, SWE-bench Verified, Terminal-Bench, output price, cost
+   per solved task, evidence grade) and
+   [data/plan_family_models.csv](../../data/plan_family_models.csv) (plans
+   whose lineups the master CSV does not itemize).
+2. **Refresh procedure:** re-check the source boards below, edit the two CSVs
+   (add rows for new models; update scores; change evidence grades), then run
+   `make reports`. If a new subscription model appears in the master CSV
+   without a benchmark row, the run prints a `NOTE: ... lack benchmark rows`
+   TODO listing exactly which models to research next.
+3. **Evidence grades** (how much to trust a row):
+   - **A** — multi-board independent index (the Vibe Coding Index combines
+     SWE-bench (Vals), Terminal-Bench 4, Vibe Code Bench, LiveBench Coding,
+     FrontierCode, WebDev Arena) or the official SWE-bench Verified board.
+   - **B** — a single independent or maker-published coding board.
+   - **C** — a lineage estimate from an adjacent measured model. Always marked;
+     never silently mixed with measured scores.
+   - **D** — no coding benchmark found. Stays visible in the leaderboard so the
+     gap is explicit rather than hidden.
+4. **Tier rules** (implemented in `scripts/make_reports.py`): a model is
+   *frontier* at coding index >= 74, or SWE-bench Verified >= 95%, or
+   Terminal-Bench >= 60%; *strong* at index >= 63 or SWE-bench >= 85%;
+   *capable* at index >= 50 or SWE-bench >= 75%; else *budget* if any score
+   exists. The flash/value tier (for the flash plan suggestion) is
+   output <= $1.50/Mtok with SWE-bench >= 85% or index >= 60.
+5. **Reports generated from it:**
+   [reports/model_coding_leaderboard.csv](../../reports/model_coding_leaderboard.csv)
+   (every model on every sub-$50 subscription, ranked by evidence then score)
+   and [reports/coding_subscription_picks.csv](../../reports/coding_subscription_picks.csv)
+   (the two plan suggestions, computed from the data files).
+
+## The two headline boards (Dec 13, 2026)
+
+**Vibe Coding Index** (llmbenchmark.ai, multi-board, 100 scored models):
+
+| Model | Index | SWE-bench (Vals) | Terminal-Bench 4 |
+| :--- | ---: | ---: | ---: |
+| GPT-6.3 Astra | 88.8 | - | 68.7% |
+| Claude Opus 5.5 | 84.6 | - | 65.2% |
+| Claude Fable 5.2 | 84.4 | - | 65.2% |
+| GPT-6.2 Astra | 83.9 | - | 63.1% |
+| Claude Sonnet 5.5 | 81.6 | - | 64.1% |
+| GPT-6 Astra | 81.0 | - | 59.6% |
+| GPT-6.1 Sol | 76.6 | - | 55.0% |
+| Kimi K3.1 Pro | 75.1 | - | 63.6% |
+| GPT-6.1 Terra | 74.3 | - | 49.5% |
+| Qwen3.8-27B | 72.2 | 86.0% | - |
+| GLM-5.3 | 65.7 | 95.4% | - |
+| DeepSeek V4.1 Flash-1017 | 63.0 | (Pro v2 Hard 89.7%) | 31.8% |
+| GLM-5.3-Flash | 54.0 | 92.0% | 37.4% |
+| DeepSeek V4 Flash (0731) | 43.4 | 88.8% | - |
+| GPT-5.6 Luna | 48.6 | 93.0% | - |
+| Kimi K3 | 58.2 | 93.3% | 17.2% |
+| Grok 4.5 | 47.2 | 86.6% | - |
+
+**Cost per solved SWE-bench Verified task** (llmbenchmark.ai, cheapest of 75
+measured models): DeepSeek V4 Flash 0731 **$0.01**, GLM 5.3 Flash **$0.02**,
+GPT-5.6 Luna $0.04, DeepSeek V4 Pro 0813 **$0.10**, GLM 5.3 $0.36,
+Kimi K2.7 Code $0.35.
+
+## Notes that matter for the plan suggestions
+
+- **Kimi K3.1 Pro** (Oct 23, 2026) is frontier class: Vibe index 75.1 (#14),
+  Terminal-Bench 4.0 65.7% (top of AA's board), DeepSWE v1.1 75.5%
+  (vendor-run). Kimi Code **Plus/Moderato ($19) and above include it**
+  (262K context on Moderato; 1M context from Allegretto). Kimi K3 is retiring
+  from Kimi Code on 2026-12-18.
+- **Copilot Fusion** (router, not a model) is Terminal-Bench 4.1 #1 at 71.2%
+  max effort, and Fusion Max needs Copilot Pro+ or above.
+- **DeepSeek V4 Pro (0813)** has elite SWE-bench Verified (96.4%) but a low
+  multi-board index (51.9, weak Terminal-Bench). Both numbers are kept side by
+  side; the tier rule calls it frontier via the SWE-bench threshold.
+- **Older models demoted on measured evidence**: Kimi K3 (index 58.2, weak
+  Terminal-Bench), Kimi K2.7 Code (56.5), GPT-5.6 Luna (48.6, older
+  generation), MiniMax M3 (29.3), Qwen3.7 Max (59.3), GLM-4.7-Flash (maker
+  SWE-bench 59.2% - budget filler), gpt-oss-120b (62.4%).
+- **MiMo-V2.5 / V2.5-Pro** (Vals SWE-bench 71.0% / 74.0%) were retired from
+  OpenRouter on 2026-11-24.
+- **Hy3** is Tencent Hunyuan's 295B-A21B coding/agent model (Jul 2026); no
+  direct coding score, so it carries a lineage estimate below Hy4 (index 60.7).
+- Board disagreements are normal (harness and effort differ): the official
+  SWE-bench board ranks Claude Opus 5.5 first, while independent Verified
+  indexes can rank DeepSeek V4 Pro 0813 (96.4%) first. The data files keep
+  both numbers rather than averaging them away.
+
+## Sources (all retrieved December 13, 2026)
+
+- Vibe Coding Index / cost-per-solved rankings: <https://llmbenchmark.ai/rankings/vibe-coding>, <https://llmbenchmark.ai/best/cheapest-working-answer>, <https://llmbenchmark.ai/benchmarks/swe-bench-verified>
+- SWE-bench Verified official: <https://www.swebench.com/verified.html>, Kaggle mirror <https://www.kaggle.com/benchmarks/swe-bench/swe-bench-verified>; independent index <https://anotherwrapper.com/tools/llm-pricing/evals/swe-bench-verified>
+- Terminal-Bench 4.1: <https://www.tbench.ai/>
+- Kimi K3.1 Pro: <https://huggingface.co/moonshotai/Kimi-K3.1-Pro>, independent reads <https://danmanreal.com/tests/kimi-k3-1-pro-public-benchmarks>, <https://k31pro.novcog.us.com/benchmarks>
+- Kimi Code plan models and retirement of K3: <https://www.kimi.com/code/docs/en/kimi-code/models>, <https://www.kimi.com/code/docs/en/kimi-code/membership>
+- Grok 4.5: <https://ridgebench.com/models/grok-4.5> (Vals 86.6%), <https://benchmarks.company/models/grok-4-5>
+- MiniMax M3: <https://www.minimax.io/blog/minimax-m3> (vendor), <https://benchmarks.company/models/minimax-m3>
+- GLM-4.7-Flash: <https://huggingface.co/zai-org/GLM-4.7-Flash> (maker SWE-bench 59.2%)
+- gpt-oss-120b: <https://arxiv.org/html/2508.10925> (maker SWE-bench 62.4%)
+- MiMo-V2.5 retirement: <https://llmbenchmark.ai/models/xiaomi-mimo-v2-5>; scores <https://fluxevia.com/models/mimo-v2-5>, <https://www.gradually.ai/en/llm-comparison/mimo-v2.5-vs-mimo-v2.5-pro/>
+- Hy3 / Hy4: <https://huggingface.co/tencent/Hy3>, <https://models.opencode.ai/models/tencent/hy3/>
+- DeepSeek V4.1 Flash-1017: <https://modelspike.com/model/deepseek/deepseek-v4-1-flash>, <https://spec-kitty.ai/blog/benchmarking-open-weight-models-swe-bench>
+- Copilot Fusion plans/effort: <https://docs.github.com/en/copilot/concepts/models/copilot-fusion>, <https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/>, independent check <https://sxz.io/github-copilot-fusion-first-on-coding-agent-index-1-5-point-lead-terminal-bench-max-not-on-pro/>
+- BytePlus ModelArk lineup (saved page in this repo): [docs/Subscription overview _ ModelArk _ BytePlus.html](../Subscription%20overview%20_%20ModelArk%20_%20BytePlus.html)
+
+Caveat: Aider polyglot mirrors are stale in December 2026 (still led by GPT-5
+from Aug 2025), so they were not used. Benchmark scores say nothing about
+latency, privacy, or tool compatibility.
