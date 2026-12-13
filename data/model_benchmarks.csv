@@ -22,6 +22,7 @@ DeepSeek V4 Flash,43.4,88.8,,0.27,0.01,A,Vibe Coding Index #84; SWE-bench Vals 8
 DeepSeek V4.1 Flash-1017,63.0,,31.8,0.69,,A,Vibe Coding Index #35; SWE-bench Pro v2 (Hard) 89.7% #1 of 5; DeepSWE v1.1 74.2-77%,Best cheap coder of Dec 2026; DeepSeek claims it beats V4 Pro on coding (not independently reproduced)
 DeepSeek V4.1 Flash,50.3,,19.7,0.86,,A,Vibe Coding Index #73,Base V4.1 Flash build; the 1017 build scores higher
 GLM-5.3,65.7,95.4,,4.40,0.36,A,Vibe Coding Index #29; SWE-bench Vals 95.4,
+GLM-5.4,64.3,,,,,A,Vibe Coding Index #31 (Dec 2026),On Charm Hyper Shred tiers (live /v1/models probe 2026-12-13)
 GLM-5.3-Flash,54.0,92.0,37.4,0.50,0.02,A,Vibe Coding Index #63; SWE-bench Vals 92.0; $0.02 per solved task,
 GLM-5.2,59.7,82.8,,4.40,0.86,A,Vibe Coding Index #43; SWE-bench Vals 82.8,
 GLM-5.1,63.5,76.4,,4.40,0.60,A,Vibe Coding Index #33; SWE-bench Vals 76.4,
@@ -42,3 +43,8 @@ NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4,,,,,,C,Lineage estimate below Nemotron 3
 gpt-oss-120b,,62.4,,,0.55,B,Maker SWE-bench Verified 62.4 (high reasoning; model card corroborated),Open weights since Aug 2025; budget tier
 Copilot Fusion,,,71.2,,,B,Terminal-Bench 4.1 #1 at 71.2% (agent harness); AA Coding Agent Index #1 at ~1/3 the cost per task of Claude Code + Opus 5.5,Router not a model; Max effort requires Copilot Pro+ or above
 Seed-Code,,,,,,D,No coding benchmark found,BytePlus ModelArk lineup
+Hy4,60.7,,,1.25,,A,Vibe Coding Index #42,Tencent Hunyuan successor to Hy3; on Ollama Cloud (pricing page 2026-12-13)
+MiniMax M3.1 Flash,50.9,,,0.60,,A,Vibe Coding Index #72,On Ollama Cloud and MiniMax catalogs
+MiMo-V2.6-Pro,55.9,,,0.87,,A,Vibe Coding Index #57,Current Xiaomi MiMo generation (V2.5 retired 2026-11-24)
+MiMo-V2.6-Flash,46.6,,,0.28,,A,Vibe Coding Index #80,Current Xiaomi MiMo flash generation
+Nemotron 3 Super,,,,,,C,Lineage estimate below Nemotron 3 Ultra (index 45.0; SWE-bench Vals 69.0),Same estimate as the NVFP4 listing; on Ollama Cloud

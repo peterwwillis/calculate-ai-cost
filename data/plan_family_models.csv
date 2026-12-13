@@ -21,8 +21,8 @@ Awan LLM Core,5.00,,Small/medium/large model pools; lineups not itemized in calc
 Awan LLM Plus,10.00,,Small/medium/large model pools; lineups not itemized in calculator sources
 Awan LLM Pro,20.00,,Small/medium/large model pools; lineups not itemized in calculator sources
 Awan LLM Max,80.00,,Unlimited requests/day; over budget; listed for completeness only
-Featherless Chat,25.00,,Open-model catalog; lineup not itemized in calculator sources
-Ollama Cloud Pro,20.00,,Model- and token-dependent usage; lineup not itemized in calculator sources
+Featherless Chat,25.00,,"55k+ open-weight catalog (browser-retrieved 2026-12-13, featherless.ai/models); Chat tier is the consumer tier - small models, 32K context, 4 concurrent units; no frontier coding lineup at this tier"
+Ollama Cloud Pro,20.00,DeepSeek V4 Pro; GLM-5.3; GLM-5.4; Kimi K3.1 Pro; Kimi K3; Kimi K2.7 Code; Kimi K2.6; DeepSeek V4.1 Flash; GLM-5.3-Flash; GLM-5.2; MiniMax M3; MiniMax M3.1 Flash; gpt-oss-120b; Hy4; MiMo-V2.6-Pro; MiMo-V2.6-Flash; Nemotron 3 Super,Ollama pricing page catalog (browser-retrieved 2026-12-13); Pro is $20/mo with $60 usage credits metered at listed per-token prices; deepseek-v4.1-flash build (base vs 1017) not pinned
 Neuralwatt Basic,20.00,,Energy-allowance plan (2.35 kWh); lineup not itemized in calculator sources
 Neuralwatt Standard,50.00,,Energy-allowance plan (6.25 kWh); at the $50 budget edge
 Regolo Core,43.00,,Token-allowance plan (20M tokens/day); lineup not itemized in calculator sources
@@ -32,11 +32,11 @@ StepFun Flash Pro,29.00,,Token-credit plan (8B monthly credits); lineup not item
 StepFun Flash Max,99.00,,Token-credit plan (40B monthly credits); over budget; listed for completeness only
 Baidu Comate Personal Professional,13.89,,Agent-credit plan (CNY 55 monthly); lineup not itemized in calculator sources
 Baidu Comate Personal Flagship,41.53,,Agent-credit plan (CNY 199 monthly); lineup not itemized in calculator sources
-DevPass Lite,29.00,,Provider-rate metered access; lineup not itemized in calculator sources
+DevPass Lite,29.00,,"Pricing page (browser-retrieved 2026-12-13): all 100+ models - Claude, GPT-5, Gemini, GLM, Qwen - at provider list rates; versions not pinned (page examples are older generation); frontier fair-use capped at 10% of credits per week; unscored until versions are pinned"
 DevPass Pro,79.00,,Provider-rate metered access; over budget; listed for completeness only
 DevPass Max,179.00,,Provider-rate metered access; over budget; listed for completeness only
 routing.run Basic,10.00,,$10 routing credit at live provider prices; lineup not itemized in calculator sources
 Claude Free,0.00,,Free tier: variable usage of older Claude models; no published quota; no Claude Code
-GitHub Copilot Free,0.00,,Free tier: 50 chat/agent requests plus 2,000 completions per month
-OpenRouter Free,0.00,,Free tier: 50 free-model requests/day (1,000/day with $10 lifetime credits); free-model variants only
-Awan LLM Lite,0.00,,Free tier: 200 small, 10 medium, 10 large requests per day
+GitHub Copilot Free,0.00,,"Free tier: 50 chat/agent requests plus 2,000 completions per month"
+OpenRouter Free,0.00,,"Free tier: 50 free-model requests/day (1,000/day with $10 lifetime credits); free-model variants only"
+Awan LLM Lite,0.00,,"Free tier: 200 small, 10 medium, 10 large requests per day"

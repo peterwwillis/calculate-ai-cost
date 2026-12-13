@@ -121,7 +121,21 @@ Kimi K2.7 Code $0.35.
 - DeepSeek V4.1 Flash-1017: <https://modelspike.com/model/deepseek/deepseek-v4-1-flash>, <https://spec-kitty.ai/blog/benchmarking-open-weight-models-swe-bench>
 - Copilot Fusion plans/effort: <https://docs.github.com/en/copilot/concepts/models/copilot-fusion>, <https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/>, independent check <https://sxz.io/github-copilot-fusion-first-on-coding-agent-index-1-5-point-lead-terminal-bench-max-not-on-pro/>
 - BytePlus ModelArk lineup (saved page in this repo): [docs/Subscription overview _ ModelArk _ BytePlus.html](../Subscription%20overview%20_%20ModelArk%20_%20BytePlus.html)
-- Charm Hyper catalog: <https://hyper.charm.land/docs/models>, third-party probes <https://tokenplans.dev/changelog/2026-11-15-hyper--models/> (19 models listed per tier), <https://models.dev/providers/hyper/>, <https://providers.dev/providers/hyper/>
+- Charm Hyper catalog: live `/v1/models` probe via agent-browser 2026-12-13 (24 models
+  incl. Kimi K3.1 Pro and GLM-5.4; Kimi K2.7 Code / GLM-5.2-era listings from
+  November trackers are gone), <https://hyper.charm.land/docs/models>,
+  <https://tokenplans.dev/changelog/2026-11-15-hyper--models/>
+- Ollama Cloud catalog: <https://ollama.com/pricing> model-pricing table
+  (browser-retrieved 2026-12-13): DeepSeek V4 Pro / V4.1 Flash, GLM-5.2/5.3/
+  5.3-Flash/5.4, Kimi K3.1 Pro / K3 / K2.7 Code / K2.6, MiniMax M3 / M3.1
+  Flash, Hy4, MiMo-V2.6, Nemotron 3, gpt-oss, Muse Spark Open, Mistral
+  Large 4; Pro = $60 usage credits/mo metered at those prices
+- DevPass: <https://devpass.llmgateway.io/pricing> (browser-retrieved
+  2026-12-13): "All 100+ models - Claude, GPT-5, Gemini, GLM, Qwen";
+  versions not pinned; frontier fair-use capped at 10% of credits/week
+- Featherless: <https://featherless.ai/models> (browser-retrieved
+  2026-12-13): 55k+ open-weight catalog; the $25 Chat tier is the consumer
+  tier (small models, 32K context, 4 concurrent units)
 
 Caveat: Aider polyglot mirrors are stale in December 2026 (still led by GPT-5
 from Aug 2025), so they were not used. Benchmark scores say nothing about
