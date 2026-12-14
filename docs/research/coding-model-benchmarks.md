@@ -41,8 +41,11 @@ fast; re-verify before relying on them.
 6. **Reports generated from it:**
    [reports/model_coding_leaderboard.csv](../../reports/model_coding_leaderboard.csv)
    (every model on every subscription within BUDGET_CAP, ranked by evidence then score)
-   and [reports/coding_subscription_picks.csv](../../reports/coding_subscription_picks.csv)
-   (the two plan suggestions, computed from the data files).
+   [reports/coding_subscription_picks.csv](../../reports/coding_subscription_picks.csv)
+   (the two plan suggestions, computed from the data files) and
+   [reports/coding_plan_value.csv](../../reports/coding_plan_value.csv)
+   (per-provider tier value: which tier of a family is the best rate per dollar,
+   and which larger tiers pay more per request for the same catalog).
 
 ## The two headline boards (Dec 13, 2026)
 

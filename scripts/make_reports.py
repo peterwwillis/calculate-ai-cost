@@ -906,7 +906,7 @@ def model_coding_leaderboard_report(by_plan, bench_by_key, families, outfile):
     return path, len(out)
 
 
-def coding_picks_report(by_plan, outfile):
+def coding_picks_report(by_plan, outfile, rates=None):
     """Report: two coding plan suggestions within $50/month, computed.
 
     Flash plan      - plans ranked by coverage of flash/value models (cheap
@@ -980,7 +980,16 @@ def coding_picks_report(by_plan, outfile):
         -len(p[2]), p[1]["cost"], -plan_capacity(p[2]), p[0]))
     out = []
 
+    def tier_note(plan):
+        """Say so when a cheaper tier of this provider buys the same at a better rate."""
+        r = (rates or {}).get(plan)
+        if not r or not r.get("ratio") or r["ratio"] >= 0.98 or not r.get("best_plan"):
+            return ""
+        return (f"; tier check: {r['best_plan']} offers the same lineup at a "
+                f"better rate ({1 / r['ratio']:.2f}x cheaper per request)")
+
     def add(section, pick, plan, cost, models, capacity, caveat):
+        caveat = caveat + tier_note(plan)
         out.append({
             "Section": section, "Pick": str(pick), "Solution": plan,
             "Monthly Cost ($)": f"${cost:,.0f}",
@@ -1044,6 +1053,147 @@ def coding_picks_report(by_plan, outfile):
     header = ["Section", "Pick", "Solution", "Monthly Cost ($)",
               "Models and Benchmark Evidence",
               "Monthly Capacity (master CSV)", "Caveat / Notes"]
+    path = write_report(outfile, header, out)
+    return path, len(out)
+
+
+def _plan_benchmark_capacity(rows, plan):
+    """Benchmark requests/month for a plan: monthly estimate, else monthly quota.
+
+    Prefers the credit/token-based benchmark estimate (b_req) because it is the
+    honest monthly figure; falls back to a published monthly quota (BytePlus
+    counts model invocations) and ignores 5-hour-derived effective capacity,
+    which would overstate a month.
+    """
+    best = 0.0
+    for r in rows:
+        if r[COL["type"]] != "Subscription":
+            continue
+        base = re.sub(r"\s*\([^)]*\)$", "", r[COL["solution"]]).strip()
+        if base != plan:
+            continue
+        for col in (COL["b_req"], COL["cap_mo"]):
+            v = fnum(r[col])
+            if v and v > best:
+                best = v
+    return best
+
+
+def plan_value_rates(rows, by_plan):
+    """Plan -> its benchmark requests/$ and the value-leader tier of its provider.
+
+    Used by coding_plan_value.csv and by the picks report, so a plan suggestion
+    can state whether a cheaper tier of the same provider buys the same catalog
+    at a better rate.
+    """
+    groups = {}
+    for plan, info in by_plan.items():
+        cost = info["cost"]
+        if cost is None or cost > BUDGET_CAP:
+            continue
+        if not any(m["bench"] is not None for m in info["models"]):
+            continue  # unscored lineup: no rate to compute
+        groups.setdefault(provider_of(plan), []).append(plan)
+
+    rates = {}
+    for provider, plans in groups.items():
+        for plan in plans:
+            cost = by_plan[plan]["cost"]
+            capacity = _plan_benchmark_capacity(rows, plan)
+            rate = (capacity / cost) if (cost and capacity) else None
+            rates[plan] = {"cost": cost, "capacity": capacity, "rate": rate,
+                           "provider": provider}
+        scored = [(p, rates[p]["rate"]) for p in plans if rates[p]["rate"]]
+        if scored:
+            best_plan, best_rate = max(scored, key=lambda pr: pr[1])
+        else:
+            best_plan, best_rate = None, None
+        for plan in plans:
+            r = rates[plan]
+            r["best_plan"] = best_plan
+            r["ratio"] = (r["rate"] / best_rate) if (r["rate"] and best_rate) else None
+    return rates
+
+
+def coding_plan_value_report(rows, by_plan, outfile):
+    """Report: does buying the bigger tier of the same provider pay off?
+
+    Groups plans that offer an identical model lineup (same provider, same
+    catalog), computes benchmark requests per dollar for each, and marks the
+    tier with the best rate. Bigger tiers that buy only more capacity at a
+    worse rate - the usual case - are flagged, so a $50 tier cannot quietly
+    look better than the $10 tier of the same catalog.
+
+    Within a group the comparison is apples to apples (same models), so the
+    rate difference is real. Across groups it is not comparable and the other
+    value reports should be used.
+    """
+    # Group by provider: tiers of one provider are the natural comparison set.
+    # When their lineups differ (a bigger tier adds models or context), the
+    # verdict says so, because then the rate comparison is not purely overhead.
+    groups = {}
+    for plan, info in by_plan.items():
+        cost = info["cost"]
+        if cost is None or cost > BUDGET_CAP:
+            continue
+        names = tuple(sorted(norm_model(m["name"]) for m in info["models"]
+                             if m["bench"] is not None))
+        if not names:
+            continue  # unscored lineup: nothing to rate
+        groups.setdefault(provider_of(plan), []).append((plan, cost, info, names))
+
+    def fmt_lineup(a, b):
+        """Short description of how two lineups differ, or '' when identical."""
+        if a == b:
+            return ""
+        only_a, only_b = set(a) - set(b), set(b) - set(a)
+        if not only_a and not only_b:
+            return ""
+        return "different lineup"
+
+    out = []
+    for provider, plan_info in groups.items():
+        rated = []
+        for plan, cost, info, names in plan_info:
+            capacity = _plan_benchmark_capacity(rows, plan)
+            rate = (capacity / cost) if (cost and capacity) else None
+            rated.append({"plan": plan, "cost": cost, "capacity": capacity,
+                          "rate": rate, "names": names})
+        scored = [r for r in rated if r["rate"]]
+        best = max(scored, key=lambda r: r["rate"]) if scored else None
+        cheapest = min(scored, key=lambda r: r["cost"]) if scored else None
+
+        for r in sorted(rated, key=lambda r: -(r["rate"] or 0)):
+            ratio = (r["rate"] / best["rate"]) if (best and r["rate"]) else None
+            note = fmt_lineup(best["names"], r["names"]) if best else ""
+            if best and r["plan"] == best["plan"]:
+                verdict = ("Best value tier" if len(scored) > 1
+                           else "Only quantified tier")
+            elif ratio is None:
+                verdict = "Rate not published"
+            elif ratio >= 0.98 and cheapest and r["plan"] == cheapest["plan"]:
+                verdict = "Tied rate and cheapest: buy this"
+            elif ratio >= 0.98:
+                verdict = "Same rate, more capacity"
+            else:
+                verdict = (f"Worse rate: {1 / ratio:.2f}x the price per request "
+                           f"of {best['plan']}")
+                if note:
+                    verdict += f" ({note})"
+            out.append({
+                "Provider": provider,
+                "Plan": r["plan"],
+                "Monthly Cost ($)": f"{r['cost']:.2f}",
+                "Benchmark Requests/mo": f"{r['capacity']:,.0f}" if r["capacity"] else "",
+                "Requests per $": f"{r['rate']:,.1f}" if r["rate"] else "",
+                "Value vs Best Tier (x)": f"{ratio:.2f}" if ratio else "",
+                "Tier Verdict": verdict,
+            })
+
+    # provider groups with the cheapest tier first, best rate first inside
+    out.sort(key=lambda r: (r["Provider"].lower(), float(r["Monthly Cost ($)"])))
+    header = ["Provider", "Plan", "Monthly Cost ($)", "Benchmark Requests/mo",
+              "Requests per $", "Value vs Best Tier (x)", "Tier Verdict"]
     path = write_report(outfile, header, out)
     return path, len(out)
 
@@ -1115,8 +1265,13 @@ def main():
         by_plan, bench_by_key, families, "model_coding_leaderboard.csv")
     print(f"{path}: {n_rows} model rows")
 
-    path, n_rows = coding_picks_report(by_plan, "coding_subscription_picks.csv")
+    rates = plan_value_rates(rows, by_plan)
+
+    path, n_rows = coding_picks_report(by_plan, "coding_subscription_picks.csv", rates)
     print(f"{path}: {n_rows} rows")
+
+    path, n_rows = coding_plan_value_report(rows, by_plan, "coding_plan_value.csv")
+    print(f"{path}: {n_rows} plan rows")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,27 @@
+Provider,Plan,Monthly Cost ($),Benchmark Requests/mo,Requests per $,Value vs Best Tier (x),Tier Verdict
+Awan LLM,Awan LLM Lite,0.00,,,,Rate not published
+Awan LLM,Awan LLM Core,5.00,,,,Rate not published
+Awan LLM,Awan LLM Plus,10.00,,,,Rate not published
+Awan LLM,Awan LLM Pro,20.00,,,,Rate not published
+BytePlus,BytePlus Lite,10.00,"24,000","2,400.0",1.00,Best value tier
+BytePlus,BytePlus Pro,50.00,"120,000","2,400.0",1.00,"Same rate, more capacity"
+Charm Hyper,Charm Hyper Shred Diet,10.00,985,98.5,1.00,Best value tier
+Charm Hyper,Charm Hyper Shred Classic,20.00,"1,368",68.4,0.69,Worse rate: 1.44x the price per request of Charm Hyper Shred Diet
+Charm Hyper,Charm Hyper Shred Energy,50.00,"2,189",43.8,0.44,Worse rate: 2.25x the price per request of Charm Hyper Shred Diet
+ChatGPT,ChatGPT Go,8.00,,,,Rate not published
+ChatGPT,ChatGPT Plus,20.00,"12,320",616.0,1.00,Only quantified tier
+Claude,Claude Pro,20.00,,,,Rate not published
+GitHub Copilot,GitHub Copilot Pro+,39.00,"1,741",44.6,1.00,Only quantified tier
+Kimi,Kimi Moderato,19.00,"10,560",555.8,1.00,Best value tier
+Kimi,Kimi Allegretto,39.00,"17,600",451.3,0.81,Worse rate: 1.23x the price per request of Kimi Moderato (different lineup)
+MiniMax,MiniMax Plus,20.00,,,,Rate not published
+MiniMax,MiniMax Max,50.00,,,,Rate not published
+Ollama Cloud,Ollama Cloud Pro,20.00,,,,Rate not published
+OpenCode,OpenCode Go,10.00,"150,400","15,040.0",1.00,Only quantified tier
+Regolo,Regolo Core,43.00,"7,213",167.7,1.00,Only quantified tier
+StepFun,StepFun Flash Mini,6.99,"1,421",203.4,0.21,Worse rate: 4.82x the price per request of StepFun Flash Pro
+StepFun,StepFun Flash Plus,9.99,"5,686",569.2,0.58,Worse rate: 1.72x the price per request of StepFun Flash Pro
+StepFun,StepFun Flash Pro,29.00,"28,429",980.3,1.00,Best value tier
+Synthetic,Synthetic Go,9.00,"35,985","3,998.3",1.00,Tied rate and cheapest: buy this
+Synthetic,Synthetic Standard,30.00,"119,952","3,998.4",1.00,Best value tier
+Z.ai,Z.ai Lite,18.00,"2,543",141.3,1.00,Only quantified tier

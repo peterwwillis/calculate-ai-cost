@@ -197,6 +197,7 @@ Below $0.50 the two plans count as the same deal and the cheaper one is listed f
 | :--- | :--- |
 | `coding_subscription_picks.csv` | Two coding plan suggestions within a $50/month budget (inclusive): one built on the best flash coding models, one on the strongest coding models? |
 | `model_coding_leaderboard.csv` | Every model on every subscription up to $50/month (inclusive) with its measured coding score, evidence grade, and tier? |
+| `coding_plan_value.csv` | For each provider, which tier is the best value per dollar — and does a bigger tier buy more capacity at a *worse* rate? |
 | `docs/research/coding-model-benchmarks.md` | Measured coding benchmark comparison with sources, retrieval dates, and the update method |
 | `budget_tiers.csv` | Best options at fixed $0-$200 monthly budgets? |
 | `subscription_value_ranking.csv` | Which paid plan gives the most benchmark tokens per dollar? |
@@ -215,7 +216,16 @@ lineups the master CSV does not itemize. Grounding, sources, and the refresh
 procedure are in
 [docs/research/coding-model-benchmarks.md](./docs/research/coding-model-benchmarks.md)
 (retrieved 2026-12-13). The budget cap is `BUDGET_CAP` in `scripts/make_reports.py`, inclusive, so a
-plan costing exactly $50 counts (the reports cover sub-$51). When a new model
+plan costing exactly $50 counts (the reports cover sub-$51).
+
+`coding_plan_value.csv` answers the tier question directly. Plans of the same
+provider are grouped, benchmark requests per dollar are computed for each, and
+the best-rate tier is marked. A bigger tier that buys only capacity at a worse
+rate is flagged in words (for example Charm Hyper Shred Energy at $50 pays
+2.25x the price per request of Shred Diet at $10 for the same catalog), so the
+cheapest adequate tier is never hidden behind a larger one. The picks report
+repeats that warning in its caveat column wherever a suggested plan is not the
+value leader of its provider. When a new model
 appears on a subscription without a benchmark row, `make reports` prints a
 TODO naming it. The flash picks are the
 models with the cheapest measured cost per solved SWE-bench task (DeepSeek
