@@ -10,10 +10,10 @@
     "storage_mode": "\"current\" (default) keeps issue files on the branch you work on. \"branch\" keeps them on the dedicated branch named by issues_branch, leaving the working branch clean."
   },
   "schema_version": 2,
-  "storage_mode": "current",
+  "storage_mode": "branch",
   "issues_branch": "issues",
-  "auto_commit": false,
-  "auto_fetch": false,
+  "auto_commit": true,
+  "auto_fetch": true,
   "auto_push": false,
   "allow_dangling_refs": false,
   "fail_on_newer_schema": false
