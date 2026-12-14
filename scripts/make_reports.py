@@ -14,6 +14,7 @@ import catalog
 
 # Inputs and outputs live at the repo root regardless of the caller's cwd.
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA_DIR = os.path.join(ROOT_DIR, "data")
 PARENT_CSV = os.path.join(ROOT_DIR, "subscription_vs_api_comparison.csv")
 CACHE_FILE = os.path.join(ROOT_DIR, "openrouter_cache.json")
 REPORTS_DIR = os.path.join(ROOT_DIR, "reports")
@@ -94,13 +95,7 @@ def short_notes(notes, limit=110):
 
 def norm_model(name):
     """Normalize a model id/display name for grouping across sources."""
-    s = name.strip()
-    if "/" in s:
-        s = s.split("/")[-1]
-    s = re.sub(r":(batch|free)$", "", s, flags=re.IGNORECASE)
-    # quantization/variant suffixes that would otherwise block matching
-    s = re.sub(r"-(nvfp4|fp8|fp4|int8|awq|gptq)$", "", s, flags=re.IGNORECASE)
-    return re.sub(r"[^a-z0-9]", "", s.lower())
+    return catalog.norm(name)
 
 
 def sub_model_key(row, known_keys):
@@ -640,9 +635,9 @@ def rate_limit_bottlenecks_report(rows, outfile):
 
 # --- Coding benchmark data -------------------------------------------------
 #
-# data/model_benchmarks.csv holds measured coding scores per model with an
-# evidence grade; data/plan_family_models.csv maps plans without per-model
-# rows in the master CSV to their model lineups. Sources and retrieval dates:
+# data/models.json holds measured coding scores per model with an evidence
+# grade; data/plan_family_models.csv maps plans without per-model rows in the
+# master CSV to their model lineups. Sources and retrieval dates:
 # docs/research/coding-model-benchmarks.md. Update that doc first, then the
 # data files, then rerun `make reports`.
 #
@@ -659,7 +654,7 @@ def rate_limit_bottlenecks_report(rows, outfile):
 #   strong:   index >= 63, or SWE-bench Verified >= 85
 #   capable:  index >= 50, or SWE-bench Verified >= 75
 #   budget:   any measured score below that
-BENCH_FILE = os.path.join(ROOT_DIR, "data", "model_benchmarks.csv")
+BENCH_FILE = os.path.join(DATA_DIR, "models.json")
 PLAN_FAMILY_FILE = os.path.join(ROOT_DIR, "data", "plan_family_models.csv")
 
 _TIERS = catalog.assumptions()["coding_tiers"]
@@ -688,11 +683,9 @@ BUDGET_CAP = catalog.assumptions()["budget_cap_usd"]
 
 
 def load_model_benchmarks():
-    """Rows from data/model_benchmarks.csv, keyed by normalized model name."""
-    with open(BENCH_FILE, newline="", encoding="utf-8") as f:
-        bench = list(csv.DictReader(f))
-    by_key = {norm_model(b["model"]): b for b in bench}
-    return bench, by_key
+    """Coding benchmark rows from data/models.json, keyed by model name."""
+    bench = catalog.benchmark_rows()
+    return bench, catalog.benchmark_by_key()
 
 
 def load_plan_family_models():
@@ -816,6 +809,16 @@ def collect_plan_models(rows, bench_by_key, families, budget_cap=BUDGET_CAP):
     return by_plan
 
 
+def score_cell(value):
+    """A benchmark score cell: one decimal, or blank when unmeasured."""
+    return "" if value is None else f"{value:.1f}"
+
+
+def price_cell(value):
+    """A dollar cell: two decimals, or blank when the price is unpublished."""
+    return "" if value is None else f"{value:.2f}"
+
+
 def model_coding_leaderboard_report(by_plan, bench_by_key, families, outfile):
     """Report: every model on every sub-$51 subscription, with coding evidence.
 
@@ -841,12 +844,12 @@ def model_coding_leaderboard_report(by_plan, bench_by_key, families, outfile):
             out_rows.append({
                 "Model": b["model"],
                 "Tier": model_tier(b),
-                "Coding Index": b["coding_index"],
-                "SWE-bench Verified (%)": b["swe_verified"],
-                "Terminal-Bench 4 (%)": b["terminal_bench"],
+                "Coding Index": score_cell(b["coding_index"]),
+                "SWE-bench Verified (%)": score_cell(b["swe_verified"]),
+                "Terminal-Bench 4 (%)": score_cell(b["terminal_bench"]),
                 "Evidence": b["evidence"],
-                "Output $/Mtok": b["output_price"],
-                "Cost per Solved Task ($)": b["cost_per_solved"],
+                "Output $/Mtok": price_cell(b["output_price"]),
+                "Cost per Solved Task ($)": price_cell(b["cost_per_solved"]),
                 "Offered On (sub-$51 plans)": offers,
                 "Basis / Notes": b["basis"] + ("; " + b["notes"] if b["notes"] else ""),
             })
@@ -923,7 +926,7 @@ def coding_picks_report(by_plan, outfile, rates=None):
     Combo within budget - the strongest plan stacked with quantified frontier
                       overflow, and the flash leader stacked likewise.
 
-    Every number comes from data/model_benchmarks.csv, the master CSV
+    Every number comes from data/models.json, the master CSV
     capacities, or arithmetic on them; nothing is hand-listed per model.
     """
 

@@ -21,6 +21,7 @@ known provider and model references, no duplicated plan names).
 
 import json
 import os
+import re
 
 DATA_DIR = os.path.join(
     os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
@@ -72,6 +73,75 @@ def provider(provider_id):
 
 def provider_label(provider_id):
     return provider(provider_id)["label"]
+
+
+def norm(name):
+    """Normalised model key for loose name matching across sources."""
+    text = name.strip()
+    if "/" in text:
+        text = text.split("/")[-1]
+    text = re.sub(r":(batch|free)$", "", text, flags=re.IGNORECASE)
+    # quantization/variant suffixes that would otherwise block matching
+    text = re.sub(r"-(nvfp4|fp8|fp4|int8|awq|gptq)$", "", text, flags=re.IGNORECASE)
+    return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
+def models():
+    """Every model this repo knows about (see data/models.json)."""
+    return load_json("models.json")["models"]
+
+
+def model(model_id):
+    """Model record by id."""
+    for item in models():
+        if item["id"] == model_id:
+            return item
+    raise KeyError(f"unknown model id: {model_id}")
+
+
+def _model_index():
+    """Map id, name, alias and normalised key -> model id."""
+    if "_model_index" not in _cache:
+        index = {}
+        for item in models():
+            for key in (item["id"], item["name"], *item.get("aliases", [])):
+                index.setdefault(key, item["id"])
+                index.setdefault(norm(key), item["id"])
+        _cache["_model_index"] = index
+    return _cache["_model_index"]
+
+
+def model_id_for(name):
+    """Model id for a name, alias or normalised name, or None when unknown."""
+    index = _model_index()
+    return index.get(name) or index.get(norm(name))
+
+
+def benchmark_rows():
+    """Flat benchmark rows, in the shape the reports have always used."""
+    rows = []
+    for item in models():
+        benchmark = item.get("benchmark")
+        if not benchmark:
+            continue
+        rows.append({
+            "id": item["id"],
+            "model": item["name"],
+            "coding_index": benchmark.get("coding_index"),
+            "swe_verified": benchmark.get("swe_verified"),
+            "terminal_bench": benchmark.get("terminal_bench"),
+            "cost_per_solved": benchmark.get("cost_per_solved_usd"),
+            "output_price": item.get("prices_per_million", {}).get("output"),
+            "evidence": benchmark.get("evidence") or "",
+            "basis": benchmark.get("basis") or "",
+            "notes": benchmark.get("notes") or "",
+        })
+    return rows
+
+
+def benchmark_by_key():
+    """Benchmark rows keyed by normalised model name."""
+    return {norm(row["model"]): row for row in benchmark_rows()}
 
 
 def provider_of(name):
