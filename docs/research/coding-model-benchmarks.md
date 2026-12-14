@@ -30,15 +30,17 @@ fast; re-verify before relying on them.
      never silently mixed with measured scores.
    - **D** — no coding benchmark found. Stays visible in the leaderboard so the
      gap is explicit rather than hidden.
-4. **Tier rules** (implemented in `scripts/make_reports.py`): a model is
+4. **Budget cap**: `BUDGET_CAP = 50.00` in `scripts/make_reports.py`, inclusive -
+   a plan costing exactly $50 is in scope, so the reports cover sub-$51.
+5. **Tier rules** (implemented in `scripts/make_reports.py`): a model is
    *frontier* at coding index >= 74, or SWE-bench Verified >= 95%, or
    Terminal-Bench >= 60%; *strong* at index >= 63 or SWE-bench >= 85%;
    *capable* at index >= 50 or SWE-bench >= 75%; else *budget* if any score
    exists. The flash/value tier (for the flash plan suggestion) is
    output <= $1.50/Mtok with SWE-bench >= 85% or index >= 60.
-5. **Reports generated from it:**
+6. **Reports generated from it:**
    [reports/model_coding_leaderboard.csv](../../reports/model_coding_leaderboard.csv)
-   (every model on every sub-$50 subscription, ranked by evidence then score)
+   (every model on every subscription within BUDGET_CAP, ranked by evidence then score)
    and [reports/coding_subscription_picks.csv](../../reports/coding_subscription_picks.csv)
    (the two plan suggestions, computed from the data files).
 

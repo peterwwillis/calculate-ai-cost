@@ -195,8 +195,8 @@ Below $0.50 the two plans count as the same deal and the cheaper one is listed f
 
 | Report | Question it answers |
 | :--- | :--- |
-| `coding_subscription_picks.csv` | Two coding plan suggestions under $50/month: one built on the best flash coding models, one on the strongest coding models? |
-| `model_coding_leaderboard.csv` | Every model on every sub-$50 subscription with its measured coding score, evidence grade, and tier? |
+| `coding_subscription_picks.csv` | Two coding plan suggestions within a $50/month budget (inclusive): one built on the best flash coding models, one on the strongest coding models? |
+| `model_coding_leaderboard.csv` | Every model on every subscription up to $50/month (inclusive) with its measured coding score, evidence grade, and tier? |
 | `docs/research/coding-model-benchmarks.md` | Measured coding benchmark comparison with sources, retrieval dates, and the update method |
 | `budget_tiers.csv` | Best options at fixed $0-$200 monthly budgets? |
 | `subscription_value_ranking.csv` | Which paid plan gives the most benchmark tokens per dollar? |
@@ -214,8 +214,10 @@ board, C lineage estimate, D no data), and
 lineups the master CSV does not itemize. Grounding, sources, and the refresh
 procedure are in
 [docs/research/coding-model-benchmarks.md](./docs/research/coding-model-benchmarks.md)
-(retrieved 2026-12-13). When a new model appears on a subscription without a
-benchmark row, `make reports` prints a TODO naming it. The flash picks are the
+(retrieved 2026-12-13). The budget cap is `BUDGET_CAP` in `scripts/make_reports.py`, inclusive, so a
+plan costing exactly $50 counts (the reports cover sub-$51). When a new model
+appears on a subscription without a benchmark row, `make reports` prints a
+TODO naming it. The flash picks are the
 models with the cheapest measured cost per solved SWE-bench task (DeepSeek
 V4.1 Flash-1017, DeepSeek V4 Flash, GLM-5.3-Flash); the strongest picks are
 the frontier tier of the boards (Claude Opus 5.5 / Sonnet 5.5 / Fable 5.2,

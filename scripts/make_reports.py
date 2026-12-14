@@ -673,6 +673,10 @@ TIER_CAPABLE = (50, 75, 0)
 
 # Flash/value tier: cheap output AND a measured elite coding score.
 FLASH_OUTPUT_PRICE = 1.50   # $/Mtok ceiling
+
+# Monthly budget cap for the coding reports. Inclusive: a plan that costs
+# exactly BUDGET_CAP is in scope (the reports describe "sub-$51" plans).
+BUDGET_CAP = 50.00
 FLASH_MIN_INDEX = 60
 FLASH_MIN_SWE = 85
 
@@ -736,7 +740,7 @@ def is_flash_model(b):
 
 
 def collect_plan_models(rows, bench_by_key, families):
-    """Every sub-$50 plan -> its models with benchmark rows and capacities.
+    """Every plan within BUDGET_CAP -> its models with benchmark rows.
 
     Named master rows (OpenCode Go, Synthetic, ChatGPT Plus per-model rows)
     supply per-model capacities; data/plan_family_models.csv supplies the
@@ -760,7 +764,7 @@ def collect_plan_models(rows, bench_by_key, families):
 
     for r in subs:
         cost = fnum(r[COL["cost"]])
-        if cost is None or cost >= 50:
+        if cost is None or cost > BUDGET_CAP:
             continue
         plan = re.sub(r"\s*\([^)]*\)$", "", r[COL["solution"]]).strip()
         model = r[COL["model"]].strip()
@@ -782,7 +786,7 @@ def collect_plan_models(rows, bench_by_key, families):
         add(plan, cost, model, f"{reqs:,.0f}/mo" if reqs else "")
 
     for fam in families:
-        if not fam["models"] or fam["cost"] is None or fam["cost"] >= 50:
+        if not fam["models"] or fam["cost"] is None or fam["cost"] > BUDGET_CAP:
             continue
         for model in fam["models"]:
             # capacity from a master per-model row, else the plan-level row
@@ -807,7 +811,7 @@ def collect_plan_models(rows, bench_by_key, families):
 
 
 def model_coding_leaderboard_report(by_plan, bench_by_key, families, outfile):
-    """Report: every model on every sub-$50 subscription, with coding evidence.
+    """Report: every model on every sub-$51 subscription, with coding evidence.
 
     Ranked by evidence grade (A before B before C before D), then by primary
     score. Models with no coding benchmark stay visible as evidence D instead
@@ -837,20 +841,20 @@ def model_coding_leaderboard_report(by_plan, bench_by_key, families, outfile):
                 "Evidence": b["evidence"],
                 "Output $/Mtok": b["output_price"],
                 "Cost per Solved Task ($)": b["cost_per_solved"],
-                "Offered On (sub-$50 plans)": offers,
+                "Offered On (sub-$51 plans)": offers,
                 "Basis / Notes": b["basis"] + ("; " + b["notes"] if b["notes"] else ""),
             })
 
     # plans whose lineups are not itemized: keep the gap visible
     for fam in families:
-        if fam["models"] or fam["cost"] is None or fam["cost"] >= 50:
+        if fam["models"] or fam["cost"] is None or fam["cost"] > BUDGET_CAP:
             continue
         out_rows.append({
             "Model": fam["plan"] + " (lineup not itemized)",
             "Tier": "unranked", "Coding Index": "", "SWE-bench Verified (%)": "",
             "Terminal-Bench 4 (%)": "", "Evidence": "D", "Output $/Mtok": "",
             "Cost per Solved Task ($)": "",
-            "Offered On (sub-$50 plans)": fam["plan"] if fam["cost"] < 50 else "",
+            "Offered On (sub-$51 plans)": fam["plan"],
             "Basis / Notes": fam["basis"],
         })
 
@@ -858,17 +862,17 @@ def model_coding_leaderboard_report(by_plan, bench_by_key, families, outfile):
     merged = {}
     for r in out_rows:
         key = norm_model(r["Model"])
-        offers = r["Offered On (sub-$50 plans)"]
+        offers = r["Offered On (sub-$51 plans)"]
         parts = [p.strip() for p in offers.split("; ") if p.strip()]
         if key in merged:
-            have = {p for p in merged[key]["Offered On (sub-$50 plans)"].split("; ") if p}
+            have = {p for p in merged[key]["Offered On (sub-$51 plans)"].split("; ") if p}
             new = [p for p in parts if p not in have]
             if new:
-                joined = merged[key]["Offered On (sub-$50 plans)"]
-                merged[key]["Offered On (sub-$50 plans)"] = (
+                joined = merged[key]["Offered On (sub-$51 plans)"]
+                merged[key]["Offered On (sub-$51 plans)"] = (
                     (joined + "; " if joined else "") + "; ".join(new))
         else:
-            r["Offered On (sub-$50 plans)"] = "; ".join(parts)
+            r["Offered On (sub-$51 plans)"] = "; ".join(parts)
             merged[key] = r
     out_rows = list(merged.values())
     ev_order = {"A": 0, "B": 1, "C": 2, "D": 3, "": 4}
@@ -880,7 +884,7 @@ def model_coding_leaderboard_report(by_plan, bench_by_key, families, outfile):
 
     header = ["Rank", "Model", "Tier", "Coding Index", "SWE-bench Verified (%)",
               "Terminal-Bench 4 (%)", "Evidence", "Output $/Mtok",
-              "Cost per Solved Task ($)", "Offered On (sub-$50 plans)",
+              "Cost per Solved Task ($)", "Offered On (sub-$51 plans)",
               "Basis / Notes"]
     out = []
     for i, r in enumerate(out_rows, 1):
@@ -903,14 +907,14 @@ def model_coding_leaderboard_report(by_plan, bench_by_key, families, outfile):
 
 
 def coding_picks_report(by_plan, outfile):
-    """Report: two coding plan suggestions under $50/month, computed.
+    """Report: two coding plan suggestions within $50/month, computed.
 
     Flash plan      - plans ranked by coverage of flash/value models (cheap
                       output + elite measured coding score; is_flash_model).
     Strongest plan  - plans ranked by coverage of frontier-tier models
                       (model_tier == frontier), tie-broken by summed primary
                       score, then price.
-    Combo under $50 - the strongest plan stacked with quantified frontier
+    Combo within budget - the strongest plan stacked with quantified frontier
                       overflow, and the flash leader stacked likewise.
 
     Every number comes from data/model_benchmarks.csv, the master CSV
@@ -954,7 +958,7 @@ def coding_picks_report(by_plan, outfile):
         return sum(v for v in vals if v)
 
     plans = [(plan, info) for plan, info in by_plan.items()
-             if info["cost"] is not None and info["cost"] < 50]
+             if info["cost"] is not None and info["cost"] <= BUDGET_CAP]
 
     flash_plans = []
     for plan, info in plans:
@@ -1003,14 +1007,14 @@ def coding_picks_report(by_plan, outfile):
             f"or Terminal-Bench >= {TIER_FRONTIER[2]}%")
 
     # combos: strongest leader + frontier overflow, and flash leader + the
-    # same; both must stay strictly under $50
+    # same; both must stay within BUDGET_CAP (inclusive)
     if frontier_plans and flash_plans:
         def best_overflow(exclude, budget_with):
             """Highest-scored frontier plan with quantified capacity that fits."""
             cands = [p for p in frontier_plans
                      if p[0] not in exclude
                      and any(m.get("capacity") for m in p[2])
-                     and budget_with + p[1]["cost"] < 50]
+                     and budget_with + p[1]["cost"] <= BUDGET_CAP]
             return cands[0] if cands else None
 
         best_strongest = frontier_plans[0]
@@ -1018,7 +1022,7 @@ def coding_picks_report(by_plan, outfile):
         if overflow:
             combo_models = [m["bench"]["model"] for m in overflow[2]
                             if m.get("capacity")]
-            add("Combo under $50", 1,
+            add("Combo within budget", 1,
                 f"{best_strongest[0]} + {overflow[0]}",
                 best_strongest[1]["cost"] + overflow[1]["cost"],
                 f"{best_strongest[0]} frontier models plus quantified overflow "
@@ -1029,14 +1033,14 @@ def coding_picks_report(by_plan, outfile):
         best_flash = flash_plans[0]
         overflow2 = best_overflow({best_flash[0]}, best_flash[1]["cost"])
         if overflow2:
-            add("Combo under $50", 2,
+            add("Combo within budget", 2,
                 f"{best_flash[0]} + {overflow2[0]}",
                 best_flash[1]["cost"] + overflow2[1]["cost"],
                 f"{best_flash[0]} flash capacity plus frontier overflow "
                 f"({', '.join(m['bench']['model'] for m in overflow2[2])})",
                 "; ".join(f"{m['bench']['model']} {m.get('capacity', '')}"
                            for m in overflow2[2] if m.get("capacity")),
-                "maximum measured coding throughput under $50")
+                "maximum measured coding throughput within budget")
     header = ["Section", "Pick", "Solution", "Monthly Cost ($)",
               "Models and Benchmark Evidence",
               "Monthly Capacity (master CSV)", "Caveat / Notes"]
