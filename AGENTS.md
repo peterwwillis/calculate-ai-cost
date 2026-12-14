@@ -16,22 +16,6 @@
     are unrelated to the change.
   - Never rewrite or force-push history that is already pushed.
 
-- **Track work in dingles, not hand-written ticket files.** This repo uses
-  [dingles](https://github.com/) (`dingles --help`) as its issue tracker. Use it
-  for follow-up work, bugs you find but do not fix, and design proposals:
-  ```bash
-  dingles create --priority 1 "Short imperative title"   # then set the body
-  dingles list --status open
-  dingles show <id>
-  dingles update <id> --description "..."               # or: dingles edit <id>
-  dingles close --reason "..." <id>
-  ```
-  Do not add markdown ticket files under `docs/tickets/`; that duplicates the
-  tracker and goes stale. If a plan or design needs prose, put it in an issue
-  description or a doc under `docs/`, and still record the task in dingles.
-  Always commit the resulting issue files with the work they describe.
-
-
 <!-- BEGIN DINGLES INTEGRATION -->
 
 ## Issue Tracking
