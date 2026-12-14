@@ -4,13 +4,14 @@
   "description": "data/ is now the single source of truth for providers, models, plans and assumptions: scripts/catalog.py is the only reader, and the master CSV, reports/ and wizard/data.js are all generated from it.\n\nTwo documents still restate those numbers by hand and can drift:\n\n- README.md 'Current Subscription Data' tables (published request quotas, benchmark estimates, tracked but not ranked)\n- docs/ai_pricing_comparison.md (Reviewed: 2025-11-24, behind data/ on several plans)\n\nIdea: emit the table bodies between markers from data/ during 'make reports', and fail 'make test' when a document's numbers disagree with data/. Until then, the hand edit stays in the add-pricing-provider skill.",
   "type": "task",
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "tags": [
     "docs",
     "data"
   ],
   "created_at": "2026-12-14T22:52:21.198426535Z",
-  "updated_at": "2026-12-14T22:52:21.198426535Z",
-  "version": 1,
-  "hash": "7ad9ce48fbd153f1d48f34358a72e89caac99ba022c37d9f65d8b2b3ef440b1e"
+  "updated_at": "2026-12-14T23:07:56.590441256Z",
+  "closed_at": "2026-12-14T23:07:56.590441145Z",
+  "version": 2,
+  "hash": "be4c1e60e66677780275e94559c882efab9820ee45f4b296ba82948d177d926e"
 }
