@@ -739,8 +739,8 @@ def is_flash_model(b):
     return (swe >= FLASH_MIN_SWE) or (idx >= FLASH_MIN_INDEX and swe == 0)
 
 
-def collect_plan_models(rows, bench_by_key, families):
-    """Every plan within BUDGET_CAP -> its models with benchmark rows.
+def collect_plan_models(rows, bench_by_key, families, budget_cap=BUDGET_CAP):
+    """Every plan within budget_cap -> its models with benchmark rows.
 
     Named master rows (OpenCode Go, Synthetic, ChatGPT Plus per-model rows)
     supply per-model capacities; data/plan_family_models.csv supplies the
@@ -764,7 +764,7 @@ def collect_plan_models(rows, bench_by_key, families):
 
     for r in subs:
         cost = fnum(r[COL["cost"]])
-        if cost is None or cost > BUDGET_CAP:
+        if cost is None or cost > budget_cap:
             continue
         plan = re.sub(r"\s*\([^)]*\)$", "", r[COL["solution"]]).strip()
         model = r[COL["model"]].strip()
@@ -786,7 +786,7 @@ def collect_plan_models(rows, bench_by_key, families):
         add(plan, cost, model, f"{reqs:,.0f}/mo" if reqs else "")
 
     for fam in families:
-        if not fam["models"] or fam["cost"] is None or fam["cost"] > BUDGET_CAP:
+        if not fam["models"] or fam["cost"] is None or fam["cost"] > budget_cap:
             continue
         for model in fam["models"]:
             # capacity from a master per-model row, else the plan-level row
