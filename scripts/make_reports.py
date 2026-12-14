@@ -10,23 +10,25 @@ import json
 import os
 import re
 
+import catalog
+
 # Inputs and outputs live at the repo root regardless of the caller's cwd.
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PARENT_CSV = os.path.join(ROOT_DIR, "subscription_vs_api_comparison.csv")
 CACHE_FILE = os.path.join(ROOT_DIR, "openrouter_cache.json")
 REPORTS_DIR = os.path.join(ROOT_DIR, "reports")
 
-# Same benchmark request profile as calculate.py: 60k input tokens at an 85%
-# cache-hit rate plus 1k output tokens.
-BENCH_INPUT_TOKENS = 60000
-BENCH_OUTPUT_TOKENS = 1000
-BENCH_CACHE_HIT_RATE = 0.85
-BENCH_TOKENS_PER_REQUEST = BENCH_INPUT_TOKENS + BENCH_OUTPUT_TOKENS
+# Benchmark request profile and working month come from data/assumptions.json.
+_PROFILE = catalog.request_profile()
+BENCH_INPUT_TOKENS = _PROFILE["input_tokens"]
+BENCH_OUTPUT_TOKENS = _PROFILE["output_tokens"]
+BENCH_CACHE_HIT_RATE = _PROFILE["cache_hit_rate"]
+BENCH_TOKENS_PER_REQUEST = catalog.tokens_per_request()
 
-# Working-month assumptions (mirrors calculate.py)
-WORKING_DAYS_PER_MONTH = 22
-HOURS_PER_WORKDAY = 8
-DAYS_PER_WEEK = 5  # 22 working days / 4.4 working weeks
+_MONTH = catalog.working_month()
+WORKING_DAYS_PER_MONTH = _MONTH["days_per_month"]
+HOURS_PER_WORKDAY = _MONTH["hours_per_day"]
+DAYS_PER_WEEK = _MONTH["days_per_week"]  # 22 working days / 5 days per week = 4.4 weeks
 
 # Two neighbouring plans are treated as the same value when the better rate saves less
 # than this many dollars a month at the cheaper plan's price:
@@ -37,7 +39,7 @@ DAYS_PER_WEEK = 5  # 22 working days / 4.4 working weeks
 # artifacts (Synthetic Go's 243,898,333 tokens/$ vs Standard's 243,902,400) and still
 # separates rates that genuinely differ, which a fixed percentage window does not
 # (a 33% window merges Synthetic with OpenCode Go, which really is 12% better per dollar).
-VALUE_TIE_WASTE_USD = 0.50
+VALUE_TIE_WASTE_USD = catalog.assumptions()["value_tie_waste_usd"]
 
 COL = {
     "solution": "Solution",
@@ -78,18 +80,9 @@ def fnum(value):
         return None
 
 
-PROVIDER_PREFIXES = [
-    "GitHub Copilot", "Awan LLM", "Standard Compute", "Ollama Cloud",
-    "Baidu Comate", "Charm Hyper", "StepFun", "OpenCode", "OpenRouter",
-    "Synthetic", "Alibaba Cloud", "DevPass", "Neuralwatt", "routing.run",
-]
-
-
 def provider_of(name):
-    for prefix in PROVIDER_PREFIXES:
-        if name.startswith(prefix):
-            return prefix
-    return name.split(" ")[0]
+    """Provider label for a product name, from data/providers.json."""
+    return catalog.provider_of(name)
 
 
 def short_notes(notes, limit=110):
@@ -451,8 +444,10 @@ def break_even_report(rows, model_groups, outfile):
     return path, len(out_rows)
 
 
-def budget_tiers_report(rows, outfile, tiers=(0, 10, 20, 50, 100, 200), top_n=3):
+def budget_tiers_report(rows, outfile, tiers=None, top_n=3):
     """Report: best options at fixed monthly budget points."""
+    if tiers is None:
+        tiers = catalog.assumptions()["budget_tiers_usd"]
     subs = []
     for r in rows:
         if r[COL["type"]] != "Subscription":
@@ -667,18 +662,29 @@ def rate_limit_bottlenecks_report(rows, outfile):
 BENCH_FILE = os.path.join(ROOT_DIR, "data", "model_benchmarks.csv")
 PLAN_FAMILY_FILE = os.path.join(ROOT_DIR, "data", "plan_family_models.csv")
 
-TIER_FRONTIER = (74, 95, 60)   # (index, swe_verified, terminal_bench)
-TIER_STRONG = (63, 85, 0)
-TIER_CAPABLE = (50, 75, 0)
+_TIERS = catalog.assumptions()["coding_tiers"]
+
+
+def _tier_threshold(tier_name):
+    """(coding_index, swe_verified, terminal_bench) floors for one tier."""
+    tier = _TIERS[tier_name]
+    return (tier["coding_index"], tier["swe_verified"],
+            tier["terminal_bench"] or 0)
+
+
+TIER_FRONTIER = _tier_threshold("frontier")
+TIER_STRONG = _tier_threshold("strong")
+TIER_CAPABLE = _tier_threshold("capable")
 
 # Flash/value tier: cheap output AND a measured elite coding score.
-FLASH_OUTPUT_PRICE = 1.50   # $/Mtok ceiling
+_FLASH = catalog.assumptions()["flash_model"]
+FLASH_OUTPUT_PRICE = _FLASH["max_output_price_per_million"]   # $/Mtok ceiling
+FLASH_MIN_INDEX = _FLASH["min_coding_index"]
+FLASH_MIN_SWE = _FLASH["min_swe_verified"]
 
 # Monthly budget cap for the coding reports. Inclusive: a plan that costs
 # exactly BUDGET_CAP is in scope (the reports describe "sub-$51" plans).
-BUDGET_CAP = 50.00
-FLASH_MIN_INDEX = 60
-FLASH_MIN_SWE = 85
+BUDGET_CAP = catalog.assumptions()["budget_cap_usd"]
 
 
 def load_model_benchmarks():

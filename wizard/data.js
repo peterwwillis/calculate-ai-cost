@@ -3454,7 +3454,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Ollama Cloud Pro",
-   "provider": "Ollama Cloud",
+   "provider": "Ollama",
    "cost": 20.0,
    "estimate": false,
    "quotaBasis": "variable_usage",

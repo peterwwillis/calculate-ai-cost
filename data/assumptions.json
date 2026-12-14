@@ -1,0 +1,43 @@
+{
+  "_comment": "The one place for numbers shared by every script. Change here, not in code.",
+  "request_profile": {
+    "_comment": "One 'request' = one coding-agent turn, used to compare plans and API pricing.",
+    "input_tokens": 60000,
+    "output_tokens": 1000,
+    "cache_hit_rate": 0.85,
+    "worst_case_cache_hit_rate": 0.50
+  },
+  "working_month": {
+    "days_per_month": 22,
+    "hours_per_day": 8,
+    "days_per_week": 5
+  },
+  "benchmark_model": {
+    "_comment": "Direct-API reference used to convert published credits into requests.",
+    "name": "GPT-6.1 Terra",
+    "prompt_price_per_token": 0.000002,
+    "cached_prompt_price_per_token": 0.0000002,
+    "completion_price_per_token": 0.000012
+  },
+  "zai_credit_multipliers": {
+    "_comment": "GLM-5.3 credit multipliers at peak pricing; off-peak is half.",
+    "input": 6.9,
+    "cached_input": 1.7,
+    "output": 24
+  },
+  "coding_tiers": {
+    "_comment": "A model reaches a tier when any listed score meets its threshold. null = not used.",
+    "frontier": {"coding_index": 74, "swe_verified": 95, "terminal_bench": 60},
+    "strong": {"coding_index": 63, "swe_verified": 85, "terminal_bench": null},
+    "capable": {"coding_index": 50, "swe_verified": 75, "terminal_bench": null}
+  },
+  "flash_model": {
+    "_comment": "The 'strong flash' test: cheap output plus an elite measured coding score.",
+    "max_output_price_per_million": 1.50,
+    "min_coding_index": 60,
+    "min_swe_verified": 85
+  },
+  "budget_cap_usd": 50.0,
+  "value_tie_waste_usd": 0.50,
+  "budget_tiers_usd": [0, 10, 20, 50, 100, 200]
+}

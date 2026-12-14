@@ -15,9 +15,19 @@ import json
 import os
 import re
 
+import catalog
 from make_reports import (
     COL,
+    BENCH_CACHE_HIT_RATE,
+    BENCH_INPUT_TOKENS,
+    BENCH_OUTPUT_TOKENS,
+    DAYS_PER_WEEK,
+    HOURS_PER_WORKDAY,
+    TIER_CAPABLE,
+    TIER_FRONTIER,
+    TIER_STRONG,
     ROOT_DIR,
+    WORKING_DAYS_PER_MONTH,
     bench_primary_score,
     fnum,
     is_flash_model,
@@ -335,14 +345,18 @@ def build_payload():
     plans = collect_plans(rows, bench_by_key, families)
     return {
         "generated": GENERATED_AGAINST,
-        "benchmarkRequestTokens": 61000,
+        "benchmarkRequestTokens": catalog.tokens_per_request(),
         "assumptions": [
-            "One request = 61,000 tokens (60,000 input at 85% cache hit, 1,000 output).",
+            f"One request = {catalog.tokens_per_request():,} tokens "
+            f"({BENCH_INPUT_TOKENS:,} input at {BENCH_CACHE_HIT_RATE:.0%} cache hit, "
+            f"{BENCH_OUTPUT_TOKENS:,} output).",
             "Capacity uses the binding published window or the provider's credit allowance.",
-            "22 working days per month, 8 hours per day, 4.4 working weeks per month.",
+            f"{WORKING_DAYS_PER_MONTH} working days per month, {HOURS_PER_WORKDAY} hours "
+            f"per day, {WORKING_DAYS_PER_MONTH / DAYS_PER_WEEK:.1f} working weeks per month.",
             "Prices are standard month-to-month list prices, in USD, before tax.",
         ],
-        "tiers": {"frontier": 74, "strong": 63, "capable": 50},
+        "tiers": {"frontier": TIER_FRONTIER[0], "strong": TIER_STRONG[0],
+                  "capable": TIER_CAPABLE[0]},
         "families": family_catalog(plans),
         "models": model_catalog(plans),
         "plans": sorted(plans.values(), key=lambda p: p["name"].lower()),

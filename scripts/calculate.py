@@ -7,37 +7,45 @@ import re
 import time
 import urllib.request
 
+import catalog
+
 # Outputs live at the repo root regardless of the caller's working directory.
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE_FILE = os.path.join(ROOT_DIR, "openrouter_cache.json")
 CSV_OUTPUT_FILE = os.path.join(ROOT_DIR, "subscription_vs_api_comparison.csv")
 CACHE_MAX_AGE_DAYS = 7
 
+# Shared assumptions come from data/assumptions.json, never from a copy here.
+_PROFILE = catalog.request_profile()
+_MONTH = catalog.working_month()
+
 # Assumptions for "Usable Requests" figure
-WORKING_DAYS_PER_MONTH = 22
-WORKING_HOURS_PER_DAY = 8
+WORKING_DAYS_PER_MONTH = _MONTH["days_per_month"]
+WORKING_HOURS_PER_DAY = _MONTH["hours_per_day"]
 WORKING_HOURS_PER_MONTH = WORKING_DAYS_PER_MONTH * WORKING_HOURS_PER_DAY
 BLOCKS_OF_5H_PER_MONTH = WORKING_HOURS_PER_MONTH / 5
 DAILY_BLOCKS_PER_MONTH = WORKING_DAYS_PER_MONTH
-WORKING_WEEKS_PER_MONTH = WORKING_DAYS_PER_MONTH / 5  # 22 working days / 5 days per week = 4.4 weeks
+WORKING_WEEKS_PER_MONTH = WORKING_DAYS_PER_MONTH / _MONTH["days_per_week"]
 
 # Power User Tokens (Kept for accurate API pricing)
-AVG_INPUT_TOKENS = 60000
-AVG_OUTPUT_TOKENS = 1000
-CACHE_HIT_RATE = 0.85
+AVG_INPUT_TOKENS = _PROFILE["input_tokens"]
+AVG_OUTPUT_TOKENS = _PROFILE["output_tokens"]
+CACHE_HIT_RATE = _PROFILE["cache_hit_rate"]
 
 # Benchmark conversion for plans that publish credits or token allowances.
 # This is a current direct-API reference point, not a provider-specific quote.
-BENCHMARK_MODEL = "GPT-6.1 Terra"
-BENCHMARK_PROMPT_PRICE = 0.000002
-BENCHMARK_CACHED_PROMPT_PRICE = 0.0000002
-BENCHMARK_COMPLETION_PRICE = 0.000012
+_BENCH = catalog.assumptions()["benchmark_model"]
+BENCHMARK_MODEL = _BENCH["name"]
+BENCHMARK_PROMPT_PRICE = _BENCH["prompt_price_per_token"]
+BENCHMARK_CACHED_PROMPT_PRICE = _BENCH["cached_prompt_price_per_token"]
+BENCHMARK_COMPLETION_PRICE = _BENCH["completion_price_per_token"]
 BENCHMARK_REQUEST_COST = (
     (AVG_INPUT_TOKENS * (1.0 - CACHE_HIT_RATE) * BENCHMARK_PROMPT_PRICE)
     + (AVG_INPUT_TOKENS * CACHE_HIT_RATE * BENCHMARK_CACHED_PROMPT_PRICE)
     + (AVG_OUTPUT_TOKENS * BENCHMARK_COMPLETION_PRICE)
 )
-BENCHMARK_REQUEST_TOKENS = AVG_INPUT_TOKENS + AVG_OUTPUT_TOKENS
+BENCHMARK_REQUEST_TOKENS = catalog.tokens_per_request()
+WORST_CASE_CACHE_HIT_RATE = _PROFILE["worst_case_cache_hit_rate"]
 WORST_CASE_CACHE_HIT_RATE = 0.50
 WORST_CASE_REQUEST_COST = (
     (AVG_INPUT_TOKENS * (1.0 - WORST_CASE_CACHE_HIT_RATE) * BENCHMARK_PROMPT_PRICE)
@@ -47,9 +55,10 @@ WORST_CASE_REQUEST_COST = (
 
 # Z.ai's current GLM-5.3 credit multipliers. The estimate uses peak pricing;
 # off-peak usage is charged at half the standard credit rate.
-ZAI_INPUT_MULTIPLIER = 6.9
-ZAI_CACHED_INPUT_MULTIPLIER = 1.7
-ZAI_OUTPUT_MULTIPLIER = 24
+_ZAI = catalog.assumptions()["zai_credit_multipliers"]
+ZAI_INPUT_MULTIPLIER = _ZAI["input"]
+ZAI_CACHED_INPUT_MULTIPLIER = _ZAI["cached_input"]
+ZAI_OUTPUT_MULTIPLIER = _ZAI["output"]
 ZAI_CREDITS_PER_BENCHMARK_REQUEST = (
     (
         (AVG_INPUT_TOKENS * (1.0 - CACHE_HIT_RATE) * ZAI_INPUT_MULTIPLIER)
