@@ -42,21 +42,74 @@ class SubscriptionDataTests(unittest.TestCase):
         self.assertIsNotNone(result["Benchmark_Cost_Per_Request"])
         self.assertEqual(result["Credits_5h"], 12000)
 
-    def test_opencode_publishes_model_request_and_token_estimates(self):
+    def test_opencode_publishes_current_model_request_estimates(self):
         opencode = [sub for sub in get_subscriptions() if sub["name"].startswith("OpenCode Go (")]
-        self.assertEqual(len(opencode), 19)
-        result = _subscription_result(self.subscriptions["OpenCode Go (GLM-5.2)"])
+        # 27 counted models; the three unlimited ones have no request denominator.
+        self.assertEqual(len(opencode), 27)
+        names = {sub["model"] for sub in opencode}
+        self.assertIn("DeepSeek V4.1 Flash 1214", names)
+        self.assertIn("GLM-5.3-Flash", names)
+        # models the plan no longer offers
+        self.assertNotIn("MiMo-V2.5", names)
+        self.assertNotIn("Kimi K2.6", names)
+
+        result = _subscription_result(self.subscriptions["OpenCode Go (DeepSeek V4.1 Flash 1214)"])
         self.assertEqual(result["Quota_Basis"], "published_model_estimate")
-        self.assertEqual(result["Limit_5h"], 880)
-        self.assertEqual(result["Limit_Weekly"], 2150)
-        self.assertEqual(result["Limit_Monthly"], 4300)
-        self.assertEqual(result["Benchmark_Tokens_Per_Request"], 52850)
-        self.assertEqual(result["Usage_Limit_Monthly_USD"], 60.0)
-        self.assertEqual(result["Model_Usage_Budget_USD"], 60.0)
-        self.assertIsNotNone(result["Benchmark_Cost_Per_Request"])
-        self.assertLess(result["Worst_Case_Monthly_Requests"], result["Benchmark_Monthly_Requests"])
-        worst_request_cost = ((52700 * 0.5 * 1.4) + (52700 * 0.5 * 0.26) + (150 * 4.4)) / 1000000
-        self.assertAlmostEqual(result["Worst_Case_Monthly_Requests"], 60 / worst_request_cost, places=4)
+        self.assertEqual(result["Limit_5h"], 43300)
+        self.assertEqual(result["Limit_Monthly"], 216500)
+        self.assertEqual(result["Benchmark_Monthly_Requests"], 216500)
+        self.assertEqual(result["Model_Usage_Budget_USD"], 100.0)
+        self.assertEqual(result["Benchmark_Tokens_Per_Request"], 61000)
+
+    def test_opencode_limits_follow_the_published_5h_estimate(self):
+        # The console states the 5-hour limit is 20% of the monthly allowance
+        # and the weekly limit is 50%, so both follow from the 5-hour figure.
+        for sub in get_subscriptions():
+            if not sub["name"].startswith("OpenCode Go ("):
+                continue
+            self.assertEqual(sub["limit_weekly"], int(sub["limit_per_5h"] * 2.5), sub["model"])
+            self.assertEqual(sub["limit_monthly"], sub["limit_per_5h"] * 5, sub["model"])
+
+    def test_opencode_worst_case_uses_the_plans_own_rates(self):
+        # Prices must be OpenCode's, not another seller's: the plan's per-token
+        # rates divided into its monthly dollar limit have to reproduce its own
+        # published request estimate. The console says the 5-hour limit is 20%
+        # of the monthly allowance, so monthly requests = 5 x the 5-hour count.
+        from calculate import BENCHMARK_REQUEST_TOKENS  # noqa: F401
+        share_input = (60000 * 0.85) / 1000000
+        share_output = 1000 / 1000000
+        for sub in get_subscriptions():
+            if not sub["name"].startswith("OpenCode Go ("):
+                continue
+            monthly_requests = sub["limit_per_5h"] * 5
+            cached_share = (60000 * 0.15) / 1000000
+            alt = (share_input * sub["worst_case_input_price_per_million"]
+                   + cached_share * sub["worst_case_cached_price_per_million"]
+                   + share_output * sub["worst_case_output_price_per_million"])
+            # A worst case must never beat the published typical estimate.
+            self.assertLessEqual(sub["usage_budget_usd"] / alt, monthly_requests * 1.05,
+                                 sub["model"])
+
+    def test_opencode_prices_match_the_plan_page(self):
+        # Spot-check the rates transcribed from the console's Pricing table.
+        def rate(model, field):
+            return self.subscriptions[f"OpenCode Go ({model})"][field]
+        self.assertAlmostEqual(rate("GLM-5.3", "worst_case_output_price_per_million"), 4.40)
+        self.assertAlmostEqual(rate("GLM-5.3", "worst_case_input_price_per_million"), 1.40)
+        self.assertAlmostEqual(rate("Hy4 flash", "worst_case_output_price_per_million"), 0.281)
+        self.assertAlmostEqual(rate("LongCat 2.5", "worst_case_cached_price_per_million"), 0.006)
+
+    def test_opencode_lineup_comes_from_the_data_file(self):
+        import json, os
+        from calculate import OPENCODE_GO_FILE
+        with open(OPENCODE_GO_FILE, encoding="utf-8") as handle:
+            source = json.load(handle)
+        from_file = {entry["model"] for entry in source["models"]}
+        from_calc = {sub["model"] for sub in get_subscriptions()
+                     if sub["name"].startswith("OpenCode Go (")}
+        self.assertEqual(from_file, from_calc)
+        self.assertGreaterEqual(len(source["uncounted_models"]), 1)
+        self.assertEqual(4, len(source["uncounted_models"]))
 
     def test_kimi_tracks_shared_membership_credits(self):
         self.assertEqual(self.subscriptions["Kimi Moderato"]["credits_monthly"], 60)

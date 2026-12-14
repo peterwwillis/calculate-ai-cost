@@ -3,6 +3,7 @@
 import os
 import json
 import csv
+import re
 import time
 import urllib.request
 
@@ -62,6 +63,15 @@ ZAI_CREDITS_PER_WORST_CASE_REQUEST = (
     + (AVG_INPUT_TOKENS * WORST_CASE_CACHE_HIT_RATE * ZAI_CACHED_INPUT_MULTIPLIER)
     + (AVG_OUTPUT_TOKENS * ZAI_OUTPUT_MULTIPLIER)
 ) / 10000
+
+OPENCODE_GO_FILE = os.path.join(ROOT_DIR, "data", "opencode_go_models.json")
+
+
+def load_opencode_go_models():
+    """Published OpenCode Go lineup, request estimates and per-token rates."""
+    with open(OPENCODE_GO_FILE, encoding="utf-8") as handle:
+        return json.load(handle)
+
 
 def get_openrouter_pricing():
     """Fetches OpenRouter pricing and uses a local JSON file as a cache."""
@@ -190,74 +200,32 @@ def get_subscriptions():
         {"name": "Awan LLM Max", "cost": 80.00, "quota_basis": "unlimited_usage", "source": "https://awanllm.com/pricing", "notes": "Unlimited requests/day for all model sizes; no finite CPR denominator"},
     ]
 
-    # OpenCode publishes model-specific request estimates, token profiles,
-    # and usage budgets. Keep one row per model so the comparison is useful
-    # instead of hiding the plan's large model-to-model differences.
-    opencode_go_estimates = [
-        ("Grok 4.5", 120, 300, 600, 1100, 71500, 220, 15),
-        ("GPT-5.6 Luna", 2050, 5100, 10250, 1000, 50000, 220, 15),
-        ("GLM-5.3", 220, 540, 1080, 700, 52000, 150, 15),
-        ("GLM-5.2", 880, 2150, 4300, 700, 52000, 150, 60),
-        ("GLM-5.1", 880, 2150, 4300, 700, 52000, 150, 60),
-        ("Kimi K3", 110, 250, 490, 1050, 76500, 300, 15),
-        ("Kimi K2.7 Code", 1350, 3380, 6750, 870, 55000, 200, 60),
-        ("Kimi K2.6", 1150, 2880, 5750, 870, 55000, 200, 60),
-        ("MiMo-V2.5", 30100, 75200, 150400, 830, 71500, 295, 60),
-        ("MiMo-V2.5-Pro", 3250, 8150, 16300, 790, 86000, 305, 15),
-        ("MiniMax M3", 3200, 8000, 16000, 510, 56000, 190, 60),
-        ("MiniMax M2.7", 3400, 8500, 17000, 300, 55000, 125, 60),
-        ("Qwen3.8 Max", 160, 400, 810, 420, 66000, 200, 15),
-        ("Qwen3.7 Max", 340, 840, 1690, 420, 66000, 200, 60),
-        ("Qwen3.7 Plus", 4300, 10800, 21600, 500, 57000, 190, 60),
-        ("Qwen3.6 Plus", 3300, 8200, 16300, 500, 57000, 190, 60),
-        ("DeepSeek V4 Pro", 1050, 2600, 5200, 750, 82000, 290, 15),
-        ("DeepSeek V4 Flash", 7600, 18900, 37800, 410, 71300, 310, 30),
-        ("Hy3", 4300, 10750, 21500, 830, 71500, 295, 60),
-    ]
-    opencode_go_peak_prices = {
-        "Grok 4.5": (2.00, 0.30, 6.00),
-        "GPT-5.6 Luna": (0.20, 0.02, 1.20),
-        "GLM-5.3": (1.40, 0.26, 4.40),
-        "GLM-5.2": (1.40, 0.26, 4.40),
-        "GLM-5.1": (1.40, 0.26, 4.40),
-        "Kimi K3": (3.00, 0.30, 15.00),
-        "Kimi K2.7 Code": (0.95, 0.19, 4.00),
-        "Kimi K2.6": (0.95, 0.16, 4.00),
-        "MiMo-V2.5": (0.14, 0.0028, 0.28),
-        "MiMo-V2.5-Pro": (0.435, 0.003625, 0.87),
-        "MiniMax M3": (0.30, 0.06, 1.20),
-        "MiniMax M2.7": (0.30, 0.06, 1.20),
-        "Qwen3.8 Max": (2.00, 0.25, 6.00),
-        "Qwen3.7 Max": (2.50, 0.50, 7.50),
-        "Qwen3.7 Plus": (0.40, 0.04, 1.60),
-        "Qwen3.6 Plus": (0.50, 0.05, 3.00),
-        "DeepSeek V4 Pro": (1.32, 0.044, 3.96),
-        "DeepSeek V4 Flash": (0.44, 0.014, 1.32),
-        "Hy3": (0.14, 0.035, 0.58),
-    }
-    for model, limit_p5, limit_wk, limit_mo, fresh_input, cached_input, output, usage_budget in opencode_go_estimates:
-        input_price, cached_price, output_price = opencode_go_peak_prices[model]
+    # OpenCode Go: one $10 plan with one shared allowance. The lineup, the
+    # published request estimates and the plan's own per-token rates live in
+    # data/opencode_go_models.json, so no provider number is repeated in code.
+    opencode_source = load_opencode_go_models()
+    for model in opencode_source["models"]:
+        requests_per_5h = model["requests_per_5h"]
+        # The 5-hour limit is 20% of the monthly allowance and the weekly limit
+        # is 50%, so both follow from the published 5-hour estimate.
         subscriptions.append({
-            "name": f"OpenCode Go ({model})",
-            "model": model,
+            "name": f"OpenCode Go ({model['model']})",
+            "model": model["model"],
             "cost": 10.00,
-            "limit_per_5h": limit_p5,
-            "limit_weekly": limit_wk,
-            "limit_monthly": limit_mo,
+            "limit_per_5h": requests_per_5h,
+            "limit_weekly": int(requests_per_5h * 2.5),
+            "limit_monthly": requests_per_5h * 5,
             "usage_limit_per_5h_usd": 12.00,
             "usage_limit_weekly_usd": 30.00,
             "usage_limit_monthly_usd": 60.00,
-            "usage_budget_usd": usage_budget,
-            "benchmark_fresh_input_tokens": fresh_input,
-            "benchmark_cached_input_tokens": cached_input,
-            "benchmark_output_tokens": output,
-            "worst_case_input_price_per_million": input_price,
-            "worst_case_cached_price_per_million": cached_price,
-            "worst_case_output_price_per_million": output_price,
+            "usage_budget_usd": model["monthly_usd"],
+            "worst_case_input_price_per_million": model["input"],
+            "worst_case_cached_price_per_million": model["cache_read"],
+            "worst_case_output_price_per_million": model["output"],
             "quota_basis": "published_model_estimate",
             "estimate": True,
-            "source": "https://opencode.ai/docs/go/",
-            "notes": "Official model-specific typical-use request estimate; counts vary by model and token profile",
+            "source": opencode_source["source"],
+            "notes": "Console estimate of model requests per 5 hours; billed at the plan's own per-token rates",
         })
 
     # Synthetic: three subscription tiers (Go $9/mo, Standard $30/mo, Big $90/mo).

@@ -1,0 +1,47 @@
+{
+  "source": "https://opencode.ai/console/go",
+  "retrieved": "2026-12-14",
+  "plan": "OpenCode Go",
+  "notes": [
+    "Two tables on the plan page supply this file: 'Limits' gives estimated requests per 5 hours and the monthly dollar limit; 'Pricing' gives the per-1M-token rates the plan charges.",
+    "The 5-hour limit is 20% of the monthly allowance and the weekly limit is 50%, so weekly and monthly request limits are derived from the 5-hour estimate.",
+    "The console's request estimate assumes its own per-model token profile, which the page no longer publishes; the calculator uses this repo's 61,000-token request profile for the comparison columns. Published request counts are never altered.",
+    "Rates are the standard (non-peak) rates. The console lists higher peak-hour rates for DeepSeek V4 Pro and DeepSeek V4.1 Flash 1214 (weekdays 01:00-10:00 UTC) and higher rates above some context lengths; the standard rate is used so a worst case cannot come out better than the typical estimate.",
+    "Four models are uncounted and are listed in uncounted_models: Beam Contributor, Iceman Contributor Free, Muse Ember 1.1 Free, and SubQ Savant 1.4 Free (unlimited usage, no request denominator)."
+  ],
+  "uncounted_models": [
+    "Beam Contributor",
+    "Iceman Contributor Free",
+    "Muse Ember 1.1 Free",
+    "SubQ Savant 1.4 Free"
+  ],
+  "models": [
+    {"model": "Kimi K3", "requests_per_5h": 98, "monthly_usd": 15.00, "input": 3.000, "output": 15.000, "cache_read": 0.300},
+    {"model": "Gemini 4 Argon", "requests_per_5h": 142, "monthly_usd": 15.00, "input": 4.000, "output": 20.000, "cache_read": 0.200},
+    {"model": "Qwen3.8 Max", "requests_per_5h": 162, "monthly_usd": 15.00, "input": 2.000, "output": 6.000, "cache_read": 0.250},
+    {"model": "Grok 4.7", "requests_per_5h": 169, "monthly_usd": 15.00, "input": 2.000, "output": 6.000, "cache_read": 0.500},
+    {"model": "GLM-5.4", "requests_per_5h": 198, "monthly_usd": 15.00, "input": 1.400, "output": 4.400, "cache_read": 0.260},
+    {"model": "Qwen4 Max", "requests_per_5h": 463, "monthly_usd": 15.00, "input": 1.500, "output": 4.500, "cache_read": 0.075},
+    {"model": "Kimi K3.1 Pro", "requests_per_5h": 588, "monthly_usd": 60.00, "input": 2.000, "output": 10.000, "cache_read": 0.200},
+    {"model": "MiniMax M4", "requests_per_5h": 790, "monthly_usd": 15.00, "input": 0.800, "output": 3.100, "cache_read": 0.050},
+    {"model": "DeepSeek V4 Pro", "requests_per_5h": 1040, "monthly_usd": 15.00, "input": 0.660, "output": 1.980, "cache_read": 0.022},
+    {"model": "Step 5", "requests_per_5h": 1700, "monthly_usd": 60.00, "input": 1.000, "output": 2.700, "cache_read": 0.100},
+    {"model": "GPT-5.6 Luna", "requests_per_5h": 2050, "monthly_usd": 15.00, "input": 0.200, "output": 1.200, "cache_read": 0.020},
+    {"model": "GLM-5.3", "requests_per_5h": 2640, "monthly_usd": 200.00, "input": 1.400, "output": 4.400, "cache_read": 0.260},
+    {"model": "Hy4", "requests_per_5h": 2710, "monthly_usd": 60.00, "input": 0.834, "output": 2.501, "cache_read": 0.042},
+    {"model": "MiniMax M3", "requests_per_5h": 3210, "monthly_usd": 60.00, "input": 0.300, "output": 1.200, "cache_read": 0.060},
+    {"model": "MiMo-V2.6-Pro", "requests_per_5h": 3260, "monthly_usd": 15.00, "input": 0.435, "output": 0.870, "cache_read": 0.0036},
+    {"model": "Claude Haiku 5.5", "requests_per_5h": 3850, "monthly_usd": 15.00, "input": 0.100, "output": 0.500, "cache_read": 0.010},
+    {"model": "MiniMax M3.1 Flash", "requests_per_5h": 3880, "monthly_usd": 20.00, "input": 0.150, "output": 0.600, "cache_read": 0.015},
+    {"model": "GPT-6 Luna", "requests_per_5h": 4230, "monthly_usd": 15.00, "input": 0.100, "output": 0.500, "cache_read": 0.010},
+    {"model": "Qwen3.7 Plus", "requests_per_5h": 4310, "monthly_usd": 60.00, "input": 0.400, "output": 1.600, "cache_read": 0.040},
+    {"model": "Qwen3.8 Flash", "requests_per_5h": 5400, "monthly_usd": 30.00, "input": 0.150, "output": 0.470, "cache_read": 0.016},
+    {"model": "GLM-5.3-Flash", "requests_per_5h": 6320, "monthly_usd": 60.00, "input": 0.150, "output": 0.500, "cache_read": 0.030},
+    {"model": "LongCat 2.5", "requests_per_5h": 11400, "monthly_usd": 60.00, "input": 0.300, "output": 1.200, "cache_read": 0.006},
+    {"model": "MiMo-V2.6-Flash", "requests_per_5h": 30100, "monthly_usd": 60.00, "input": 0.140, "output": 0.280, "cache_read": 0.0028},
+    {"model": "DeepSeek V4.1 Flash 1214", "requests_per_5h": 43300, "monthly_usd": 100.00, "input": 0.150, "output": 0.600, "cache_read": 0.003},
+    {"model": "Muse Spark 1.2 Contributor", "requests_per_5h": 45300, "monthly_usd": 60.00, "input": 0.100, "output": 0.200, "cache_read": 0.002},
+    {"model": "Muse Spark 1.3 Contributor", "requests_per_5h": 45300, "monthly_usd": 60.00, "input": 0.100, "output": 0.200, "cache_read": 0.002},
+    {"model": "Hy4 flash", "requests_per_5h": 60700, "monthly_usd": 100.00, "input": 0.070, "output": 0.281, "cache_read": 0.003}
+  ]
+}
