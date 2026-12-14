@@ -1146,6 +1146,29 @@
       });
   }
 
+  /* The legend states the tier floors and the request size. They come from the
+     payload so the page cannot drift from data/assumptions.json. */
+  function fillLegend() {
+    var order = ['frontier', 'strong', 'capable'];
+    var tiers = order.map(function (name) { return DATA.tiers[name]; });
+    var text = function (key, suffix) {
+      return tiers.map(function (tier) {
+        return tier[key] === null ? null : tier[key] + (suffix || '');
+      }).filter(Boolean).join(' / ');
+    };
+    var set = function (id, value) {
+      var node = document.getElementById(id);
+      if (node && value) node.textContent = value;
+    };
+    set('legend-index', text('coding_index'));
+    set('legend-swe', text('swe_verified', '%'));
+    set('legend-terminal', text('terminal_bench', '%'));
+    set('legend-flash-price',
+        DATA.flash.max_output_price_per_million.toFixed(2));
+    set('legend-request-tokens',
+        DATA.benchmarkRequestTokens.toLocaleString('en-US'));
+  }
+
   function fillAssumptions() {
     var list = document.getElementById('assumption-list');
     list.innerHTML = DATA.assumptions.map(function (line) {
@@ -1157,6 +1180,7 @@
 
   function init() {
     cacheElements();
+    fillLegend();
     readHash();
     // A shared link can name a model that the data no longer has; drop it so
     // the pickers and the filter cannot disagree.

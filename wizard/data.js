@@ -9,9 +9,26 @@ window.WIZARD_DATA = {
   "Prices are standard month-to-month list prices, in USD, before tax."
  ],
  "tiers": {
-  "frontier": 74,
-  "strong": 63,
-  "capable": 50
+  "frontier": {
+   "coding_index": 74,
+   "swe_verified": 95,
+   "terminal_bench": 60
+  },
+  "strong": {
+   "coding_index": 63,
+   "swe_verified": 85,
+   "terminal_bench": null
+  },
+  "capable": {
+   "coding_index": 50,
+   "swe_verified": 75,
+   "terminal_bench": null
+  }
+ },
+ "flash": {
+  "max_output_price_per_million": 1.5,
+  "min_coding_index": 60,
+  "min_swe_verified": 85
  },
  "families": [
   {

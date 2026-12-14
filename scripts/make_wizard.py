@@ -22,9 +22,6 @@ from make_reports import (
     BENCH_OUTPUT_TOKENS,
     DAYS_PER_WEEK,
     HOURS_PER_WORKDAY,
-    TIER_CAPABLE,
-    TIER_FRONTIER,
-    TIER_STRONG,
     ROOT_DIR,
     WORKING_DAYS_PER_MONTH,
     bench_primary_score,
@@ -42,31 +39,6 @@ GENERATED_AGAINST = "subscription_vs_api_comparison.csv"
 
 TIER_RANK = {"frontier": 4, "strong": 3, "capable": 2, "budget": 1, "unranked": 0}
 
-# Ordered: first match wins. Keys match norm_model() output (lowercase alnum).
-FAMILY_RULES = [
-    (r"^claude", "claude", "Anthropic Claude"),
-    (r"^copilot", "openai", "OpenAI GPT"),
-    (r"^gpt", "openai", "OpenAI GPT"),
-    (r"^gemma", "google", "Google"),
-    (r"^gemini", "google", "Google"),
-    (r"^grok", "xai", "xAI Grok"),
-    (r"^kimi", "kimi", "Kimi"),
-    (r"^glm", "glm", "Z.ai GLM"),
-    (r"^deepseek", "deepseek", "DeepSeek"),
-    (r"^qwen", "qwen", "Qwen"),
-    (r"^minimax", "minimax", "MiniMax"),
-    (r"^mimo", "mimo", "Xiaomi MiMo"),
-    (r"^hy\d", "hunyuan", "Tencent Hunyuan"),
-    (r"nemotron", "nvidia", "NVIDIA Nemotron"),
-    (r"^llama", "llama", "Meta Llama"),
-    (r"^step", "stepfun", "StepFun"),
-    (r"^seed", "bytedance", "ByteDance Seed"),
-    (r"^apertus", "apertus", "Apertus"),
-    (r"^brick", "brick", "Brick"),
-    (r"^mistral", "mistral", "Mistral"),
-    (r"^longcat", "longcat", "Meituan LongCat"),
-    (r"^muse", "meta", "Meta Muse"),
-]
 
 def family_of(model_name):
     """Model family from data/models.json, falling back to 'Other'."""
@@ -314,6 +286,16 @@ def model_catalog(plans):
     ))
 
 
+def _tier_payload(tier_name):
+    """The three floors of one tier, as data/assumptions.json states them."""
+    tier = catalog.assumptions()["coding_tiers"][tier_name]
+    return {
+        "coding_index": tier["coding_index"],
+        "swe_verified": tier["swe_verified"],
+        "terminal_bench": tier["terminal_bench"],
+    }
+
+
 def build_payload():
     rows = load_rows()
     _bench_rows, bench_by_key = load_model_benchmarks()
@@ -331,8 +313,14 @@ def build_payload():
             f"per day, {WORKING_DAYS_PER_MONTH / DAYS_PER_WEEK:.1f} working weeks per month.",
             "Prices are standard month-to-month list prices, in USD, before tax.",
         ],
-        "tiers": {"frontier": TIER_FRONTIER[0], "strong": TIER_STRONG[0],
-                  "capable": TIER_CAPABLE[0]},
+        "tiers": {
+            "frontier": _tier_payload("frontier"),
+            "strong": _tier_payload("strong"),
+            "capable": _tier_payload("capable"),
+        },
+        "flash": {key: value for key, value
+                  in catalog.assumptions()["flash_model"].items()
+                  if not key.startswith("_")},
         "families": family_catalog(plans),
         "models": model_catalog(plans),
         "plans": sorted(plans.values(), key=lambda p: p["name"].lower()),

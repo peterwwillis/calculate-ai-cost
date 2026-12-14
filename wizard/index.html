@@ -64,14 +64,17 @@
     <fieldset class="step">
       <legend><span class="stepno">4</span> How strong must the model be?</legend>
       <p class="hint">A model reaches a tier on any one of these measures:
-        coding index &ge; 74 / 63 / 50, SWE-bench Verified &ge; 95% / 85% / 75%,
-        or Terminal-Bench &ge; 60%. The chosen tier is a floor: weaker models
-        are ignored, including when working out capacity and value.</p>
+        coding index &ge; <span id="legend-index">74 / 63 / 50</span>,
+        SWE-bench Verified &ge; <span id="legend-swe">95% / 85% / 75%</span>,
+        or Terminal-Bench &ge; <span id="legend-terminal">60%</span>.
+        The chosen tier is a floor: weaker models are ignored, including when
+        working out capacity and value.</p>
       <div class="chips" id="strength-chips"></div>
       <label class="toggle">
         <input type="checkbox" id="flash-only">
         <span>Needs a <b>strong</b> flash model
-          <em>Cheap output (&le; $1.50/Mtok) that also reaches the strong tier.
+          <em>Cheap output (&le; $<span id="legend-flash-price">1.50</span>/Mtok)
+          that also reaches the strong tier.
           This one re-sorts the list on purpose: a plan whose big allowance
           comes from a cheap weak model loses that allowance, so its requests
           per dollar falls.</em></span>
@@ -81,8 +84,9 @@
     <fieldset class="step">
       <legend><span class="stepno">5</span> How much work per month?</legend>
       <p class="hint">Minimum benchmark requests per month. One request is
-        61,000 tokens. Capacity is the allowance of a single model that meets
-        your model picks, or of a shared plan quota.</p>
+        <span id="legend-request-tokens">61,000</span> tokens. Capacity is the
+        allowance of a single model that meets your model picks, or of a shared
+        plan quota.</p>
       <div class="chips" id="capacity-chips"></div>
       <label class="toggle">
         <input type="checkbox" id="published-only">
