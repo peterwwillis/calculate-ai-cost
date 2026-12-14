@@ -48,3 +48,15 @@ MiniMax M3.1 Flash,50.9,,,0.60,,A,Vibe Coding Index #72,On Ollama Cloud and Mini
 MiMo-V2.6-Pro,55.9,,,0.87,,A,Vibe Coding Index #57,Current Xiaomi MiMo generation (V2.5 retired 2026-11-24)
 MiMo-V2.6-Flash,46.6,,,0.28,,A,Vibe Coding Index #80,Current Xiaomi MiMo flash generation
 Nemotron 3 Super,,,,,,C,Lineage estimate below Nemotron 3 Ultra (index 45.0; SWE-bench Vals 69.0),Same estimate as the NVFP4 listing; on Ollama Cloud
+Gemma 4 31B,21.9,,,0.34,,A,Vibe Coding Index #99,On Regolo token plans
+Step 5,,,,,,D,No independent coding benchmark found,StepFun flagship agentic model (step-5; 1M context; vendor lists coding)
+Step 5 Preview,,,,,,D,No independent coding benchmark found,StepFun flagship (step-5-preview)
+Step 3.7 Flash,,,,,,D,No independent coding benchmark found,StepFun multimodal reasoning model
+Llama 3.1 70B,,,,,,D,No coding benchmark in the Dec 2026 index,Awan LLM "large models" pool; pre-agentic-generation model
+Llama 3.1 8B,,,,,,D,No coding benchmark in the Dec 2026 index,Awan LLM "small models" pool
+Apertus 70B,,,,,,D,No coding benchmark found,On Regolo token plans
+Brick v1 Beta,,,,,,D,No coding benchmark found,On Regolo token plans
+GPT-OSS 20B,,,,,,D,No coding benchmark found,On Regolo token plans
+Mistral Small 4 119B,,,,,,D,No coding benchmark found,On Regolo token plans
+Qwen3.5 122B,,,,,,D,No coding benchmark found,On Regolo token plans
+Qwen3.5 9B,,,,,,D,No coding benchmark found,On Regolo token plans

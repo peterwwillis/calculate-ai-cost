@@ -136,6 +136,23 @@ Kimi K2.7 Code $0.35.
 - Featherless: <https://featherless.ai/models> (browser-retrieved
   2026-12-13): 55k+ open-weight catalog; the $25 Chat tier is the consumer
   tier (small models, 32K context, 4 concurrent units)
+- Regolo full model list (supplied by the user 2026-12-13 from
+  <https://regolo.ai/pricing/#token-multipliers>): 12 models included on
+  Core/Boost/Pro/Scale - apertus-70b, brick-v1-beta, deepseek-v4.1-flash,
+  gemma4-31b, glm5.2, glm5.3, gpt-oss-120b, gpt-oss-20b,
+  mistral-small-4-119b, qwen3.5-122b, qwen3.5-9b, qwen3.8-27b. Scored ones:
+  Qwen3.8-27B (72.2), GLM-5.3 (65.7), GLM-5.2 (59.7), DeepSeek V4.1 Flash
+  (50.3), gpt-oss-120b, Gemma 4 31B (21.9)
+- Awan LLM: <https://www.awanllm.com/models> (retrieved 2026-12-13) - the
+  small pool is Llama 3.1 8B class, the large pool is Llama 3.1 70B. Older
+  generation, so Awan's very large request quotas buy little coding
+  capability
+- StepFun Token Plan lineup: <https://platform.stepfun.ai/docs/en/guides/models/overview>
+  (retrieved 2026-12-13) - Step 5 (step-5, 1M context agentic flagship),
+  Step 5 Preview, Step 3.7 Flash. No independent coding benchmark yet
+- Standard Compute (user finding 2026-12-13): metered at API list prices with
+  no subscription discount, so it is a pay-as-you-go wallet rather than a
+  discounted coding plan
 
 Caveat: Aider polyglot mirrors are stale in December 2026 (still led by GPT-5
 from Aug 2025), so they were not used. Benchmark scores say nothing about
