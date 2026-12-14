@@ -144,6 +144,62 @@ def benchmark_by_key():
     return {norm(row["model"]): row for row in benchmark_rows()}
 
 
+def plans():
+    """Every subscription plan (see data/plans.json)."""
+    return load_json("plans.json")["plans"]
+
+
+def plan(plan_id):
+    """Plan record by id."""
+    for item in plans():
+        if item["id"] == plan_id:
+            return item
+    raise KeyError(f"unknown plan id: {plan_id}")
+
+
+def plan_rows():
+    """Every plan row, with the plan's shared values merged in.
+
+    A plan states the things you buy (cost, provider, source, notes); a row
+    states one published quota. The result is one dict per row, ready for the
+    calculator: plan-level values first, then the row's own overrides.
+    """
+    structural = {"id", "name", "provider", "rows", "lineup", "lineup_basis",
+                  "lineup_complete", "lineup_uncounted", "retrieved"}
+    out = []
+    for item in plans():
+        shared = {key: value for key, value in item.items()
+                  if key not in structural and value is not None}
+        for row in item["rows"]:
+            merged = dict(shared)
+            merged.update(row)
+            merged["name"] = row.get("solution") or item["name"]
+            merged["plan_id"] = item["id"]
+            merged["provider"] = item["provider"]
+            if row.get("model_id"):
+                merged["model"] = model(row["model_id"])["name"]
+            else:
+                merged["model"] = ""
+            if row.get("notes_extra"):
+                merged["notes"] = " ".join(
+                    part for part in (merged.get("notes"), row["notes_extra"]) if part)
+            out.append(merged)
+    return out
+
+
+def api_offers():
+    """Hand-maintained API offers, priced per million tokens."""
+    return load_json("plans.json")["api_offers"]
+
+
+def api_offer(name):
+    """Hand-maintained API offer by display name, or None."""
+    for item in api_offers():
+        if item["name"] == name:
+            return item
+    return None
+
+
 def provider_of(name):
     """Provider label for a product name.
 

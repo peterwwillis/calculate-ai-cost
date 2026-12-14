@@ -2101,7 +2101,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "ChatGPT Go",
-   "provider": "ChatGPT",
+   "provider": "OpenAI",
    "cost": 8.0,
    "estimate": false,
    "quotaBasis": "variable_usage",
@@ -2148,7 +2148,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "ChatGPT Plus",
-   "provider": "ChatGPT",
+   "provider": "OpenAI",
    "cost": 20.0,
    "estimate": true,
    "quotaBasis": "published_range_lower_bound",
@@ -2300,7 +2300,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "ChatGPT Pro $100",
-   "provider": "ChatGPT",
+   "provider": "OpenAI",
    "cost": 100.0,
    "estimate": true,
    "quotaBasis": "published_range_lower_bound",
@@ -2452,7 +2452,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "ChatGPT Pro $200",
-   "provider": "ChatGPT",
+   "provider": "OpenAI",
    "cost": 200.0,
    "estimate": true,
    "quotaBasis": "published_range_lower_bound",
@@ -2604,7 +2604,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Claude Free",
-   "provider": "Claude",
+   "provider": "Anthropic",
    "cost": 0.0,
    "estimate": false,
    "quotaBasis": "variable_usage",
@@ -2633,7 +2633,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Claude Max 20x",
-   "provider": "Claude",
+   "provider": "Anthropic",
    "cost": 200.0,
    "estimate": false,
    "quotaBasis": "variable_usage",
@@ -2662,7 +2662,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Claude Max 5x",
-   "provider": "Claude",
+   "provider": "Anthropic",
    "cost": 100.0,
    "estimate": false,
    "quotaBasis": "variable_usage",
@@ -2691,7 +2691,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Claude Pro",
-   "provider": "Claude",
+   "provider": "Anthropic",
    "cost": 20.0,
    "estimate": false,
    "quotaBasis": "variable_usage",

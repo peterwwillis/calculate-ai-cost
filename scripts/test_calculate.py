@@ -1,5 +1,6 @@
 import unittest
 
+import catalog
 from calculate import _subscription_result, calculate_api_cost_per_request, get_subscriptions
 
 
@@ -100,16 +101,12 @@ class SubscriptionDataTests(unittest.TestCase):
         self.assertAlmostEqual(rate("LongCat 2.5", "worst_case_cached_price_per_million"), 0.006)
 
     def test_opencode_lineup_comes_from_the_data_file(self):
-        import json, os
-        from calculate import OPENCODE_GO_FILE
-        with open(OPENCODE_GO_FILE, encoding="utf-8") as handle:
-            source = json.load(handle)
-        from_file = {entry["model"] for entry in source["models"]}
-        from_calc = {sub["model"] for sub in get_subscriptions()
-                     if sub["name"].startswith("OpenCode Go (")}
-        self.assertEqual(from_file, from_calc)
-        self.assertGreaterEqual(len(source["uncounted_models"]), 1)
-        self.assertEqual(4, len(source["uncounted_models"]))
+        plan = catalog.plan("opencode-go")
+        row_models = {row["model_id"] for row in plan["rows"]}
+        self.assertEqual(len(plan["rows"]), 27)
+        self.assertEqual(row_models, set(plan["lineup"]))
+        self.assertEqual(len(plan["lineup_uncounted"]), 4)
+        self.assertEqual(plan["retrieved"], "2026-12-14")
 
     def test_kimi_tracks_shared_membership_credits(self):
         self.assertEqual(self.subscriptions["Kimi Moderato"]["credits_monthly"], 60)

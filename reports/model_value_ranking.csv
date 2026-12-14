@@ -1,20 +1,20 @@
 Model,Rank in Model,Type,Offering,Monthly Cost ($),Cost per Request ($),Best for Model
-deepseek-ai/DeepSeek-V4.1-Flash-1017,1,API,DeepSeek: DeepSeek V4.1 Flash 1017 (batch),,0.000612,yes
-deepseek-ai/DeepSeek-V4.1-Flash-1017,2,Subscription,Synthetic Big (DeepSeek-V4.1-Flash-1017),90.00,0.000677,
-deepseek-ai/DeepSeek-V4.1-Flash-1017,3,Subscription,Synthetic Standard (DeepSeek-V4.1-Flash-1017),30.00,0.000677,
-deepseek-ai/DeepSeek-V4.1-Flash-1017,4,Subscription,Synthetic Go (DeepSeek-V4.1-Flash-1017),9.00,0.000677,
-deepseek-ai/DeepSeek-V4.1-Flash-1017,5,API,DeepSeek: DeepSeek V4.1 Flash 1017,,0.000783,
+DeepSeek V4.1 Flash-1017,1,API,DeepSeek: DeepSeek V4.1 Flash 1017 (batch),,0.000612,yes
+DeepSeek V4.1 Flash-1017,2,Subscription,Synthetic Big (DeepSeek-V4.1-Flash-1017),90.00,0.000677,
+DeepSeek V4.1 Flash-1017,3,Subscription,Synthetic Standard (DeepSeek-V4.1-Flash-1017),30.00,0.000677,
+DeepSeek V4.1 Flash-1017,4,Subscription,Synthetic Go (DeepSeek-V4.1-Flash-1017),9.00,0.000677,
+DeepSeek V4.1 Flash-1017,5,API,DeepSeek: DeepSeek V4.1 Flash 1017,,0.000783,
 GLM-5.3-Flash,1,Subscription,OpenCode Go (GLM-5.3-Flash),10.00,0.000316,yes
 GLM-5.3-Flash,2,API,Z.ai: GLM 5.3 Flash (batch),,0.000734,
 GLM-5.3-Flash,3,Subscription,Synthetic Big (GLM-5.3-Flash),90.00,0.001800,
 GLM-5.3-Flash,4,Subscription,Synthetic Standard (GLM-5.3-Flash),30.00,0.001800,
 GLM-5.3-Flash,5,Subscription,Synthetic Go (GLM-5.3-Flash),9.00,0.001800,
 GLM-5.3-Flash,6,API,Z.ai: GLM 5.3 Flash,,0.001926,
-deepseek-ai/DeepSeek-V4.1-Flash,1,Subscription,Synthetic Big (DeepSeek-V4.1-Flash),90.00,0.000677,yes
-deepseek-ai/DeepSeek-V4.1-Flash,2,Subscription,Synthetic Standard (DeepSeek-V4.1-Flash),30.00,0.000677,
-deepseek-ai/DeepSeek-V4.1-Flash,3,Subscription,Synthetic Go (DeepSeek-V4.1-Flash),9.00,0.000677,
-deepseek-ai/DeepSeek-V4.1-Flash,4,API,DeepSeek: DeepSeek V4.1 Flash (batch),,0.000804,
-deepseek-ai/DeepSeek-V4.1-Flash,5,API,DeepSeek: DeepSeek V4.1 Flash,,0.001848,
+DeepSeek V4.1 Flash,1,Subscription,Synthetic Big (DeepSeek-V4.1-Flash),90.00,0.000677,yes
+DeepSeek V4.1 Flash,2,Subscription,Synthetic Standard (DeepSeek-V4.1-Flash),30.00,0.000677,
+DeepSeek V4.1 Flash,3,Subscription,Synthetic Go (DeepSeek-V4.1-Flash),9.00,0.000677,
+DeepSeek V4.1 Flash,4,API,DeepSeek: DeepSeek V4.1 Flash (batch),,0.000804,
+DeepSeek V4.1 Flash,5,API,DeepSeek: DeepSeek V4.1 Flash,,0.001848,
 Claude Haiku 5.5,1,Subscription,OpenCode Go (Claude Haiku 5.5),10.00,0.000519,yes
 Claude Haiku 5.5,2,API,Anthropic: Claude Haiku 5.5 (batch),,0.000955,
 Claude Haiku 5.5,3,API,Anthropic: Claude Haiku 5.5,,0.001910,
@@ -23,11 +23,11 @@ GPT-6 Luna,2,API,OpenAI: GPT-6 Luna (batch),,0.000955,
 GPT-6 Luna,3,API,OpenAI: GPT-6 Luna,,0.001910,
 Hy4 flash,1,Subscription,OpenCode Go (Hy4 flash),10.00,0.000033,yes
 Hy4 flash,2,API,Tencent: Hy4 flash,,0.001064,
-openai/gpt-oss-120b,1,Subscription,Synthetic Big (gpt-oss-120b),90.00,0.000250,yes
-openai/gpt-oss-120b,2,Subscription,Synthetic Standard (gpt-oss-120b),30.00,0.000250,
-openai/gpt-oss-120b,3,Subscription,Synthetic Go (gpt-oss-120b),9.00,0.000250,
-openai/gpt-oss-120b,4,API,OpenAI: gpt-oss-120b (batch),,0.001157,
-openai/gpt-oss-120b,5,API,OpenAI: gpt-oss-120b,,0.003465,
+gpt-oss-120b,1,Subscription,Synthetic Big (gpt-oss-120b),90.00,0.000250,yes
+gpt-oss-120b,2,Subscription,Synthetic Standard (gpt-oss-120b),30.00,0.000250,
+gpt-oss-120b,3,Subscription,Synthetic Go (gpt-oss-120b),9.00,0.000250,
+gpt-oss-120b,4,API,OpenAI: gpt-oss-120b (batch),,0.001157,
+gpt-oss-120b,5,API,OpenAI: gpt-oss-120b,,0.003465,
 Muse Spark 1.2 Contributor,1,Subscription,OpenCode Go (Muse Spark 1.2 Contributor),10.00,0.000044,yes
 Muse Spark 1.2 Contributor,2,API,Meta: Muse Spark 1.2 Contributor,,0.001202,
 Muse Spark 1.3 Contributor,1,Subscription,OpenCode Go (Muse Spark 1.3 Contributor),10.00,0.000044,yes
@@ -37,10 +37,10 @@ MiMo-V2.6-Flash,2,API,Xiaomi: MiMo-V2.6-Flash,,0.001683,
 GPT-5.6 Luna,1,Subscription,OpenCode Go (GPT-5.6 Luna),10.00,0.000976,yes
 GPT-5.6 Luna,2,API,OpenAI: GPT-5.6 Luna (batch),,0.002010,
 GPT-5.6 Luna,3,API,OpenAI: GPT-5.6 Luna,,0.004020,
-zai-org/GLM-4.7-Flash,1,Subscription,Synthetic Big (GLM-4.7-Flash),90.00,0.000250,yes
-zai-org/GLM-4.7-Flash,2,Subscription,Synthetic Standard (GLM-4.7-Flash),30.00,0.000250,
-zai-org/GLM-4.7-Flash,3,Subscription,Synthetic Go (GLM-4.7-Flash),9.00,0.000250,
-zai-org/GLM-4.7-Flash,4,API,Z.ai: GLM 4.7 Flash,,0.002487,
+GLM-4.7-Flash,1,Subscription,Synthetic Big (GLM-4.7-Flash),90.00,0.000250,yes
+GLM-4.7-Flash,2,Subscription,Synthetic Standard (GLM-4.7-Flash),30.00,0.000250,
+GLM-4.7-Flash,3,Subscription,Synthetic Go (GLM-4.7-Flash),9.00,0.000250,
+GLM-4.7-Flash,4,API,Z.ai: GLM 4.7 Flash,,0.002487,
 Qwen3.8 Flash,1,Subscription,OpenCode Go (Qwen3.8 Flash),10.00,0.000370,yes
 Qwen3.8 Flash,2,API,Qwen: Qwen3.8 Flash,,0.002636,
 MiniMax M3.1 Flash,1,Subscription,OpenCode Go (MiniMax M3.1 Flash),10.00,0.000515,yes
@@ -53,11 +53,11 @@ Qwen3.7 Plus,3,API,Qwen: Qwen3.7 Plus (batch),,0.008855,
 MiniMax M3,1,Subscription,OpenCode Go (MiniMax M3),10.00,0.000623,yes
 MiniMax M3,2,API,MiniMax: MiniMax M3 (batch),,0.005181,
 MiniMax M3,3,API,MiniMax: MiniMax M3,,0.006960,
-Qwen/Qwen3.8-27B,1,Subscription,Synthetic Big (Qwen3.8-27B),90.00,0.004679,yes
-Qwen/Qwen3.8-27B,2,Subscription,Synthetic Standard (Qwen3.8-27B),30.00,0.004679,
-Qwen/Qwen3.8-27B,3,Subscription,Synthetic Go (Qwen3.8-27B),9.00,0.004680,
-Qwen/Qwen3.8-27B,4,API,Qwen: Qwen3.8 27B (batch),,0.005480,
-Qwen/Qwen3.8-27B,5,API,Qwen: Qwen3.8 27B,,0.005509,
+Qwen3.8-27B,1,Subscription,Synthetic Big (Qwen3.8-27B),90.00,0.004679,yes
+Qwen3.8-27B,2,Subscription,Synthetic Standard (Qwen3.8-27B),30.00,0.004679,
+Qwen3.8-27B,3,Subscription,Synthetic Go (Qwen3.8-27B),9.00,0.004680,
+Qwen3.8-27B,4,API,Qwen: Qwen3.8 27B (batch),,0.005480,
+Qwen3.8-27B,5,API,Qwen: Qwen3.8 27B,,0.005509,
 GLM-5.3,1,Subscription,OpenCode Go (GLM-5.3),10.00,0.000758,yes
 GLM-5.3,2,Subscription,Z.ai Max (GLM-5.3 benchmark),160.00,0.004489,
 GLM-5.3,3,Subscription,Z.ai Pro (GLM-5.3 benchmark),72.00,0.004713,
@@ -74,9 +74,11 @@ GPT-5.4-mini,2,API,OpenAI: GPT-5.4 Mini (batch),,0.007538,
 GPT-5.4-mini,3,Subscription,"ChatGPT Pro $100 (GPT-5.4-mini, 5x)",100.00,0.009470,
 GPT-5.4-mini,4,Subscription,ChatGPT Plus (GPT-5.4-mini),20.00,0.009470,
 GPT-5.4-mini,5,API,OpenAI: GPT-5.4 Mini,,0.015075,
-GPT-6.1 Terra,1,API,OpenAI: GPT-6.1 Terra (batch),,0.008275,yes
-GPT-6.1 Terra,2,Subscription,ChatGPT Plus (GPT-6.1 Terra),20.00,0.016234,
-GPT-6.1 Terra,3,API,OpenAI: GPT-6.1 Terra,,0.016550,
+GPT-6.1 Terra,1,Subscription,ChatGPT Pro ($100) (GPT-6.1 Terra),100.00,,yes
+GPT-6.1 Terra,2,Subscription,ChatGPT Pro ($200) (GPT-6.1 Terra),200.00,,
+GPT-6.1 Terra,3,API,OpenAI: GPT-6.1 Terra (batch),,0.008275,
+GPT-6.1 Terra,4,Subscription,ChatGPT Plus (GPT-6.1 Terra),20.00,0.016234,
+GPT-6.1 Terra,5,API,OpenAI: GPT-6.1 Terra,,0.016550,
 DeepSeek V4 Pro,1,Subscription,OpenCode Go (DeepSeek V4 Pro),10.00,0.001923,yes
 DeepSeek V4 Pro,2,API,DeepSeek Direct: deepseek-v4-pro (off-peak),,0.009042,
 DeepSeek V4 Pro,3,API,DeepSeek: DeepSeek V4 Pro 0423,,0.017060,
@@ -86,14 +88,18 @@ MiniMax M4,2,API,MiniMax: MiniMax M4,,0.012850,
 Kimi K3.1 Pro,1,Subscription,OpenCode Go (Kimi K3.1 Pro),10.00,0.003401,yes
 Kimi K3.1 Pro,2,API,MoonshotAI: Kimi K3.1 Pro (batch),,0.014031,
 Kimi K3.1 Pro,3,API,MoonshotAI: Kimi K3.1 Pro,,0.019557,
-GPT-6.1 Sol,1,API,OpenAI: GPT-6.1 Sol (batch),,0.016550,yes
-GPT-6.1 Sol,2,API,OpenAI: GPT-6.1 Sol,,0.033100,
-GPT-6.1 Sol,3,Subscription,ChatGPT Plus (GPT-6.1 Sol),20.00,0.037879,
+GPT-6.1 Sol,1,Subscription,ChatGPT Pro ($100) (GPT-6.1 Sol),100.00,,yes
+GPT-6.1 Sol,2,Subscription,ChatGPT Pro ($200) (GPT-6.1 Sol),200.00,,
+GPT-6.1 Sol,3,API,OpenAI: GPT-6.1 Sol (batch),,0.016550,
+GPT-6.1 Sol,4,API,OpenAI: GPT-6.1 Sol,,0.033100,
+GPT-6.1 Sol,5,Subscription,ChatGPT Plus (GPT-6.1 Sol),20.00,0.037879,
 Step 5,1,Subscription,OpenCode Go (Step 5),10.00,0.001176,yes
 Step 5,2,API,StepFun: Step 5,,0.016800,
-GPT-6 Sol,1,API,OpenAI: GPT-6 Sol (batch),,0.019100,yes
-GPT-6 Sol,2,Subscription,ChatGPT Plus (GPT-6 Sol),20.00,0.037879,
-GPT-6 Sol,3,API,OpenAI: GPT-6 Sol,,0.038200,
+GPT-6 Sol,1,Subscription,ChatGPT Pro ($100) (GPT-6 Sol),100.00,,yes
+GPT-6 Sol,2,Subscription,ChatGPT Pro ($200) (GPT-6 Sol),200.00,,
+GPT-6 Sol,3,API,OpenAI: GPT-6 Sol (batch),,0.019100,
+GPT-6 Sol,4,Subscription,ChatGPT Plus (GPT-6 Sol),20.00,0.037879,
+GPT-6 Sol,5,API,OpenAI: GPT-6 Sol,,0.038200,
 Qwen4 Max,1,Subscription,OpenCode Go (Qwen4 Max),10.00,0.004320,yes
 Qwen4 Max,2,API,Qwen: Qwen4 Max,,0.020734,
 GPT-5.4,1,Subscription,"ChatGPT Pro $200 (GPT-5.4, 20x)",200.00,0.014205,yes
@@ -120,6 +126,8 @@ GPT-5.5,2,Subscription,"ChatGPT Pro $100 (GPT-5.5, 5x)",100.00,0.037879,
 GPT-5.5,3,Subscription,ChatGPT Plus (GPT-5.5),20.00,0.037879,
 GPT-5.5,4,API,OpenAI: GPT-5.5 (batch),,0.050250,
 GPT-5.5,5,API,OpenAI: GPT-5.5,,0.100500,
-GPT-6 Astra,1,API,OpenAI: GPT-6 Astra (batch),,0.095500,yes
-GPT-6 Astra,2,Subscription,ChatGPT Plus (GPT-6 Astra),20.00,0.113636,
-GPT-6 Astra,3,API,OpenAI: GPT-6 Astra,,0.191000,
+GPT-6 Astra,1,Subscription,ChatGPT Pro ($100) (GPT-6 Astra),100.00,,yes
+GPT-6 Astra,2,Subscription,ChatGPT Pro ($200) (GPT-6 Astra),200.00,,
+GPT-6 Astra,3,API,OpenAI: GPT-6 Astra (batch),,0.095500,
+GPT-6 Astra,4,Subscription,ChatGPT Plus (GPT-6 Astra),20.00,0.113636,
+GPT-6 Astra,5,API,OpenAI: GPT-6 Astra,,0.191000,

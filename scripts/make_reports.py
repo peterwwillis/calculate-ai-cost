@@ -113,15 +113,12 @@ def sub_model_key(row, known_keys):
 
 
 def api_model_key(row):
+    """Model grouping key for an API row, or None."""
+    offer = catalog.api_offer(row[COL["solution"]])
+    if offer:
+        return catalog.norm(offer["model_id"])
     model = row[COL["model"]].strip()
-    if model.startswith("DeepSeek Direct:"):
-        m = re.search(r"deepseek-v[\d.]+-[a-z0-9-]+", model, flags=re.IGNORECASE)
-        if m:
-            return norm_model(m.group(0))
-        return None
-    if not model:
-        return None
-    return norm_model(model)
+    return catalog.norm(model) if model else None
 
 
 def model_display_name(group):
@@ -519,14 +516,8 @@ def best_case_ranking(rows, outfile):
             for m in json.load(f):
                 cache_pricing[m.get("id", "")] = m.get("pricing", {})
 
-    # DeepSeek Direct rows use direct-API pricing not present in the cache.
-    deepseek_direct = {
-        "DeepSeek Direct: deepseek-v4-flash (off-peak)": (0.00000022, 0.00000066, 0.000000007),
-        "DeepSeek Direct: deepseek-v4-flash (peak)": (0.00000044, 0.00000132, 0.000000014),
-        "DeepSeek Direct: deepseek-v4-pro (off-peak)": (0.00000066, 0.00000198, 0.000000022),
-        "DeepSeek Direct: deepseek-v4-pro (peak)": (0.00000132, 0.00000396, 0.000000044),
-    }
-
+    # DeepSeek Direct rows use hand-maintained prices from data/plans.json;
+    # every other API row is priced by the OpenRouter cache.
     out = []
     for r in rows:
         if r[COL["type"]] == "Subscription":
@@ -546,9 +537,12 @@ def best_case_ranking(rows, outfile):
 
         model = r[COL["model"]].strip()
         pricing = None
-        if model in deepseek_direct:
-            prompt, completion, cached = deepseek_direct[model]
-            pricing = {"prompt": prompt, "completion": completion, "cached": cached}
+        offer = catalog.api_offer(r[COL["solution"]])
+        if offer:
+            published = offer["prices_per_million"]
+            pricing = {"prompt": published["input"] / 1e6,
+                       "completion": published["output"] / 1e6,
+                       "cached": published["cached_input"] / 1e6}
         elif model in cache_pricing:
             p = cache_pricing[model]
             try:

@@ -2,8 +2,8 @@
   "_comment": "Provider registry. Plans name a provider id; the source URL records where its prices came from.",
   "providers": [
     {"id": "github-copilot", "label": "GitHub Copilot", "source": "https://github.com/features/copilot/plans", "retrieved": "2026-12-14"},
-    {"id": "openai", "label": "OpenAI", "source": "https://developers.openai.com/codex/pricing", "retrieved": "2026-12-14"},
-    {"id": "anthropic", "label": "Anthropic", "source": "https://claude.com/pricing", "retrieved": "2026-12-14"},
+    {"id": "openai", "label": "OpenAI", "name_prefixes": ["ChatGPT"], "source": "https://developers.openai.com/codex/pricing", "retrieved": "2026-12-14"},
+    {"id": "anthropic", "label": "Anthropic", "name_prefixes": ["Claude"], "source": "https://claude.com/pricing", "retrieved": "2026-12-14"},
     {"id": "minimax", "label": "MiniMax", "source": "https://platform.minimax.io/docs/guides/pricing-token-plan", "retrieved": "2026-12-14"},
     {"id": "openrouter", "label": "OpenRouter", "source": "https://openrouter.ai/docs/limits", "retrieved": "2026-12-14"},
     {"id": "kimi", "label": "Kimi", "source": "https://www.kimi.ai/help/membership/membership-pricing", "retrieved": "2026-12-14"},

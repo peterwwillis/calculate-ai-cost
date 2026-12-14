@@ -73,15 +73,6 @@ ZAI_CREDITS_PER_WORST_CASE_REQUEST = (
     + (AVG_OUTPUT_TOKENS * ZAI_OUTPUT_MULTIPLIER)
 ) / 10000
 
-OPENCODE_GO_FILE = os.path.join(ROOT_DIR, "data", "opencode_go_models.json")
-
-
-def load_opencode_go_models():
-    """Published OpenCode Go lineup, request estimates and per-token rates."""
-    with open(OPENCODE_GO_FILE, encoding="utf-8") as handle:
-        return json.load(handle)
-
-
 def get_openrouter_pricing():
     """Fetches OpenRouter pricing and uses a local JSON file as a cache."""
     cached_models = None
@@ -110,203 +101,32 @@ def get_openrouter_pricing():
     return models_data
 
 
+def _apply_published_conversions(sub):
+    """Turn published numbers in a plan row into the figures to compare.
+
+    A row records what the provider publishes: credits per month, a weekly
+    credit allowance, a price in CNY. The comparison needs dollars and
+    requests, so the conversion lives here, once, using the shared
+    assumptions. Every conversion is declared by the data, never guessed.
+    """
+    if sub.get("cost_cny") is not None and sub.get("cny_per_usd"):
+        sub["cost"] = sub["cost_cny"] / sub["cny_per_usd"]
+    if sub.get("credits_cny") is not None and sub.get("cny_per_usd"):
+        sub["benchmark_value_usd"] = sub["credits_cny"] / sub["cny_per_usd"]
+    if sub.get("credits_per_usd"):
+        sub["benchmark_value_usd"] = sub["credits_monthly"] / sub["credits_per_usd"]
+    if sub.get("credits_weekly") is not None and sub.get("credit_value_usd"):
+        sub["benchmark_value_usd"] = (
+            sub["credits_weekly"] * sub["credit_value_usd"] * WORKING_WEEKS_PER_MONTH)
+    if sub.get("credits_from") == "zai_peak_multipliers":
+        sub["benchmark_credits_per_request"] = ZAI_CREDITS_PER_BENCHMARK_REQUEST
+    return sub
+
+
 def get_subscriptions():
-    subscriptions = [
-        {"name": "GitHub Copilot Free", "cost": 0.00, "limit_monthly": 50, "quota_basis": "published_request", "source": "https://github.com/features/copilot/plans", "notes": "50 chat/agent requests per month; 2,000 completions are separate"},
-        {"name": "GitHub Copilot Pro", "cost": 10.00, "benchmark_value_usd": 15.00, "quota_basis": "credit_allowance", "estimate": True, "source": "https://github.com/features/copilot/plans", "notes": "$15 monthly AI credits; request count varies by model and task"},
-        {"name": "GitHub Copilot Pro+", "cost": 39.00, "benchmark_value_usd": 70.00, "quota_basis": "credit_allowance", "estimate": True, "source": "https://github.com/features/copilot/plans", "notes": "$70 monthly AI credits; request count varies by model and task"},
-        {"name": "GitHub Copilot Max", "cost": 100.00, "benchmark_value_usd": 200.00, "quota_basis": "credit_allowance", "estimate": True, "source": "https://github.com/features/copilot/plans", "notes": "$200 monthly AI credits; request count varies by model and task"},
+    """Every plan row from data/plans.json, ready to score."""
+    return [_apply_published_conversions(dict(row)) for row in catalog.plan_rows()]
 
-        {"name": "ChatGPT Go", "cost": 8.00, "quota_basis": "variable_usage", "source": "https://developers.openai.com/codex/pricing", "notes": "GPT-6 Luna at Standard speed in the desktop app, subject to rollout"},
-        {"name": "ChatGPT Plus (GPT-6 Sol)", "cost": 20.00, "limit_per_5h": 15, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 15-150 local messages per 5h"},
-        {"name": "ChatGPT Plus (GPT-6.1 Terra)", "cost": 20.00, "limit_per_5h": 35, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 35-285 local messages per 5h"},
-        {"name": "ChatGPT Plus (GPT-6.1 Sol)", "cost": 20.00, "limit_per_5h": 15, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 15-160 local messages per 5h"},
-        {"name": "ChatGPT Plus (GPT-6.1 Luna)", "cost": 20.00, "limit_per_5h": 350, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 350-3,000 local messages per 5h"},
-        {"name": "ChatGPT Plus (GPT-6 Astra)", "cost": 20.00, "limit_per_5h": 5, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 5-45 local messages per 5h"},
-        {"name": "ChatGPT Pro ($100) (GPT-6 Astra)", "cost": 100.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 5x Pro usage"},
-        {"name": "ChatGPT Pro ($100) (GPT-6 Sol)", "cost": 100.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 5x Pro usage"},
-        {"name": "ChatGPT Pro ($100) (GPT-6.1 Terra)", "cost": 100.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 5x Pro usage"},
-        {"name": "ChatGPT Pro ($100) (GPT-6.1 Sol)", "cost": 100.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 5x Pro usage"},
-        {"name": "ChatGPT Pro ($100) (GPT-6.1 Luna)", "cost": 100.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 5x Pro usage"},
-        {"name": "ChatGPT Pro ($200) (GPT-6 Astra)", "cost": 200.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 20x Pro usage"},
-        {"name": "ChatGPT Pro ($200) (GPT-6 Sol)", "cost": 200.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 20x Pro usage"},
-        {"name": "ChatGPT Pro ($200) (GPT-6.1 Terra)", "cost": 200.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 20x Pro usage"},
-        {"name": "ChatGPT Pro ($200) (GPT-6.1 Sol)", "cost": 200.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 20x Pro usage"},
-        {"name": "ChatGPT Pro ($200) (GPT-6.1 Luna)", "cost": 200.00, "quota_basis": "variable_usage", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "No fixed request count published; 20x Pro usage"},
-        {"name": "ChatGPT Plus (GPT-5.5)", "cost": 20.00, "limit_per_5h": 15, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 15-80 local messages per 5h"},
-        {"name": "ChatGPT Pro $100 (GPT-5.5, 5x)", "cost": 100.00, "limit_per_5h": 75, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 75-400 local messages per 5h"},
-        {"name": "ChatGPT Pro $200 (GPT-5.5, 20x)", "cost": 200.00, "limit_per_5h": 300, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 300-1,600 local messages per 5h"},
-        {"name": "ChatGPT Plus (GPT-5.4)", "cost": 20.00, "limit_per_5h": 20, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 20-100 local messages per 5h"},
-        {"name": "ChatGPT Pro $100 (GPT-5.4, 5x)", "cost": 100.00, "limit_per_5h": 100, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 100-500 local messages per 5h"},
-        {"name": "ChatGPT Pro $200 (GPT-5.4, 20x)", "cost": 200.00, "limit_per_5h": 400, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 400-2,000 local messages per 5h"},
-        {"name": "ChatGPT Plus (GPT-5.4-mini)", "cost": 20.00, "limit_per_5h": 60, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 60-350 local messages per 5h"},
-        {"name": "ChatGPT Pro $100 (GPT-5.4-mini, 5x)", "cost": 100.00, "limit_per_5h": 300, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 300-1,750 local messages per 5h"},
-        {"name": "ChatGPT Pro $200 (GPT-5.4-mini, 20x)", "cost": 200.00, "limit_per_5h": 1200, "quota_basis": "published_range_lower_bound", "estimate": True, "source": "https://developers.openai.com/codex/pricing", "notes": "Published range: 1,200-7,000 local messages per 5h"},
-
-        {"name": "Claude Free", "cost": 0.00, "quota_basis": "variable_usage", "source": "https://claude.com/pricing", "notes": "No fixed message count; usage depends on model, task, and context"},
-        {"name": "Claude Pro", "cost": 20.00, "quota_basis": "variable_usage", "source": "https://claude.com/pricing", "notes": "$17/month effective annual price is documented separately"},
-        {"name": "Claude Max 5x", "cost": 100.00, "quota_basis": "variable_usage", "source": "https://claude.com/pricing", "notes": "5x Pro usage; no fixed request count published"},
-        {"name": "Claude Max 20x", "cost": 200.00, "quota_basis": "variable_usage", "source": "https://claude.com/pricing", "notes": "20x Pro usage; no fixed request count published"},
-
-        {"name": "MiniMax Plus", "cost": 20.00, "quota_basis": "variable_usage", "source": "https://platform.minimax.io/docs/guides/pricing-token-plan", "notes": "3-4 agent usage descriptor; no fixed request quota"},
-        {"name": "MiniMax Max", "cost": 50.00, "quota_basis": "variable_usage", "source": "https://platform.minimax.io/docs/guides/pricing-token-plan", "notes": "4-5 agent usage descriptor; no fixed request quota"},
-        {"name": "MiniMax Ultra", "cost": 120.00, "quota_basis": "variable_usage", "source": "https://platform.minimax.io/docs/guides/pricing-token-plan", "notes": "6-7 agent usage descriptor; no fixed request quota"},
-
-        {"name": "OpenRouter Free", "cost": 0.00, "limit_daily": 50, "quota_basis": "published_request", "source": "https://openrouter.ai/docs/limits", "notes": "Free model variants; under $10 lifetime credits"},
-        {"name": "OpenRouter Free ($10+ credits)", "cost": 0.00, "limit_daily": 1000, "quota_basis": "published_request", "source": "https://openrouter.ai/docs/limits", "notes": "Free model variants; requires at least $10 lifetime credits"},
-
-        {"name": "Kimi Moderato", "cost": 19.00, "limit_per_5h": 300, "credits_monthly": 60, "quota_basis": "benchmark_request", "estimate": True, "source": "https://www.kimi.ai/help/membership/membership-pricing", "notes": "Approximate lower-tier Kimi Code estimate; 60 shared monthly agent credits; Code docs publish roughly 300-1,200 requests per 5h"},
-        {"name": "Kimi Allegretto", "cost": 39.00, "limit_per_5h": 500, "credits_monthly": 150, "quota_basis": "benchmark_request", "estimate": True, "source": "https://www.kimi.ai/help/membership/membership-pricing", "notes": "Approximate Kimi Code estimate; 150 shared monthly agent credits; quota is shared with Kimi membership"},
-        {"name": "Kimi Allegro", "cost": 99.00, "limit_per_5h": 800, "credits_monthly": 360, "quota_basis": "benchmark_request", "estimate": True, "source": "https://www.kimi.ai/help/membership/membership-pricing", "notes": "Approximate Kimi Code estimate; 360 shared monthly agent credits; quota is shared with Kimi membership"},
-        {"name": "Kimi Vivace", "cost": 199.00, "limit_per_5h": 1200, "credits_monthly": 720, "quota_basis": "benchmark_request", "estimate": True, "source": "https://www.kimi.ai/help/membership/membership-pricing", "notes": "Approximate upper-tier Kimi Code estimate; 720 shared monthly agent credits; quota is shared with Kimi membership"},
-
-        {"name": "Alibaba Cloud Studio Pro", "cost": 50.00, "limit_per_5h": 6000, "limit_weekly": 45000, "limit_monthly": 90000, "quota_basis": "published_request", "source": "https://www.alibabacloud.com/help/en/model-studio/coding-plan", "notes": "Each query may consume multiple model calls; Lite is no longer available to new subscribers"},
-        {"name": "Z.ai Lite (GLM-5.3 benchmark)", "cost": 18.00, "credit_limit_per_5h": 2000, "credit_limit_weekly": 10000, "benchmark_credits_per_request": ZAI_CREDITS_PER_BENCHMARK_REQUEST, "quota_basis": "benchmark_credits", "estimate": True, "source": "https://docs.z.ai/devpack/overview", "notes": "2,000/10,000 credits; request estimate uses GLM-5.3 and peak multipliers"},
-        {"name": "Z.ai Pro (GLM-5.3 benchmark)", "cost": 72.00, "credit_limit_per_5h": 12000, "credit_limit_weekly": 60000, "benchmark_credits_per_request": ZAI_CREDITS_PER_BENCHMARK_REQUEST, "quota_basis": "benchmark_credits", "estimate": True, "source": "https://docs.z.ai/devpack/overview", "notes": "12,000/60,000 credits; request estimate uses GLM-5.3 and peak multipliers"},
-        {"name": "Z.ai Max (GLM-5.3 benchmark)", "cost": 160.00, "credit_limit_per_5h": 28000, "credit_limit_weekly": 140000, "benchmark_credits_per_request": ZAI_CREDITS_PER_BENCHMARK_REQUEST, "quota_basis": "benchmark_credits", "estimate": True, "source": "https://docs.z.ai/devpack/overview", "notes": "28,000/140,000 credits; request estimate uses GLM-5.3 and peak multipliers"},
-
-        {"name": "Regolo Core", "cost": 43.00, "tokens_daily": 20000000, "tokens_monthly": 600000000, "quota_basis": "benchmark_tokens", "estimate": True, "source": "https://regolo.ai/pricing/", "notes": "EUR 39/month; 20M tokens/day and up to 600M tokens/month, before VAT"},
-        {"name": "Regolo Boost", "cost": 98.00, "tokens_daily": 50000000, "tokens_monthly": 1500000000, "quota_basis": "benchmark_tokens", "estimate": True, "source": "https://regolo.ai/pricing/", "notes": "EUR 89/month; 50M tokens/day and up to 1.5B tokens/month, before VAT"},
-        {"name": "Regolo Pro", "cost": 186.00, "tokens_daily": 100000000, "tokens_monthly": 3000000000, "quota_basis": "benchmark_tokens", "estimate": True, "source": "https://regolo.ai/pricing/", "notes": "EUR 169/month; 100M tokens/day and up to 3B tokens/month, before VAT"},
-        {"name": "Regolo Scale", "cost": 352.00, "tokens_daily": 200000000, "tokens_monthly": 6000000000, "quota_basis": "benchmark_tokens", "estimate": True, "source": "https://regolo.ai/pricing/", "notes": "EUR 319/month; 200M tokens/day and up to 6B tokens/month, before VAT"},
-
-        {"name": "StepFun Flash Mini", "cost": 6.99, "credits_monthly": 400000000, "benchmark_value_usd": 400000000 / 7000000, "quota_basis": "credit_allowance", "estimate": True, "source": "https://platform.stepfun.ai/docs/en/step-plan/overview", "notes": "400M monthly credits; old request-based Coding Plan replaced by Token Plan"},
-        {"name": "StepFun Flash Plus", "cost": 9.99, "credits_monthly": 1600000000, "benchmark_value_usd": 1600000000 / 7000000, "quota_basis": "credit_allowance", "estimate": True, "source": "https://platform.stepfun.ai/docs/en/step-plan/overview", "notes": "1.6B monthly credits; old request-based Coding Plan replaced by Token Plan"},
-        {"name": "StepFun Flash Pro", "cost": 29.00, "credits_monthly": 8000000000, "benchmark_value_usd": 8000000000 / 7000000, "quota_basis": "credit_allowance", "estimate": True, "source": "https://platform.stepfun.ai/docs/en/step-plan/overview", "notes": "8B monthly credits; old request-based Coding Plan replaced by Token Plan"},
-        {"name": "StepFun Flash Max", "cost": 99.00, "credits_monthly": 40000000000, "benchmark_value_usd": 40000000000 / 7000000, "quota_basis": "credit_allowance", "estimate": True, "source": "https://platform.stepfun.ai/docs/en/step-plan/overview", "notes": "40B monthly credits; old request-based Coding Plan replaced by Token Plan"},
-
-        {"name": "Baidu Comate Personal Professional", "cost": 100 / 7.2, "benchmark_value_usd": 55 / 7.2, "quota_basis": "credit_allowance", "estimate": True, "source": "https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a", "notes": "CNY 100/month with CNY 55 agent credits; USD values use 7.2 CNY/USD"},
-        {"name": "Baidu Comate Personal Flagship", "cost": 299 / 7.2, "benchmark_value_usd": 199 / 7.2, "quota_basis": "credit_allowance", "estimate": True, "source": "https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a", "notes": "CNY 299/month with CNY 199 agent credits; USD values use 7.2 CNY/USD"},
-        {"name": "BytePlus Lite", "cost": 10.00, "limit_per_5h": 1900, "limit_weekly": 12000, "limit_monthly": 24000, "quota_basis": "published_request", "source": "https://docs.byteplus.com/en/docs/ModelArk/1925114", "notes": "Current Coding Plan quota; approximately 5-15 model calls per user prompt"},
-        {"name": "BytePlus Pro", "cost": 50.00, "limit_per_5h": 9500, "limit_weekly": 60000, "limit_monthly": 120000, "quota_basis": "published_request", "source": "https://docs.byteplus.com/en/docs/ModelArk/1925114", "notes": "Current Coding Plan quota; approximately 5x Lite"},
-
-        {"name": "routing.run Basic", "cost": 10.00, "benchmark_value_usd": 10.00, "quota_basis": "credit_allowance", "estimate": True, "source": "https://routing.run/pricing", "notes": "$10/month includes $10 routing credit; usage-based with no fixed request quota"},
-        {"name": "Standard Compute Economy", "cost": 39.00, "quota_basis": "variable_compute", "source": "https://standardcompute.com/", "notes": "Flat-rate smart routing with a private monthly compute budget; no public numeric request quota"},
-        {"name": "Standard Compute Standard", "cost": 89.00, "quota_basis": "variable_compute", "source": "https://standardcompute.com/", "notes": "Flat-rate smart routing with a private monthly compute budget; no public numeric request quota"},
-        {"name": "Standard Compute Max", "cost": 249.00, "quota_basis": "variable_compute", "source": "https://standardcompute.com/", "notes": "Flat-rate smart routing with a private monthly compute budget; no public numeric request quota"},
-        {"name": "Featherless Chat", "cost": 25.00, "concurrent_units": 4, "quota_basis": "concurrency", "source": "https://featherless.ai/docs/plans", "notes": "Unlimited monthly requests; four concurrent units, context up to 32K, model-dependent concurrency"},
-        {"name": "DevPass Lite", "cost": 29.00, "benchmark_value_usd": 58.00, "quota_basis": "credit_allowance", "estimate": True, "source": "https://devpass.llmgateway.io/pricing", "notes": "2x provider-rate usage; 10% weekly frontier fair-use allowance"},
-        {"name": "DevPass Pro", "cost": 79.00, "benchmark_value_usd": 158.00, "quota_basis": "credit_allowance", "estimate": True, "source": "https://devpass.llmgateway.io/pricing", "notes": "2x provider-rate usage; 12% weekly frontier fair-use allowance"},
-        {"name": "DevPass Max", "cost": 179.00, "benchmark_value_usd": 358.00, "quota_basis": "credit_allowance", "estimate": True, "source": "https://devpass.llmgateway.io/pricing", "notes": "2x provider-rate usage; 15% weekly frontier fair-use allowance"},
-        {"name": "Ollama Cloud Pro", "cost": 20.00, "quota_basis": "variable_usage", "source": "https://ollama.com/pricing", "notes": "Usage is model- and token-dependent; session and weekly limits are not published numerically"},
-        {"name": "Neuralwatt Basic", "cost": 20.00, "energy_kwh": 2.35, "quota_basis": "energy", "source": "https://portal.neuralwatt.com/pricing", "notes": "2.35 kWh/month; energy allocation, not a request quota"},
-        {"name": "Neuralwatt Standard", "cost": 50.00, "energy_kwh": 6.25, "quota_basis": "energy", "source": "https://portal.neuralwatt.com/pricing", "notes": "6.25 kWh/month; energy allocation, not a request quota"},
-        {"name": "Neuralwatt Pro", "cost": 100.00, "energy_kwh": 13.33, "quota_basis": "energy", "source": "https://portal.neuralwatt.com/pricing", "notes": "13.33 kWh/month; energy allocation, not a request quota"},
-        {"name": "Neuralwatt Max", "cost": 200.00, "energy_kwh": 28.57, "quota_basis": "energy", "source": "https://portal.neuralwatt.com/pricing", "notes": "28.57 kWh/month; energy allocation, not a request quota"},
-
-        {"name": "Awan LLM Lite (small models)", "cost": 0.00, "limit_daily": 200, "quota_basis": "published_request", "source": "https://awanllm.com/pricing", "notes": "Free tier; small-model quota"},
-        {"name": "Awan LLM Lite (medium models)", "cost": 0.00, "limit_daily": 10, "quota_basis": "published_request", "source": "https://awanllm.com/pricing", "notes": "Free tier; medium-model quota"},
-        {"name": "Awan LLM Lite (large models)", "cost": 0.00, "limit_daily": 10, "quota_basis": "published_request", "source": "https://awanllm.com/pricing", "notes": "Free tier; large-model quota"},
-        {"name": "Awan LLM Core (small models)", "cost": 5.00, "limit_daily": 5000, "quota_basis": "published_request", "source": "https://awanllm.com/pricing", "notes": "Small-model quota; 20 requests/minute"},
-        {"name": "Awan LLM Core (medium models)", "cost": 5.00, "limit_daily": 3000, "quota_basis": "published_request", "source": "https://awanllm.com/pricing", "notes": "Medium-model quota; 20 requests/minute"},
-        {"name": "Awan LLM Core (large models)", "cost": 5.00, "limit_daily": 10, "quota_basis": "published_request", "source": "https://awanllm.com/pricing", "notes": "Large-model quota; 20 requests/minute"},
-        {"name": "Awan LLM Plus (small models)", "cost": 10.00, "limit_daily": 10000, "quota_basis": "published_request", "source": "https://awanllm.com/pricing", "notes": "Small-model quota; 50 requests/minute"},
-        {"name": "Awan LLM Plus (medium models)", "cost": 10.00, "limit_daily": 6000, "quota_basis": "published_request", "source": "https://awanllm.com/pricing", "notes": "Medium-model quota; 50 requests/minute"},
-        {"name": "Awan LLM Plus (large models)", "cost": 10.00, "limit_daily": 2000, "quota_basis": "published_request", "source": "https://awanllm.com/pricing", "notes": "Large-model quota; 50 requests/minute"},
-        {"name": "Awan LLM Pro (small models)", "cost": 20.00, "limit_daily": 80000, "quota_basis": "published_request", "source": "https://awanllm.com/pricing", "notes": "Small-model quota; 100 requests/minute"},
-        {"name": "Awan LLM Pro (medium models)", "cost": 20.00, "limit_daily": 40000, "quota_basis": "published_request", "source": "https://awanllm.com/pricing", "notes": "Medium-model quota; 100 requests/minute"},
-        {"name": "Awan LLM Pro (large models)", "cost": 20.00, "limit_daily": 30000, "quota_basis": "published_request", "source": "https://awanllm.com/pricing", "notes": "Large-model quota; 100 requests/minute"},
-        {"name": "Awan LLM Max", "cost": 80.00, "quota_basis": "unlimited_usage", "source": "https://awanllm.com/pricing", "notes": "Unlimited requests/day for all model sizes; no finite CPR denominator"},
-    ]
-
-    # OpenCode Go: one $10 plan with one shared allowance. The lineup, the
-    # published request estimates and the plan's own per-token rates live in
-    # data/opencode_go_models.json, so no provider number is repeated in code.
-    opencode_source = load_opencode_go_models()
-    for model in opencode_source["models"]:
-        requests_per_5h = model["requests_per_5h"]
-        # The 5-hour limit is 20% of the monthly allowance and the weekly limit
-        # is 50%, so both follow from the published 5-hour estimate.
-        subscriptions.append({
-            "name": f"OpenCode Go ({model['model']})",
-            "model": model["model"],
-            "cost": 10.00,
-            "limit_per_5h": requests_per_5h,
-            "limit_weekly": int(requests_per_5h * 2.5),
-            "limit_monthly": requests_per_5h * 5,
-            "usage_limit_per_5h_usd": 12.00,
-            "usage_limit_weekly_usd": 30.00,
-            "usage_limit_monthly_usd": 60.00,
-            "usage_budget_usd": model["monthly_usd"],
-            "worst_case_input_price_per_million": model["input"],
-            "worst_case_cached_price_per_million": model["cache_read"],
-            "worst_case_output_price_per_million": model["output"],
-            "quota_basis": "published_model_estimate",
-            "estimate": True,
-            "source": opencode_source["source"],
-            "notes": "Console estimate of model requests per 5 hours; billed at the plan's own per-token rates",
-        })
-
-    # Synthetic: three subscription tiers (Go $9/mo, Standard $30/mo, Big $90/mo).
-    # Limits are weekly credits that regenerate continuously (2% of the weekly limit
-    # every ~3.4 hours; full regeneration in one week). There are no 5-hour or monthly
-    # request limits. The pricing page publishes a monthly token allowance per model
-    # per plan (tokensByPlan), which the calculator converts to a benchmark request
-    # estimate. Extra usage is billed at usage-based, subscription-discounted rates.
-    # Fast mode (2x credits and speed) and Infinite mode (uncounted, slower, DeepSeek
-    # V4.1 Flash only) are included; Infinite mode is Beta on the Big plan.
-    synthetic_plans = [
-        ("Synthetic Go", "go", 9.00, "Generous limits and reliable access"),
-        ("Synthetic Standard", "standard", 30.00, "Larger limits for more demanding projects"),
-        ("Synthetic Big", "big", 90.00, "Biggest limits for the biggest projects"),
-    ]
-    synthetic_models = [
-        ("openai/gpt-oss-120b", "gpt-oss-120b", False, 2_195_121_951, 7_317_073_171, 21_951_219_512),
-        ("zai-org/GLM-5.3-Flash", "GLM-5.3-Flash", False, 305_084_746, 1_016_949_153, 3_050_847_458),
-        ("zai-org/GLM-4.7-Flash", "GLM-4.7-Flash", False, 2_195_121_951, 7_317_073_171, 21_951_219_512),
-        ("deepseek-ai/DeepSeek-V4.1-Flash", "DeepSeek-V4.1-Flash", False, 810_810_811, 2_702_702_703, 8_108_108_108),
-        ("deepseek-ai/DeepSeek-V4.1-Flash-1017", "DeepSeek-V4.1-Flash-1017", True, 810_810_811, 2_702_702_703, 8_108_108_108),
-        ("zai-org/GLM-5.3", "GLM-5.3", True, 74_380_165, 247_933_884, 743_801_653),
-        ("nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4", "Nemotron-3-Super-120B", False, 290_322_581, 967_741_935, 2_903_225_806),
-        ("Qwen/Qwen3.8-27B", "Qwen3.8-27B", False, 117_340_287, 391_134_289, 1_173_402_868),
-        ("moonshotai/Kimi-K3", "Kimi-K3", False, 21_582_734, 71_942_446, 215_827_338),
-    ]
-    for plan_name, plan_key, plan_cost, plan_desc in synthetic_plans:
-        for model_id, model_short, beta, go_tok, std_tok, big_tok in synthetic_models:
-            tokens = {"go": go_tok, "standard": std_tok, "big": big_tok}[plan_key]
-            notes = (
-                f"{plan_desc}. ${plan_cost:.0f}/month; weekly credit limit regenerates "
-                "(2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. "
-                "Token allowance is per model and is the published monthly equivalent; "
-                "discounted subscription rates apply. Fast mode (2x credits and speed) "
-                "and Infinite mode (uncounted, slower, DeepSeek V4.1 Flash only) included."
-            )
-            if beta:
-                notes += " Model is in Beta."
-            subscriptions.append({
-                "name": f"Synthetic {plan_name.split(' ', 1)[1]} ({model_short})",
-                "model": model_id,
-                "cost": plan_cost,
-                "tokens_monthly": tokens,
-                "quota_basis": "benchmark_tokens",
-                "estimate": True,
-                "source": "https://synthetic.new/pricing",
-                "notes": notes,
-            })
-
-    # Charm Hyper: credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window.
-    # 1 Hypercredit = $0.05 of inference; every plan includes all models + Prism routing.
-    # Personal plans are billed per month. Monthly inference value = weekly inference * 4.4 weeks.
-    charm_rows = [
-        ("Charm Hyper Shred Diet", 10.00, 180, 9.00, 100, 2, "$10/month; 180 Hypercredits/week (≈$9.00 inference/week); 100 credits per 5-hour window; 2 concurrent requests"),
-        ("Charm Hyper Shred Classic", 20.00, 250, 12.50, 150, 3, "$20/month; 250 Hypercredits/week (≈$12.50 inference/week); 150 credits per 5-hour window; 3 concurrent requests"),
-        ("Charm Hyper Shred Energy", 50.00, 400, 20.00, 250, 4, "$50/month; 400 Hypercredits/week (≈$20.00 inference/week); 250 credits per 5-hour window; 4 concurrent requests"),
-        ("Charm Hyper Shred Nitro", 100.00, 690, 34.50, 400, 8, "$100/month; 690 Hypercredits/week (≈$34.50 inference/week); 400 credits per 5-hour window; 8 concurrent requests"),
-        ("Charm Hyper Shred Animal", 200.00, 1200, 60.00, 700, 12, "$200/month; 1,200 Hypercredits/week (≈$60.00 inference/week); 700 credits per 5-hour window; 12 concurrent requests"),
-    ]
-    for name, cost, credits_week, inference_week, credits_5h, concurrent, notes in charm_rows:
-        subscriptions.append({
-            "name": name,
-            "cost": cost,
-            "benchmark_value_usd": inference_week * WORKING_WEEKS_PER_MONTH,
-            "quota_basis": "credit_allowance",
-            "estimate": True,
-            "source": "https://hyper.charm.land/docs/plans-billing.html",
-            "notes": notes + ". Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available.",
-            "limit_per_5h": credits_5h,
-            "concurrent_units": concurrent,
-        })
-    return subscriptions
 
 def calculate_api_cost_per_request(pricing):
     prompt_price = float(pricing.get("prompt", 0) or 0)
@@ -508,6 +328,59 @@ def _subscription_result(sub):
     }
 
 
+def _api_result(name, model, cost_per_req, source, notes):
+    """One API row: pay-per-token pricing, no quota windows."""
+    return {
+        "Solution": name,
+        "Type": "API",
+        "Model": model,
+        "Monthly_Cost": 0.0,
+        "Quota_Basis": "api_token_pricing",
+        "Estimate": False,
+        "Source": source,
+        "Notes": notes,
+        "Limit_5h": None,
+        "Limit_Weekly": None,
+        "Limit_Monthly": None,
+        "Limit_Daily": None,
+        "Cap_5h": None,
+        "Cap_Weekly": None,
+        "Cap_Monthly": None,
+        "Cap_Daily": None,
+        "CPR_5h": None,
+        "CPR_Weekly": None,
+        "CPR_Monthly": None,
+        "CPR_Daily": None,
+        "Cost_Per_Request": cost_per_req,
+        "Effective_Monthly_Capacity": None,
+        "Benchmark_Monthly_Requests": None,
+        "Benchmark_Cost_Per_Request": None,
+        "Benchmark_Basis": "",
+        "Benchmark_Fresh_Input_Tokens": None,
+        "Benchmark_Cached_Input_Tokens": None,
+        "Benchmark_Output_Tokens": None,
+        "Benchmark_Tokens_Per_Request": None,
+        "Benchmark_Monthly_Tokens": None,
+        "Worst_Case_Monthly_Requests": None,
+        "Worst_Case_Cost_Per_Request": None,
+        "Worst_Case_Basis": "",
+        "Worst_Case_Monthly_Tokens": None,
+        "Monthly_Usage_Value_USD": None,
+        "Usage_Limit_5h_USD": None,
+        "Usage_Limit_Weekly_USD": None,
+        "Usage_Limit_Monthly_USD": None,
+        "Model_Usage_Budget_USD": None,
+        "Credits_5h": None,
+        "Credits_Weekly": None,
+        "Credits_Monthly": None,
+        "Tokens_Daily": None,
+        "Tokens_Weekly": None,
+        "Tokens_Monthly": None,
+        "Energy_kWh": None,
+        "Concurrent_Units": None,
+    }
+
+
 def main():
     api_models = get_openrouter_pricing()
     subscriptions = get_subscriptions()
@@ -580,76 +453,21 @@ def main():
             "Concurrent_Units": None,
         })
 
-    deepseek_pricing = [
-        {
-            "name": "DeepSeek Direct: deepseek-v4-flash (off-peak)",
-            "pricing": {"prompt": "0.00000022", "completion": "0.00000066", "prompt_cached": "0.000000007"},
-        },
-        {
-            "name": "DeepSeek Direct: deepseek-v4-flash (peak)",
-            "pricing": {"prompt": "0.00000044", "completion": "0.00000132", "prompt_cached": "0.000000014"},
-        },
-        {
-            "name": "DeepSeek Direct: deepseek-v4-pro (off-peak)",
-            "pricing": {"prompt": "0.00000066", "completion": "0.00000198", "prompt_cached": "0.000000022"},
-        },
-        {
-            "name": "DeepSeek Direct: deepseek-v4-pro (peak)",
-            "pricing": {"prompt": "0.00000132", "completion": "0.00000396", "prompt_cached": "0.000000044"},
-        },
-    ]
-
-    for ds in deepseek_pricing:
-        cost_per_req = calculate_api_cost_per_request(ds["pricing"])
-        results.append({
-            "Solution": ds["name"],
-            "Type": "API",
-            "Model": ds["name"],
-            "Monthly_Cost": 0.0,
-            "Quota_Basis": "api_token_pricing",
-            "Estimate": False,
-            "Source": "https://api-docs.deepseek.com/quick_start/pricing",
-            "Notes": "Direct API pricing; peak hours are 01:00-04:00 and 06:00-10:00 UTC",
-            "Limit_5h": None,
-            "Limit_Weekly": None,
-            "Limit_Monthly": None,
-            "Limit_Daily": None,
-            "Cap_5h": None,
-            "Cap_Weekly": None,
-            "Cap_Monthly": None,
-            "Cap_Daily": None,
-            "CPR_5h": None,
-            "CPR_Weekly": None,
-            "CPR_Monthly": None,
-            "CPR_Daily": None,
-            "Cost_Per_Request": cost_per_req,
-            "Effective_Monthly_Capacity": None,
-            "Benchmark_Monthly_Requests": None,
-            "Benchmark_Cost_Per_Request": None,
-            "Benchmark_Basis": "",
-            "Benchmark_Fresh_Input_Tokens": None,
-            "Benchmark_Cached_Input_Tokens": None,
-            "Benchmark_Output_Tokens": None,
-            "Benchmark_Tokens_Per_Request": None,
-            "Benchmark_Monthly_Tokens": None,
-            "Worst_Case_Monthly_Requests": None,
-            "Worst_Case_Cost_Per_Request": None,
-            "Worst_Case_Basis": "",
-            "Worst_Case_Monthly_Tokens": None,
-            "Monthly_Usage_Value_USD": None,
-            "Usage_Limit_5h_USD": None,
-            "Usage_Limit_Weekly_USD": None,
-            "Usage_Limit_Monthly_USD": None,
-            "Model_Usage_Budget_USD": None,
-            "Credits_5h": None,
-            "Credits_Weekly": None,
-            "Credits_Monthly": None,
-            "Tokens_Daily": None,
-            "Tokens_Weekly": None,
-            "Tokens_Monthly": None,
-            "Energy_kWh": None,
-            "Concurrent_Units": None,
-        })
+    for offer in catalog.api_offers():
+        prices = offer["prices_per_million"]
+        pricing = {
+            "prompt": prices["input"] / 1000000,
+            "completion": prices["output"] / 1000000,
+            "prompt_cached": prices["cached_input"] / 1000000,
+        }
+        cost_per_req = calculate_api_cost_per_request(pricing)
+        results.append(_api_result(
+            name=offer["name"],
+            model=catalog.model(offer["model_id"])["name"],
+            cost_per_req=cost_per_req,
+            source=offer["source"],
+            notes=offer["notes"],
+        ))
 
     def sort_key(x):
         if x["Cost_Per_Request"] is not None:
