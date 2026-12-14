@@ -1,5 +1,13 @@
 - **Agent Skills.** This project uses the [Agent Skills](https://agentskills.io/specification) open standard. When asked to perform repeated tasks, check `.agents/skills/<skill-name>/SKILL.md`. Reference: `docs/agent-skills-reference.md`
 
+- **Provider, model and plan data lives in `data/` only.** `data/assumptions.json`,
+  `data/providers.json`, `data/models.json` and `data/plans.json` are the single
+  source of truth. `scripts/catalog.py` is the only reader of that directory.
+  Never hardcode a price, quota, model list or plan in a script: edit the JSON
+  and let `make` regenerate the CSV, `reports/` and `wizard/data.js`. Plan rows
+  reference models by id, so nothing is matched by name. `make test` (in
+  particular `scripts/test_catalog.py`) checks that every reference resolves.
+
 - **Commit your work when you finish it.** Do not leave finished work uncommitted.
   After a change is complete and its checks pass, make one or more commits
   yourself, without being asked. Rules:

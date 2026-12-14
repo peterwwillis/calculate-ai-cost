@@ -2,7 +2,7 @@
 
 Reviewed: **2025-11-24**
 
-This document records the current pricing and quota evidence used by `scripts/calculate.py`. The calculator distinguishes finite published request quotas from model-dependent benchmark estimates. See [README.md](../README.md) for the formulas and assumptions.
+This document records the current pricing and quota evidence used by `scripts/calculate.py`. The authoritative numbers live in [data/](../data/README.md): this page explains them in prose, so treat the data files as correct when the two disagree. The calculator distinguishes finite published request quotas from model-dependent benchmark estimates. See [README.md](../README.md) for the formulas and assumptions.
 
 ## API Model Pricing
 
