@@ -2,57 +2,65 @@ Solution,Monthly Cost ($),Binding Limit (monthly capacity),Binding Monthly Capac
 Awan LLM Pro (small models),20.00,Daily,"1,760,000","80,000.0"
 Awan LLM Pro (medium models),20.00,Daily,"880,000","40,000.0"
 Awan LLM Pro (large models),20.00,Daily,"660,000","30,000.0"
+OpenCode Go (Hy4 flash),10.00,Monthly,"303,500","13,795.5"
+OpenCode Go (Muse Spark 1.2 Contributor),10.00,Monthly,"226,500","10,295.5"
+OpenCode Go (Muse Spark 1.3 Contributor),10.00,Monthly,"226,500","10,295.5"
 Awan LLM Plus (small models),10.00,Daily,"220,000","10,000.0"
-OpenCode Go (MiMo-V2.5),10.00,Monthly,"150,400","6,836.4"
+OpenCode Go (DeepSeek V4.1 Flash 1214),10.00,Monthly,"216,500","9,840.9"
+OpenCode Go (MiMo-V2.6-Flash),10.00,Monthly,"150,500","6,840.9"
 Awan LLM Plus (medium models),10.00,Daily,"132,000","6,000.0"
 BytePlus Pro,50.00,Monthly,"120,000","5,454.5"
 Awan LLM Core (small models),5.00,Daily,"110,000","5,000.0"
 Alibaba Cloud Studio Pro,50.00,Monthly,"90,000","4,090.9"
 Awan LLM Core (medium models),5.00,Daily,"66,000","3,000.0"
+OpenCode Go (LongCat 2.5),10.00,Monthly,"57,000","2,590.9"
 Awan LLM Plus (large models),10.00,Daily,"44,000","2,000.0"
 Kimi Vivace,199.00,5-hour,"42,240","1,920.0"
 "ChatGPT Pro $200 (GPT-5.4-mini, 20x)",200.00,5-hour,"42,240","1,920.0"
-OpenCode Go (DeepSeek V4 Flash),10.00,Monthly,"37,800","1,718.2"
 Z.ai Max (GLM-5.3 benchmark),160.00,Weekly,"35,644","1,620.2"
+OpenCode Go (GLM-5.3-Flash),10.00,Monthly,"31,600","1,436.4"
 Kimi Allegro,99.00,5-hour,"28,160","1,280.0"
+OpenCode Go (Qwen3.8 Flash),10.00,Monthly,"27,000","1,227.3"
 Charm Hyper Shred Animal,200.00,5-hour,"24,640","1,120.0"
 BytePlus Lite,10.00,Monthly,"24,000","1,090.9"
 OpenRouter Free ($10+ credits),0.00,Daily,"22,000","1,000.0"
-OpenCode Go (Qwen3.7 Plus),10.00,Monthly,"21,600",981.8
-OpenCode Go (Hy3),10.00,Monthly,"21,500",977.3
+OpenCode Go (Qwen3.7 Plus),10.00,Monthly,"21,550",979.5
+OpenCode Go (GPT-6 Luna),10.00,Monthly,"21,150",961.4
+OpenCode Go (MiniMax M3.1 Flash),10.00,Monthly,"19,400",881.8
+OpenCode Go (Claude Haiku 5.5),10.00,Monthly,"19,250",875.0
 Kimi Allegretto,39.00,5-hour,"17,600",800.0
-OpenCode Go (MiniMax M2.7),10.00,Monthly,"17,000",772.7
-OpenCode Go (MiMo-V2.5-Pro),10.00,Monthly,"16,300",740.9
-OpenCode Go (Qwen3.6 Plus),10.00,Monthly,"16,300",740.9
-OpenCode Go (MiniMax M3),10.00,Monthly,"16,000",727.3
+OpenCode Go (MiMo-V2.6-Pro),10.00,Monthly,"16,300",740.9
+OpenCode Go (MiniMax M3),10.00,Monthly,"16,050",729.5
 Z.ai Pro (GLM-5.3 benchmark),72.00,Weekly,"15,276",694.4
 "ChatGPT Pro $200 (GPT-5.4, 20x)",200.00,5-hour,"14,080",640.0
 Charm Hyper Shred Nitro,100.00,5-hour,"14,080",640.0
+OpenCode Go (Hy4),10.00,Monthly,"13,550",615.9
+OpenCode Go (GLM-5.3),10.00,Monthly,"13,200",600.0
 ChatGPT Plus (GPT-6.1 Luna),20.00,5-hour,"12,320",560.0
 Kimi Moderato,19.00,5-hour,"10,560",480.0
 "ChatGPT Pro $100 (GPT-5.4-mini, 5x)",100.00,5-hour,"10,560",480.0
 "ChatGPT Pro $200 (GPT-5.5, 20x)",200.00,5-hour,"10,560",480.0
 OpenCode Go (GPT-5.6 Luna),10.00,Monthly,"10,250",465.9
 Charm Hyper Shred Energy,50.00,5-hour,"8,800",400.0
-OpenCode Go (Kimi K2.7 Code),10.00,Monthly,"6,750",306.8
-OpenCode Go (Kimi K2.6),10.00,Monthly,"5,750",261.4
+OpenCode Go (Step 5),10.00,Monthly,"8,500",386.4
 Charm Hyper Shred Classic,20.00,5-hour,"5,280",240.0
 OpenCode Go (DeepSeek V4 Pro),10.00,Monthly,"5,200",236.4
 Awan LLM Lite (small models),0.00,Daily,"4,400",200.0
-OpenCode Go (GLM-5.1),10.00,Monthly,"4,300",195.5
-OpenCode Go (GLM-5.2),10.00,Monthly,"4,300",195.5
+OpenCode Go (MiniMax M4),10.00,Monthly,"3,950",179.5
 Charm Hyper Shred Diet,10.00,5-hour,"3,520",160.0
 "ChatGPT Pro $100 (GPT-5.4, 5x)",100.00,5-hour,"3,520",160.0
+OpenCode Go (Kimi K3.1 Pro),10.00,Monthly,"2,940",133.6
 "ChatGPT Pro $100 (GPT-5.5, 5x)",100.00,5-hour,"2,640",120.0
 Z.ai Lite (GLM-5.3 benchmark),18.00,Weekly,"2,543",115.6
+OpenCode Go (Qwen4 Max),10.00,Monthly,"2,315",105.2
 ChatGPT Plus (GPT-5.4-mini),20.00,5-hour,"2,112",96.0
-OpenCode Go (Qwen3.7 Max),10.00,Monthly,"1,690",76.8
 ChatGPT Plus (GPT-6.1 Terra),20.00,5-hour,"1,232",56.0
 OpenRouter Free,0.00,Daily,"1,100",50.0
-OpenCode Go (GLM-5.3),10.00,Monthly,"1,080",49.1
+OpenCode Go (GLM-5.4),10.00,Monthly,990,45.0
+OpenCode Go (Grok 4.7),10.00,Monthly,845,38.4
 OpenCode Go (Qwen3.8 Max),10.00,Monthly,810,36.8
+OpenCode Go (Gemini 4 Argon),10.00,Monthly,710,32.3
 ChatGPT Plus (GPT-5.4),20.00,5-hour,704,32.0
-OpenCode Go (Grok 4.5),10.00,Monthly,600,27.3
 ChatGPT Plus (GPT-5.5),20.00,5-hour,528,24.0
 ChatGPT Plus (GPT-6 Sol),20.00,5-hour,528,24.0
 ChatGPT Plus (GPT-6.1 Sol),20.00,5-hour,528,24.0
