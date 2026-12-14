@@ -45,7 +45,7 @@
       ]
     },
     {
-      "id": "github-copilot-pro",
+      "id": "github-copilot-pro-plus",
       "name": "GitHub Copilot Pro+",
       "provider": "github-copilot",
       "cost": 39.0,

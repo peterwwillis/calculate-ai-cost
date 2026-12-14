@@ -11,16 +11,16 @@ fast; re-verify before relying on them.
 ## How this data is maintained (the update method)
 
 1. **Measurements live in data files, not in code:**
-   [data/model_benchmarks.csv](../../data/model_benchmarks.csv) (one row per
-   model: coding index, SWE-bench Verified, Terminal-Bench, output price, cost
-   per solved task, evidence grade) and
-   [data/plan_family_models.csv](../../data/plan_family_models.csv) (plans
-   whose lineups the master CSV does not itemize).
-2. **Refresh procedure:** re-check the source boards below, edit the two CSVs
-   (add rows for new models; update scores; change evidence grades), then run
-   `make reports`. If a new subscription model appears in the master CSV
-   without a benchmark row, the run prints a `NOTE: ... lack benchmark rows`
-   TODO listing exactly which models to research next.
+   [data/models.json](../../data/models.json) (one entry per model: coding
+   index, SWE-bench Verified, Terminal-Bench, output price, cost per solved
+   task, evidence grade) and [data/plans.json](../../data/plans.json) (each
+   plan's model lineup, by model id).
+2. **Refresh procedure:** re-check the source boards below, edit
+   `data/models.json` (add entries for new models; update scores; change
+   evidence grades), then run `make reports`. If a new subscription model
+   appears without a benchmark entry, the run prints a
+   `NOTE: ... lack benchmark rows` TODO listing exactly which models to
+   research next.
 3. **Evidence grades** (how much to trust a row):
    - **A** — multi-board independent index (the Vibe Coding Index combines
      SWE-bench (Vals), Terminal-Bench 4, Vibe Code Bench, LiveBench Coding,
@@ -104,7 +104,7 @@ Kimi K2.7 Code $0.35.
   GLM-5.2, Qwen3.8 Max, Qwen3.8-27B, Qwen3.7 Max/Plus, MiniMax M3, MiniMax
   M2.7, Kimi K2.7 Code, gpt-oss-120b, plus Prism (router) and a few
   unscored models. Both Shred tiers now carry the lineup in
-  data/plan_family_models.csv and rank in the plan suggestions.
+  data/plans.json and rank in the plan suggestions.
 - Board disagreements are normal (harness and effort differ): the official
   SWE-bench board ranks Claude Opus 5.5 first, while independent Verified
   indexes can rank DeepSeek V4 Pro 0813 (96.4%) first. The data files keep

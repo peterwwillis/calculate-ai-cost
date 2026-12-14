@@ -281,6 +281,9 @@ def _subscription_result(sub):
         "Solution": sub["name"],
         "Type": "Subscription",
         "Model": sub.get("model", ""),
+        "Plan_ID": sub.get("plan_id", ""),
+        "Provider_ID": sub.get("provider", ""),
+        "Model_ID": sub.get("model_id", ""),
         "Monthly_Cost": cost,
         "Quota_Basis": sub.get("quota_basis", "unknown"),
         "Estimate": sub.get("estimate", False),
@@ -328,12 +331,16 @@ def _subscription_result(sub):
     }
 
 
-def _api_result(name, model, cost_per_req, source, notes):
+def _api_result(name, model, cost_per_req, source, notes,
+                provider_id="", model_id=""):
     """One API row: pay-per-token pricing, no quota windows."""
     return {
         "Solution": name,
         "Type": "API",
         "Model": model,
+        "Plan_ID": "",
+        "Provider_ID": provider_id,
+        "Model_ID": model_id,
         "Monthly_Cost": 0.0,
         "Quota_Basis": "api_token_pricing",
         "Estimate": False,
@@ -403,55 +410,15 @@ def main():
 
         cost_per_req = calculate_api_cost_per_request(pricing)
 
-        results.append({
-            "Solution": api.get("name", api.get("id", "")),
-            "Type": "API",
-            "Model": api.get("id", ""),
-            "Monthly_Cost": 0.0,
-            "Quota_Basis": "api_token_pricing",
-            "Estimate": False,
-            "Source": "https://openrouter.ai/api/v1/models",
-            "Notes": "OpenRouter cached model pricing",
-            "Limit_5h": None,
-            "Limit_Weekly": None,
-            "Limit_Monthly": None,
-            "Limit_Daily": None,
-            "Cap_5h": None,
-            "Cap_Weekly": None,
-            "Cap_Monthly": None,
-            "Cap_Daily": None,
-            "CPR_5h": None,
-            "CPR_Weekly": None,
-            "CPR_Monthly": None,
-            "CPR_Daily": None,
-            "Cost_Per_Request": cost_per_req,
-            "Effective_Monthly_Capacity": None,
-            "Benchmark_Monthly_Requests": None,
-            "Benchmark_Cost_Per_Request": None,
-            "Benchmark_Basis": "",
-            "Benchmark_Fresh_Input_Tokens": None,
-            "Benchmark_Cached_Input_Tokens": None,
-            "Benchmark_Output_Tokens": None,
-            "Benchmark_Tokens_Per_Request": None,
-            "Benchmark_Monthly_Tokens": None,
-            "Worst_Case_Monthly_Requests": None,
-            "Worst_Case_Cost_Per_Request": None,
-            "Worst_Case_Basis": "",
-            "Worst_Case_Monthly_Tokens": None,
-            "Monthly_Usage_Value_USD": None,
-            "Usage_Limit_5h_USD": None,
-            "Usage_Limit_Weekly_USD": None,
-            "Usage_Limit_Monthly_USD": None,
-            "Model_Usage_Budget_USD": None,
-            "Credits_5h": None,
-            "Credits_Weekly": None,
-            "Credits_Monthly": None,
-            "Tokens_Daily": None,
-            "Tokens_Weekly": None,
-            "Tokens_Monthly": None,
-            "Energy_kWh": None,
-            "Concurrent_Units": None,
-        })
+        results.append(_api_result(
+            name=api.get("name", api.get("id", "")),
+            model=api.get("id", ""),
+            cost_per_req=cost_per_req,
+            source="https://openrouter.ai/api/v1/models",
+            notes="OpenRouter cached model pricing",
+            provider_id="openrouter",
+            model_id=catalog.model_id_for_openrouter(api.get("id", "")),
+        ))
 
     for offer in catalog.api_offers():
         prices = offer["prices_per_million"]
@@ -467,6 +434,8 @@ def main():
             cost_per_req=cost_per_req,
             source=offer["source"],
             notes=offer["notes"],
+            provider_id=offer["provider"],
+            model_id=offer["model_id"],
         ))
 
     def sort_key(x):
@@ -481,7 +450,8 @@ def main():
     with open(CSV_OUTPUT_FILE, "w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f, lineterminator="\n")
         writer.writerow([
-            "Solution", "Type", "Model", "Monthly Cost ($)", "Quota Basis", "Estimate", "Source", "Notes",
+            "Solution", "Type", "Model", "Plan ID", "Provider ID", "Model ID",
+            "Monthly Cost ($)", "Quota Basis", "Estimate", "Source", "Notes",
             "5-hour Limit", "Weekly Limit", "Monthly Limit", "Daily Limit",
             "5-hour Monthly Capacity", "Weekly Monthly Capacity", "Monthly Capacity", "Daily Monthly Capacity",
             "Effective Monthly Capacity",
@@ -499,6 +469,9 @@ def main():
                 r["Solution"],
                 r["Type"],
                 r["Model"],
+                r["Plan_ID"],
+                r["Provider_ID"],
+                r["Model_ID"],
                 f"{r['Monthly_Cost']:.2f}",
                 r["Quota_Basis"],
                 "yes" if r["Estimate"] else "no",

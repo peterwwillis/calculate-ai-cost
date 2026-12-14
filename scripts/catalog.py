@@ -117,6 +117,22 @@ def model_id_for(name):
     return index.get(name) or index.get(norm(name))
 
 
+def _openrouter_index():
+    """Map OpenRouter catalogue id -> model id."""
+    if "_openrouter_index" not in _cache:
+        _cache["_openrouter_index"] = {
+            openrouter_id: item["id"]
+            for item in models()
+            for openrouter_id in item.get("openrouter_ids", [])
+        }
+    return _cache["_openrouter_index"]
+
+
+def model_id_for_openrouter(openrouter_id):
+    """Model id for an OpenRouter catalogue id, or '' when not tracked."""
+    return _openrouter_index().get(openrouter_id, "")
+
+
 def benchmark_rows():
     """Flat benchmark rows, in the shape the reports have always used."""
     rows = []
@@ -155,6 +171,59 @@ def plan(plan_id):
         if item["id"] == plan_id:
             return item
     raise KeyError(f"unknown plan id: {plan_id}")
+
+
+def plan_by_name(name):
+    """Plan record by display name, or None."""
+    for item in plans():
+        if item["name"] == name:
+            return item
+    return None
+
+
+def plan_cost(item):
+    """Monthly cost in USD, converting a published CNY price when needed."""
+    if item.get("cost") is not None:
+        return item["cost"]
+    if item.get("cost_cny") is not None and item.get("cny_per_usd"):
+        return item["cost_cny"] / item["cny_per_usd"]
+    return None
+
+
+def plan_catalog():
+    """Plans with resolved labels: what the reports and wizard need.
+
+    One entry per plan: id, name, provider, monthly cost, the model ids it
+    offers and their display names, plus whether that lineup is complete.
+    """
+    out = []
+    for item in plans():
+        model_ids = list(item.get("lineup", []))
+        rows = item.get("rows", [])
+        row_model_ids = [row["model_id"] for row in rows if row.get("model_id")]
+        first_row = rows[0] if rows else {}
+        cost = plan_cost(item)
+        out.append({
+            "id": item["id"],
+            "name": item["name"],
+            "provider_id": item.get("provider") or "",
+            "provider": (provider_label(item["provider"])
+                         if item.get("provider") else ""),
+            "cost": round(cost, 2) if cost is not None else None,
+            "model_ids": model_ids,
+            "models": [model(model_id)["name"] for model_id in model_ids],
+            "row_model_ids": row_model_ids,
+            "lineup_basis": item.get("lineup_basis", ""),
+            "lineup_complete": bool(item.get("lineup_complete")),
+            "lineup_uncounted": list(item.get("lineup_uncounted", [])),
+            "source": item.get("source", ""),
+            # a plan whose rows disagree keeps the values on the rows, so the
+            # plan-level display falls back to the first row
+            "quota_basis": item.get("quota_basis") or first_row.get("quota_basis", ""),
+            "estimate": bool(item.get("estimate") or first_row.get("estimate")),
+            "notes": item.get("notes") or first_row.get("notes", ""),
+        })
+    return out
 
 
 def plan_rows():

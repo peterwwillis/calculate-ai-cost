@@ -13,7 +13,6 @@ instead of guessing.
 import csv
 import json
 import os
-import re
 
 import catalog
 from make_reports import (
@@ -32,11 +31,10 @@ from make_reports import (
     fnum,
     is_flash_model,
     load_model_benchmarks,
-    load_plan_family_models,
+    load_plan_catalog,
     load_rows,
     model_tier,
     norm_model,
-    provider_of,
 )
 
 OUT_FILE = os.path.join(ROOT_DIR, "wizard", "data.js")
@@ -70,58 +68,21 @@ FAMILY_RULES = [
     (r"^muse", "meta", "Meta Muse"),
 ]
 
-POOL_DESCRIPTOR = re.compile(r"(small|medium|large) models|credit", re.IGNORECASE)
-
-
 def family_of(model_name):
-    key = norm_model(model_name)
-    for pattern, fam_id, label in FAMILY_RULES:
-        if re.search(pattern, key):
-            return {"id": fam_id, "label": label}
+    """Model family from data/models.json, falling back to 'Other'."""
+    model_id = catalog.model_id_for(model_name)
+    if model_id:
+        entry = catalog.model(model_id)
+        return {"id": entry["family"], "label": entry["family_label"]}
     return {"id": "other", "label": "Other"}
 
 
-def plan_name_of(solution):
-    """'OpenCode Go (DeepSeek V4 Flash)' -> 'OpenCode Go'.
-
-    A trailing parenthetical is only dropped when it is not a price, because
-    'ChatGPT Pro ($100)' and 'ChatGPT Pro ($200)' are different products. The
-    price is then written without brackets, because the master CSV spells the
-    same plan both ways ('ChatGPT Pro ($100)' and 'ChatGPT Pro $100').
-    """
-    name = solution.strip()
-    m = re.match(r"^(.*?)\s*\(([^)]*)\)$", name)
-    if m and "$" not in m.group(2):
-        name = m.group(1).strip()
-    return re.sub(r"\s*\(\$(\d+)\)", r" $\1", name).strip()
-
-
-PARTIAL_LINEUP_HINTS = (
-    "not itemized", "not pinned", "also available", "100+ models",
-    "versions not",
-)
-
-
-def model_of_row(row):
-    """The model a master-CSV row is about, or '' when it is plan-level."""
-    solution = row[COL["solution"]]
-    plan = plan_name_of(solution)
-    if plan == solution:
-        return ""
-    model = row[COL["model"]].strip()
-    if not model:
-        m = re.search(r"\(([^)]*)\)\s*$", solution)
-        model = m.group(1) if m else ""
-    model = re.sub(r"\s+benchmark$", "", model, flags=re.IGNORECASE)
-    # 'GPT-5.4-mini, 20x' carries a multiplier after the model name
-    model = model.split(",")[0].strip()
-    return model
-
-
-def model_payload(raw_name, bench_by_key, capacity, shared):
-    bench = bench_by_key.get(norm_model(raw_name)) or {}
-    family = family_of(raw_name)
-    display = bench.get("model") or raw_name
+def model_payload(model_id, bench_by_key, capacity, shared):
+    """Wizard payload for one model id."""
+    entry = catalog.model(model_id)
+    bench = bench_by_key.get(norm_model(entry["name"])) or {}
+    family = {"id": entry["family"], "label": entry["family_label"]}
+    display = entry["name"]
     index = fnum(bench.get("coding_index"))
     tier = model_tier(bench) if bench else "unranked"
     scored = bench_primary_score(bench) is not None if bench else False
@@ -157,21 +118,22 @@ def is_strong_flash(bench, tier, scored):
     return is_flash_model(bench)
 
 
-def new_plan(name, cost, row):
+def new_plan(entry):
+    """Wizard payload for one plan, from data/plans.json."""
     return {
-        "name": name,
-        "provider": provider_of(name),
-        "cost": cost,
-        "estimate": row.get(COL["estimate"]) == "yes",
-        "quotaBasis": row.get(COL["basis"]) or "",
-        "notes": row.get(COL["notes"]) or "",
-        "source": row.get("Source") or "",
-        "concurrency": fnum(row.get("Concurrent Units")),
-        "usageValue": fnum(row.get("Monthly Usage Value ($)")),
+        "name": entry["name"],
+        "provider": entry["provider"],
+        "cost": entry["cost"],
+        "estimate": entry["estimate"],
+        "quotaBasis": entry["quota_basis"],
+        "notes": entry["notes"],
+        "source": entry["source"],
+        "concurrency": None,
+        "usageValue": None,
         "models": [],
         "planCapacity": None,
         "capacityBasis": "none",
-        "lineupPartial": False,
+        "lineupPartial": not entry["lineup_complete"],
     }
 
 
@@ -188,50 +150,64 @@ def add_model(plan, payload):
     plan["models"].append(payload)
 
 
-def collect_plans(rows, bench_by_key, families):
-    """Every subscription in the master CSV -> one purchase-able plan entry."""
-    plans = {}
+def collect_plans(rows, bench_by_key, entries):
+    """Every plan in data/plans.json -> one purchase-able wizard entry.
+
+    Capacities come from the master CSV, joined on plan and model ids, so no
+    plan or model name is parsed back out of a product string.
+    """
+    per_model = {}
     for row in rows:
         if row[COL["type"]] != "Subscription":
             continue
-        cost = fnum(row[COL["cost"]])
-        if cost is None:
-            continue
-        name = plan_name_of(row[COL["solution"]])
-        plan = plans.setdefault(name, new_plan(name, cost, row))
+        plan_id = row.get(COL["plan_id"], "")
+        model_id = row.get(COL["model_id"], "")
+        capacity = fnum(row[COL["b_req"]])
+        if plan_id and model_id and capacity:
+            per_model[(plan_id, model_id)] = capacity
 
-        model = model_of_row(row)
-        if model and not POOL_DESCRIPTOR.search(model):
-            capacity = fnum(row[COL["b_req"]])
-            add_model(plan, model_payload(model, bench_by_key, capacity, False))
-        # Every row also carries a plan-level figure. b_req is the honest
+    plans = {}
+    for entry in entries:
+        plan = plans[entry["id"]] = new_plan(entry)
+        # plan-level figures from any row of this plan. b_req is the honest
         # monthly count; the effective capacity is the published-quota
         # fallback for plans whose rows are all pool descriptors (Awan LLM).
-        for column, basis in ((COL["b_req"], "benchmark estimate"),
-                              (COL["cap_mo"], "published quota"),
-                              (COL["eff_cap"], "published quota")):
-            value = fnum(row[column])
-            if value and row.get(COL["basis"]) not in ("variable_usage", "energy",
-                                                       "variable_compute",
-                                                       "unlimited_usage",
-                                                       "concurrency"):
+        for row in rows:
+            if row[COL["type"]] != "Subscription":
+                continue
+            if row.get(COL["plan_id"], "") != entry["id"]:
+                continue
+            if plan["concurrency"] is None:
+                plan["concurrency"] = fnum(row.get("Concurrent Units"))
+            if plan["usageValue"] is None:
+                plan["usageValue"] = fnum(row.get("Monthly Usage Value ($)"))
+            for column, basis in ((COL["b_req"], "benchmark estimate"),
+                                  (COL["cap_mo"], "published quota"),
+                                  (COL["eff_cap"], "published quota")):
+                value = fnum(row[column])
+                if not value or row.get(COL["basis"]) in (
+                        "variable_usage", "energy", "variable_compute",
+                        "unlimited_usage", "concurrency"):
+                    continue
                 if plan["planCapacity"] is None or value > plan["planCapacity"]:
                     if plan["capacityBasis"] != "benchmark estimate":
                         plan["planCapacity"] = value
                         plan["capacityBasis"] = basis
 
-    for fam in families:
-        plan = plans.get(fam["plan"])
-        if plan is None:
-            continue
-        if any(h in (fam.get("basis") or "") for h in PARTIAL_LINEUP_HINTS):
-            plan["lineupPartial"] = True
-        for model in fam["models"]:
-            if POOL_DESCRIPTOR.search(model):
-                continue
-            shared = plan["planCapacity"] if plan["planCapacity"] else None
-            add_model(plan, model_payload(
-                model, bench_by_key, shared, shared is not None))
+    for entry in entries:
+        plan = plans[entry["id"]]
+        row_models = set(entry["row_model_ids"])
+        for model_id in entry["model_ids"]:
+            if model_id in row_models:
+                # the row states this model's own allowance (or that there is
+                # none: a variable-usage model must not inherit the plan figure)
+                add_model(plan, model_payload(
+                    model_id, bench_by_key,
+                    per_model.get((entry["id"], model_id)), False))
+            else:
+                shared = plan["planCapacity"] is not None
+                add_model(plan, model_payload(
+                    model_id, bench_by_key, plan["planCapacity"], shared))
 
     for plan in plans.values():
         finish_plan(plan)
@@ -341,8 +317,8 @@ def model_catalog(plans):
 def build_payload():
     rows = load_rows()
     _bench_rows, bench_by_key = load_model_benchmarks()
-    families = load_plan_family_models()
-    plans = collect_plans(rows, bench_by_key, families)
+    entries = load_plan_catalog()
+    plans = collect_plans(rows, bench_by_key, entries)
     return {
         "generated": GENERATED_AGAINST,
         "benchmarkRequestTokens": catalog.tokens_per_request(),

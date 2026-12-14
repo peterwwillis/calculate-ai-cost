@@ -12,6 +12,24 @@ The comparison now separates three cases:
 
 Reviewed: **2026-12-14**. Prices are standard month-to-month list prices unless a note says otherwise. Promotions, annual equivalents, taxes, and currency conversion can change the result.
 
+## Where the data lives
+
+Everything this repo knows sits in [data/](./data), and every script reads it
+through `scripts/catalog.py`. A fact is written once:
+
+| File | Holds |
+| :--- | :--- |
+| [data/assumptions.json](./data/assumptions.json) | request profile, working month, benchmark model, tier floors, flash threshold, budget cap, tie window |
+| [data/providers.json](./data/providers.json) | provider ids, labels, source URLs |
+| [data/models.json](./data/models.json) | model ids, display names, families, OpenRouter ids, output price, coding benchmark and evidence grade |
+| [data/plans.json](./data/plans.json) | every subscription plan (cost, provider, source, notes, model lineup) and the hand-maintained API offers |
+
+Rows reference plans and models by id, so nothing is matched by name. To
+update prices, add a plan or fix a score, edit the JSON file and run `make`;
+`make test` checks that every reference resolves and every id is unique.
+Everything else in the repo - the master CSV, `reports/`, `wizard/data.js` -
+is generated.
+
 ## Current Subscription Data
 
 ### Published Request Quotas
@@ -126,7 +144,7 @@ benchmark_cost = (uncached_input * $0.000002)
                 + (1,000 * $0.000012)
 ```
 
-The benchmark is useful for scale comparisons, but it is not a provider guarantee. Change the token assumptions in `scripts/calculate.py` to model a different agent workload.
+The benchmark is useful for scale comparisons, but it is not a provider guarantee. Change `request_profile` in [data/assumptions.json](./data/assumptions.json) to model a different agent workload.
 
 ### Conservative Worst Case
 
@@ -209,14 +227,13 @@ Below $0.50 the two plans count as the same deal and the cheaper one is listed f
 | `rate_limit_bottlenecks.csv` | Which quota window (5-hour/weekly/monthly/daily) binds each plan? |
 
 Both coding reports are computed from versioned data files, not hand-written
-lists: [data/model_benchmarks.csv](./data/model_benchmarks.csv) holds each
-model's measured scores with an evidence grade (A multi-board index, B single
-board, C lineage estimate, D no data), and
-[data/plan_family_models.csv](./data/plan_family_models.csv) maps plans whose
-lineups the master CSV does not itemize. Grounding, sources, and the refresh
-procedure are in
+lists: [data/models.json](./data/models.json) holds each model's measured
+scores with an evidence grade (A multi-board index, B single board, C lineage
+estimate, D no data), and [data/plans.json](./data/plans.json) holds each
+plan's model lineup. Grounding, sources, and the refresh procedure are in
 [docs/research/coding-model-benchmarks.md](./docs/research/coding-model-benchmarks.md)
-(retrieved 2026-12-13). The budget cap is `BUDGET_CAP` in `scripts/make_reports.py`, inclusive, so a
+(retrieved 2026-12-13). The budget cap is `budget_cap_usd` in
+[data/assumptions.json](./data/assumptions.json), inclusive, so a
 plan costing exactly $50 counts (the reports cover sub-$51).
 
 `coding_plan_value.csv` answers the tier question directly. Plans of the same
@@ -334,7 +351,7 @@ Turning it on can re-order the list, and that is correct. The toggle removes
 models from the matching set, so the model that used to supply a plan's
 allowance can disappear, and its requests per dollar falls. Example: Synthetic
 Go/Standard get their headline allowance from `GLM-4.7-Flash` (a 30B model with
-no coding index, described in `data/model_benchmarks.csv` as "capacity filler
+no coding index, described in `data/models.json` as "capacity filler
 only"). The toggle rejects that model, so Synthetic's value drops from 3,998 to
 1,477 requests per dollar. OpenCode Go is unaffected at 21,650 per dollar,
 because its allowance already comes from strong flash models

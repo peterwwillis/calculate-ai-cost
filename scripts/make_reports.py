@@ -46,6 +46,9 @@ COL = {
     "solution": "Solution",
     "type": "Type",
     "model": "Model",
+    "plan_id": "Plan ID",
+    "provider_id": "Provider ID",
+    "model_id": "Model ID",
     "cost": "Monthly Cost ($)",
     "basis": "Quota Basis",
     "estimate": "Estimate",
@@ -86,6 +89,14 @@ def provider_of(name):
     return catalog.provider_of(name)
 
 
+def provider_label_of_row(row):
+    """Provider label for a master-CSV row: its id column, else a name guess."""
+    provider_id = row.get(COL["provider_id"], "").strip()
+    if provider_id:
+        return catalog.provider_label(provider_id)
+    return provider_of(row[COL["solution"]])
+
+
 def short_notes(notes, limit=110):
     notes = (notes or "").strip()
     if len(notes) <= limit:
@@ -99,30 +110,32 @@ def norm_model(name):
 
 
 def sub_model_key(row, known_keys):
-    """Model grouping key for a subscription row, or None."""
-    model = row[COL["model"]].strip()
-    if not model:
-        m = re.search(r"\(([^)]*)\)", row[COL["solution"]])
-        if m:
-            model = m.group(1).split(",")[0].strip()
-            model = re.sub(r"\s+benchmark$", "", model, flags=re.IGNORECASE)
-    if not model:
+    """Model grouping key for a subscription row: its model id, or None."""
+    model_id = row.get(COL["model_id"], "").strip()
+    if not model_id:
         return None
-    key = norm_model(model)
+    key = norm_model(model_id)
     return key if key in known_keys else None
 
 
 def api_model_key(row):
     """Model grouping key for an API row, or None."""
-    offer = catalog.api_offer(row[COL["solution"]])
-    if offer:
-        return catalog.norm(offer["model_id"])
+    model_id = row.get(COL["model_id"], "").strip()
+    if model_id:
+        return catalog.norm(model_id)
     model = row[COL["model"]].strip()
     return catalog.norm(model) if model else None
 
 
 def model_display_name(group):
-    """Pick a readable group label: prefer a subscription display name."""
+    """Pick a readable group label: the canonical model name when known."""
+    for row in group:
+        model_id = row.get(COL["model_id"], "").strip()
+        if model_id:
+            try:
+                return catalog.model(model_id)["name"]
+            except KeyError:
+                pass
     sub_names = [r[COL["model"]].strip() for r in group
                  if r[COL["type"]] == "Subscription" and r[COL["model"]].strip()]
     if not sub_names:
@@ -160,7 +173,7 @@ def subscription_ranking(rows, fields, label, allow_published_fallback, outfile,
 
         row = {
             "Solution": r[COL["solution"]],
-            "Provider": provider_of(r[COL["solution"]]),
+            "Provider": provider_label_of_row(r),
             "Monthly Cost ($)": cost,
             "Estimate": r[COL["estimate"]],
             "Quota Basis": r[COL["basis"]],
@@ -329,7 +342,7 @@ def model_value_ranking(rows, outfile):
                 tps = (tokens / cost) if (cost and tokens) else (
                     (BENCH_TOKENS_PER_REQUEST / cpr) if cpr else None)
                 ranked_rows.append({
-                    "Provider": provider_of(r[COL["solution"]]),
+                    "Provider": provider_label_of_row(r),
                     "Type": "Subscription",
                     "Offering": r[COL["solution"]],
                     "Monthly Cost ($)": cost,
@@ -630,8 +643,8 @@ def rate_limit_bottlenecks_report(rows, outfile):
 # --- Coding benchmark data -------------------------------------------------
 #
 # data/models.json holds measured coding scores per model with an evidence
-# grade; data/plan_family_models.csv maps plans without per-model rows in the
-# master CSV to their model lineups. Sources and retrieval dates:
+# grade; data/plans.json holds each plan's model lineup. Sources and retrieval
+# dates:
 # docs/research/coding-model-benchmarks.md. Update that doc first, then the
 # data files, then rerun `make reports`.
 #
@@ -649,7 +662,6 @@ def rate_limit_bottlenecks_report(rows, outfile):
 #   capable:  index >= 50, or SWE-bench Verified >= 75
 #   budget:   any measured score below that
 BENCH_FILE = os.path.join(DATA_DIR, "models.json")
-PLAN_FAMILY_FILE = os.path.join(ROOT_DIR, "data", "plan_family_models.csv")
 
 _TIERS = catalog.assumptions()["coding_tiers"]
 
@@ -682,19 +694,9 @@ def load_model_benchmarks():
     return bench, catalog.benchmark_by_key()
 
 
-def load_plan_family_models():
-    """Plan families without per-model master rows -> their model lineups."""
-    out = []
-    with open(PLAN_FAMILY_FILE, newline="", encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            out.append({
-                "plan": r["plan"],
-                "cost": fnum(r["cost"]),
-                "models": [m.strip() for m in (r["models"] or "").split(";")
-                           if m.strip()],
-                "basis": r["basis"],
-            })
-    return out
+def load_plan_catalog():
+    """Plans with resolved lineups, straight from data/plans.json."""
+    return catalog.plan_catalog()
 
 
 def bench_primary_score(b):
@@ -732,74 +734,50 @@ def is_flash_model(b):
     return (swe >= FLASH_MIN_SWE) or (idx >= FLASH_MIN_INDEX and swe == 0)
 
 
-def collect_plan_models(rows, bench_by_key, families, budget_cap=BUDGET_CAP):
+def collect_plan_models(rows, bench_by_key, plans=None, budget_cap=BUDGET_CAP):
     """Every plan within budget_cap -> its models with benchmark rows.
 
-    Named master rows (OpenCode Go, Synthetic, ChatGPT Plus per-model rows)
-    supply per-model capacities; data/plan_family_models.csv supplies the
-    lineups of plans the master CSV does not itemize.
+    The plan's lineup comes from data/plans.json; a model's monthly capacity
+    comes from the master-CSV row that names it, else from the plan's own
+    published figure (a shared credit allowance).
     """
-    subs = [r for r in rows if r[COL["type"]] == "Subscription"]
+    plans = plans if plans is not None else load_plan_catalog()
+    per_model = {}
+    per_plan = {}
+    for r in rows:
+        if r[COL["type"]] != "Subscription":
+            continue
+        plan_id = r.get(COL["plan_id"], "")
+        capacity = fnum(r[COL["b_req"]])
+        model_id = r.get(COL["model_id"], "")
+        if plan_id and model_id and capacity:
+            per_model[(plan_id, model_id)] = capacity
+        if plan_id and capacity:
+            per_plan[plan_id] = max(per_plan.get(plan_id, 0.0), capacity)
+
     by_plan = {}
-
-    def add(plan, cost, model, capacity):
-        key = norm_model(model)
-        if not key:
-            return
-        entry = {"name": model, "bench": bench_by_key.get(key)}
-        if entry["bench"] is None:
-            entry["unmatched"] = True
-        if capacity:
-            entry["capacity"] = capacity
-        by_plan.setdefault(plan, {"cost": cost, "models": []})
-        if not any(norm_model(m["name"]) == key for m in by_plan[plan]["models"]):
-            by_plan[plan]["models"].append(entry)
-
-    for r in subs:
-        cost = fnum(r[COL["cost"]])
-        if cost is None or cost > budget_cap:
+    for plan in plans:
+        if plan["cost"] is None or plan["cost"] > budget_cap or not plan["models"]:
             continue
-        plan = re.sub(r"\s*\([^)]*\)$", "", r[COL["solution"]]).strip()
-        model = r[COL["model"]].strip()
-        if not model:
-            m = re.search(r"\(([^)]*)\)", r[COL["solution"]])
-            model = m.group(1).strip() if m else ""
-        if not model:
-            continue
-        # plan-pool descriptors ("small models", "$10+ credits") are not model
-        # names; those lineups are listed in data/plan_family_models.csv instead
-        if re.fullmatch(r"(small|medium|large) models", model, flags=re.IGNORECASE) \
-                or "credits" in model.lower():
-            continue
-        # some rows carry the model plus a " benchmark" suffix (Z.ai Lite)
-        model = re.sub(r"\s+benchmark$", "", model, flags=re.IGNORECASE)
-        # unmatched models are still added (bench=None) so the leaderboard
-        # can flag them as a benchmark-refresh TODO
-        reqs = fnum(r[COL["b_req"]])
-        add(plan, cost, model, f"{reqs:,.0f}/mo" if reqs else "")
-
-    for fam in families:
-        if not fam["models"] or fam["cost"] is None or fam["cost"] > budget_cap:
-            continue
-        for model in fam["models"]:
-            # capacity from a master per-model row, else the plan-level row
+        entry = by_plan.setdefault(plan["name"], {
+            "cost": plan["cost"], "id": plan["id"],
+            "provider": plan["provider"], "models": []})
+        row_models = set(plan["row_model_ids"])
+        for model_id, name in zip(plan["model_ids"], plan["models"]):
+            bench = bench_by_key.get(norm_model(name))
             capacity = ""
-            for r in subs:
-                sol = r[COL["solution"]]
-                if not sol.startswith(f"{fam['plan']} ("):
-                    continue
-                paren = re.search(r"\(([^)]*)\)", sol)
-                name_in_row = re.sub(r"\s+benchmark$", "", paren.group(1), flags=re.IGNORECASE)
-                if norm_model(name_in_row) == norm_model(model) and fnum(r[COL["b_req"]]):
-                    capacity = f"{fnum(r[COL['b_req']]):,.0f}/mo"
-                    break
-            if not capacity:
-                for r in subs:
-                    if r[COL["solution"]] == fam["plan"] and fnum(r[COL["b_req"]]):
-                        capacity = f"shared plan capacity {fnum(r[COL['b_req']]):,.0f}/mo"
-                        break
-            add(fam["plan"], fam["cost"], model, capacity)
-
+            model_capacity = per_model.get((plan["id"], model_id))
+            if model_capacity:
+                capacity = f"{model_capacity:,.0f}/mo"
+            elif model_id not in row_models and per_plan.get(plan["id"]):
+                # shared credit/token allowance, not this model's own quota
+                capacity = f"shared plan capacity {per_plan[plan['id']]:,.0f}/mo"
+            record = {"name": name, "bench": bench}
+            if bench is None:
+                record["unmatched"] = True
+            if capacity:
+                record["capacity"] = capacity
+            entry["models"].append(record)
     return by_plan
 
 
@@ -813,7 +791,7 @@ def price_cell(value):
     return "" if value is None else f"{value:.2f}"
 
 
-def model_coding_leaderboard_report(by_plan, bench_by_key, families, outfile):
+def model_coding_leaderboard_report(by_plan, bench_by_key, plans, outfile):
     """Report: every model on every sub-$51 subscription, with coding evidence.
 
     Ranked by evidence grade (A before B before C before D), then by primary
@@ -849,16 +827,16 @@ def model_coding_leaderboard_report(by_plan, bench_by_key, families, outfile):
             })
 
     # plans whose lineups are not itemized: keep the gap visible
-    for fam in families:
-        if fam["models"] or fam["cost"] is None or fam["cost"] > BUDGET_CAP:
+    for plan in plans:
+        if plan["models"] or plan["cost"] is None or plan["cost"] > BUDGET_CAP:
             continue
         out_rows.append({
-            "Model": fam["plan"] + " (lineup not itemized)",
+            "Model": plan["name"] + " (lineup not itemized)",
             "Tier": "unranked", "Coding Index": "", "SWE-bench Verified (%)": "",
             "Terminal-Bench 4 (%)": "", "Evidence": "D", "Output $/Mtok": "",
             "Cost per Solved Task ($)": "",
-            "Offered On (sub-$51 plans)": fam["plan"],
-            "Basis / Notes": fam["basis"],
+            "Offered On (sub-$51 plans)": plan["name"],
+            "Basis / Notes": plan["lineup_basis"] or plan["notes"],
         })
 
     # merge duplicate per-plan rows into one row per model, deduping offers
@@ -1060,7 +1038,7 @@ def coding_picks_report(by_plan, outfile, rates=None):
     return path, len(out)
 
 
-def _plan_benchmark_capacity(rows, plan):
+def _plan_benchmark_capacity(rows, plan_id):
     """Benchmark requests/month for a plan: monthly estimate, else monthly quota.
 
     Prefers the credit/token-based benchmark estimate (b_req) because it is the
@@ -1072,8 +1050,7 @@ def _plan_benchmark_capacity(rows, plan):
     for r in rows:
         if r[COL["type"]] != "Subscription":
             continue
-        base = re.sub(r"\s*\([^)]*\)$", "", r[COL["solution"]]).strip()
-        if base != plan:
+        if r.get(COL["plan_id"], "") != plan_id:
             continue
         for col in (COL["b_req"], COL["cap_mo"]):
             v = fnum(r[col])
@@ -1096,13 +1073,13 @@ def plan_value_rates(rows, by_plan):
             continue
         if not any(m["bench"] is not None for m in info["models"]):
             continue  # unscored lineup: no rate to compute
-        groups.setdefault(provider_of(plan), []).append(plan)
+        groups.setdefault(info["provider"], []).append(plan)
 
     rates = {}
     for provider, plans in groups.items():
         for plan in plans:
             cost = by_plan[plan]["cost"]
-            capacity = _plan_benchmark_capacity(rows, plan)
+            capacity = _plan_benchmark_capacity(rows, by_plan[plan]["id"])
             rate = (capacity / cost) if (cost and capacity) else None
             rates[plan] = {"cost": cost, "capacity": capacity, "rate": rate,
                            "provider": provider}
@@ -1143,7 +1120,7 @@ def coding_plan_value_report(rows, by_plan, outfile):
                              if m["bench"] is not None))
         if not names:
             continue  # unscored lineup: nothing to rate
-        groups.setdefault(provider_of(plan), []).append((plan, cost, info, names))
+        groups.setdefault(info["provider"], []).append((plan, cost, info, names))
 
     def fmt_lineup(a, b):
         """Short description of how two lineups differ, or '' when identical."""
@@ -1158,7 +1135,7 @@ def coding_plan_value_report(rows, by_plan, outfile):
     for provider, plan_info in groups.items():
         rated = []
         for plan, cost, info, names in plan_info:
-            capacity = _plan_benchmark_capacity(rows, plan)
+            capacity = _plan_benchmark_capacity(rows, info["id"])
             rate = (capacity / cost) if (cost and capacity) else None
             rated.append({"plan": plan, "cost": cost, "capacity": capacity,
                           "rate": rate, "names": names})
@@ -1261,11 +1238,11 @@ def main():
 
     # coding benchmark data drives the leaderboard and the two plan suggestions
     bench, bench_by_key = load_model_benchmarks()
-    families = load_plan_family_models()
-    by_plan = collect_plan_models(rows, bench_by_key, families)
+    plans = load_plan_catalog()
+    by_plan = collect_plan_models(rows, bench_by_key, plans)
 
     path, n_rows = model_coding_leaderboard_report(
-        by_plan, bench_by_key, families, "model_coding_leaderboard.csv")
+        by_plan, bench_by_key, plans, "model_coding_leaderboard.csv")
     print(f"{path}: {n_rows} model rows")
 
     rates = plan_value_rates(rows, by_plan)

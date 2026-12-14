@@ -1,9 +1,10 @@
 ---
 name: add-pricing-provider
 description: >-
-  Add a new AI provider's subscription plans to the project's pricing calculator.
-  Fetches pricing pages, extracts plan details (cost, limit, limit type),
-  and updates scripts/calculate.py, README.md, and docs/ai_pricing_comparison.md.
+  Add or update an AI provider's plans, models and prices in the project's
+  pricing calculator. Fetches pricing pages, extracts plan details (cost,
+  limit, limit type), writes them into data/ and regenerates the CSV, reports
+  and wizard payload.
 license: MIT
 compatibility: Python 3.11+, this calculate-ai-cost repository
 metadata:
@@ -14,236 +15,205 @@ metadata:
 
 ## What I do
 
-Add a new AI provider's subscription pricing to this repository by:
+Add a provider, a plan or a model to this repository by editing **data only**:
 
-1. Fetching the provider's pricing page(s) using web research tools
-2. Extracting each plan's monthly cost, limit type, and limit value
-3. Adding entries to `scripts/calculate.py` (subscription data)
-4. Updating `README.md` (comparison table)
-5. Updating `docs/ai_pricing_comparison.md` (detailed documentation)
-6. Running `python3 scripts/calculate.py` to verify the script works
+1. Fetching the provider's pricing page(s) with web research tools
+2. Extracting each plan's monthly cost, limit type and limit value
+3. Ensuring the provider exists in `data/providers.json`
+4. Ensuring every model is in `data/models.json`
+5. Adding the plan to `data/plans.json`
+6. Running `make` (or `make calculate && make reports && make wizard`) and
+   `make test`
+7. Updating the prose in `README.md` and `docs/ai_pricing_comparison.md` so the
+   words match the data
+
+No Python file needs a change to add or reprice a plan. `scripts/catalog.py`
+is the only reader of `data/`; the CSV, `reports/` and `wizard/data.js` are all
+generated from it.
 
 ## When to use me
 
 Use this when the user asks to:
 - "Add pricing for <Provider Name>"
 - "Update the calculator with subscriptions from <Provider>"
-- Track a new AI provider's subscription plans
+- "Refresh <Provider>'s prices" or "add model <Model>"
 
-The user should specify:
-- The provider name (e.g., "WaferAI", "ModelScale")
-- Pricing URL(s) to fetch (usually from the provider's website)
+The user should specify the provider name and the pricing URL(s).
 
-## Prerequisites
+## Step 1: understand the data
 
-- Read the Agent Skills reference: `docs/agent-skills-reference.md`
-- Review this repo's README.md to understand the existing format
-- Understand the structure of `scripts/calculate.py`'s `get_subscriptions()` function
+| File | Holds |
+| :--- | :--- |
+| `data/assumptions.json` | shared numbers: request profile, working month, benchmark model, tier floors, flash threshold, budget cap, tie window |
+| `data/providers.json` | provider id, label, source URL, retrieval date |
+| `data/models.json` | model id, display name, family, aliases, OpenRouter ids, output price, coding benchmark |
+| `data/plans.json` | every plan (cost, provider, source, notes, lineup) with its published quota rows, plus hand-maintained API offers |
 
-## Workflow
+Read `data/plans.json` to copy the shape of an existing plan of the same kind
+(a published request quota, a credit allowance, an energy quota, a variable
+usage plan).
 
-### Step 1: Understand the current state
+## Step 2: fetch the pricing pages
 
-Read these files to understand the existing format:
-- `README.md` — overview of subscription plans and comparison methodology
-- `scripts/calculate.py` — review the `get_subscriptions()` function and existing plan entries:
-  ```python
-  {
-      "name": "<Plan Name>",
-      "cost": <monthly_cost>,
-      "limit_monthly": <limit_value>,  # or other limit fields
-      "quota_basis": "<quota_basis>",
-      "source": "<source_url>",
-      "notes": "<notes>"
-  }
-  ```
-- `docs/ai_pricing_comparison.md` — detailed pricing documentation structure
-
-### Step 2: Fetch pricing pages
-
-Use `web_search` or `fetch_content` to retrieve the provider's pricing information:
+Use `web_search` and `fetch_content` (see the repo's web-fetch guidance):
 
 ```bash
-# Example: search for pricing page
-web_search query="WAIFAI pricing subscriptions"
+web_search query="<Provider> pricing plans"
 ```
 
-Look for:
-- Main pricing page: `/pricing`, `/plans`
-- Documentation pages: `/docs/pricing`, `/api`
-- API rate limits: `/api-docs`, `/rate-limits`
+Look for `/pricing`, `/plans`, `/docs/pricing` and any rate-limit page. Prefer
+two sources from the same provider when they disagree.
 
-Use multiple source checks from the same provider for accuracy.
-
-### Step 3: Extract subscription details
-
-For each plan, identify from the pricing pages:
+## Step 3: extract the facts
 
 | Attribute | How to extract | Example |
-|-----------|---------------|---------|
-| **Plan name** | Text next to "Plan", "Tier", or pricing table headers | "Starter", "Pro" |
-| **Monthly cost** | USD per month, convert weekly/daily if needed | 10.00, 0 (free) |
-| **Limit type** | One of: `per_5h`, `daily`, `weekly`, `monthly` | `per_5h` |
-| **Limit value** | Number of requests in the limit window | 100, 1000 |
-| **Basis** | One of: `published_request`, `credit_allowance`, `benchmark_request`, `benchmark_tokens`, `variable_usage`, `unlimited_usage` | `published_request` |
-| **Notes** | Models included, special features, caveats | "Includes GPT-5.6 Sol", "Credit usage varies" |
-| **Source** | Original pricing page URL | https://example.com/pricing |
+| :--- | :--- | :--- |
+| **Plan name** | The product name, without the model | "Kimi Moderato" |
+| **Monthly cost** | USD per month; if CNY, use `cost_cny` plus `cny_per_usd` | 19.00 |
+| **Limit type** | One of `limit_per_5h`, `limit_weekly`, `limit_monthly`, `limit_daily` | `limit_per_5h` |
+| **Limit value** | The published number in that window | 300 |
+| **Basis** | `published_request`, `published_model_estimate`, `benchmark_request`, `benchmark_credits`, `benchmark_tokens`, `credit_allowance`, `variable_usage`, `variable_compute`, `energy`, `concurrency`, `unlimited_usage` | `benchmark_request` |
+| **Notes** | Models included, caveats, what the quota counts | "300-1,200 requests/5h" |
+| **Source** | The page the figures came from; omit to inherit the provider's | https://.../pricing |
 
-If information is unclear, **ask the user** to clarify or provide additional context.
+Ask the user when a number is ambiguous. Never invent a request count.
 
-### Step 4: Update scripts/calculate.py
+## Step 4: add the provider
 
-Edit `get_subscriptions()` function in `scripts/calculate.py`. Add each plan as a dict entry:
+If the provider is new, append to `data/providers.json`:
 
-**For plans with published request quotas:**
-```python
-{
-    "name": "<Plan Name>",
-    "cost": <monthly_cost>,
-    "limit_per_5h": <limit_value>,        # if limit_per_5h
-    "limit_weekly": <limit_value>,        # if limit_weekly
-    "limit_monthly": <limit_value>,       # if limit_monthly
-    "limit_daily": <limit_value>,         # if limit_daily
-    "quota_basis": "published_request",
-    "source": "<source_url>",
-    "notes": "<notes>"
-},
+```json
+{"id": "example", "label": "Example AI", "source": "https://example.com/pricing", "retrieved": "2026-12-14"}
 ```
 
-**For credit-based plans:**
-```python
+`label` must be the brand as written on the page. Add `name_prefixes` when
+product names do not start with the label (e.g. `ChatGPT` for OpenAI).
+
+## Step 5: add the models
+
+Every model a plan offers needs an entry in `data/models.json`, because plan
+lineups and rows reference it **by id**:
+
+```json
 {
-    "name": "<Plan Name>",
-    "cost": <monthly_cost>,
-    "benchmark_value_usd": <cost>,        # dollar value of credits
-    "quota_basis": "credit_allowance",
-    "estimate": True,
-    "source": "<source_url>",
-    "notes": "<notes>"
-},
+  "id": "example-1-5",
+  "name": "Example 1.5",
+  "family": "example",
+  "family_label": "Example",
+  "aliases": ["example-1.5"],
+  "openrouter_ids": [],
+  "prices_per_million": {"output": 4.0},
+  "benchmark": {
+    "coding_index": null, "swe_verified": null, "terminal_bench": null,
+    "cost_per_solved_usd": null, "evidence": "D",
+    "basis": "No coding benchmark found", "notes": "Example flagship"
+  }
+}
 ```
 
-**For variable usage plans (no limit):**
-```python
+Use `evidence: "D"` and null scores when no coding benchmark exists - the
+reports keep the gap visible instead of hiding the model. Scores and their
+sources belong in `docs/research/coding-model-benchmarks.md` first.
+
+## Step 6: add the plan
+
+Append to `plans` in `data/plans.json`:
+
+```json
 {
-    "name": "<Plan Name>",
-    "cost": <monthly_cost>,
-    "quota_basis": "variable_usage",
-    "source": "<source_url>",
-    "notes": "<notes>"
-},
+  "id": "example-pro",
+  "name": "Example Pro",
+  "provider": "example",
+  "cost": 20.00,
+  "source": "https://example.com/pricing",
+  "notes": "3-4 agent usage descriptor; no fixed request quota",
+  "quota_basis": "benchmark_request",
+  "estimate": true,
+  "lineup": ["example-1-5"],
+  "lineup_basis": "Scraped from the provider's models page (retrieved 2026-12-14)",
+  "lineup_complete": true,
+  "rows": [
+    {"solution": "Example Pro", "limit_per_5h": 300, "credits_monthly": 60}
+  ]
+}
 ```
 
-Insert the entries in the appropriate section within `get_subscriptions()` (grouped by provider, alphabetical order).
+Field rules:
 
-### Step 5: Update README.md
+- `cost`, `source`, `notes`, `quota_basis`, `estimate` sit on the plan when all
+  rows agree. A row may override any of them.
+- `rows` is one entry per published quota. A plan that publishes a separate
+  allowance per model gets one row per model, each with `model_id`.
+- A row for a model pool (small/medium/large) has no `model_id`; put the pool
+  name in `variant`.
+- `lineup` lists the model ids the plan offers. `lineup_complete: false` means
+  the provider does not publish the full catalog - the wizard then shows the
+  plan as a partial lineup rather than guessing.
+- Store published numbers, not derived ones. When a plan publishes credits and
+  a credit-to-dollar rate, use `credits_per_usd`, `credits_cny` +
+  `cny_per_usd`, or `credits_weekly` + `credit_value_usd`; `scripts/calculate.py`
+  applies the conversion once.
+- `credits_from: "zai_peak_multipliers"` means the credit-per-request figure
+  comes from `data/assumptions.json`, not from the plan.
 
-Add rows to the Subscription Plans table in `README.md`. Follow the existing format and keep tables aligned.
+## Step 7: regenerate and check
 
-Each row should include:
-- Plan name
-- Monthly cost
-- Limit type and value (e.g., "100/month")
-- Notes/models
-
-### Step 6: Update docs/ai_pricing_comparison.md
-
-Add a new section under "Subscription Plans" following one of the existing patterns:
-
-1. **Copy an existing section** (e.g., "GitHub Copilot")
-2. **Update the provider name** at the top
-3. **Replace the plan table** with the extracted data
-4. **Update the Source URL**
-5. **Update the review date**
-
-Include:
-- Table with Plan | Monthly Price | Limit | Notes
-- Explanation of limit types (per 5h, weekly, monthly, credits, etc.)
-- Source URL with a citation
-- Review date at the top of the document
-
-### Step 7: Update the review date
-
-Edit the header `Reviewed: **2025-MM-DD**` at the top of `docs/ai_pricing_comparison.md`.
-
-### Step 8: Verify
-
-Run the calculation script to ensure everything works:
 ```bash
-python3 scripts/calculate.py
+make            # calculate, reports, wizard
+cd scripts && python -m unittest -v
 ```
 
-Check that:
-- The CSV output `subscription_vs_api_comparison.csv` was updated
-- No syntax errors appeared in the output
-- The new subscriptions appear in the CSV
+`make test` fails when a plan references an unknown provider or model id, when
+two plans share an id or name, or when two models claim the same OpenRouter id.
+Fix the data rather than the test.
 
-### Step 9: Clean up
+Then look at the result:
 
-Remove any cached pricing files that are stale (e.g., `openrouter_cache.json`) by:
 ```bash
-rm openrouter_cache.json
+grep -i "<new plan>" subscription_vs_api_comparison.csv
 ```
 
-This ensures the script fetches fresh data on the next run.
+Confirm the new rows appear with the quota basis you intended, that
+`Estimate` is `yes` for anything derived, and that no row claims a published
+cost per request when the plan has no published request quota.
 
-## Common Pitfalls
+## Step 8: update the prose
 
-### Missing limit information
+The README tables and `docs/ai_pricing_comparison.md` are hand-written, so they
+do not follow the data automatically:
 
-Some providers publish only "credits" or "tokens" rather than exact request counts.
+1. `README.md` - add the plan to the right table (published request quotas,
+   benchmark estimates, or tracked but not ranked) with the same numbers as the
+   data file.
+2. `docs/ai_pricing_comparison.md` - add a section with the plan table, the
+   source URL and the review date.
+3. Update the `Reviewed:` date in both files.
 
-**Solution**: Mark as `benchmark_request` or `benchmark_tokens` and use a per-million-token benchmark cost. Add `estimate: True` to the plan entry.
+## Step 9: clean up
 
-### Multiple limit windows
+If you refreshed the OpenRouter catalogue, keep `openrouter_cache.json` only
+when it is part of this change (`make calculate` refreshes it automatically
+after 7 days). Do not commit an unrelated cache refresh.
 
-Some providers (like Alibaba Cloud) publish limits for 5h, weekly, and monthly.
+## Common pitfalls
 
-**Solution**: Include all three limit fields. The script automatically uses the smallest (tightest) limit as the effective capacity.
-
-### Variable cost versus fixed cost
-
-Plans like ChatGPT Pro changes from fixed request limits to variable usage.
-
-**Solution**: Use `quota_basis: "variable_usage"` instead of `published_request`. Mark as `estimate: True` and add "5x Pro capacity" in notes.
-
-### Model-specific limits
-
-Some providers (like OpenRouter, Baidu) list different limits per model.
-
-**Solution**: Create separate rows for each model with the specific limit. The script will handle per-model estimates correctly.
-
-## Examples
-
-### Example 1: Adding a new provider
-
-User says: "Add pricing for ModelScale.ai subscriptions"
-
-1. Search: `web_search "ModelScale pricing subscriptions"`
-2. Pricing page found: https://modelscale.cloud/pricing
-3. Extract plans:
-   - Starter: $10/month, 10,000 tokens
-   - Pro: $50/month, 100,000 tokens
-4. Update `scripts/calculate.py` with 2 new entries
-5. Update README.md comparison table
-6. Update `docs/ai_pricing_comparison.md` with a new section
-7. Verify with `python3 scripts/calculate.py`
-
-### Example 2: Handling credit-based plans
-
-Provider uses "free credits" with no fixed request count.
-
-1. Extract monthly cost: $19.99
-2. Identify credit value: 2,000 credits/mo
-3. Add plan with:
-   - `"quota_basis": "benchmark_request"`
-   - `"benchmark_credits_per_request": <calculated_value>`
-   - `"estimate": True`
-4. In docs: explain credit-based nature
-5. Note it's converted to benchmark request estimate
+- **Credits, not requests.** Mark the plan `benchmark_credits` or
+  `benchmark_tokens` and set `estimate: true`. Never put a credit count in a
+  `limit_*` field.
+- **Several windows.** Publish all of them (`limit_per_5h`, `limit_weekly`,
+  `limit_monthly`); the calculator uses whichever binds first.
+- **Per-model quotas.** One row per model with `model_id`; the wizard and
+  reports then show each model's own capacity.
+- **Model not in `data/models.json`.** `make test` fails. Add the model entry
+  with evidence `D` if it has no benchmark yet.
+- **Duplicate plan id.** Ids are slugs; `GitHub Copilot Pro+` becomes
+  `github-copilot-pro-plus`. Keep them unique.
+- **A name that looks like a price.** Plan names are data now, so
+  `ChatGPT Pro $100` and `ChatGPT Pro $200` are simply two plans.
 
 ## References
 
 - Agent Skills spec: https://agentskills.io/specification
-- Project README: `../README.md`
-- Agent Skills reference in this repo: `docs/agent-skills-reference.md`
+- Project README: `../../../README.md`
+- Data root: `../../../data/`
+- Benchmark evidence and refresh method: `../../../docs/research/coding-model-benchmarks.md`

@@ -69,22 +69,10 @@ window.WIZARD_DATA = {
    "plans": 5
   },
   {
-   "id": "mimo",
-   "label": "Xiaomi MiMo",
-   "models": 4,
-   "plans": 2
-  },
-  {
    "id": "claude",
    "label": "Anthropic Claude",
    "models": 4,
    "plans": 2
-  },
-  {
-   "id": "nvidia",
-   "label": "NVIDIA Nemotron",
-   "models": 4,
-   "plans": 4
   },
   {
    "id": "apertus",
@@ -101,6 +89,18 @@ window.WIZARD_DATA = {
   {
    "id": "mistral",
    "label": "Mistral",
+   "models": 4,
+   "plans": 4
+  },
+  {
+   "id": "mimo",
+   "label": "Xiaomi MiMo",
+   "models": 4,
+   "plans": 2
+  },
+  {
+   "id": "nvidia",
+   "label": "NVIDIA Nemotron",
    "models": 4,
    "plans": 4
   },
@@ -2152,7 +2152,7 @@ window.WIZARD_DATA = {
    "cost": 20.0,
    "estimate": true,
    "quotaBasis": "published_range_lower_bound",
-   "notes": "Published range: 350-3,000 local messages per 5h",
+   "notes": "Published range: 15-150 local messages per 5h",
    "source": "https://developers.openai.com/codex/pricing",
    "concurrency": null,
    "usageValue": null,
@@ -2303,8 +2303,8 @@ window.WIZARD_DATA = {
    "provider": "OpenAI",
    "cost": 100.0,
    "estimate": true,
-   "quotaBasis": "published_range_lower_bound",
-   "notes": "Published range: 300-1,750 local messages per 5h",
+   "quotaBasis": "variable_usage",
+   "notes": "No fixed request count published; 5x Pro usage",
    "source": "https://developers.openai.com/codex/pricing",
    "concurrency": null,
    "usageValue": null,
@@ -2455,8 +2455,8 @@ window.WIZARD_DATA = {
    "provider": "OpenAI",
    "cost": 200.0,
    "estimate": true,
-   "quotaBasis": "published_range_lower_bound",
-   "notes": "Published range: 1,200-7,000 local messages per 5h",
+   "quotaBasis": "variable_usage",
+   "notes": "No fixed request count published; 20x Pro usage",
    "source": "https://developers.openai.com/codex/pricing",
    "concurrency": null,
    "usageValue": null,
@@ -5705,7 +5705,7 @@ window.WIZARD_DATA = {
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
    "capacity": 359856.0,
-   "capacityModel": "GLM-4.7-Flash",
+   "capacityModel": "gpt-oss-120b",
    "requestsPerDollar": 3998.4,
    "free": false,
    "strength": 65.7,
@@ -5877,7 +5877,7 @@ window.WIZARD_DATA = {
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
    "capacity": 35985.0,
-   "capacityModel": "GLM-4.7-Flash",
+   "capacityModel": "gpt-oss-120b",
    "requestsPerDollar": 3998.3333333333335,
    "free": false,
    "strength": 65.7,
@@ -6049,7 +6049,7 @@ window.WIZARD_DATA = {
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
    "capacity": 119952.0,
-   "capacityModel": "GLM-4.7-Flash",
+   "capacityModel": "gpt-oss-120b",
    "requestsPerDollar": 3998.4,
    "free": false,
    "strength": 65.7,

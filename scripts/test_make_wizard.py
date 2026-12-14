@@ -1,6 +1,6 @@
 import unittest
 
-from make_wizard import build_payload, family_of, plan_name_of
+from make_wizard import build_payload, family_of
 
 
 class WizardPayloadTests(unittest.TestCase):
@@ -14,12 +14,13 @@ class WizardPayloadTests(unittest.TestCase):
         names = [plan["name"] for plan in self.plans]
         self.assertEqual(len(names), len(set(names)))
 
-    def test_price_variants_merge_into_one_plan(self):
-        # the master CSV spells the same plan both ways
-        self.assertEqual(plan_name_of("ChatGPT Pro ($100)"), "ChatGPT Pro $100")
-        self.assertEqual(plan_name_of("ChatGPT Pro $100 (GPT-5.4, 5x)"),
-                         "ChatGPT Pro $100")
-        self.assertNotIn("ChatGPT Pro ($100)", [p["name"] for p in self.plans])
+    def test_price_variants_stay_separate_plans(self):
+        # $100 and $200 Pro are different products, not one plan
+        names = [p["name"] for p in self.plans]
+        self.assertIn("ChatGPT Pro $100", names)
+        self.assertIn("ChatGPT Pro $200", names)
+        self.assertIn("GitHub Copilot Pro", names)
+        self.assertIn("GitHub Copilot Pro+", names)
 
     def test_model_families_are_in_the_catalog(self):
         for plan in self.plans:
