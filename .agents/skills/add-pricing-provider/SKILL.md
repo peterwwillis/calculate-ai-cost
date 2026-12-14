@@ -22,10 +22,8 @@ Add a provider, a plan or a model to this repository by editing **data only**:
 3. Ensuring the provider exists in `data/providers.json`
 4. Ensuring every model is in `data/models.json`
 5. Adding the plan to `data/plans.json`
-6. Running `make` (or `make calculate && make reports && make wizard`) and
-   `make test`
-7. Updating the prose in `README.md` and `docs/ai_pricing_comparison.md` so the
-   words match the data
+6. Running `make` and `make test`
+7. Changing prose only where the data cannot say it
 
 No Python file needs a change to add or reprice a plan. `scripts/catalog.py`
 is the only reader of `data/`; the CSV, `reports/` and `wizard/data.js` are all
@@ -159,7 +157,7 @@ Field rules:
 ## Step 7: regenerate and check
 
 ```bash
-make            # calculate, reports, wizard
+make            # CSV, reports, wizard payload and the markdown tables
 cd scripts && python -m unittest -v
 ```
 
@@ -177,16 +175,19 @@ Confirm the new rows appear with the quota basis you intended, that
 `Estimate` is `yes` for anything derived, and that no row claims a published
 cost per request when the plan has no published request quota.
 
-## Step 8: update the prose
+## Step 8: check the prose
 
-The README tables and `docs/ai_pricing_comparison.md` are hand-written, so they
-do not follow the data automatically:
+The data tables in `README.md` and `docs/ai_pricing_comparison.md` are
+generated, so a new plan appears in the right table on its own (the table is
+chosen from the plan's `quota_basis`). `make` rewrites them; `make test` fails
+when a file is stale.
 
-1. `README.md` - add the plan to the right table (published request quotas,
-   benchmark estimates, or tracked but not ranked) with the same numbers as the
-   data file.
-2. `docs/ai_pricing_comparison.md` - add a section with the plan table, the
-   source URL and the review date.
+Only touch the prose around those regions:
+
+1. `README.md` - a sentence that states a fact the data cannot (why a plan is
+   excluded, what was removed last month).
+2. `docs/ai_pricing_comparison.md` - the "Caveats That Are Not Data" list, for
+   multipliers and mode surcharges no calculation uses.
 3. Update the `Reviewed:` date in both files.
 
 ## Step 9: clean up

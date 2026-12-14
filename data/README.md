@@ -8,6 +8,7 @@ reader; everything else in the repo is generated:
 data/  ->  scripts/calculate.py  ->  subscription_vs_api_comparison.csv
                                           |-> reports/*.csv      (make_reports.py)
                                           |-> wizard/data.js     (make_wizard.py)
+                                          |-> markdown tables    (make_docs.py)
 ```
 
 ## Files
@@ -38,8 +39,8 @@ data/  ->  scripts/calculate.py  ->  subscription_vs_api_comparison.csv
 ## Checking an edit
 
 ```bash
-make        # regenerate CSV, reports and wizard payload
-make test   # data invariants: unique ids, every reference resolves
+make        # regenerate CSV, reports, wizard payload and doc tables
+make test   # data invariants, and "the docs match the data"
 ```
 
 `scripts/test_catalog.py` fails when a plan points at an unknown provider or

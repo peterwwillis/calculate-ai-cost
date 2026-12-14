@@ -11,11 +11,13 @@
 - **Commit your work when you finish it.** Do not leave finished work uncommitted.
   After a change is complete and its checks pass, make one or more commits
   yourself, without being asked. Rules:
-  - Run the project's checks first (`make test`, and `make calculate`,
-    `make reports`, `make wizard` when data changed) so a commit is not broken.
+  - Run the project's checks first (`make test`, and `make` when data changed;
+    that regenerates the CSV, `reports/`, `wizard/data.js` and the markdown
+    tables) so a commit is not broken.
   - Commit generated files with the change that produced them
-    (`subscription_vs_api_comparison.csv`, `reports/`, `wizard/data.js`), never
-    separately, so no commit has stale output.
+    (`subscription_vs_api_comparison.csv`, `reports/`, `wizard/data.js`, and the
+    generated tables in `README.md` / `docs/`), never separately, so no commit
+    has stale output.
   - One commit per logical change, not one commit per file. Split a mixed
     working tree into atomic commits rather than lumping it together.
   - Write the subject in the imperative mood, under ~72 characters, and explain

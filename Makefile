@@ -1,4 +1,8 @@
-.PHONY: calculate reports wizard test
+.PHONY: all calculate reports wizard docs test clean
+
+# Everything the repo publishes, in dependency order: the master CSV, then the
+# reports and the wizard payload derived from it, then the generated docs.
+all: calculate reports wizard docs
 
 calculate:
 	python3 scripts/calculate.py
@@ -9,5 +13,12 @@ reports: subscription_vs_api_comparison.csv
 wizard: subscription_vs_api_comparison.csv
 	python3 scripts/make_wizard.py
 
+docs:
+	python3 scripts/make_docs.py
+
 test:
 	cd scripts && python -m unittest -v
+
+clean:
+	rm -f subscription_vs_api_comparison.csv
+	rm -rf reports
