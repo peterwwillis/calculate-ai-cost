@@ -2,3 +2,4 @@ __pycache__/
 # dingles issue storage cache
 .dingles/issues
 .dingles/state.json
+.swp
