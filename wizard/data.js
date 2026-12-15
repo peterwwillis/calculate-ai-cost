@@ -90,13 +90,6 @@ window.WIZARD_DATA = {
    "kind": "no-benchmark",
    "provider": "",
    "plan": "",
-   "model": "Hy4 flash",
-   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
    "model": "Llama 3.1 70B",
    "detail": "evidence D, no measured or estimated coding score; used by: Awan LLM Core, Awan LLM Lite, Awan LLM Max, Awan LLM Plus, Awan LLM Pro"
   },
@@ -1302,6 +1295,16 @@ window.WIZARD_DATA = {
    "plans": 2
   },
   {
+   "name": "Hy4 flash",
+   "family": "hunyuan",
+   "tier": "strong",
+   "index": 43.4,
+   "swe": 88.8,
+   "outputPrice": 0.28099999999999997,
+   "flash": true,
+   "plans": 1
+  },
+  {
    "name": "GPT-5.4",
    "family": "openai",
    "tier": "capable",
@@ -1568,16 +1571,6 @@ window.WIZARD_DATA = {
    "index": null,
    "swe": null,
    "outputPrice": 6.0,
-   "flash": false,
-   "plans": 1
-  },
-  {
-   "name": "Hy4 flash",
-   "family": "hunyuan",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": 0.28099999999999997,
    "flash": false,
    "plans": 1
   },
@@ -5575,6 +5568,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "Hy4 flash",
+     "family": "hunyuan",
+     "index": 43.4,
+     "swe": 88.8,
+     "terminal": null,
+     "outputPrice": 0.28099999999999997,
+     "costPerSolved": null,
+     "tier": "strong",
+     "flash": true,
+     "evidence": "C",
+     "capacity": 93984.96,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "Hy4",
      "family": "hunyuan",
      "index": 60.7,
@@ -5725,21 +5733,6 @@ window.WIZARD_DATA = {
      "scored": false
     },
     {
-     "name": "Hy4 flash",
-     "family": "hunyuan",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 0.28099999999999997,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "flash": false,
-     "evidence": "D",
-     "capacity": 93984.96,
-     "sharedCapacity": false,
-     "scored": false
-    },
-    {
      "name": "LongCat 2.5",
      "family": "longcat",
      "index": null,
@@ -5875,7 +5868,7 @@ window.WIZARD_DATA = {
     "stepfun",
     "xai"
    ],
-   "scoredModels": 16,
+   "scoredModels": 17,
    "hasLineup": true
   },
   {

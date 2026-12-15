@@ -10,7 +10,6 @@ CRITICAL,no-benchmark,,,GPT-OSS 20B,"evidence D, no measured or estimated coding
 CRITICAL,no-benchmark,,,Gemini 4 Argon,"evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
 CRITICAL,no-benchmark,,,Grok 4.7,"evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
 CRITICAL,no-benchmark,,,Hy3,"evidence C, no measured or estimated coding score; unused"
-CRITICAL,no-benchmark,,,Hy4 flash,"evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
 CRITICAL,no-benchmark,,,Llama 3.1 70B,"evidence D, no measured or estimated coding score; used by: Awan LLM Core, Awan LLM Lite, Awan LLM Max, Awan LLM Plus, Awan LLM Pro"
 CRITICAL,no-benchmark,,,Llama 3.1 8B,"evidence D, no measured or estimated coding score; used by: Awan LLM Core, Awan LLM Lite, Awan LLM Max, Awan LLM Plus, Awan LLM Pro"
 CRITICAL,no-benchmark,,,LongCat 2.5,"evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
