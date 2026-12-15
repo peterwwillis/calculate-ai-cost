@@ -40,14 +40,16 @@
     { value: 'strong', label: 'Strong tier' },
     { value: 'frontier', label: 'Frontier tier' }
   ];
+  /* Capacity filters work on the payload's benchmark-request figure; the
+     labels name the unit so the filter and the display cannot disagree. */
   var CAPACITIES = [
-    { value: null, label: 'Any' }, { value: 1000, label: '\u2265 1k' },
-    { value: 5000, label: '\u2265 5k' }, { value: 20000, label: '\u2265 20k' }
+    { value: null, label: 'Any' }, { value: 1000, label: '\u2265 1k req' },
+    { value: 5000, label: '\u2265 5k req' }, { value: 20000, label: '\u2265 20k req' }
   ];
   var SORTS = [
     { value: 'overall', label: 'Best overall (value \u00d7 strength)', metric: 'overall' },
-    { value: 'value', label: 'Best value (requests per $)', metric: 'value' },
-    { value: 'capacity', label: 'Most capacity (requests per month)', metric: 'capacity' },
+    { value: 'value', label: 'Best value (tokens per $)', metric: 'value' },
+    { value: 'capacity', label: 'Most capacity (tokens per month)', metric: 'capacity' },
     { value: 'strength', label: 'Strongest models', metric: 'strength' },
     { value: 'price', label: 'Cheapest', metric: 'price' }
   ];
@@ -55,8 +57,8 @@
 
   var METRIC_LABEL = {
     overall: 'combined score',
-    value: 'requests per $1',
-    capacity: 'requests per month',
+    value: 'tokens per $1',
+    capacity: 'tokens per month',
     strength: 'coding index',
     price: 'monthly price'
   };
@@ -422,6 +424,16 @@
     el.sortSelect.value = state.sort;
   }
 
+  /* Capacity is displayed in tokens per month, not requests: "requests"
+     hides the 61k-token profile behind an integer. fmtInt is thousands
+     separators; tokens() adds the M/B suffix. */
+  function tokens(n) {
+    if (n === null || n === undefined || !isFinite(n)) return 'unknown';
+    if (n >= 1e9) return (n / 1e9).toFixed(n >= 1e10 ? 0 : 1).replace(/\.0$/, '') + 'B';
+    if (n >= 1e6) return (n / 1e6).toFixed(n >= 1e7 ? 0 : 1).replace(/\.0$/, '') + 'M';
+    return fmtInt(n);
+  }
+
   /* ---------------- filtering ---------------- */
 
   function needsModelMatch() {
@@ -600,7 +612,7 @@
     if (metric === 'value') {
       return row.capacity === null
         ? 'no published or convertible capacity'
-        : 'costs nothing, so requests per dollar does not apply';
+        : 'costs nothing, so tokens per dollar does not apply';
     }
     return 'not comparable';
   }
@@ -619,14 +631,14 @@
       var score = model.index !== null ? Number(model.index).toFixed(1) : null;
       var bits = ['<b>' + esc(model.name) + '</b>'];
       bits.push(score || 'no score');
-      if (model.capacity && !model.sharedCapacity) bits.push(fmtInt(model.capacity) + '/mo');
+      if (model.capacity && !model.sharedCapacity) bits.push(tokens(model.capacity) + '/mo');
       var isSupply = !model.sharedCapacity && model.name === row.capacityModel;
       return '<span class="model' + (matched ? ' match' : '') +
         (model.flash ? ' flash' : '') + (isSupply ? ' supply' : '') +
         (score ? '' : ' unscored') + '" title="' +
         esc(familyLabel(model.family) + ' \u00b7 ' + TIER_LABEL[model.tier] +
           (model.outputPrice !== null ? ' \u00b7 output $' + model.outputPrice + '/Mtok' : '') +
-          (model.capacity ? ' \u00b7 ' + fmtInt(model.capacity) + ' requests/mo' : '') +
+          (model.capacity ? ' \u00b7 ' + tokens(model.capacity) + '/mo' : '') +
           (isSupply ? ' \u00b7 this model supplies the allowance' : '')) +
         '">' + bits.join(' \u00b7 ') + '</span>';
     }).join('');
@@ -656,11 +668,11 @@
     } else {
       metrics.push({
         value: row.value === null || !isFinite(row.value) ? '\u2014' : fmtInt(row.value),
-        label: 'requests per $1'
+        label: 'tokens per $1'
       });
     }
     metrics.push({
-      value: row.capacity === null ? 'unknown' : fmtInt(row.capacity) + '/mo',
+      value: row.capacity === null ? 'unknown' : tokens(row.capacity),
       label: capacityLabel(row)
     });
     metrics.push({
@@ -686,8 +698,9 @@
     if (metric === 'strength') return fmtNumber(value) + ' ' + METRIC_LABEL.strength;
     if (value === Number.POSITIVE_INFINITY) {
       return 'free' + (row.capacity === null ? ''
-        : ', ' + fmtInt(row.capacity) + ' requests a month');
+        : ', ' + tokens(row.capacity) + ' a month');
     }
+    if (metric === 'capacity') return tokens(value);
     return fmtInt(value) + ' ' + METRIC_LABEL[metric];
   }
 
@@ -709,7 +722,7 @@
     if (mine === null && theirs === null) return 'no published capacity either way';
     if (mine === null) return 'no published capacity';
     if (theirs === null) return mine + ' against no published capacity';
-    return mine + ' against ' + theirs + ' requests a month';
+    return mine + ' against ' + theirs + ' tokens a month';
   }
 
   function metricGetter(metric) {
@@ -906,7 +919,7 @@
         : fmtMoney(row.plan.cost) + '/mo') + '</span>' +
       '<strong>' + esc(row.plan.name) + '</strong>' +
       '<p>' + esc(notRankedReason(row, metric)) +
-      (row.capacity !== null ? ' \u00b7 ' + fmtInt(row.capacity) + ' requests/mo' : '') +
+      (row.capacity !== null ? ' \u00b7 ' + tokens(row.capacity) + '/mo' : '') +
       (row.strength !== null ? ' \u00b7 best index ' + fmtNumber(row.strength) : '') +
       '</p>' +
       (row.matching.length
@@ -969,7 +982,7 @@
           ? ' and ' + (state.excluded.length - names.length) + ' more' : ''));
     }
     if (state.minCapacity !== null) {
-      parts.push('\u2265 ' + fmtInt(state.minCapacity) + ' requests a month');
+      parts.push('\u2265 ' + fmtInt(state.minCapacity) + ' benchmark requests a month');
     }
     parts.push('ranked by ' + sortOption().label.toLowerCase());
     return parts.join(' \u00b7 ');
