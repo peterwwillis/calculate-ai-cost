@@ -1,5 +1,20 @@
 - **Agent Skills.** This project uses the [Agent Skills](https://agentskills.io/specification) open standard. When asked to perform repeated tasks, check `.agents/skills/<skill-name>/SKILL.md`. Reference: `docs/agent-skills-reference.md`
 
+- **Before running ANY browser work, read the Xvfb instructions first.** The
+  entry point for every browser or web-fetch task — `agent-browser`, Firefox,
+  screenshots, browser-driven tests, anything headed — is the
+  `global-web-fetch-instructions` skill
+  (`~/.pi/agent/skills/global-web-fetch-instructions/SKILL.md`). Its §0 is the
+  rule: start a hidden Xvfb display (free number from `:9` up), and prefix
+  every browser command with `DISPLAY=:N` so no window ever appears on the
+  user's desktop. Mind §0.3's daemon trap: `DISPLAY` and `--args` apply only
+  to a new browser, so run `agent-browser close --all` before launching, and
+  clean up with `agent-browser close --all` and `pkill -f 'Xvfb :N'` at the
+  end. The `agent-browser` skill covers flags and workflow only — it does not
+  cover displays, so reading it alone is not enough. Browser-driven tests
+  (`scripts/test_wizard_browser.py`, `make test-browser`) are browser work and
+  follow this rule too.
+
 - **Provider, model and plan data lives in `data/` only.** `data/assumptions.json`,
   `data/providers.json`, `data/models.json` and `data/plans.json` are the single
   source of truth. `scripts/catalog.py` is the only reader of that directory.
