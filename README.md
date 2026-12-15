@@ -4,6 +4,8 @@
 
 `scripts/calculate.py` compares AI subscription plans with direct API pricing for a heavy coding-agent workload. It reads the cached OpenRouter model catalog and writes [subscription_vs_api_comparison.csv](./subscription_vs_api_comparison.csv); `scripts/make_reports.py` derives small decision-support CSVs into [reports/](./reports).
 
+**Want the answer instead of the CSVs?** Open [wizard/index.html](./wizard/index.html) — the [subscription picker](./wizard/DESIGN.md) asks your budget, model families and minimum strength, then re-ranks every plan live in the browser. No server needed; it works from `file://`.
+
 The comparison now separates three cases:
 
 1. **Published request quotas and direct API rows** have a directly comparable cost per request.
