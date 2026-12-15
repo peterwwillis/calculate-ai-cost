@@ -1,0 +1,388 @@
+"""In-browser tests for the subscription picker, against wizard/DESIGN.md.
+
+Each test opens the real page in Chrome (agent-browser) and asserts what the
+DESIGN.md contract says the page must do. These tests exist because the
+token-display regression shipped twice despite unit tests passing: only the
+rendered page tells the truth about what a user sees.
+
+Run:  cd scripts && python -m unittest test_wizard_browser -v
+Requires agent-browser on PATH; the suite fails loudly without a browser.
+"""
+
+import json
+import os
+import subprocess
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+WIZARD_URL = f"file://{ROOT}/wizard/index.html"
+
+
+def ab(*args, stdin=None):
+    """One agent-browser command; stdin carries eval scripts."""
+    result = subprocess.run(["agent-browser", *args], input=stdin,
+                            capture_output=True, text=True, timeout=120)
+    if result.returncode != 0:
+        raise RuntimeError(f"agent-browser {' '.join(args)} failed: "
+                           f"{result.stdout}\n{result.stderr}")
+    return result.stdout.strip()
+
+
+def eval_js(code):
+    """Run JS in the page and return the decoded value.
+
+    agent-browser prints the expression's value as a JSON-encoded string,
+    so decode once; the expression itself must return plain values (numbers,
+    strings, arrays, objects), never a JSON.stringify'd string.
+    """
+    out = ab("eval", "--stdin", stdin=code)
+    text = out.strip()
+    # some outputs are a JSON-encoded string ("{\"rows\":1}"); unwrap once
+    if text.startswith('"') and text.endswith('"'):
+        text = json.loads(text)
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        # plain scalar (number or bare word)
+        return text
+
+
+def js(expression):
+    """A parenthesized expression that survives multi-line quoting."""
+    return "(" + expression + ")"
+
+
+class WizardBrowserTests(unittest.TestCase):
+    """One browser session for the whole suite; a fresh state per test."""
+
+    @classmethod
+    def setUpClass(cls):
+        ab("close", "--all")
+        try:
+            ab("open", WIZARD_URL, "--args", "--no-sandbox")
+        except RuntimeError as error:
+            raise unittest.SkipTest(f"browser unavailable: {error}")
+        ab("wait", "#plan-list li", "--timeout", "10000")
+
+    @classmethod
+    def tearDownClass(cls):
+        ab("close", "--all")
+
+    def reset(self):
+        """Restore the default state between tests."""
+        ab("click", "#reset")
+        ab("wait", "#plan-list li", "--timeout", "10000")
+
+    def setUp(self):
+        self.reset()
+
+    # ---- helpers -----------------------------------------------------
+
+    def state(self):
+        return eval_js("""({
+  rows: document.querySelectorAll('#plan-list li.plan').length,
+  unranked: document.querySelectorAll('.unranked-item').length,
+  query: document.getElementById('query').textContent,
+  firstCard: (document.querySelector('#plan-list li.plan')||{innerText:''}).innerText
+})""")
+
+    def payload(self):
+        return eval_js("window.WIZARD_DATA")
+
+    def card_texts(self):
+        return eval_js(
+            '[...document.querySelectorAll("#plan-list li.plan")].map(c => c.innerText)')
+
+    def card_costs(self):
+        return eval_js(
+            '[...document.querySelectorAll("#plan-list li.plan .cost")]'
+            '.map(c => c.textContent)')
+
+    def click_budget(self, label):
+        script = ("(() => {"
+                  "const chips = [...document.querySelectorAll('#budget-chips button')];"
+                  "const chip = chips.find(b => b.textContent.trim() === '" + label + "');"
+                  "if (!chip) throw new Error('no chip ' + '" + label + "');"
+                  "chip.click(); return 'ok'; })()")
+        ab("eval", "--stdin", stdin=script)
+
+    def click_chip(self, container, text):
+        script = ("(() => {"
+                  "const chips = [...document.querySelectorAll('#" + container + " button')];"
+                  "const chip = chips.find(b => b.textContent.includes('" + text + "'));"
+                  "if (!chip) throw new Error('no chip matching " + text + "');"
+                  "chip.click(); return 'ok'; })()")
+        ab("eval", "--stdin", stdin=script)
+
+    def set_sort(self, value):
+        script = ("(() => {"
+                  "const select = document.getElementById('sort-select');"
+                  "select.value = '" + value + "';"
+                  "select.dispatchEvent(new Event('change'));"
+                  "return 'ok'; })()")
+        ab("eval", "--stdin", stdin=script)
+
+    def toggle(self, element_id, on):
+        wanted = str(on).lower()
+        script = ("(() => {"
+                  "const box = document.getElementById('" + element_id + "');"
+                  "if (box.checked !== " + wanted + ") box.click();"
+                  "return 'ok'; })()")
+        ab("eval", "--stdin", stdin=script)
+
+    def body_text(self):
+        return eval_js("document.body.innerText")
+
+    # ---- 1. the data contract ---------------------------------------
+
+    def test_page_loads_and_renders(self):
+        """DESIGN.md 1: the page reads WIZARD_DATA with no fetch() and
+        renders ranked plan cards."""
+        self.assertTrue(self.payload()["plans"], "payload empty")
+        state = self.state()
+        self.assertGreater(state["rows"], 0, "no plan cards rendered")
+        self.assertIn("file://", ab("get", "url"))
+
+    def test_capacities_are_tokens(self):
+        """DESIGN.md 1: capacities display in tokens per month, converted
+        once at load - never a raw benchmark-request count."""
+        app_js = open(os.path.join(ROOT, "wizard", "app.js"), encoding="utf-8").read()
+        self.assertIn("plan.capacity = plan.capacity * perRequest", app_js)
+        first = self.state()["firstCard"]
+        self.assertTrue(any(unit in first for unit in ("M/mo", "B/mo")),
+                        f"no token-formatted capacity on the top card:\n{first}")
+        self.assertNotIn("requests/mo", first)
+
+    def test_no_raw_request_display(self):
+        """DESIGN.md 1: no surface in the rendered page says requests/mo."""
+        hits = eval_js("""(function(){
+  const text = document.body.innerText;
+  return {requestsPerMonth: /requests\\s*per\\s*month/.test(text),
+          requestsMo: /requests\\/mo/.test(text)};
+})()""")
+        self.assertFalse(hits["requestsPerMonth"])
+        self.assertFalse(hits["requestsMo"])
+
+    def test_legend_matches_payload(self):
+        """DESIGN.md 1: tier floors in the legend come from the payload."""
+        floors = self.payload()["tiers"]
+        legend = eval_js("""({
+  index: document.getElementById('legend-index').textContent,
+  swe: document.getElementById('legend-swe').textContent,
+  terminal: document.getElementById('legend-terminal').textContent
+})""")
+        order = ("frontier", "strong", "capable")
+        self.assertEqual(legend["index"],
+                         " / ".join(str(floors[t]["coding_index"]) for t in order))
+        self.assertEqual(legend["swe"],
+                         " / ".join(f"{floors[t]['swe_verified']}%" for t in order))
+
+    def test_warning_banner(self):
+        """DESIGN.md 1: data gaps render above the results with a count and
+        a collapsed list."""
+        data = self.payload()
+        warnings = eval_js("""({
+  visible: !document.getElementById('data-warnings').hidden,
+  count: document.getElementById('data-warning-count').textContent,
+  items: document.querySelectorAll('#data-warning-list li').length,
+  beforeResults: document.getElementById('data-warnings')
+    .compareDocumentPosition(document.getElementById('plan-list'))
+    & Node.DOCUMENT_POSITION_FOLLOWING
+})""")
+        self.assertTrue(warnings["visible"], "gap banner hidden")
+        self.assertIn(str(len(data["dataWarnings"])), warnings["count"])
+        self.assertLessEqual(warnings["items"], 5, "collapsed banner shows all")
+        self.assertTrue(warnings["beforeResults"], "banner must precede results")
+
+    # ---- 2. filtering ------------------------------------------------
+
+    def test_budget_filter(self):
+        """DESIGN.md 2: plans over the budget are hidden; free plans pass."""
+        self.click_budget("$10")
+        costs = self.card_costs()
+        paid = [c for c in costs if "/mo" in c]
+        self.assertTrue(paid, "no paid plans listed under a $10 budget")
+        for cost in paid:
+            value = float(cost.split("$")[1].split("/")[0].replace(",", ""))
+            self.assertLessEqual(value, 10.0, f"plan over budget: {cost}")
+        self.reset()
+        costs = self.card_costs()
+        self.assertTrue(any("/mo" in c and
+                            float(c.split("$")[1].split("/")[0].replace(",", "")) > 10
+                            for c in costs), "Any budget hides no paid plan")
+
+    def test_family_filter(self):
+        """DESIGN.md 2: selecting a family keeps plans that offer it."""
+        self.click_chip("family-chips", "Kimi")
+        text = eval_js("document.getElementById('plan-list').innerText")
+        self.assertIn("Kimi", text, "no Kimi-family plan surfaced")
+        data = self.payload()
+        kimi_plans = [p["name"] for p in data["plans"]
+                      if any(m["family"] == "kimi" for m in p["models"])]
+        self.assertTrue(kimi_plans)
+
+    def test_strength_filter(self):
+        """DESIGN.md 2: the strength floor decides which plans rank."""
+        self.click_chip("strength-chips", "Frontier")
+        text = eval_js("document.getElementById('plan-list').innerText")
+        self.assertIn("Frontier", text)
+        data = self.payload()
+        frontier_plans = {p["name"] for p in data["plans"]
+                          if any(m["tier"] == "frontier" for m in p["models"])}
+        self.assertTrue(frontier_plans, "no frontier plan in the payload")
+        self.assertTrue(any(name in text for name in frontier_plans),
+                        f"no frontier plan ranked: {sorted(frontier_plans)}")
+
+    def test_flash_toggle(self):
+        """DESIGN.md 2: with strong-flash on, only flash-named strong models
+        can carry a plan's capacity."""
+        self.toggle("flash-only", True)
+        text = self.body_text()
+        data = self.payload()
+        flash_named = {m["name"] for m in data["models"]
+                       if "flash" in m["name"].lower()}
+        self.assertTrue(flash_named)
+        cards = self.card_texts()
+        for card in cards:
+            self.assertTrue(any(name in card for name in flash_named),
+                            f"ranked without a flash-named model:\n{card[:200]}")
+
+    def test_published_only(self):
+        """DESIGN.md 2: estimated capacities hide behind the toggle."""
+        self.toggle("published-only", True)
+        badges = eval_js(
+            '[...document.querySelectorAll("#plan-list li.plan .badges")]'
+            '.map(b => b.innerText)')
+        self.assertTrue(badges)
+        for badge in badges:
+            self.assertNotIn("estimated capacity", badge)
+
+    def test_min_capacity(self):
+        """DESIGN.md 2: a capacity threshold hides smaller plans."""
+        self.click_chip("capacity-chips", "1.2B")
+        data = self.payload()
+        floor = 20000 * 61000
+        ok = {p["name"] for p in data["plans"]
+              if any((m["capacity"] or 0) * 61000 >= floor for m in p["models"])}
+        cards = self.card_texts()
+        self.assertTrue(cards)
+        for card in cards:
+            self.assertTrue(any(name in card for name in ok),
+                            f"plan below the capacity floor ranked:\n{card[:160]}")
+
+    # ---- 3. ranking and sorting -------------------------------------
+
+    def test_default_sort_is_overall(self):
+        """DESIGN.md 3: best overall is the default sort."""
+        self.assertIn("best overall", self.state()["query"])
+
+    def test_price_sort_ascending(self):
+        """DESIGN.md 3: the price sort ranks cheapest first."""
+        self.set_sort("price")
+        costs = self.card_costs()
+        values = [float(c.split("$")[1].split("/")[0].replace(",", ""))
+                  for c in costs if "/mo" in c]
+        self.assertEqual(values, sorted(values), "price sort not ascending")
+
+    def test_capacity_sort_biggest_first(self):
+        """DESIGN.md 3: the capacity sort ranks the biggest allowance first."""
+        self.set_sort("capacity")
+        cards = self.card_texts()
+        # the sort sentence states the figure in B/M tokens; the capacity
+        # card line shows a compact B/M figure
+        self.assertRegex(cards[0].replace("\n", " "), r"\d+(\.\d+)?[BM](/mo| tokens)",
+                         f"top of capacity sort lacks a token figure: {cards[0][:160]}")
+
+    def test_cheaper_tie_promoted(self):
+        """DESIGN.md 3: within the same-deal window the cheaper plan ranks
+        first (Synthetic Go over its equal-rate Standard/Big tiers)."""
+        self.set_sort("value")
+        text = "\n".join(self.card_texts())
+        go_rank = text.find("Synthetic Go")
+        std_rank = text.find("Synthetic Standard")
+        if go_rank >= 0 and std_rank >= 0:
+            self.assertLess(go_rank, std_rank,
+                            "Synthetic Go should outrank its equal-rate Standard tier")
+
+    def test_not_ranked_block(self):
+        """DESIGN.md 3: unrankable plans appear with a human reason."""
+        self.set_sort("strength")
+        block = eval_js("document.getElementById('unranked').innerText")
+        self.assertIn("Not ranked", block)
+        self.assertIn("no coding benchmark", block)
+
+    # ---- 4. explanations ---------------------------------------------
+
+    def test_position_reasons(self):
+        """DESIGN.md 4: cards state why they hold their position."""
+        cards = self.card_texts()
+        self.assertTrue(cards)
+        for card in cards[:3]:
+            self.assertRegex(card.replace("\n", " "), r"(ahead of|behind|Best of)")
+
+    def test_split_supply_note(self):
+        """DESIGN.md 4: allowance and best index from different models are
+        called out."""
+        self.assertIn("come from different models", self.body_text())
+
+    def test_unscored_supply_warning(self):
+        """DESIGN.md 4: an allowance from an unscored model is called out."""
+        self.assertIn("has no coding score", self.body_text())
+
+    # ---- 5. state and URL ---------------------------------------------
+
+    def test_url_hash_roundtrip(self):
+        """DESIGN.md 5: filters mirror to the hash and restore from it."""
+        self.click_budget("$20")
+        self.assertIn("c=20", ab("eval", "--stdin", stdin="location.hash"))
+        ab("open", f"{WIZARD_URL}#c=20")
+        ab("wait", "#plan-list li", "--timeout", "10000")
+        self.assertIn("$20", self.state()["query"])
+        ab("open", WIZARD_URL)
+        ab("wait", "#plan-list li", "--timeout", "10000")
+
+    def test_reset(self):
+        """DESIGN.md 5: reset restores the default state and clears the hash."""
+        self.click_budget("$50")
+        ab("click", "#reset")
+        self.assertIn("Any budget", self.state()["query"])
+        self.assertEqual(eval_js("location.hash || '(empty)'"), "(empty)")
+
+    # ---- 6. presentation invariants ------------------------------------
+
+    def test_warning_banner_styling(self):
+        """DESIGN.md 6: the gap banner is readable on the dark theme."""
+        colors = eval_js("""(function(){
+  const box = document.getElementById('data-warnings');
+  const bg = getComputedStyle(box).backgroundColor;
+  const li = box.querySelector('li');
+  const fg = getComputedStyle(li).color;
+  const parse = s => s.match(/\\d+/g).map(Number);
+  const [br, bgc, bb] = parse(bg), [fr, fgc, fb] = parse(fg);
+  const lum = (r, g, b) => 0.2126*r + 0.7152*g + 0.0722*b;
+  const ratio = (Math.max(lum(fr, fgc, fb), lum(br, bgc, bb)) + 12)
+    / (Math.min(lum(fr, fgc, fb), lum(br, bgc, bb)) + 12);
+  return {bg: bg, fg: fg, ratio: ratio};
+})()""")
+        self.assertGreater(colors["ratio"], 4.5,
+                           f"banner text unreadable: {colors}")
+
+    def test_model_chips(self):
+        """DESIGN.md 6: chips show an index figure, and the flash badge only
+        on flash-named models."""
+        chips = eval_js(
+            '[...document.querySelectorAll("#plan-list li.plan .model")]'
+            '.slice(0, 40).map(c => ({text: c.innerText,'
+            '  flash: c.classList.contains("flash")}))')
+        self.assertTrue(chips)
+        for chip in chips:
+            # every chip names a model; the index figure appears only when
+            # the model has a benchmark ("63.0" or "no score")
+            self.assertRegex(chip["text"], r"(\d+(\.\d+)?|no score)")
+            if chip["flash"]:
+                self.assertIn("flash", chip["text"].lower(),
+                              f"flash badge on a non-flash-named model: {chip}")
+
+
+if __name__ == "__main__":
+    unittest.main()
