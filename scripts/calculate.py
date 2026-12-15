@@ -7,6 +7,7 @@ import re
 import time
 import urllib.request
 
+import audit
 import catalog
 
 # Outputs live at the repo root regardless of the caller's working directory.
@@ -392,6 +393,7 @@ def _api_result(name, model, cost_per_req, source, notes,
 
 
 def main():
+    audit.report()
     api_models = get_openrouter_pricing()
     subscriptions = get_subscriptions()
     results = []

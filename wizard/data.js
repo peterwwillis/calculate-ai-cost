@@ -8,6 +8,1443 @@ window.WIZARD_DATA = {
   "22 working days per month, 8 hours per day, 4.4 working weeks per month.",
   "Prices are standard month-to-month list prices, in USD, before tax."
  ],
+ "dataWarnings": [
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Apertus 70B",
+   "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Brick v1 Beta",
+   "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Claude Haiku 5.5",
+   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "GLM-5",
+   "detail": "evidence D, no measured or estimated coding score; used by: Alibaba Cloud Studio Pro"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-6.1 Luna",
+   "detail": "evidence C, no measured or estimated coding score; used by: ChatGPT Plus, ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $100, ChatGPT Pro $200, ChatGPT Pro $200"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-6.2 Astra",
+   "detail": "evidence D, no measured or estimated coding score; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-6.2 Sol",
+   "detail": "evidence D, no measured or estimated coding score; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-6.3 Astra",
+   "detail": "evidence D, no measured or estimated coding score; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-OSS 20B",
+   "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Gemini 4 Argon",
+   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Grok 4.7",
+   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Hy3",
+   "detail": "evidence C, no measured or estimated coding score; unused"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Hy4 flash",
+   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Llama 3.1 70B",
+   "detail": "evidence D, no measured or estimated coding score; used by: Awan LLM Core, Awan LLM Lite, Awan LLM Max, Awan LLM Plus, Awan LLM Pro"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Llama 3.1 8B",
+   "detail": "evidence D, no measured or estimated coding score; used by: Awan LLM Core, Awan LLM Lite, Awan LLM Max, Awan LLM Plus, Awan LLM Pro"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "LongCat 2.5",
+   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "MiniMax M2.5",
+   "detail": "evidence D, no measured or estimated coding score; used by: Alibaba Cloud Studio Pro"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "MiniMax M4",
+   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Mistral Small 4 119B",
+   "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Muse Spark 1.2 Contributor",
+   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Muse Spark 1.3 Contributor",
+   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+   "detail": "evidence C, no measured or estimated coding score; used by: Synthetic Big, Synthetic Big, Synthetic Go, Synthetic Go, Synthetic Standard, Synthetic Standard"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Nemotron 3 Super",
+   "detail": "evidence C, no measured or estimated coding score; used by: Ollama Cloud Pro"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Qwen3.5 122B",
+   "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Qwen3.5 9B",
+   "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Qwen3.5 Plus",
+   "detail": "evidence D, no measured or estimated coding score; used by: Alibaba Cloud Studio Pro"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Qwen3.7 Plus",
+   "detail": "evidence C, no measured or estimated coding score; used by: Alibaba Cloud Studio Pro, OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Qwen3.8 Flash",
+   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Qwen4 Max",
+   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Seed-Code",
+   "detail": "evidence D, no measured or estimated coding score; used by: BytePlus Lite, BytePlus Pro"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Step 3.7 Flash",
+   "detail": "evidence D, no measured or estimated coding score; used by: StepFun Flash Max, StepFun Flash Mini, StepFun Flash Plus, StepFun Flash Pro"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Step 5",
+   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go, StepFun Flash Max, StepFun Flash Mini, StepFun Flash Plus, StepFun Flash Pro"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Step 5 Preview",
+   "detail": "evidence D, no measured or estimated coding score; used by: StepFun Flash Max, StepFun Flash Mini, StepFun Flash Plus, StepFun Flash Pro"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "anthropic",
+   "plan": "Claude Free",
+   "model": "",
+   "detail": "lineup not published (Free tier: variable usage of older Claude models; no published quota; no Claude Code); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "anthropic",
+   "plan": "Claude Max 5x",
+   "model": "",
+   "detail": "lineup not published (no basis); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "anthropic",
+   "plan": "Claude Ultra",
+   "model": "",
+   "detail": "lineup not published (no basis); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "baidu",
+   "plan": "Baidu Comate Personal Flagship",
+   "model": "",
+   "detail": "lineup not published (Agent-credit plan (CNY 199 monthly); lineup not itemized in calculator sources); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "baidu",
+   "plan": "Baidu Comate Personal Professional",
+   "model": "",
+   "detail": "lineup not published (Agent-credit plan (CNY 55 monthly); lineup not itemized in calculator sources); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "charm",
+   "plan": "Charm Hyper Shred Animal",
+   "model": "",
+   "detail": "lineup not published (no basis); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "charm",
+   "plan": "Charm Hyper Shred Nitro",
+   "model": "",
+   "detail": "lineup not published (no basis); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "devpass",
+   "plan": "DevPass Lite",
+   "model": "",
+   "detail": "lineup not published (Pricing page (browser-retrieved 2026-12-13): all 100+ models - Claude, GPT-5, Gemini, GLM, Qwen - at provider list rates; versions not pinned (page examples are older generation); frontier fair-use capped at 10% of credits per week; unscored until versions are pinned); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "devpass",
+   "plan": "DevPass Max",
+   "model": "",
+   "detail": "lineup not published (Provider-rate metered access; over budget; listed for completeness only); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "devpass",
+   "plan": "DevPass Pro",
+   "model": "",
+   "detail": "lineup not published (Provider-rate metered access; over budget; listed for completeness only); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "featherless",
+   "plan": "Featherless Chat",
+   "model": "",
+   "detail": "lineup not published (55k+ open-weight catalog (browser-retrieved 2026-12-13, featherless.ai/models); Chat tier is the consumer tier - small models, 32K context, 4 concurrent units; no frontier coding lineup at this tier); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "github-copilot",
+   "plan": "GitHub Copilot Free",
+   "model": "",
+   "detail": "lineup not published (Free tier: 50 chat/agent requests plus 2,000 completions per month); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "github-copilot",
+   "plan": "GitHub Copilot Max",
+   "model": "",
+   "detail": "lineup not published (Over budget; listed for completeness only); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "github-copilot",
+   "plan": "GitHub Copilot Pro",
+   "model": "",
+   "detail": "lineup not published (Copilot multi-model lineup not itemized in calculator sources; $15 monthly credits); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "kimi",
+   "plan": "Kimi Allegro",
+   "model": "",
+   "detail": "lineup not published (no basis); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "kimi",
+   "plan": "Kimi Vivace",
+   "model": "",
+   "detail": "lineup not published (no basis); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "minimax",
+   "plan": "MiniMax Ultra",
+   "model": "",
+   "detail": "lineup not published (no basis); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "neuralwatt",
+   "plan": "Neuralwatt Basic",
+   "model": "",
+   "detail": "lineup not published (Energy-allowance plan (2.35 kWh); lineup not itemized in calculator sources); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "neuralwatt",
+   "plan": "Neuralwatt Max",
+   "model": "",
+   "detail": "lineup not published (no basis); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "neuralwatt",
+   "plan": "Neuralwatt Pro",
+   "model": "",
+   "detail": "lineup not published (no basis); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "neuralwatt",
+   "plan": "Neuralwatt Standard",
+   "model": "",
+   "detail": "lineup not published (Energy-allowance plan (6.25 kWh) with access to all models; billing is per kWh of GPU work, so no fixed model lineup or request denominator exists); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "openrouter",
+   "plan": "OpenRouter Free",
+   "model": "",
+   "detail": "lineup not published (Free tier: 50 free-model requests/day (1,000/day with $10 lifetime credits); free-model variants only); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "openrouter",
+   "plan": "OpenRouter Free ($10+ credits)",
+   "model": "",
+   "detail": "lineup not published (no basis); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "",
+   "detail": "lineup not published ($10 routing credit at live provider prices; lineup not itemized in calculator sources); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "standard-compute",
+   "plan": "Standard Compute Economy",
+   "model": "",
+   "detail": "lineup not published (User finding 2026-12-13: Standard Compute effectively charges API list prices - the monthly budget is metered at provider rates with no subscription discount, so it is a pay-as-you-go wallet rather than a discounted coding plan. Unscored for that reason, not for missing model data); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "standard-compute",
+   "plan": "Standard Compute Max",
+   "model": "",
+   "detail": "lineup not published (no basis); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "standard-compute",
+   "plan": "Standard Compute Standard",
+   "model": "",
+   "detail": "lineup not published (no basis); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "anthropic",
+   "plan": "Claude Pro",
+   "model": "Claude Fable 5.2",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "anthropic",
+   "plan": "Claude Pro",
+   "model": "Claude Opus 5.5",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "anthropic",
+   "plan": "Claude Pro",
+   "model": "Claude Sonnet 5.5",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "awan",
+   "plan": "Awan LLM Max",
+   "model": "Llama 3.1 70B",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "awan",
+   "plan": "Awan LLM Max",
+   "model": "Llama 3.1 8B",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "minimax",
+   "plan": "MiniMax Max",
+   "model": "MiniMax M2.7",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "minimax",
+   "plan": "MiniMax Max",
+   "model": "MiniMax M3",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "minimax",
+   "plan": "MiniMax Plus",
+   "model": "MiniMax M2.7",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "minimax",
+   "plan": "MiniMax Plus",
+   "model": "MiniMax M3",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "ollama",
+   "plan": "Ollama Cloud Pro",
+   "model": "DeepSeek V4 Pro",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "ollama",
+   "plan": "Ollama Cloud Pro",
+   "model": "DeepSeek V4.1 Flash",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "ollama",
+   "plan": "Ollama Cloud Pro",
+   "model": "GLM-5.2",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "ollama",
+   "plan": "Ollama Cloud Pro",
+   "model": "GLM-5.3",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "ollama",
+   "plan": "Ollama Cloud Pro",
+   "model": "GLM-5.3-Flash",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "ollama",
+   "plan": "Ollama Cloud Pro",
+   "model": "GLM-5.4",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "ollama",
+   "plan": "Ollama Cloud Pro",
+   "model": "Hy4",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "ollama",
+   "plan": "Ollama Cloud Pro",
+   "model": "Kimi K2.6",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "ollama",
+   "plan": "Ollama Cloud Pro",
+   "model": "Kimi K2.7 Code",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "ollama",
+   "plan": "Ollama Cloud Pro",
+   "model": "Kimi K3",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "ollama",
+   "plan": "Ollama Cloud Pro",
+   "model": "Kimi K3.1 Pro",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "ollama",
+   "plan": "Ollama Cloud Pro",
+   "model": "MiMo-V2.6-Flash",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "ollama",
+   "plan": "Ollama Cloud Pro",
+   "model": "MiMo-V2.6-Pro",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "ollama",
+   "plan": "Ollama Cloud Pro",
+   "model": "MiniMax M3",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "ollama",
+   "plan": "Ollama Cloud Pro",
+   "model": "MiniMax M3.1 Flash",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "ollama",
+   "plan": "Ollama Cloud Pro",
+   "model": "Nemotron 3 Super",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "ollama",
+   "plan": "Ollama Cloud Pro",
+   "model": "gpt-oss-120b",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "openai",
+   "plan": "ChatGPT Go",
+   "model": "GPT-6 Luna",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "openai",
+   "plan": "ChatGPT Plus",
+   "model": "GPT-5.4",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "openai",
+   "plan": "ChatGPT Plus",
+   "model": "GPT-5.4-mini",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "openai",
+   "plan": "ChatGPT Plus",
+   "model": "GPT-5.5",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "openai",
+   "plan": "ChatGPT Pro $100",
+   "model": "GPT-5.4",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "openai",
+   "plan": "ChatGPT Pro $100",
+   "model": "GPT-5.4-mini",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "openai",
+   "plan": "ChatGPT Pro $100",
+   "model": "GPT-5.5",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "openai",
+   "plan": "ChatGPT Pro $200",
+   "model": "GPT-5.4",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "openai",
+   "plan": "ChatGPT Pro $200",
+   "model": "GPT-5.4-mini",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "openai",
+   "plan": "ChatGPT Pro $200",
+   "model": "GPT-5.5",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Apertus 70B",
+   "detail": "used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Brick v1 Beta",
+   "detail": "used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Claude Haiku 5.5",
+   "detail": "used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Copilot Fusion",
+   "detail": "used by: GitHub Copilot Pro+"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "GLM-4.7",
+   "detail": "unused"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "GLM-5.4",
+   "detail": "used by: Charm Hyper Shred Classic, Charm Hyper Shred Diet, Charm Hyper Shred Energy, Ollama Cloud Pro, OpenCode Go, OpenCode Go, Z.ai Lite, Z.ai Max, Z.ai Pro"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-6.1 Luna",
+   "detail": "used by: ChatGPT Plus, ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $100, ChatGPT Pro $200, ChatGPT Pro $200"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-OSS 20B",
+   "detail": "used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Gemini 4 Argon",
+   "detail": "used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Grok 4.7",
+   "detail": "used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Hy4 flash",
+   "detail": "used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Kimi K2.5",
+   "detail": "used by: Alibaba Cloud Studio Pro, BytePlus Lite, BytePlus Pro"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Kimi K2.6",
+   "detail": "used by: Ollama Cloud Pro"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Kimi K2.7 Code",
+   "detail": "used by: Ollama Cloud Pro"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Llama 3.1 70B",
+   "detail": "used by: Awan LLM Core, Awan LLM Lite, Awan LLM Max, Awan LLM Plus, Awan LLM Pro"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Llama 3.1 8B",
+   "detail": "used by: Awan LLM Core, Awan LLM Lite, Awan LLM Max, Awan LLM Plus, Awan LLM Pro"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "LongCat 2.5",
+   "detail": "used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "MiMo-V2.5-Pro",
+   "detail": "unused"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "MiniMax M3",
+   "detail": "used by: Charm Hyper Shred Classic, Charm Hyper Shred Diet, Charm Hyper Shred Energy, MiniMax Max, MiniMax Plus, Ollama Cloud Pro, OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "MiniMax M4",
+   "detail": "used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Mistral Small 4 119B",
+   "detail": "used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Muse Spark 1.2 Contributor",
+   "detail": "used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Muse Spark 1.3 Contributor",
+   "detail": "used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+   "detail": "used by: Synthetic Big, Synthetic Big, Synthetic Go, Synthetic Go, Synthetic Standard, Synthetic Standard"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Nemotron 3 Super",
+   "detail": "used by: Ollama Cloud Pro"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Qwen3.5 122B",
+   "detail": "used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Qwen3.5 9B",
+   "detail": "used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Qwen3.7 Plus",
+   "detail": "used by: Alibaba Cloud Studio Pro, OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Qwen3.8 Flash",
+   "detail": "used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Qwen4 Max",
+   "detail": "used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Seed-Code",
+   "detail": "used by: BytePlus Lite, BytePlus Pro"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Step 3.7 Flash",
+   "detail": "used by: StepFun Flash Max, StepFun Flash Mini, StepFun Flash Plus, StepFun Flash Pro"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Step 5",
+   "detail": "used by: OpenCode Go, OpenCode Go, StepFun Flash Max, StepFun Flash Mini, StepFun Flash Plus, StepFun Flash Pro"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "Step 5 Preview",
+   "detail": "used by: StepFun Flash Max, StepFun Flash Mini, StepFun Flash Plus, StepFun Flash Pro"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
+   "model": "gpt-oss-120b",
+   "detail": "used by: Charm Hyper Shred Classic, Charm Hyper Shred Diet, Charm Hyper Shred Energy, Ollama Cloud Pro, Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale, Synthetic Big, Synthetic Big, Synthetic Go, Synthetic Go, Synthetic Standard, Synthetic Standard"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "anthropic",
+   "plan": "Claude Free",
+   "model": "",
+   "detail": "quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "anthropic",
+   "plan": "Claude Max 5x",
+   "model": "",
+   "detail": "quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "anthropic",
+   "plan": "Claude Pro",
+   "model": "",
+   "detail": "quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "anthropic",
+   "plan": "Claude Ultra",
+   "model": "",
+   "detail": "quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "awan",
+   "plan": "Awan LLM Max",
+   "model": "",
+   "detail": "quota basis 'unlimited_usage' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "baidu",
+   "plan": "Baidu Comate Personal Flagship",
+   "model": "",
+   "detail": "quota basis 'credit_allowance' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "baidu",
+   "plan": "Baidu Comate Personal Professional",
+   "model": "",
+   "detail": "quota basis 'credit_allowance' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "featherless",
+   "plan": "Featherless Chat",
+   "model": "",
+   "detail": "quota basis 'concurrency' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "github-copilot",
+   "plan": "GitHub Copilot Free",
+   "model": "",
+   "detail": "quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "minimax",
+   "plan": "MiniMax Max",
+   "model": "",
+   "detail": "quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "minimax",
+   "plan": "MiniMax Plus",
+   "model": "",
+   "detail": "quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "minimax",
+   "plan": "MiniMax Ultra",
+   "model": "",
+   "detail": "quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "neuralwatt",
+   "plan": "Neuralwatt Basic",
+   "model": "",
+   "detail": "quota basis 'energy' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "neuralwatt",
+   "plan": "Neuralwatt Max",
+   "model": "",
+   "detail": "quota basis 'energy' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "neuralwatt",
+   "plan": "Neuralwatt Pro",
+   "model": "",
+   "detail": "quota basis 'energy' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "neuralwatt",
+   "plan": "Neuralwatt Standard",
+   "model": "",
+   "detail": "quota basis 'energy' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "ollama",
+   "plan": "Ollama Cloud Pro",
+   "model": "",
+   "detail": "quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "openai",
+   "plan": "ChatGPT Go",
+   "model": "",
+   "detail": "quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "openai",
+   "plan": "ChatGPT Plus",
+   "model": "",
+   "detail": "quota basis 'published_range_lower_bound' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "openai",
+   "plan": "ChatGPT Pro $100",
+   "model": "",
+   "detail": "quota basis 'None' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "openai",
+   "plan": "ChatGPT Pro $200",
+   "model": "",
+   "detail": "quota basis 'None' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "standard-compute",
+   "plan": "Standard Compute Economy",
+   "model": "",
+   "detail": "quota basis 'variable_compute' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "standard-compute",
+   "plan": "Standard Compute Max",
+   "model": "",
+   "detail": "quota basis 'variable_compute' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "standard-compute",
+   "plan": "Standard Compute Standard",
+   "model": "",
+   "detail": "quota basis 'variable_compute' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "Claude Fable 5.2",
+   "detail": "missing input, cached_input; used by: Claude Pro"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "Claude Opus 5.5",
+   "detail": "missing input, cached_input; used by: Claude Pro"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "Claude Sonnet 5.5",
+   "detail": "missing input, cached_input; used by: Claude Pro"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "DeepSeek V4 Flash",
+   "detail": "missing input, cached_input; used by: BytePlus Lite, BytePlus Pro"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "DeepSeek V4 Pro",
+   "detail": "missing input, cached_input; used by: BytePlus Lite, BytePlus Pro, Charm Hyper Shred Classic, Charm Hyper Shred Diet, Charm Hyper Shred Energy, Ollama Cloud Pro, OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "DeepSeek V4.1 Flash",
+   "detail": "missing input, cached_input; used by: Ollama Cloud Pro, Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale, Synthetic Big, Synthetic Big, Synthetic Go, Synthetic Go, Synthetic Standard, Synthetic Standard"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "DeepSeek V4.1 Flash 1214",
+   "detail": "missing input, cached_input; used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "DeepSeek V4.1 Flash-1017",
+   "detail": "missing input, cached_input; used by: Charm Hyper Shred Classic, Charm Hyper Shred Diet, Charm Hyper Shred Energy, Synthetic Big, Synthetic Big, Synthetic Go, Synthetic Go, Synthetic Standard, Synthetic Standard"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "GLM-4.7-Flash",
+   "detail": "missing input, cached_input; used by: Synthetic Big, Synthetic Big, Synthetic Go, Synthetic Go, Synthetic Standard, Synthetic Standard"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "GLM-5",
+   "detail": "missing input, cached_input; used by: Alibaba Cloud Studio Pro"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "GLM-5.1",
+   "detail": "missing input, cached_input; used by: BytePlus Lite, BytePlus Pro"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "GLM-5.2",
+   "detail": "missing input, cached_input; used by: BytePlus Lite, BytePlus Pro, Ollama Cloud Pro, Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "GLM-5.3",
+   "detail": "missing input, cached_input; used by: Charm Hyper Shred Classic, Charm Hyper Shred Diet, Charm Hyper Shred Energy, Ollama Cloud Pro, OpenCode Go, OpenCode Go, Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale, Synthetic Big, Synthetic Big, Synthetic Go, Synthetic Go, Synthetic Standard, Synthetic Standard, Z.ai Lite, Z.ai Lite, Z.ai Max, Z.ai Max, Z.ai Pro, Z.ai Pro"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "GLM-5.3-Flash",
+   "detail": "missing input, cached_input; used by: Charm Hyper Shred Classic, Charm Hyper Shred Diet, Charm Hyper Shred Energy, Ollama Cloud Pro, OpenCode Go, OpenCode Go, Synthetic Big, Synthetic Big, Synthetic Go, Synthetic Go, Synthetic Standard, Synthetic Standard, Z.ai Lite, Z.ai Max, Z.ai Pro"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-5.4",
+   "detail": "missing input, cached_input; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-5.4-mini",
+   "detail": "missing input, cached_input; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-5.5",
+   "detail": "missing input, cached_input; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-5.6 Luna",
+   "detail": "missing input, cached_input; used by: OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-6 Astra",
+   "detail": "missing input, cached_input; used by: ChatGPT Plus, ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $100, ChatGPT Pro $200, ChatGPT Pro $200"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-6 Luna",
+   "detail": "missing input, cached_input; used by: ChatGPT Go, OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-6 Sol",
+   "detail": "missing input, cached_input; used by: ChatGPT Plus, ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $100, ChatGPT Pro $200, ChatGPT Pro $200"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-6.1 Sol",
+   "detail": "missing input, cached_input; used by: ChatGPT Plus, ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $100, ChatGPT Pro $200, ChatGPT Pro $200"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-6.1 Terra",
+   "detail": "missing input, cached_input; used by: ChatGPT Plus, ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $100, ChatGPT Pro $200, ChatGPT Pro $200"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-6.2 Astra",
+   "detail": "missing input, cached_input; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-6.2 Sol",
+   "detail": "missing input, cached_input; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "GPT-6.3 Astra",
+   "detail": "missing input, cached_input; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "Gemma 4 31B",
+   "detail": "missing input, cached_input; used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "Grok 4.5",
+   "detail": "missing input, cached_input; unused"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "Hy3",
+   "detail": "missing input, cached_input; unused"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "Hy4",
+   "detail": "missing input, cached_input; used by: Ollama Cloud Pro, OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "Kimi K3",
+   "detail": "missing input, cached_input; used by: Charm Hyper Shred Classic, Charm Hyper Shred Diet, Charm Hyper Shred Energy, Kimi Moderato, Ollama Cloud Pro, OpenCode Go, OpenCode Go, Synthetic Big, Synthetic Big, Synthetic Go, Synthetic Go, Synthetic Standard, Synthetic Standard"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "Kimi K3.1 Pro",
+   "detail": "missing input, cached_input; used by: Charm Hyper Shred Classic, Charm Hyper Shred Diet, Charm Hyper Shred Energy, Kimi Allegretto, Kimi Moderato, Ollama Cloud Pro, OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "MiMo-V2.5",
+   "detail": "missing input, cached_input; unused"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "MiMo-V2.6-Flash",
+   "detail": "missing input, cached_input; used by: Ollama Cloud Pro, OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "MiMo-V2.6-Pro",
+   "detail": "missing input, cached_input; used by: Ollama Cloud Pro, OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "MiniMax M2.5",
+   "detail": "missing input, cached_input; used by: Alibaba Cloud Studio Pro"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "MiniMax M2.7",
+   "detail": "missing input, cached_input; used by: MiniMax Max, MiniMax Plus"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "MiniMax M3.1 Flash",
+   "detail": "missing input, cached_input; used by: Ollama Cloud Pro, OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "Qwen3.5 Plus",
+   "detail": "missing input, cached_input; used by: Alibaba Cloud Studio Pro"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "Qwen3.6 Plus",
+   "detail": "missing input, cached_input; used by: Alibaba Cloud Studio Pro"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "Qwen3.7 Max",
+   "detail": "missing input, cached_input; unused"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "Qwen3.8 Max",
+   "detail": "missing input, cached_input; used by: Charm Hyper Shred Classic, Charm Hyper Shred Diet, Charm Hyper Shred Energy, OpenCode Go, OpenCode Go"
+  },
+  {
+   "kind": "partial-price",
+   "provider": "",
+   "plan": "",
+   "model": "Qwen3.8-27B",
+   "detail": "missing input, cached_input; used by: Charm Hyper Shred Classic, Charm Hyper Shred Diet, Charm Hyper Shred Energy, Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale, Synthetic Big, Synthetic Big, Synthetic Go, Synthetic Go, Synthetic Standard, Synthetic Standard"
+  },
+  {
+   "kind": "stale-provider",
+   "provider": "Baidu Comate",
+   "plan": "",
+   "model": "",
+   "detail": "last confirmed 2026-10-28 (48 days ago, limit 30): https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a"
+  },
+  {
+   "kind": "stale-provider",
+   "provider": "BytePlus",
+   "plan": "",
+   "model": "",
+   "detail": "last confirmed 2026-10-28 (48 days ago, limit 30): https://docs.byteplus.com/en/docs/ModelArk/1925114"
+  },
+  {
+   "kind": "stale-provider",
+   "provider": "DeepSeek",
+   "plan": "",
+   "model": "",
+   "detail": "last confirmed 2026-10-28 (48 days ago, limit 30): https://api-docs.deepseek.com/quick_start/pricing"
+  },
+  {
+   "kind": "stale-provider",
+   "provider": "MiniMax",
+   "plan": "",
+   "model": "",
+   "detail": "last confirmed 2026-10-28 (48 days ago, limit 30): https://platform.minimax.io/docs/guides/pricing-token-plan"
+  },
+  {
+   "kind": "stale-provider",
+   "provider": "Neuralwatt",
+   "plan": "",
+   "model": "",
+   "detail": "last confirmed 2026-10-24 (52 days ago, limit 30): https://portal.neuralwatt.com/pricing"
+  },
+  {
+   "kind": "stale-provider",
+   "provider": "OpenRouter",
+   "plan": "",
+   "model": "",
+   "detail": "last confirmed 2026-10-28 (48 days ago, limit 30): https://openrouter.ai/docs/limits"
+  },
+  {
+   "kind": "stale-provider",
+   "provider": "routing.run",
+   "plan": "",
+   "model": "",
+   "detail": "last confirmed 2026-10-28 (48 days ago, limit 30): https://routing.run/pricing"
+  }
+ ],
  "tiers": {
   "frontier": {
    "coding_index": 74,

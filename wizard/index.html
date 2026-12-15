@@ -16,6 +16,13 @@
   <button type="button" id="reset" class="reset">Reset</button>
 </header>
 
+<div class="data-warning" id="data-warnings" hidden>
+  <p class="data-warning-head"><strong>Data gaps in this build</strong>
+    <span id="data-warning-count"></span>
+    <button type="button" id="data-warning-toggle" class="mini">Show all</button></p>
+  <ul class="data-warning-list" id="data-warning-list"></ul>
+</div>
+
 <p class="query" id="query" aria-live="polite"></p>
 
 <main class="layout">

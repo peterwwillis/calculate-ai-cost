@@ -11,6 +11,7 @@ import os
 import re
 from datetime import date
 
+import audit
 import catalog
 
 # Inputs and outputs live at the repo root regardless of the caller's cwd.
@@ -1232,6 +1233,7 @@ def write_report(name, header, rows):
 
 
 def main():
+    audit.report()
     rows = load_rows()
 
     bench_fields = {"req": COL["b_req"], "cpr": COL["b_cpr"], "tok": COL["b_tok"]}

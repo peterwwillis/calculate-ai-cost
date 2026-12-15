@@ -1050,6 +1050,10 @@
     el.controls.addEventListener('submit', function (event) {
       event.preventDefault();
     });
+    el.dataWarningToggle.addEventListener('click', function () {
+      warningsExpanded = !warningsExpanded;
+      fillDataWarnings();
+    });
 
     el.budgetInput.addEventListener('input', function () {
       var raw = el.budgetInput.value.trim();
@@ -1142,7 +1146,9 @@
       'use-all', 'use-chips', 'use-count', 'leave-chips', 'leave-count',
       'leave-clear', 'strength-chips',
       'flash-only', 'capacity-chips', 'published-only', 'sort-select',
-      'query', 'count', 'plan-list', 'unranked', 'hidden', 'reset']
+      'query', 'count', 'plan-list', 'unranked', 'hidden', 'reset',
+      'data-warnings', 'data-warning-count', 'data-warning-toggle',
+      'data-warning-list']
       .forEach(function (id) {
         var key = id.replace(/-([a-z])/g, function (m, c) { return c.toUpperCase(); });
         el[key] = document.getElementById(id);
@@ -1172,6 +1178,28 @@
         DATA.benchmarkRequestTokens.toLocaleString('en-US'));
   }
 
+  /* Generation-time data audit: every gap the build could not fill, shown
+     before anything is ranked. Without this a silent gap can decide a winner. */
+  var warningsExpanded = false;
+  function fillDataWarnings() {
+    var warnings = DATA.dataWarnings || [];
+    if (!warnings.length) { el.dataWarnings.hidden = true; return; }
+    el.dataWarnings.hidden = false;
+    el.dataWarningCount.textContent = '(' + warnings.length + ')';
+    var list = warningsExpanded ? warnings : warnings.slice(0, 5);
+    el.dataWarningList.innerHTML = list.map(function (w) {
+      var subject = [w.provider, w.plan, w.model].filter(Boolean).join(' \u00b7 ');
+      return '<li><b>' + esc(w.kind) + '</b> ' + esc(subject) +
+        (w.detail ? ' \u2014 ' + esc(w.detail) : '') + '</li>';
+    }).join('');
+    if (warnings.length > 5) {
+      el.dataWarningToggle.hidden = false;
+      el.dataWarningToggle.textContent = warningsExpanded ? 'Show less' : 'Show all ' + warnings.length;
+    } else {
+      el.dataWarningToggle.hidden = true;
+    }
+  }
+
   function fillAssumptions() {
     var list = document.getElementById('assumption-list');
     list.innerHTML = DATA.assumptions.map(function (line) {
@@ -1184,6 +1212,7 @@
   function init() {
     cacheElements();
     fillLegend();
+    fillDataWarnings();
     readHash();
     // A shared link can name a model that the data no longer has; drop it so
     // the pickers and the filter cannot disagree.

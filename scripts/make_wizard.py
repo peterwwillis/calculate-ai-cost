@@ -14,6 +14,7 @@ import csv
 import json
 import os
 
+import audit
 import catalog
 from make_reports import (
     COL,
@@ -300,6 +301,7 @@ def _tier_payload(tier_name):
 
 
 def build_payload():
+    warnings = audit.critical_warnings()
     rows = load_rows()
     _bench_rows, bench_by_key = load_model_benchmarks()
     entries = load_plan_catalog()
@@ -315,6 +317,11 @@ def build_payload():
             f"{WORKING_DAYS_PER_MONTH} working days per month, {HOURS_PER_WORKDAY} hours "
             f"per day, {WORKING_DAYS_PER_MONTH / DAYS_PER_WEEK:.1f} working weeks per month.",
             "Prices are standard month-to-month list prices, in USD, before tax.",
+        ],
+        "dataWarnings": [
+            {"kind": w["kind"], "provider": w["provider"], "plan": w["plan"],
+             "model": w["model"], "detail": w["detail"]}
+            for w in warnings
         ],
         "tiers": {
             "frontier": _tier_payload("frontier"),
@@ -342,8 +349,12 @@ def write_payload(payload, path=OUT_FILE):
 
 
 def main():
-    path, n_plans = write_payload(build_payload())
+    payload = build_payload()
+    path, n_plans = write_payload(payload)
     print(f"{path}: {n_plans} plans")
+    if payload["dataWarnings"]:
+        print(f"CRITICAL: {len(payload['dataWarnings'])} data gaps are shown "
+              "as a banner on the page")
 
 
 if __name__ == "__main__":
