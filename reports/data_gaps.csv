@@ -2,6 +2,7 @@ Severity,Kind,Provider,Plan,Model,Detail
 CRITICAL,no-benchmark,,,Apertus 70B,"evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
 CRITICAL,no-benchmark,,,Brick v1 Beta,"evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
 CRITICAL,no-benchmark,,,Claude Haiku 5.5,"evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+CRITICAL,no-benchmark,,,Dola Seed 2.0,"evidence D, no measured or estimated coding score; unused"
 CRITICAL,no-benchmark,,,GLM-5,"evidence D, no measured or estimated coding score; used by: Alibaba Cloud Studio Pro"
 CRITICAL,no-benchmark,,,GPT-6.2 Astra,"evidence D, no measured or estimated coding score; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
 CRITICAL,no-benchmark,,,GPT-6.2 Sol,"evidence D, no measured or estimated coding score; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
@@ -14,7 +15,7 @@ CRITICAL,no-benchmark,,,Llama 3.1 70B,"evidence D, no measured or estimated codi
 CRITICAL,no-benchmark,,,Llama 3.1 8B,"evidence D, no measured or estimated coding score; used by: Awan LLM Core, Awan LLM Lite, Awan LLM Max, Awan LLM Plus, Awan LLM Pro"
 CRITICAL,no-benchmark,,,LongCat 2.5,"evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
 CRITICAL,no-benchmark,,,MiniMax M2.5,"evidence D, no measured or estimated coding score; used by: Alibaba Cloud Studio Pro"
-CRITICAL,no-benchmark,,,MiniMax M4,"evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+CRITICAL,no-benchmark,,,MiniMax M4,"evidence D, no measured or estimated coding score; used by: MiniMax Build, MiniMax Explore, MiniMax Go, MiniMax Scale, OpenCode Go, OpenCode Go"
 CRITICAL,no-benchmark,,,Mistral Small 4 119B,"evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
 CRITICAL,no-benchmark,,,Muse Spark 1.2 Contributor,"evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
 CRITICAL,no-benchmark,,,Muse Spark 1.3 Contributor,"evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
@@ -35,13 +36,13 @@ CRITICAL,no-lineup,devpass,DevPass Max,,lineup not published (Provider-rate mete
 CRITICAL,no-lineup,devpass,DevPass Pro,,lineup not published (Provider-rate metered access; over budget; listed for completeness only); model comparison impossible for this plan
 CRITICAL,no-lineup,featherless,Featherless Chat,,"lineup not published (55k+ open-weight catalog (browser-retrieved 2026-12-13, featherless.ai/models); Chat tier is the consumer tier - small models, 32K context, 4 concurrent units; no frontier coding lineup at this tier); model comparison impossible for this plan"
 CRITICAL,no-lineup,github-copilot,GitHub Copilot Free,,"lineup not published (Free tier: 50 chat/agent requests plus 2,000 completions per month); model comparison impossible for this plan"
-CRITICAL,no-lineup,neuralwatt,Neuralwatt Basic,,lineup not published (Energy-allowance plan (2.35 kWh); lineup not itemized in calculator sources); model comparison impossible for this plan
-CRITICAL,no-lineup,neuralwatt,Neuralwatt Max,,lineup not published (no basis); model comparison impossible for this plan
-CRITICAL,no-lineup,neuralwatt,Neuralwatt Pro,,lineup not published (no basis); model comparison impossible for this plan
-CRITICAL,no-lineup,neuralwatt,Neuralwatt Standard,,"lineup not published (Energy-allowance plan (6.25 kWh) with access to all models; billing is per kWh of GPU work, so no fixed model lineup or request denominator exists); model comparison impossible for this plan"
+CRITICAL,no-lineup,neuralwatt,Neuralwatt Basic,,lineup not published (Energy-billed inference: billing is per kWh of GPU work and never above the listed token price; no fixed model allowance applies); model comparison impossible for this plan
+CRITICAL,no-lineup,neuralwatt,Neuralwatt Max,,lineup not published (Energy-billed inference: billing is per kWh of GPU work and never above the listed token price; no fixed model allowance applies); model comparison impossible for this plan
+CRITICAL,no-lineup,neuralwatt,Neuralwatt Pro,,lineup not published (Energy-billed inference: billing is per kWh of GPU work and never above the listed token price; no fixed model allowance applies); model comparison impossible for this plan
+CRITICAL,no-lineup,neuralwatt,Neuralwatt Standard,,lineup not published (Energy-billed inference: billing is per kWh of GPU work and never above the listed token price; no fixed model allowance applies); model comparison impossible for this plan
 CRITICAL,no-lineup,openrouter,OpenRouter Free,,"lineup not published (Free tier: 50 free-model requests/day (1,000/day with $10 lifetime credits); free-model variants only); model comparison impossible for this plan"
 CRITICAL,no-lineup,openrouter,OpenRouter Free ($10+ credits),,lineup not published (no basis); model comparison impossible for this plan
-CRITICAL,no-lineup,routing-run,routing.run Basic,,lineup not published ($10 routing credit at live provider prices; lineup not itemized in calculator sources); model comparison impossible for this plan
+CRITICAL,no-lineup,routing-run,routing.run Basic,,lineup not published (routing.run pricing page (retrieved 2026-12-15): 29 models from 12 labs at 30-80% under list; the exact catalog is at api.routing.run/v1/pricing); model comparison impossible for this plan
 CRITICAL,no-lineup,standard-compute,Standard Compute Economy,,"lineup not published (User finding 2026-12-13: Standard Compute effectively charges API list prices - the monthly budget is metered at provider rates with no subscription discount, so it is a pay-as-you-go wallet rather than a discounted coding plan. Unscored for that reason, not for missing model data); model comparison impossible for this plan"
 CRITICAL,no-lineup,standard-compute,Standard Compute Max,,lineup not published (no basis); model comparison impossible for this plan
 CRITICAL,no-lineup,standard-compute,Standard Compute Standard,,lineup not published (no basis); model comparison impossible for this plan
@@ -56,12 +57,18 @@ CRITICAL,no-model-rate-limit,anthropic,Claude Ultra,Claude Opus 5.5,in the lineu
 CRITICAL,no-model-rate-limit,anthropic,Claude Ultra,Claude Sonnet 5.5,in the lineup but the plan publishes no limit for it
 CRITICAL,no-model-rate-limit,awan,Awan LLM Max,Llama 3.1 70B,in the lineup but the plan publishes no limit for it
 CRITICAL,no-model-rate-limit,awan,Awan LLM Max,Llama 3.1 8B,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,minimax,MiniMax Max,MiniMax M2.7,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,minimax,MiniMax Max,MiniMax M3,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,minimax,MiniMax Plus,MiniMax M2.7,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,minimax,MiniMax Plus,MiniMax M3,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,minimax,MiniMax Ultra,MiniMax M2.7,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,minimax,MiniMax Ultra,MiniMax M3,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,minimax,MiniMax Build,DeepSeek V4.1 Flash,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,minimax,MiniMax Build,MiniMax M3.1 Flash,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,minimax,MiniMax Build,MiniMax M4,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,minimax,MiniMax Explore,DeepSeek V4.1 Flash,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,minimax,MiniMax Explore,MiniMax M3.1 Flash,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,minimax,MiniMax Explore,MiniMax M4,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,minimax,MiniMax Go,DeepSeek V4.1 Flash,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,minimax,MiniMax Go,MiniMax M3.1 Flash,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,minimax,MiniMax Go,MiniMax M4,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,minimax,MiniMax Scale,DeepSeek V4.1 Flash,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,minimax,MiniMax Scale,MiniMax M3.1 Flash,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,minimax,MiniMax Scale,MiniMax M4,in the lineup but the plan publishes no limit for it
 CRITICAL,no-model-rate-limit,ollama,Ollama Cloud Pro,DeepSeek V4 Pro,in the lineup but the plan publishes no limit for it
 CRITICAL,no-model-rate-limit,ollama,Ollama Cloud Pro,DeepSeek V4.1 Flash,in the lineup but the plan publishes no limit for it
 CRITICAL,no-model-rate-limit,ollama,Ollama Cloud Pro,GLM-5.2,in the lineup but the plan publishes no limit for it
@@ -92,6 +99,7 @@ CRITICAL,no-model-rate-limit,openai,ChatGPT Pro $200,GPT-5.5,in the lineup but t
 CRITICAL,no-price,,,Apertus 70B,"used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
 CRITICAL,no-price,,,Brick v1 Beta,"used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
 CRITICAL,no-price,,,Copilot Fusion,"used by: GitHub Copilot Max, GitHub Copilot Pro, GitHub Copilot Pro+"
+CRITICAL,no-price,,,Dola Seed 2.0,unused
 CRITICAL,no-price,,,MiMo-V2.5-Pro,unused
 CRITICAL,no-price,,,Mistral Small 4 119B,"used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
 CRITICAL,no-price,,,Seed-Code,"used by: BytePlus Lite, BytePlus Pro"
@@ -101,13 +109,12 @@ CRITICAL,no-rate-limit,anthropic,Claude Max 5x,,quota basis 'variable_usage' pub
 CRITICAL,no-rate-limit,anthropic,Claude Pro,,quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,anthropic,Claude Ultra,,quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,awan,Awan LLM Max,,quota basis 'unlimited_usage' publishes no numeric allowance; not comparable on capacity
-CRITICAL,no-rate-limit,baidu,Baidu Comate Personal Flagship,,quota basis 'credit_allowance' publishes no numeric allowance; not comparable on capacity
-CRITICAL,no-rate-limit,baidu,Baidu Comate Personal Professional,,quota basis 'credit_allowance' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,featherless,Featherless Chat,,quota basis 'concurrency' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,github-copilot,GitHub Copilot Free,,quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity
-CRITICAL,no-rate-limit,minimax,MiniMax Max,,quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity
-CRITICAL,no-rate-limit,minimax,MiniMax Plus,,quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity
-CRITICAL,no-rate-limit,minimax,MiniMax Ultra,,quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity
+CRITICAL,no-rate-limit,minimax,MiniMax Build,,quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity
+CRITICAL,no-rate-limit,minimax,MiniMax Explore,,quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity
+CRITICAL,no-rate-limit,minimax,MiniMax Go,,quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity
+CRITICAL,no-rate-limit,minimax,MiniMax Scale,,quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,neuralwatt,Neuralwatt Basic,,quota basis 'energy' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,neuralwatt,Neuralwatt Max,,quota basis 'energy' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,neuralwatt,Neuralwatt Pro,,quota basis 'energy' publishes no numeric allowance; not comparable on capacity
@@ -117,15 +124,9 @@ CRITICAL,no-rate-limit,openai,ChatGPT Go,,quota basis 'variable_usage' publishes
 CRITICAL,no-rate-limit,openai,ChatGPT Plus,,quota basis 'published_range_lower_bound' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,openai,ChatGPT Pro $100,,quota basis 'None' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,openai,ChatGPT Pro $200,,quota basis 'None' publishes no numeric allowance; not comparable on capacity
+CRITICAL,no-rate-limit,routing-run,routing.run Basic,,quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,standard-compute,Standard Compute Economy,,quota basis 'variable_compute' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,standard-compute,Standard Compute Max,,quota basis 'variable_compute' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,standard-compute,Standard Compute Standard,,quota basis 'variable_compute' publishes no numeric allowance; not comparable on capacity
 CRITICAL,partial-price,,,Hy3,"missing input, cached_input; unused"
 CRITICAL,partial-price,,,MiMo-V2.5,"missing input, cached_input; unused"
-CRITICAL,stale-provider,Baidu Comate,,,"last confirmed 2026-10-28 (48 days ago, limit 30): https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a"
-CRITICAL,stale-provider,BytePlus,,,"last confirmed 2026-10-28 (48 days ago, limit 30): https://docs.byteplus.com/en/docs/ModelArk/1925114"
-CRITICAL,stale-provider,DeepSeek,,,"last confirmed 2026-10-28 (48 days ago, limit 30): https://api-docs.deepseek.com/quick_start/pricing"
-CRITICAL,stale-provider,MiniMax,,,"last confirmed 2026-10-28 (48 days ago, limit 30): https://platform.minimax.io/docs/guides/pricing-token-plan"
-CRITICAL,stale-provider,Neuralwatt,,,"last confirmed 2026-10-24 (52 days ago, limit 30): https://portal.neuralwatt.com/pricing"
-CRITICAL,stale-provider,OpenRouter,,,"last confirmed 2026-10-28 (48 days ago, limit 30): https://openrouter.ai/docs/limits"
-CRITICAL,stale-provider,routing.run,,,"last confirmed 2026-10-28 (48 days ago, limit 30): https://routing.run/pricing"

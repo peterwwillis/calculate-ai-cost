@@ -50,3 +50,39 @@ Ollama, DeepSeek, OpenRouter (limits page), Charm (prices via third party).
 3. BytePlus quota re-verification (page changed 2026-12-15).
 4. Regolo and Awan plan prices were not visible in this fetch - confirm EUR/USD
    figures next pass.
+
+
+## Second pass - the seven stale providers (retrieved 2026-12-15)
+
+The staleness report flagged these as past the 30-day limit; each page was
+fetched and the data corrected:
+
+- **DeepSeek** - the API now serves `deepseek-v4-flash` as **DeepSeek-V4.1-Flash-1214**
+  (legacy names still accepted, billed at the Flash price). Prices unchanged
+  and confirmed exactly: Flash $0.15/$0.003/$0.60 off-peak, $0.30/$0.006/$1.20
+  peak; V4 Pro $0.66/$0.022/$1.98 off-peak. API offer rows renamed to
+  `deepseek-flash` and re-pointed at the 1214 build.
+- **MiniMax** - Plus/Max/Ultra no longer exist. M Plan has four tiers:
+  **Go $22, Explore $55, Build $132, Scale $200**, all including M4, M3.1 Flash
+  and DeepSeek V4.1 Flash. Usage is relative (1x/3x/7.5x/11.5x) with no
+  published prompt count - tracked as variable_usage.
+- **Baidu Comate** - personal tiers are now Standard (free, 5,000 trial
+  credits), Pro **CNY 70/month with 25,000 credits**, Max **CNY 280/month with
+  100,000 credits** (resellers note 59/199 promos). Credits burn per token at
+  per-model rates with no published conversion; Auto-Free fallback capped at
+  150k/500k tokens per hour.
+- **BytePlus** - quotas confirmed unchanged (1,900/5h, 12,000/week,
+  24,000/month on Lite; 5x on Pro). Mainline coding models are now Dola Seed
+  2.0, GLM and DeepSeek; first-purchase promos suspended from 2026-03-17.
+- **Neuralwatt** - plans rebuilt: $0 monthly fee with kWh allowances
+  (Basic 2.35 kWh at $8.50/kWh, Standard 6.25 at $8.00, Pro 13.33 at $7.50,
+  Max 28.57 at $7.00), each covering roughly $23.53/$62.50/$133.33/$285.71 of
+  listed token prices, with every request held to its listed token price and
+  a free daily Flash grant through 2027-03-31.
+- **routing.run** - there is no monthly plan: it is prepaid credits,
+  pay-as-you-go from a $5 minimum top-up, credits never expiring, 29 models
+  from 12 labs at 30-80% under list. The old "$10/month includes $10 credit"
+  row was wrong and is corrected to variable_usage at $0.
+- **OpenRouter** - free-tier limits confirmed: 50 requests/day below
+  10 credits purchased, 1,000/day at 10+ (the higher tier kicks in at 9
+  credits), 20 requests/minute on both. Data unchanged.

@@ -29,13 +29,13 @@
       "id": "minimax",
       "label": "MiniMax",
       "source": "https://platform.minimax.io/docs/guides/pricing-token-plan",
-      "retrieved": "2026-10-28"
+      "retrieved": "2026-12-15"
     },
     {
       "id": "openrouter",
       "label": "OpenRouter",
       "source": "https://openrouter.ai/docs/limits",
-      "retrieved": "2026-10-28"
+      "retrieved": "2026-12-15"
     },
     {
       "id": "kimi",
@@ -71,19 +71,19 @@
       "id": "baidu",
       "label": "Baidu Comate",
       "source": "https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a",
-      "retrieved": "2026-10-28"
+      "retrieved": "2026-12-15"
     },
     {
       "id": "byteplus",
       "label": "BytePlus",
       "source": "https://docs.byteplus.com/en/docs/ModelArk/1925114",
-      "retrieved": "2026-10-28"
+      "retrieved": "2026-12-15"
     },
     {
       "id": "routing-run",
       "label": "routing.run",
       "source": "https://routing.run/pricing",
-      "retrieved": "2026-10-28"
+      "retrieved": "2026-12-15"
     },
     {
       "id": "standard-compute",
@@ -116,7 +116,7 @@
       "id": "neuralwatt",
       "label": "Neuralwatt",
       "source": "https://portal.neuralwatt.com/pricing",
-      "retrieved": "2026-10-24"
+      "retrieved": "2026-12-15"
     },
     {
       "id": "awan",
@@ -146,7 +146,7 @@
       "id": "deepseek",
       "label": "DeepSeek",
       "source": "https://api-docs.deepseek.com/quick_start/pricing",
-      "retrieved": "2026-10-28"
+      "retrieved": "2026-12-15"
     }
   ]
 }

@@ -70,7 +70,7 @@ Rank,Type,Solution,Best-case Cost per Request ($),Best-case vs 85% Benchmark (x)
 69,API,Mistral: Ministral 3 8B 2512,0.001050,2.16
 70,API,DeepSeek: DeepSeek V4 Flash Vision Exp,0.001058,2.77
 71,API,DeepSeek: DeepSeek V4 Flash 0731,0.001080,1.38
-72,API,DeepSeek Direct: deepseek-v4-flash (off-peak),0.001080,2.77
+72,API,DeepSeek Direct: deepseek-flash (off-peak),0.001080,2.77
 73,API,Xiaomi: MiMo-V2.6-Pro,0.001086,4.58
 74,API,Anthropic: Claude Haiku 5.5,0.001100,1.74
 75,API,Anthropic: Claude Haiku Latest,0.001100,1.74
@@ -131,7 +131,7 @@ Rank,Type,Solution,Best-case Cost per Request ($),Best-case vs 85% Benchmark (x)
 130,API,Amazon: Nova Lite 1.0,0.002040,1.13
 131,API,DeepSeek: DeepSeek V3.2,0.002100,2.08
 132,API,Google: Gemini 3.5 Flash Lite (batch),0.002150,1.57
-133,API,DeepSeek Direct: deepseek-v4-flash (peak),0.002160,2.77
+133,API,DeepSeek Direct: deepseek-flash (peak),0.002160,2.77
 134,API,OpenAI: GPT-4.1 Nano,0.002200,1.29
 135,API,LiquidAI: LFM2.5-24B-A2B,0.002200,1.10
 136,API,Qwen: Qwen3.5-Flash,0.002210,1.13
@@ -527,67 +527,64 @@ Rank,Type,Solution,Best-case Cost per Request ($),Best-case vs 85% Benchmark (x)
 526,API,Qwen: Qwen3.8 Max (0902) (batch),0.037950,1.14
 527,API,OpenAI: GPT-4.1,0.038000,1.36
 528,Subscription,OpenCode Go (Kimi K3),0.038200,
-529,Subscription,routing.run Basic,0.040200,
-530,API,Qwen: Qwen3.8 Max Prime,0.042000,1.75
-531,API,OpenAI: GPT-4o (batch),0.042500,1.13
-532,Subscription,OpenCode Go (Gemini 4 Argon),0.044133,
-533,API,AionLabs: Aion 3.5,0.051000,1.40
-534,API,AionLabs: Aion-3.0,0.051000,1.40
-535,API,Anthropic: Claude Fable 5.2,0.052000,2.35
-536,API,Anthropic: Claude Fable Latest,0.052000,2.35
-537,API,Anthropic: Claude Mythos 5.2,0.052000,2.35
-538,API,Google: Nano Banana 2.1,0.052500,1.13
-539,API,Google: Nano Banana 3,0.052500,1.13
-540,API,Mistral: Mistral Medium 3.5,0.052500,1.13
-541,API,Google: Gemini Omni 1.1 Flash,0.054000,1.12
-542,API,Google: Gemini Omni 1.2 Flash,0.054000,1.12
-543,API,Anthropic: Claude Fable 5 (batch),0.055000,1.74
-544,API,Anthropic: Claude Opus 4.5,0.055000,1.74
-545,API,Anthropic: Claude Opus 4.6,0.055000,1.74
-546,API,Anthropic: Claude Opus 4.7,0.055000,1.74
-547,API,Anthropic: Claude Opus 4.8,0.055000,1.74
-548,API,Anthropic: Claude Opus 5,0.055000,1.74
-549,API,OpenAI: GPT-6 Astra (batch),0.055000,1.74
-550,API,OpenAI: GPT-6 Astra Pro (batch),0.055000,1.74
-551,API,OpenAI: GPT Chat Latest,0.060000,1.68
-552,API,OpenAI: GPT-5.5,0.060000,1.68
-553,API,OpenAI: GPT-5.6 Sol Pro,0.060000,1.68
-554,API,Sakana: Fugu Ultra,0.060000,1.68
-555,API,Sakana: Fugu Ultra v2,0.060000,1.68
-556,Subscription,Baidu Comate Personal Flagship,0.060401,
-557,API,OpenAI: GPT Astra Latest,0.064000,2.07
-558,API,OpenAI: GPT-6.2 Astra,0.064000,2.07
-559,API,OpenAI: GPT-6.2 Astra Pro,0.064000,2.07
-560,API,OpenAI: GPT-6.3 Astra,0.064000,2.07
-561,API,Anthropic: Claude Fable 5.1,0.065000,2.35
-562,API,Anthropic: Claude Mythos 5.1,0.065000,2.35
-563,API,Mistral: Pixtral Large 2502,0.066000,1.14
-564,API,OpenAI: GPT-5.6 Sol,0.066000,1.67
-565,API,Perplexity: Sonar Deep Research,0.068000,1.13
-566,API,Perplexity: Sonar Reasoning Pro,0.068000,1.13
-567,Subscription,Baidu Comate Personal Professional,0.073091,
-568,API,Anthropic: Claude Opus 4.1 (batch),0.082500,1.74
-569,API,Cohere: Command A,0.085000,1.13
-570,API,Cohere: Command R+ (08-2024),0.085000,1.13
-571,API,OpenAI: GPT Audio,0.085000,1.13
-572,API,OpenAI: GPT-4o,0.085000,1.13
-573,API,OpenAI: GPT-4o (2024-08-06),0.085000,1.13
-574,API,OpenAI: GPT-4o (2024-11-20),0.085000,1.13
-575,Subscription,ChatGPT Plus (GPT-6.2 Astra),0.094787,
-576,API,Perplexity: Sonar Pro,0.105000,1.13
-577,API,Perplexity: Sonar Pro Search,0.105000,1.13
-578,API,Anthropic: Claude Fable 5,0.110000,1.74
-579,API,Anthropic: Claude Mythos 5,0.110000,1.74
-580,API,OpenAI: GPT-6 Astra,0.110000,1.74
-581,API,OpenAI: GPT-6 Astra Pro,0.110000,1.74
-582,Subscription,ChatGPT Plus (GPT-6 Astra),0.113636,
-583,API,OpenAI: GPT-5.4 Image 2,0.135000,1.40
-584,API,OpenAI: GPT-5.6 Cyber,0.150000,1.67
-585,API,Anthropic: Claude Opus 4.1,0.165000,1.74
-586,API,OpenAI: GPT-4o (2024-05-13),0.165000,1.14
-587,API,OpenAI: GPT-5.2 Pro (batch),0.399000,1.12
-588,API,OpenAI: GPT-5.4 Pro (batch),0.540000,1.12
-589,API,OpenAI: GPT-5.5 Pro (batch),0.540000,1.12
-590,API,OpenAI: GPT-5.2 Pro,0.798000,1.12
-591,API,OpenAI: GPT-5.4 Pro,1.080000,1.12
-592,API,OpenAI: GPT-5.5 Pro,1.080000,1.12
+529,API,Qwen: Qwen3.8 Max Prime,0.042000,1.75
+530,API,OpenAI: GPT-4o (batch),0.042500,1.13
+531,Subscription,OpenCode Go (Gemini 4 Argon),0.044133,
+532,API,AionLabs: Aion 3.5,0.051000,1.40
+533,API,AionLabs: Aion-3.0,0.051000,1.40
+534,API,Anthropic: Claude Fable 5.2,0.052000,2.35
+535,API,Anthropic: Claude Fable Latest,0.052000,2.35
+536,API,Anthropic: Claude Mythos 5.2,0.052000,2.35
+537,API,Google: Nano Banana 2.1,0.052500,1.13
+538,API,Google: Nano Banana 3,0.052500,1.13
+539,API,Mistral: Mistral Medium 3.5,0.052500,1.13
+540,API,Google: Gemini Omni 1.1 Flash,0.054000,1.12
+541,API,Google: Gemini Omni 1.2 Flash,0.054000,1.12
+542,API,Anthropic: Claude Fable 5 (batch),0.055000,1.74
+543,API,Anthropic: Claude Opus 4.5,0.055000,1.74
+544,API,Anthropic: Claude Opus 4.6,0.055000,1.74
+545,API,Anthropic: Claude Opus 4.7,0.055000,1.74
+546,API,Anthropic: Claude Opus 4.8,0.055000,1.74
+547,API,Anthropic: Claude Opus 5,0.055000,1.74
+548,API,OpenAI: GPT-6 Astra (batch),0.055000,1.74
+549,API,OpenAI: GPT-6 Astra Pro (batch),0.055000,1.74
+550,API,OpenAI: GPT Chat Latest,0.060000,1.68
+551,API,OpenAI: GPT-5.5,0.060000,1.68
+552,API,OpenAI: GPT-5.6 Sol Pro,0.060000,1.68
+553,API,Sakana: Fugu Ultra,0.060000,1.68
+554,API,Sakana: Fugu Ultra v2,0.060000,1.68
+555,API,OpenAI: GPT Astra Latest,0.064000,2.07
+556,API,OpenAI: GPT-6.2 Astra,0.064000,2.07
+557,API,OpenAI: GPT-6.2 Astra Pro,0.064000,2.07
+558,API,OpenAI: GPT-6.3 Astra,0.064000,2.07
+559,API,Anthropic: Claude Fable 5.1,0.065000,2.35
+560,API,Anthropic: Claude Mythos 5.1,0.065000,2.35
+561,API,Mistral: Pixtral Large 2502,0.066000,1.14
+562,API,OpenAI: GPT-5.6 Sol,0.066000,1.67
+563,API,Perplexity: Sonar Deep Research,0.068000,1.13
+564,API,Perplexity: Sonar Reasoning Pro,0.068000,1.13
+565,API,Anthropic: Claude Opus 4.1 (batch),0.082500,1.74
+566,API,Cohere: Command A,0.085000,1.13
+567,API,Cohere: Command R+ (08-2024),0.085000,1.13
+568,API,OpenAI: GPT Audio,0.085000,1.13
+569,API,OpenAI: GPT-4o,0.085000,1.13
+570,API,OpenAI: GPT-4o (2024-08-06),0.085000,1.13
+571,API,OpenAI: GPT-4o (2024-11-20),0.085000,1.13
+572,Subscription,ChatGPT Plus (GPT-6.2 Astra),0.094787,
+573,API,Perplexity: Sonar Pro,0.105000,1.13
+574,API,Perplexity: Sonar Pro Search,0.105000,1.13
+575,API,Anthropic: Claude Fable 5,0.110000,1.74
+576,API,Anthropic: Claude Mythos 5,0.110000,1.74
+577,API,OpenAI: GPT-6 Astra,0.110000,1.74
+578,API,OpenAI: GPT-6 Astra Pro,0.110000,1.74
+579,Subscription,ChatGPT Plus (GPT-6 Astra),0.113636,
+580,API,OpenAI: GPT-5.4 Image 2,0.135000,1.40
+581,API,OpenAI: GPT-5.6 Cyber,0.150000,1.67
+582,API,Anthropic: Claude Opus 4.1,0.165000,1.74
+583,API,OpenAI: GPT-4o (2024-05-13),0.165000,1.14
+584,API,OpenAI: GPT-5.2 Pro (batch),0.399000,1.12
+585,API,OpenAI: GPT-5.4 Pro (batch),0.540000,1.12
+586,API,OpenAI: GPT-5.5 Pro (batch),0.540000,1.12
+587,API,OpenAI: GPT-5.2 Pro,0.798000,1.12
+588,API,OpenAI: GPT-5.4 Pro,1.080000,1.12
+589,API,OpenAI: GPT-5.5 Pro,1.080000,1.12

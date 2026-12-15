@@ -318,6 +318,27 @@
       "prices_source": "openrouter_cache.json (deepseek/deepseek-v4.1-flash-1017, cached 2026-12-11)"
     },
     {
+      "id": "dola-seed-2-0",
+      "name": "Dola Seed 2.0",
+      "family": "bytedance",
+      "family_label": "ByteDance Seed",
+      "aliases": [
+        "dola seed 2.0"
+      ],
+      "openrouter_ids": [],
+      "prices_per_million": {},
+      "benchmark": {
+        "coding_index": null,
+        "swe_verified": null,
+        "terminal_bench": null,
+        "cost_per_solved_usd": null,
+        "evidence": "D",
+        "basis": "No coding benchmark found",
+        "notes": "BytePlus ModelArk mainline coding model; pricing not public on the coding plan",
+        "retrieved": "2026-12-15"
+      }
+    },
+    {
       "id": "gemini-4-argon",
       "name": "Gemini 4 Argon",
       "family": "google",

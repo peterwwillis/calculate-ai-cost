@@ -34,6 +34,13 @@ window.WIZARD_DATA = {
    "kind": "no-benchmark",
    "provider": "",
    "plan": "",
+   "model": "Dola Seed 2.0",
+   "detail": "evidence D, no measured or estimated coding score; unused"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
    "model": "GLM-5",
    "detail": "evidence D, no measured or estimated coding score; used by: Alibaba Cloud Studio Pro"
   },
@@ -119,7 +126,7 @@ window.WIZARD_DATA = {
    "provider": "",
    "plan": "",
    "model": "MiniMax M4",
-   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+   "detail": "evidence D, no measured or estimated coding score; used by: MiniMax Build, MiniMax Explore, MiniMax Go, MiniMax Scale, OpenCode Go, OpenCode Go"
   },
   {
    "kind": "no-benchmark",
@@ -266,28 +273,28 @@ window.WIZARD_DATA = {
    "provider": "neuralwatt",
    "plan": "Neuralwatt Basic",
    "model": "",
-   "detail": "lineup not published (Energy-allowance plan (2.35 kWh); lineup not itemized in calculator sources); model comparison impossible for this plan"
+   "detail": "lineup not published (Energy-billed inference: billing is per kWh of GPU work and never above the listed token price; no fixed model allowance applies); model comparison impossible for this plan"
   },
   {
    "kind": "no-lineup",
    "provider": "neuralwatt",
    "plan": "Neuralwatt Max",
    "model": "",
-   "detail": "lineup not published (no basis); model comparison impossible for this plan"
+   "detail": "lineup not published (Energy-billed inference: billing is per kWh of GPU work and never above the listed token price; no fixed model allowance applies); model comparison impossible for this plan"
   },
   {
    "kind": "no-lineup",
    "provider": "neuralwatt",
    "plan": "Neuralwatt Pro",
    "model": "",
-   "detail": "lineup not published (no basis); model comparison impossible for this plan"
+   "detail": "lineup not published (Energy-billed inference: billing is per kWh of GPU work and never above the listed token price; no fixed model allowance applies); model comparison impossible for this plan"
   },
   {
    "kind": "no-lineup",
    "provider": "neuralwatt",
    "plan": "Neuralwatt Standard",
    "model": "",
-   "detail": "lineup not published (Energy-allowance plan (6.25 kWh) with access to all models; billing is per kWh of GPU work, so no fixed model lineup or request denominator exists); model comparison impossible for this plan"
+   "detail": "lineup not published (Energy-billed inference: billing is per kWh of GPU work and never above the listed token price; no fixed model allowance applies); model comparison impossible for this plan"
   },
   {
    "kind": "no-lineup",
@@ -308,7 +315,7 @@ window.WIZARD_DATA = {
    "provider": "routing-run",
    "plan": "routing.run Basic",
    "model": "",
-   "detail": "lineup not published ($10 routing credit at live provider prices; lineup not itemized in calculator sources); model comparison impossible for this plan"
+   "detail": "lineup not published (routing.run pricing page (retrieved 2026-12-15): 29 models from 12 labs at 30-80% under list; the exact catalog is at api.routing.run/v1/pricing); model comparison impossible for this plan"
   },
   {
    "kind": "no-lineup",
@@ -411,43 +418,85 @@ window.WIZARD_DATA = {
   {
    "kind": "no-model-rate-limit",
    "provider": "minimax",
-   "plan": "MiniMax Max",
-   "model": "MiniMax M2.7",
+   "plan": "MiniMax Build",
+   "model": "DeepSeek V4.1 Flash",
    "detail": "in the lineup but the plan publishes no limit for it"
   },
   {
    "kind": "no-model-rate-limit",
    "provider": "minimax",
-   "plan": "MiniMax Max",
-   "model": "MiniMax M3",
+   "plan": "MiniMax Build",
+   "model": "MiniMax M3.1 Flash",
    "detail": "in the lineup but the plan publishes no limit for it"
   },
   {
    "kind": "no-model-rate-limit",
    "provider": "minimax",
-   "plan": "MiniMax Plus",
-   "model": "MiniMax M2.7",
+   "plan": "MiniMax Build",
+   "model": "MiniMax M4",
    "detail": "in the lineup but the plan publishes no limit for it"
   },
   {
    "kind": "no-model-rate-limit",
    "provider": "minimax",
-   "plan": "MiniMax Plus",
-   "model": "MiniMax M3",
+   "plan": "MiniMax Explore",
+   "model": "DeepSeek V4.1 Flash",
    "detail": "in the lineup but the plan publishes no limit for it"
   },
   {
    "kind": "no-model-rate-limit",
    "provider": "minimax",
-   "plan": "MiniMax Ultra",
-   "model": "MiniMax M2.7",
+   "plan": "MiniMax Explore",
+   "model": "MiniMax M3.1 Flash",
    "detail": "in the lineup but the plan publishes no limit for it"
   },
   {
    "kind": "no-model-rate-limit",
    "provider": "minimax",
-   "plan": "MiniMax Ultra",
-   "model": "MiniMax M3",
+   "plan": "MiniMax Explore",
+   "model": "MiniMax M4",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "minimax",
+   "plan": "MiniMax Go",
+   "model": "DeepSeek V4.1 Flash",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "minimax",
+   "plan": "MiniMax Go",
+   "model": "MiniMax M3.1 Flash",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "minimax",
+   "plan": "MiniMax Go",
+   "model": "MiniMax M4",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "minimax",
+   "plan": "MiniMax Scale",
+   "model": "DeepSeek V4.1 Flash",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "minimax",
+   "plan": "MiniMax Scale",
+   "model": "MiniMax M3.1 Flash",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "minimax",
+   "plan": "MiniMax Scale",
+   "model": "MiniMax M4",
    "detail": "in the lineup but the plan publishes no limit for it"
   },
   {
@@ -664,6 +713,13 @@ window.WIZARD_DATA = {
    "kind": "no-price",
    "provider": "",
    "plan": "",
+   "model": "Dola Seed 2.0",
+   "detail": "unused"
+  },
+  {
+   "kind": "no-price",
+   "provider": "",
+   "plan": "",
    "model": "MiMo-V2.5-Pro",
    "detail": "unused"
   },
@@ -725,20 +781,6 @@ window.WIZARD_DATA = {
   },
   {
    "kind": "no-rate-limit",
-   "provider": "baidu",
-   "plan": "Baidu Comate Personal Flagship",
-   "model": "",
-   "detail": "quota basis 'credit_allowance' publishes no numeric allowance; not comparable on capacity"
-  },
-  {
-   "kind": "no-rate-limit",
-   "provider": "baidu",
-   "plan": "Baidu Comate Personal Professional",
-   "model": "",
-   "detail": "quota basis 'credit_allowance' publishes no numeric allowance; not comparable on capacity"
-  },
-  {
-   "kind": "no-rate-limit",
    "provider": "featherless",
    "plan": "Featherless Chat",
    "model": "",
@@ -754,21 +796,28 @@ window.WIZARD_DATA = {
   {
    "kind": "no-rate-limit",
    "provider": "minimax",
-   "plan": "MiniMax Max",
+   "plan": "MiniMax Build",
    "model": "",
    "detail": "quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity"
   },
   {
    "kind": "no-rate-limit",
    "provider": "minimax",
-   "plan": "MiniMax Plus",
+   "plan": "MiniMax Explore",
    "model": "",
    "detail": "quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity"
   },
   {
    "kind": "no-rate-limit",
    "provider": "minimax",
-   "plan": "MiniMax Ultra",
+   "plan": "MiniMax Go",
+   "model": "",
+   "detail": "quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "minimax",
+   "plan": "MiniMax Scale",
    "model": "",
    "detail": "quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity"
   },
@@ -837,6 +886,13 @@ window.WIZARD_DATA = {
   },
   {
    "kind": "no-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "",
+   "detail": "quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
    "provider": "standard-compute",
    "plan": "Standard Compute Economy",
    "model": "",
@@ -869,55 +925,6 @@ window.WIZARD_DATA = {
    "plan": "",
    "model": "MiMo-V2.5",
    "detail": "missing input, cached_input; unused"
-  },
-  {
-   "kind": "stale-provider",
-   "provider": "Baidu Comate",
-   "plan": "",
-   "model": "",
-   "detail": "last confirmed 2026-10-28 (48 days ago, limit 30): https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a"
-  },
-  {
-   "kind": "stale-provider",
-   "provider": "BytePlus",
-   "plan": "",
-   "model": "",
-   "detail": "last confirmed 2026-10-28 (48 days ago, limit 30): https://docs.byteplus.com/en/docs/ModelArk/1925114"
-  },
-  {
-   "kind": "stale-provider",
-   "provider": "DeepSeek",
-   "plan": "",
-   "model": "",
-   "detail": "last confirmed 2026-10-28 (48 days ago, limit 30): https://api-docs.deepseek.com/quick_start/pricing"
-  },
-  {
-   "kind": "stale-provider",
-   "provider": "MiniMax",
-   "plan": "",
-   "model": "",
-   "detail": "last confirmed 2026-10-28 (48 days ago, limit 30): https://platform.minimax.io/docs/guides/pricing-token-plan"
-  },
-  {
-   "kind": "stale-provider",
-   "provider": "Neuralwatt",
-   "plan": "",
-   "model": "",
-   "detail": "last confirmed 2026-10-24 (52 days ago, limit 30): https://portal.neuralwatt.com/pricing"
-  },
-  {
-   "kind": "stale-provider",
-   "provider": "OpenRouter",
-   "plan": "",
-   "model": "",
-   "detail": "last confirmed 2026-10-28 (48 days ago, limit 30): https://openrouter.ai/docs/limits"
-  },
-  {
-   "kind": "stale-provider",
-   "provider": "routing.run",
-   "plan": "",
-   "model": "",
-   "detail": "last confirmed 2026-10-28 (48 days ago, limit 30): https://routing.run/pricing"
   }
  ],
  "tiers": {
@@ -961,22 +968,22 @@ window.WIZARD_DATA = {
    "plans": 14
   },
   {
+   "id": "deepseek",
+   "label": "DeepSeek",
+   "models": 32,
+   "plans": 20
+  },
+  {
    "id": "kimi",
    "label": "Kimi",
    "models": 29,
    "plans": 17
   },
   {
-   "id": "deepseek",
-   "label": "DeepSeek",
-   "models": 28,
-   "plans": 16
-  },
-  {
    "id": "minimax",
    "label": "MiniMax",
-   "models": 17,
-   "plans": 11
+   "models": 19,
+   "plans": 12
   },
   {
    "id": "stepfun",
@@ -1375,16 +1382,6 @@ window.WIZARD_DATA = {
    "plans": 2
   },
   {
-   "name": "MiniMax M2.7",
-   "family": "minimax",
-   "tier": "capable",
-   "index": 55.6,
-   "swe": 73.8,
-   "outputPrice": 1.7999999999999998,
-   "flash": false,
-   "plans": 3
-  },
-  {
    "name": "Kimi K2.5",
    "family": "kimi",
    "tier": "capable",
@@ -1422,7 +1419,7 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.6,
    "flash": false,
-   "plans": 2
+   "plans": 6
   },
   {
    "name": "DeepSeek V4.1 Flash",
@@ -1432,7 +1429,7 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.48,
    "flash": false,
-   "plans": 8
+   "plans": 12
   },
   {
    "name": "MiniMax M3",
@@ -1442,7 +1439,7 @@ window.WIZARD_DATA = {
    "swe": 75.0,
    "outputPrice": 1.2,
    "flash": false,
-   "plans": 10
+   "plans": 7
   },
   {
    "name": "MiMo-V2.6-Flash",
@@ -1622,7 +1619,7 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 3.1,
    "flash": false,
-   "plans": 1
+   "plans": 5
   },
   {
    "name": "Mistral Small 4 119B",
@@ -2189,22 +2186,22 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Baidu Comate Personal Flagship",
-   "retrieved": "2026-10-28",
+   "retrieved": "2026-12-15",
    "provider": "Baidu Comate",
-   "cost": 41.53,
+   "cost": 38.89,
    "estimate": true,
    "quotaBasis": "credit_allowance",
-   "notes": "CNY 299/month with CNY 199 agent credits; USD values use 7.2 CNY/USD",
+   "notes": "CNY 280/month (listed; resellers note 199 promo) with 100,000 credits/month; credits burn per token at per-model rates; Auto-Free fallback at 500k tokens/h",
    "source": "https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a",
    "concurrency": null,
-   "usageValue": 27.64,
+   "usageValue": null,
    "models": [],
-   "planCapacity": 687.53,
-   "capacityBasis": "benchmark estimate",
+   "planCapacity": null,
+   "capacityBasis": "none",
    "lineupPartial": true,
-   "capacity": 687.53,
+   "capacity": null,
    "capacityModel": null,
-   "requestsPerDollar": 16.55502046713219,
+   "requestsPerDollar": null,
    "free": false,
    "strength": null,
    "strengthModel": null,
@@ -2219,22 +2216,22 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Baidu Comate Personal Professional",
-   "retrieved": "2026-10-28",
+   "retrieved": "2026-12-15",
    "provider": "Baidu Comate",
-   "cost": 13.89,
+   "cost": 9.72,
    "estimate": true,
    "quotaBasis": "credit_allowance",
-   "notes": "CNY 100/month with CNY 55 agent credits; USD values use 7.2 CNY/USD",
+   "notes": "CNY 70/month (listed; resellers note 59 promo) with 25,000 credits/month; credits burn per token at per-model rates; Auto-Free fallback at 150k tokens/h",
    "source": "https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a",
    "concurrency": null,
-   "usageValue": 7.64,
+   "usageValue": null,
    "models": [],
-   "planCapacity": 190.02,
-   "capacityBasis": "benchmark estimate",
+   "planCapacity": null,
+   "capacityBasis": "none",
    "lineupPartial": true,
-   "capacity": 190.02,
+   "capacity": null,
    "capacityModel": null,
-   "requestsPerDollar": 13.680345572354211,
+   "requestsPerDollar": null,
    "free": false,
    "strength": null,
    "strengthModel": null,
@@ -2249,12 +2246,12 @@ window.WIZARD_DATA = {
   },
   {
    "name": "BytePlus Lite",
-   "retrieved": "2026-10-28",
+   "retrieved": "2026-12-15",
    "provider": "BytePlus",
    "cost": 10.0,
    "estimate": false,
    "quotaBasis": "published_request",
-   "notes": "Current Coding Plan quota; approximately 5-15 model calls per user prompt",
+   "notes": "Current Coding Plan quota; verified 2026-12-15: quotas unchanged (1,900/5h, 12,000/week, 24,000/month); quota is model invocations, shared across models",
    "source": "https://docs.byteplus.com/en/docs/ModelArk/1925114",
    "concurrency": null,
    "usageValue": null,
@@ -2375,12 +2372,12 @@ window.WIZARD_DATA = {
   },
   {
    "name": "BytePlus Pro",
-   "retrieved": "2026-10-28",
+   "retrieved": "2026-12-15",
    "provider": "BytePlus",
    "cost": 50.0,
    "estimate": false,
    "quotaBasis": "published_request",
-   "notes": "Current Coding Plan quota; approximately 5x Lite",
+   "notes": "Current Coding Plan quota; verified 2026-12-15: quotas unchanged (1,900/5h, 12,000/week, 24,000/month); quota is model invocations, shared across models",
    "source": "https://docs.byteplus.com/en/docs/ModelArk/1925114",
    "concurrency": null,
    "usageValue": null,
@@ -4817,25 +4814,25 @@ window.WIZARD_DATA = {
    "hasLineup": true
   },
   {
-   "name": "MiniMax Max",
-   "retrieved": "2026-10-28",
+   "name": "MiniMax Build",
+   "retrieved": "2026-12-15",
    "provider": "MiniMax",
-   "cost": 50.0,
-   "estimate": false,
+   "cost": 132.0,
+   "estimate": true,
    "quotaBasis": "variable_usage",
-   "notes": "4-5 agent usage descriptor; no fixed request quota",
-   "source": "https://platform.minimax.io/docs/guides/pricing-token-plan",
+   "notes": "7.5x Go usage; usage relative, no fixed prompt count",
+   "source": "https://www.minimax.io/m-plan",
    "concurrency": null,
    "usageValue": null,
    "models": [
     {
-     "name": "MiniMax M2.7",
+     "name": "MiniMax M3.1 Flash",
      "family": "minimax",
-     "index": 55.6,
-     "swe": 73.8,
-     "terminal": null,
-     "outputPrice": 1.7999999999999998,
-     "costPerSolved": 0.64,
+     "index": 50.9,
+     "swe": null,
+     "terminal": 25.8,
+     "outputPrice": 0.6,
+     "costPerSolved": null,
      "tier": "capable",
      "flash": false,
      "evidence": "A",
@@ -4844,61 +4841,13 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "MiniMax M3",
-     "family": "minimax",
-     "index": 29.3,
-     "swe": 75.0,
-     "terminal": null,
-     "outputPrice": 1.2,
-     "costPerSolved": 0.56,
-     "tier": "capable",
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    }
-   ],
-   "planCapacity": null,
-   "capacityBasis": "none",
-   "lineupPartial": true,
-   "capacity": null,
-   "capacityModel": null,
-   "requestsPerDollar": null,
-   "free": false,
-   "strength": 55.6,
-   "strengthModel": "MiniMax M2.7",
-   "tier": "capable",
-   "tierModel": "MiniMax M2.7",
-   "hasFlash": false,
-   "flashModel": null,
-   "flashIndex": null,
-   "families": [
-    "minimax"
-   ],
-   "scoredModels": 2,
-   "hasLineup": true
-  },
-  {
-   "name": "MiniMax Plus",
-   "retrieved": "2026-10-28",
-   "provider": "MiniMax",
-   "cost": 20.0,
-   "estimate": false,
-   "quotaBasis": "variable_usage",
-   "notes": "3-4 agent usage descriptor; no fixed request quota",
-   "source": "https://platform.minimax.io/docs/guides/pricing-token-plan",
-   "concurrency": null,
-   "usageValue": null,
-   "models": [
-    {
-     "name": "MiniMax M2.7",
-     "family": "minimax",
-     "index": 55.6,
-     "swe": 73.8,
-     "terminal": null,
-     "outputPrice": 1.7999999999999998,
-     "costPerSolved": 0.64,
+     "name": "DeepSeek V4.1 Flash",
+     "family": "deepseek",
+     "index": 50.3,
+     "swe": null,
+     "terminal": 19.7,
+     "outputPrice": 0.48,
+     "costPerSolved": null,
      "tier": "capable",
      "flash": false,
      "evidence": "A",
@@ -4907,82 +4856,19 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "MiniMax M3",
+     "name": "MiniMax M4",
      "family": "minimax",
-     "index": 29.3,
-     "swe": 75.0,
+     "index": null,
+     "swe": null,
      "terminal": null,
-     "outputPrice": 1.2,
-     "costPerSolved": 0.56,
-     "tier": "capable",
+     "outputPrice": 3.1,
+     "costPerSolved": null,
+     "tier": "unranked",
      "flash": false,
-     "evidence": "A",
+     "evidence": "D",
      "capacity": null,
      "sharedCapacity": false,
-     "scored": true
-    }
-   ],
-   "planCapacity": null,
-   "capacityBasis": "none",
-   "lineupPartial": true,
-   "capacity": null,
-   "capacityModel": null,
-   "requestsPerDollar": null,
-   "free": false,
-   "strength": 55.6,
-   "strengthModel": "MiniMax M2.7",
-   "tier": "capable",
-   "tierModel": "MiniMax M2.7",
-   "hasFlash": false,
-   "flashModel": null,
-   "flashIndex": null,
-   "families": [
-    "minimax"
-   ],
-   "scoredModels": 2,
-   "hasLineup": true
-  },
-  {
-   "name": "MiniMax Ultra",
-   "retrieved": "2026-10-28",
-   "provider": "MiniMax",
-   "cost": 120.0,
-   "estimate": false,
-   "quotaBasis": "variable_usage",
-   "notes": "6-7 agent usage descriptor; no fixed request quota",
-   "source": "https://platform.minimax.io/docs/guides/pricing-token-plan",
-   "concurrency": null,
-   "usageValue": null,
-   "models": [
-    {
-     "name": "MiniMax M2.7",
-     "family": "minimax",
-     "index": 55.6,
-     "swe": 73.8,
-     "terminal": null,
-     "outputPrice": 1.7999999999999998,
-     "costPerSolved": 0.64,
-     "tier": "capable",
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "MiniMax M3",
-     "family": "minimax",
-     "index": 29.3,
-     "swe": 75.0,
-     "terminal": null,
-     "outputPrice": 1.2,
-     "costPerSolved": 0.56,
-     "tier": "capable",
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
+     "scored": false
     }
    ],
    "planCapacity": null,
@@ -4992,14 +4878,252 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 55.6,
-   "strengthModel": "MiniMax M2.7",
+   "strength": 50.9,
+   "strengthModel": "MiniMax M3.1 Flash",
    "tier": "capable",
-   "tierModel": "MiniMax M2.7",
+   "tierModel": "MiniMax M3.1 Flash",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
    "families": [
+    "deepseek",
+    "minimax"
+   ],
+   "scoredModels": 2,
+   "hasLineup": true
+  },
+  {
+   "name": "MiniMax Explore",
+   "retrieved": "2026-12-15",
+   "provider": "MiniMax",
+   "cost": 55.0,
+   "estimate": true,
+   "quotaBasis": "variable_usage",
+   "notes": "3x Go usage; no 5-hour limit on M4, DeepSeek V4.1 Flash and M3.1 Flash; usage relative, no fixed prompt count",
+   "source": "https://www.minimax.io/m-plan",
+   "concurrency": null,
+   "usageValue": null,
+   "models": [
+    {
+     "name": "MiniMax M3.1 Flash",
+     "family": "minimax",
+     "index": 50.9,
+     "swe": null,
+     "terminal": 25.8,
+     "outputPrice": 0.6,
+     "costPerSolved": null,
+     "tier": "capable",
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash",
+     "family": "deepseek",
+     "index": 50.3,
+     "swe": null,
+     "terminal": 19.7,
+     "outputPrice": 0.48,
+     "costPerSolved": null,
+     "tier": "capable",
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "MiniMax M4",
+     "family": "minimax",
+     "index": null,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 3.1,
+     "costPerSolved": null,
+     "tier": "unranked",
+     "flash": false,
+     "evidence": "D",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": false
+    }
+   ],
+   "planCapacity": null,
+   "capacityBasis": "none",
+   "lineupPartial": false,
+   "capacity": null,
+   "capacityModel": null,
+   "requestsPerDollar": null,
+   "free": false,
+   "strength": 50.9,
+   "strengthModel": "MiniMax M3.1 Flash",
+   "tier": "capable",
+   "tierModel": "MiniMax M3.1 Flash",
+   "hasFlash": false,
+   "flashModel": null,
+   "flashIndex": null,
+   "families": [
+    "deepseek",
+    "minimax"
+   ],
+   "scoredModels": 2,
+   "hasLineup": true
+  },
+  {
+   "name": "MiniMax Go",
+   "retrieved": "2026-12-15",
+   "provider": "MiniMax",
+   "cost": 22.0,
+   "estimate": true,
+   "quotaBasis": "variable_usage",
+   "notes": "1x Go usage; no 5-hour limit on M4, DeepSeek V4.1 Flash and M3.1 Flash; usage relative, no fixed prompt count",
+   "source": "https://www.minimax.io/m-plan",
+   "concurrency": null,
+   "usageValue": null,
+   "models": [
+    {
+     "name": "MiniMax M3.1 Flash",
+     "family": "minimax",
+     "index": 50.9,
+     "swe": null,
+     "terminal": 25.8,
+     "outputPrice": 0.6,
+     "costPerSolved": null,
+     "tier": "capable",
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash",
+     "family": "deepseek",
+     "index": 50.3,
+     "swe": null,
+     "terminal": 19.7,
+     "outputPrice": 0.48,
+     "costPerSolved": null,
+     "tier": "capable",
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "MiniMax M4",
+     "family": "minimax",
+     "index": null,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 3.1,
+     "costPerSolved": null,
+     "tier": "unranked",
+     "flash": false,
+     "evidence": "D",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": false
+    }
+   ],
+   "planCapacity": null,
+   "capacityBasis": "none",
+   "lineupPartial": false,
+   "capacity": null,
+   "capacityModel": null,
+   "requestsPerDollar": null,
+   "free": false,
+   "strength": 50.9,
+   "strengthModel": "MiniMax M3.1 Flash",
+   "tier": "capable",
+   "tierModel": "MiniMax M3.1 Flash",
+   "hasFlash": false,
+   "flashModel": null,
+   "flashIndex": null,
+   "families": [
+    "deepseek",
+    "minimax"
+   ],
+   "scoredModels": 2,
+   "hasLineup": true
+  },
+  {
+   "name": "MiniMax Scale",
+   "retrieved": "2026-12-15",
+   "provider": "MiniMax",
+   "cost": 200.0,
+   "estimate": true,
+   "quotaBasis": "variable_usage",
+   "notes": "11.5x Go usage; all models subject only to the weekly limit; usage relative, no fixed prompt count",
+   "source": "https://www.minimax.io/m-plan",
+   "concurrency": null,
+   "usageValue": null,
+   "models": [
+    {
+     "name": "MiniMax M3.1 Flash",
+     "family": "minimax",
+     "index": 50.9,
+     "swe": null,
+     "terminal": 25.8,
+     "outputPrice": 0.6,
+     "costPerSolved": null,
+     "tier": "capable",
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash",
+     "family": "deepseek",
+     "index": 50.3,
+     "swe": null,
+     "terminal": 19.7,
+     "outputPrice": 0.48,
+     "costPerSolved": null,
+     "tier": "capable",
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "MiniMax M4",
+     "family": "minimax",
+     "index": null,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 3.1,
+     "costPerSolved": null,
+     "tier": "unranked",
+     "flash": false,
+     "evidence": "D",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": false
+    }
+   ],
+   "planCapacity": null,
+   "capacityBasis": "none",
+   "lineupPartial": false,
+   "capacity": null,
+   "capacityModel": null,
+   "requestsPerDollar": null,
+   "free": false,
+   "strength": 50.9,
+   "strengthModel": "MiniMax M3.1 Flash",
+   "tier": "capable",
+   "tierModel": "MiniMax M3.1 Flash",
+   "hasFlash": false,
+   "flashModel": null,
+   "flashIndex": null,
+   "families": [
+    "deepseek",
     "minimax"
    ],
    "scoredModels": 2,
@@ -5007,12 +5131,12 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Neuralwatt Basic",
-   "retrieved": "2026-10-24",
+   "retrieved": "2026-12-15",
    "provider": "Neuralwatt",
    "cost": 20.0,
-   "estimate": false,
+   "estimate": true,
    "quotaBasis": "energy",
-   "notes": "2.35 kWh/month; energy allocation, not a request quota",
+   "notes": "$20/month buys 2.35 kWh at $8.50/kWh; covers about $23.53 of listed token prices; energy allowance, monthly; every request is held to its listed token price",
    "source": "https://portal.neuralwatt.com/pricing",
    "concurrency": null,
    "usageValue": null,
@@ -5037,12 +5161,12 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Neuralwatt Max",
-   "retrieved": "2026-10-24",
+   "retrieved": "2026-12-15",
    "provider": "Neuralwatt",
    "cost": 200.0,
-   "estimate": false,
+   "estimate": true,
    "quotaBasis": "energy",
-   "notes": "28.57 kWh/month; energy allocation, not a request quota",
+   "notes": "$200/month buys 28.57 kWh at $7.00/kWh; covers about $285.71 of listed token prices; energy allowance, monthly; every request is held to its listed token price",
    "source": "https://portal.neuralwatt.com/pricing",
    "concurrency": null,
    "usageValue": null,
@@ -5067,12 +5191,12 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Neuralwatt Pro",
-   "retrieved": "2026-10-24",
+   "retrieved": "2026-12-15",
    "provider": "Neuralwatt",
    "cost": 100.0,
-   "estimate": false,
+   "estimate": true,
    "quotaBasis": "energy",
-   "notes": "13.33 kWh/month; energy allocation, not a request quota",
+   "notes": "$100/month buys 13.33 kWh at $7.50/kWh; covers about $133.33 of listed token prices; energy allowance, monthly; every request is held to its listed token price",
    "source": "https://portal.neuralwatt.com/pricing",
    "concurrency": null,
    "usageValue": null,
@@ -5097,12 +5221,12 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Neuralwatt Standard",
-   "retrieved": "2026-10-24",
+   "retrieved": "2026-12-15",
    "provider": "Neuralwatt",
    "cost": 50.0,
-   "estimate": false,
+   "estimate": true,
    "quotaBasis": "energy",
-   "notes": "6.25 kWh/month; energy allocation, not a request quota",
+   "notes": "$50/month buys 6.25 kWh at $8.00/kWh; covers about $62.50 of listed token prices; energy allowance, monthly; every request is held to its listed token price",
    "source": "https://portal.neuralwatt.com/pricing",
    "concurrency": null,
    "usageValue": null,
@@ -5873,7 +5997,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "OpenRouter Free",
-   "retrieved": "2026-10-28",
+   "retrieved": "2026-12-15",
    "provider": "OpenRouter",
    "cost": 0.0,
    "estimate": false,
@@ -5903,7 +6027,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "OpenRouter Free ($10+ credits)",
-   "retrieved": "2026-10-28",
+   "retrieved": "2026-12-15",
    "provider": "OpenRouter",
    "cost": 0.0,
    "estimate": false,
@@ -6813,23 +6937,23 @@ window.WIZARD_DATA = {
   },
   {
    "name": "routing.run Basic",
-   "retrieved": "2026-10-28",
+   "retrieved": "2026-12-15",
    "provider": "routing.run",
-   "cost": 10.0,
+   "cost": 0.0,
    "estimate": true,
-   "quotaBasis": "credit_allowance",
-   "notes": "$10/month includes $10 routing credit; usage-based with no fixed request quota",
+   "quotaBasis": "variable_usage",
+   "notes": "Prepaid credits, pay-as-you-go from $5 minimum top-up; every model priced under list (30-80% below on the 2026-12-15 page); credits do not expire",
    "source": "https://routing.run/pricing",
    "concurrency": null,
-   "usageValue": 10.0,
+   "usageValue": null,
    "models": [],
-   "planCapacity": 248.76,
-   "capacityBasis": "benchmark estimate",
+   "planCapacity": null,
+   "capacityBasis": "none",
    "lineupPartial": true,
-   "capacity": 248.76,
+   "capacity": null,
    "capacityModel": null,
-   "requestsPerDollar": 24.875999999999998,
-   "free": false,
+   "requestsPerDollar": null,
+   "free": true,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",

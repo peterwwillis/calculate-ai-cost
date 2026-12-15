@@ -497,79 +497,6 @@
       ]
     },
     {
-      "id": "minimax-plus",
-      "name": "MiniMax Plus",
-      "provider": "minimax",
-      "cost": 20.0,
-      "source": "https://platform.minimax.io/docs/guides/pricing-token-plan",
-      "notes": "3-4 agent usage descriptor; no fixed request quota",
-      "quota_basis": "variable_usage",
-      "lineup": [
-        "minimax-m2-7",
-        "minimax-m3"
-      ],
-      "lineup_basis": "MiniMax plans not itemized in calculator sources; current-generation MiniMax coding models assumed",
-      "lineup_complete": false,
-      "rows": [
-        {
-          "solution": "MiniMax Plus",
-          "plan_id": "minimax-plus",
-          "provider": "minimax",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "id": "minimax-max",
-      "name": "MiniMax Max",
-      "provider": "minimax",
-      "cost": 50.0,
-      "source": "https://platform.minimax.io/docs/guides/pricing-token-plan",
-      "notes": "4-5 agent usage descriptor; no fixed request quota",
-      "quota_basis": "variable_usage",
-      "lineup": [
-        "minimax-m2-7",
-        "minimax-m3"
-      ],
-      "lineup_basis": "Same MiniMax coding lineup as Plus at a higher agent/quota tier; models not itemized in calculator sources",
-      "lineup_complete": false,
-      "rows": [
-        {
-          "solution": "MiniMax Max",
-          "plan_id": "minimax-max",
-          "provider": "minimax",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "id": "minimax-ultra",
-      "name": "MiniMax Ultra",
-      "provider": "minimax",
-      "cost": 120.0,
-      "source": "https://platform.minimax.io/docs/guides/pricing-token-plan",
-      "notes": "6-7 agent usage descriptor; no fixed request quota",
-      "quota_basis": "variable_usage",
-      "lineup": [
-        "minimax-m2-7",
-        "minimax-m3"
-      ],
-      "lineup_basis": "MiniMax token plan tiers share one catalog; Plus/Max basis: current-generation MiniMax coding models M2.7 and M3",
-      "lineup_complete": true,
-      "rows": [
-        {
-          "solution": "MiniMax Ultra",
-          "plan_id": "minimax-ultra",
-          "provider": "minimax",
-          "model": ""
-        }
-      ],
-      "row_model_ids": [
-        "minimax-m2-7",
-        "minimax-m3"
-      ]
-    },
-    {
       "id": "openrouter-free",
       "name": "OpenRouter Free",
       "provider": "openrouter",
@@ -1403,10 +1330,10 @@
       "name": "Baidu Comate Personal Professional",
       "provider": "baidu",
       "source": "https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a",
-      "notes": "CNY 100/month with CNY 55 agent credits; USD values use 7.2 CNY/USD",
+      "notes": "CNY 70/month (listed; resellers note 59 promo) with 25,000 credits/month; credits burn per token at per-model rates; Auto-Free fallback at 150k tokens/h",
       "quota_basis": "credit_allowance",
       "estimate": true,
-      "cost_cny": 100.0,
+      "cost_cny": 70.0,
       "cny_per_usd": 7.2,
       "lineup": [],
       "lineup_basis": "Agent-credit plan (CNY 55 monthly); lineup not itemized in calculator sources",
@@ -1416,22 +1343,24 @@
           "cost_cny": 100.0,
           "cny_per_usd": 7.2,
           "solution": "Baidu Comate Personal Professional",
-          "credits_cny": 55.0,
           "plan_id": "baidu-comate-personal-professional",
           "provider": "baidu",
-          "model": ""
+          "model": "",
+          "credits_monthly": 25000,
+          "notes": "25,000 credits/month; credit-per-request rate not published"
         }
-      ]
+      ],
+      "credits_cny": null
     },
     {
       "id": "baidu-comate-personal-flagship",
       "name": "Baidu Comate Personal Flagship",
       "provider": "baidu",
       "source": "https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a",
-      "notes": "CNY 299/month with CNY 199 agent credits; USD values use 7.2 CNY/USD",
+      "notes": "CNY 280/month (listed; resellers note 199 promo) with 100,000 credits/month; credits burn per token at per-model rates; Auto-Free fallback at 500k tokens/h",
       "quota_basis": "credit_allowance",
       "estimate": true,
-      "cost_cny": 299.0,
+      "cost_cny": 280.0,
       "cny_per_usd": 7.2,
       "lineup": [],
       "lineup_basis": "Agent-credit plan (CNY 199 monthly); lineup not itemized in calculator sources",
@@ -1441,10 +1370,11 @@
           "cost_cny": 299.0,
           "cny_per_usd": 7.2,
           "solution": "Baidu Comate Personal Flagship",
-          "credits_cny": 199.0,
           "plan_id": "baidu-comate-personal-flagship",
           "provider": "baidu",
-          "model": ""
+          "model": "",
+          "credits_monthly": 100000,
+          "notes": "100,000 credits/month; credit-per-request rate not published"
         }
       ]
     },
@@ -1454,7 +1384,7 @@
       "provider": "byteplus",
       "cost": 10.0,
       "source": "https://docs.byteplus.com/en/docs/ModelArk/1925114",
-      "notes": "Current Coding Plan quota; approximately 5-15 model calls per user prompt",
+      "notes": "Current Coding Plan quota; verified 2026-12-15: quotas unchanged (1,900/5h, 12,000/week, 24,000/month); quota is model invocations, shared across models",
       "quota_basis": "published_request",
       "lineup": [
         "deepseek-v4-flash",
@@ -1464,7 +1394,7 @@
         "kimi-k2-5",
         "seed-code"
       ],
-      "lineup_basis": "BytePlus ModelArk doc saved in docs/ (mainline coding models); quota is model invocations",
+      "lineup_basis": "Coding Plan overview (retrieved 2026-12-15): mainline coding models Dola Seed 2.0, GLM and DeepSeek; quotas unchanged (1,900/5h, 12,000/week, 24,000/month)",
       "lineup_complete": true,
       "rows": [
         {
@@ -1484,7 +1414,7 @@
       "provider": "byteplus",
       "cost": 50.0,
       "source": "https://docs.byteplus.com/en/docs/ModelArk/1925114",
-      "notes": "Current Coding Plan quota; approximately 5x Lite",
+      "notes": "Current Coding Plan quota; verified 2026-12-15: quotas unchanged (1,900/5h, 12,000/week, 24,000/month); quota is model invocations, shared across models",
       "quota_basis": "published_request",
       "lineup": [
         "deepseek-v4-flash",
@@ -1512,21 +1442,21 @@
       "id": "routing-run-basic",
       "name": "routing.run Basic",
       "provider": "routing-run",
-      "cost": 10.0,
+      "cost": 0.0,
       "source": "https://routing.run/pricing",
-      "notes": "$10/month includes $10 routing credit; usage-based with no fixed request quota",
-      "quota_basis": "credit_allowance",
+      "notes": "Prepaid credits, pay-as-you-go from $5 minimum top-up; every model priced under list (30-80% below on the 2026-12-15 page); credits do not expire",
+      "quota_basis": "variable_usage",
       "estimate": true,
       "lineup": [],
-      "lineup_basis": "$10 routing credit at live provider prices; lineup not itemized in calculator sources",
+      "lineup_basis": "routing.run pricing page (retrieved 2026-12-15): 29 models from 12 labs at 30-80% under list; the exact catalog is at api.routing.run/v1/pricing",
       "lineup_complete": false,
       "rows": [
         {
           "solution": "routing.run Basic",
-          "benchmark_value_usd": 10.0,
           "plan_id": "routing-run-basic",
           "provider": "routing-run",
-          "model": ""
+          "model": "",
+          "notes": "Pay-as-you-go from a prepaid balance; no monthly plan or included credit"
         }
       ]
     },
@@ -1711,90 +1641,6 @@
           "solution": "Ollama Cloud Pro",
           "plan_id": "ollama-cloud-pro",
           "provider": "ollama",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "id": "neuralwatt-basic",
-      "name": "Neuralwatt Basic",
-      "provider": "neuralwatt",
-      "cost": 20.0,
-      "source": "https://portal.neuralwatt.com/pricing",
-      "notes": "2.35 kWh/month; energy allocation, not a request quota",
-      "quota_basis": "energy",
-      "lineup": [],
-      "lineup_basis": "Energy-allowance plan (2.35 kWh); lineup not itemized in calculator sources",
-      "lineup_complete": false,
-      "rows": [
-        {
-          "solution": "Neuralwatt Basic",
-          "energy_kwh": 2.35,
-          "plan_id": "neuralwatt-basic",
-          "provider": "neuralwatt",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "id": "neuralwatt-standard",
-      "name": "Neuralwatt Standard",
-      "provider": "neuralwatt",
-      "cost": 50.0,
-      "source": "https://portal.neuralwatt.com/pricing",
-      "notes": "6.25 kWh/month; energy allocation, not a request quota",
-      "quota_basis": "energy",
-      "lineup": [],
-      "lineup_basis": "Energy-allowance plan (6.25 kWh) with access to all models; billing is per kWh of GPU work, so no fixed model lineup or request denominator exists",
-      "lineup_complete": true,
-      "rows": [
-        {
-          "solution": "Neuralwatt Standard",
-          "energy_kwh": 6.25,
-          "plan_id": "neuralwatt-standard",
-          "provider": "neuralwatt",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "id": "neuralwatt-pro",
-      "name": "Neuralwatt Pro",
-      "provider": "neuralwatt",
-      "cost": 100.0,
-      "source": "https://portal.neuralwatt.com/pricing",
-      "notes": "13.33 kWh/month; energy allocation, not a request quota",
-      "quota_basis": "energy",
-      "lineup": [],
-      "lineup_basis": "",
-      "lineup_complete": false,
-      "rows": [
-        {
-          "solution": "Neuralwatt Pro",
-          "energy_kwh": 13.33,
-          "plan_id": "neuralwatt-pro",
-          "provider": "neuralwatt",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "id": "neuralwatt-max",
-      "name": "Neuralwatt Max",
-      "provider": "neuralwatt",
-      "cost": 200.0,
-      "source": "https://portal.neuralwatt.com/pricing",
-      "notes": "28.57 kWh/month; energy allocation, not a request quota",
-      "quota_basis": "energy",
-      "lineup": [],
-      "lineup_basis": "",
-      "lineup_complete": false,
-      "rows": [
-        {
-          "solution": "Neuralwatt Max",
-          "energy_kwh": 28.57,
-          "plan_id": "neuralwatt-max",
-          "provider": "neuralwatt",
           "model": ""
         }
       ]
@@ -3016,34 +2862,202 @@
         "qwen3-8-27b",
         "qwen3-8-max"
       ]
+    },
+    {
+      "id": "minimax-go",
+      "name": "MiniMax Go",
+      "provider": "minimax",
+      "cost": 22.0,
+      "source": "https://www.minimax.io/m-plan",
+      "notes": "1x Go usage; no 5-hour limit on M4, DeepSeek V4.1 Flash and M3.1 Flash; usage relative, no fixed prompt count",
+      "quota_basis": "variable_usage",
+      "estimate": true,
+      "lineup": [
+        "minimax-m4",
+        "minimax-m3-1-flash",
+        "deepseek-v4-1-flash"
+      ],
+      "lineup_basis": "M Plan docs (retrieved 2026-12-15): every tier includes M4, M3.1 Flash and DeepSeek V4.1 Flash",
+      "lineup_complete": true,
+      "rows": [
+        {
+          "solution": "MiniMax Go"
+        }
+      ]
+    },
+    {
+      "id": "minimax-explore",
+      "name": "MiniMax Explore",
+      "provider": "minimax",
+      "cost": 55.0,
+      "source": "https://www.minimax.io/m-plan",
+      "notes": "3x Go usage; no 5-hour limit on M4, DeepSeek V4.1 Flash and M3.1 Flash; usage relative, no fixed prompt count",
+      "quota_basis": "variable_usage",
+      "estimate": true,
+      "lineup": [
+        "minimax-m4",
+        "minimax-m3-1-flash",
+        "deepseek-v4-1-flash"
+      ],
+      "lineup_basis": "M Plan docs (retrieved 2026-12-15): every tier includes M4, M3.1 Flash and DeepSeek V4.1 Flash",
+      "lineup_complete": true,
+      "rows": [
+        {
+          "solution": "MiniMax Explore"
+        }
+      ]
+    },
+    {
+      "id": "minimax-build",
+      "name": "MiniMax Build",
+      "provider": "minimax",
+      "cost": 132.0,
+      "source": "https://www.minimax.io/m-plan",
+      "notes": "7.5x Go usage; usage relative, no fixed prompt count",
+      "quota_basis": "variable_usage",
+      "estimate": true,
+      "lineup": [
+        "minimax-m4",
+        "minimax-m3-1-flash",
+        "deepseek-v4-1-flash"
+      ],
+      "lineup_basis": "M Plan docs (retrieved 2026-12-15): every tier includes M4, M3.1 Flash and DeepSeek V4.1 Flash",
+      "lineup_complete": true,
+      "rows": [
+        {
+          "solution": "MiniMax Build"
+        }
+      ]
+    },
+    {
+      "id": "minimax-scale",
+      "name": "MiniMax Scale",
+      "provider": "minimax",
+      "cost": 200.0,
+      "source": "https://www.minimax.io/m-plan",
+      "notes": "11.5x Go usage; all models subject only to the weekly limit; usage relative, no fixed prompt count",
+      "quota_basis": "variable_usage",
+      "estimate": true,
+      "lineup": [
+        "minimax-m4",
+        "minimax-m3-1-flash",
+        "deepseek-v4-1-flash"
+      ],
+      "lineup_basis": "M Plan docs (retrieved 2026-12-15): every tier includes M4, M3.1 Flash and DeepSeek V4.1 Flash",
+      "lineup_complete": true,
+      "rows": [
+        {
+          "solution": "MiniMax Scale"
+        }
+      ]
+    },
+    {
+      "id": "neuralwatt-basic",
+      "name": "Neuralwatt Basic",
+      "provider": "neuralwatt",
+      "cost": 20.0,
+      "source": "https://portal.neuralwatt.com/pricing",
+      "notes": "$20/month buys 2.35 kWh at $8.50/kWh; covers about $23.53 of listed token prices; energy allowance, monthly; every request is held to its listed token price",
+      "quota_basis": "energy",
+      "estimate": true,
+      "lineup": [],
+      "lineup_complete": false,
+      "lineup_basis": "Energy-billed inference: billing is per kWh of GPU work and never above the listed token price; no fixed model allowance applies",
+      "rows": [
+        {
+          "solution": "Neuralwatt Basic",
+          "energy_kwh": 2.35,
+          "notes": "2.35 kWh/month at $8.5/kWh"
+        }
+      ]
+    },
+    {
+      "id": "neuralwatt-standard",
+      "name": "Neuralwatt Standard",
+      "provider": "neuralwatt",
+      "cost": 50.0,
+      "source": "https://portal.neuralwatt.com/pricing",
+      "notes": "$50/month buys 6.25 kWh at $8.00/kWh; covers about $62.50 of listed token prices; energy allowance, monthly; every request is held to its listed token price",
+      "quota_basis": "energy",
+      "estimate": true,
+      "lineup": [],
+      "lineup_complete": false,
+      "lineup_basis": "Energy-billed inference: billing is per kWh of GPU work and never above the listed token price; no fixed model allowance applies",
+      "rows": [
+        {
+          "solution": "Neuralwatt Standard",
+          "energy_kwh": 6.25,
+          "notes": "6.25 kWh/month at $8.0/kWh"
+        }
+      ]
+    },
+    {
+      "id": "neuralwatt-pro",
+      "name": "Neuralwatt Pro",
+      "provider": "neuralwatt",
+      "cost": 100.0,
+      "source": "https://portal.neuralwatt.com/pricing",
+      "notes": "$100/month buys 13.33 kWh at $7.50/kWh; covers about $133.33 of listed token prices; energy allowance, monthly; every request is held to its listed token price",
+      "quota_basis": "energy",
+      "estimate": true,
+      "lineup": [],
+      "lineup_complete": false,
+      "lineup_basis": "Energy-billed inference: billing is per kWh of GPU work and never above the listed token price; no fixed model allowance applies",
+      "rows": [
+        {
+          "solution": "Neuralwatt Pro",
+          "energy_kwh": 13.33,
+          "notes": "13.33 kWh/month at $7.5/kWh"
+        }
+      ]
+    },
+    {
+      "id": "neuralwatt-max",
+      "name": "Neuralwatt Max",
+      "provider": "neuralwatt",
+      "cost": 200.0,
+      "source": "https://portal.neuralwatt.com/pricing",
+      "notes": "$200/month buys 28.57 kWh at $7.00/kWh; covers about $285.71 of listed token prices; energy allowance, monthly; every request is held to its listed token price",
+      "quota_basis": "energy",
+      "estimate": true,
+      "lineup": [],
+      "lineup_complete": false,
+      "lineup_basis": "Energy-billed inference: billing is per kWh of GPU work and never above the listed token price; no fixed model allowance applies",
+      "rows": [
+        {
+          "solution": "Neuralwatt Max",
+          "energy_kwh": 28.57,
+          "notes": "28.57 kWh/month at $7.0/kWh"
+        }
+      ]
     }
   ],
   "api_offers": [
     {
       "id": "deepseek-v4-flash-off-peak",
       "provider": "deepseek",
-      "name": "DeepSeek Direct: deepseek-v4-flash (off-peak)",
-      "model_id": "deepseek-v4-flash",
+      "name": "DeepSeek Direct: deepseek-flash (off-peak)",
+      "model_id": "deepseek-v4-1-flash-1214",
       "prices_per_million": {
         "input": 0.22,
         "cached_input": 0.007,
         "output": 0.66
       },
       "source": "https://api-docs.deepseek.com/quick_start/pricing",
-      "notes": "Direct API pricing; peak hours are 01:00-04:00 and 06:00-10:00 UTC"
+      "notes": "DeepSeek's API now serves deepseek-v4-flash as DeepSeek-V4.1-Flash-1214, billed at the Flash price; prices per the docs table 2026-12-15; peak hours 01:00-04:00 and 06:00-10:00 UTC Mon-Fri"
     },
     {
       "id": "deepseek-v4-flash-peak",
       "provider": "deepseek",
-      "name": "DeepSeek Direct: deepseek-v4-flash (peak)",
-      "model_id": "deepseek-v4-flash",
+      "name": "DeepSeek Direct: deepseek-flash (peak)",
+      "model_id": "deepseek-v4-1-flash-1214",
       "prices_per_million": {
         "input": 0.44,
         "cached_input": 0.014,
         "output": 1.32
       },
       "source": "https://api-docs.deepseek.com/quick_start/pricing",
-      "notes": "Direct API pricing; peak hours are 01:00-04:00 and 06:00-10:00 UTC"
+      "notes": "DeepSeek's API now serves deepseek-v4-flash as DeepSeek-V4.1-Flash-1214, billed at the Flash price; prices per the docs table 2026-12-15; peak hours 01:00-04:00 and 06:00-10:00 UTC Mon-Fri"
     },
     {
       "id": "deepseek-v4-pro-off-peak",
@@ -3056,7 +3070,7 @@
         "output": 1.98
       },
       "source": "https://api-docs.deepseek.com/quick_start/pricing",
-      "notes": "Direct API pricing; peak hours are 01:00-04:00 and 06:00-10:00 UTC"
+      "notes": "DeepSeek's API now serves deepseek-v4-flash as DeepSeek-V4.1-Flash-1214, billed at the Flash price; prices per the docs table 2026-12-15; peak hours 01:00-04:00 and 06:00-10:00 UTC Mon-Fri"
     },
     {
       "id": "deepseek-v4-pro-peak",
@@ -3069,7 +3083,7 @@
         "output": 3.96
       },
       "source": "https://api-docs.deepseek.com/quick_start/pricing",
-      "notes": "Direct API pricing; peak hours are 01:00-04:00 and 06:00-10:00 UTC"
+      "notes": "DeepSeek's API now serves deepseek-v4-flash as DeepSeek-V4.1-Flash-1214, billed at the Flash price; prices per the docs table 2026-12-15; peak hours 01:00-04:00 and 06:00-10:00 UTC Mon-Fri"
     }
   ]
 }

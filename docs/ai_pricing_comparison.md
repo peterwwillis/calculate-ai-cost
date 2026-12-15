@@ -18,12 +18,12 @@ which the calculator adds as API rows of their own.
 <!-- BEGIN GENERATED: api-offers -->
 | Model | Period | Cache miss input | Cache hit input | Output |
 | :--- | :--- | ---: | ---: | ---: |
-| DeepSeek V4 Flash | Off-peak | $0.22 | $0.007 | $0.66 |
-| DeepSeek V4 Flash | Peak | $0.44 | $0.014 | $1.32 |
+| DeepSeek V4.1 Flash 1214 | Off-peak | $0.22 | $0.007 | $0.66 |
+| DeepSeek V4.1 Flash 1214 | Peak | $0.44 | $0.014 | $1.32 |
 | DeepSeek V4 Pro | Off-peak | $0.66 | $0.022 | $1.98 |
 | DeepSeek V4 Pro | Peak | $1.32 | $0.044 | $3.96 |
 
-Direct API pricing; peak hours are 01:00-04:00 and 06:00-10:00 UTC. Source: [DeepSeek](https://api-docs.deepseek.com/quick_start/pricing).
+DeepSeek's API now serves deepseek-v4-flash as DeepSeek-V4.1-Flash-1214, billed at the Flash price; prices per the docs table 2026-12-15; peak hours 01:00-04:00 and 06:00-10:00 UTC Mon-Fri. Source: [DeepSeek](https://api-docs.deepseek.com/quick_start/pricing).
 <!-- END GENERATED: api-offers -->
 
 ## Subscription Plans
@@ -64,21 +64,21 @@ Source: [Anthropic](https://claude.com/pricing).
 
 Source: [Awan LLM](https://awanllm.com/pricing).
 
-### Baidu Comate (retrieved 2026-10-28)
+### Baidu Comate (retrieved 2026-12-15)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
-| Baidu Comate Personal Professional | $13.89 | CNY 55 agent credits | not published | CNY 100/month with CNY 55 agent credits; USD values use 7.2 CNY/USD. |
-| Baidu Comate Personal Flagship | $41.53 | CNY 199 agent credits | not published | CNY 299/month with CNY 199 agent credits; USD values use 7.2 CNY/USD. |
+| Baidu Comate Personal Professional | $9.72 | 25K monthly credits | not published | CNY 70/month (listed; resellers note 59 promo) with 25,000 credits/month; credits burn per token at per-model rates; Auto-Free fallback at 150k tokens/h. |
+| Baidu Comate Personal Flagship | $38.89 | 100K monthly credits | not published | CNY 280/month (listed; resellers note 199 promo) with 100,000 credits/month; credits burn per token at per-model rates; Auto-Free fallback at 500k tokens/h. |
 
 Source: [Baidu Comate](https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a).
 
-### BytePlus (retrieved 2026-10-28)
+### BytePlus (retrieved 2026-12-15)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
-| BytePlus Lite | $10 | 1,900/5h; 12,000/week; 24,000/month | 6 models | Current Coding Plan quota; approximately 5-15 model calls per user prompt. |
-| BytePlus Pro | $50 | 9,500/5h; 60,000/week; 120,000/month | 6 models | Current Coding Plan quota; approximately 5x Lite. |
+| BytePlus Lite | $10 | 1,900/5h; 12,000/week; 24,000/month | 6 models | Current Coding Plan quota; verified 2026-12-15: quotas unchanged (1,900/5h, 12,000/week, 24,000/month); quota is model invocations, shared across models. |
+| BytePlus Pro | $50 | 9,500/5h; 60,000/week; 120,000/month | 6 models | Current Coding Plan quota; verified 2026-12-15: quotas unchanged (1,900/5h, 12,000/week, 24,000/month); quota is model invocations, shared across models. |
 
 Source: [BytePlus](https://docs.byteplus.com/en/docs/ModelArk/1925114).
 
@@ -134,24 +134,25 @@ Source: [GitHub Copilot](https://github.com/features/copilot/plans).
 
 Source: [Kimi](https://www.kimi.ai/help/membership/membership-pricing).
 
-### MiniMax (retrieved 2026-10-28)
+### MiniMax (retrieved 2026-12-15)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
-| MiniMax Plus | $20 | not published | 2 models listed | 3-4 agent usage descriptor; no fixed request quota. |
-| MiniMax Max | $50 | not published | 2 models listed | 4-5 agent usage descriptor; no fixed request quota. |
-| MiniMax Ultra | $120 | not published | 2 models | 6-7 agent usage descriptor; no fixed request quota. |
+| MiniMax Go | $22 | not published | 3 models | 1x Go usage; no 5-hour limit on M4, DeepSeek V4.1 Flash and M3.1 Flash; usage relative, no fixed prompt count. |
+| MiniMax Explore | $55 | not published | 3 models | 3x Go usage; no 5-hour limit on M4, DeepSeek V4.1 Flash and M3.1 Flash; usage relative, no fixed prompt count. |
+| MiniMax Build | $132 | not published | 3 models | 7.5x Go usage; usage relative, no fixed prompt count. |
+| MiniMax Scale | $200 | not published | 3 models | 11.5x Go usage; all models subject only to the weekly limit; usage relative, no fixed prompt count. |
 
 Source: [MiniMax](https://platform.minimax.io/docs/guides/pricing-token-plan).
 
-### Neuralwatt (retrieved 2026-10-24)
+### Neuralwatt (retrieved 2026-12-15)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
-| Neuralwatt Basic | $20 | 2.35 kWh/month | not published | 2.35 kWh/month; energy allocation, not a request quota. |
-| Neuralwatt Standard | $50 | 6.25 kWh/month | not published | 6.25 kWh/month; energy allocation, not a request quota. |
-| Neuralwatt Pro | $100 | 13.33 kWh/month | not published | 13.33 kWh/month; energy allocation, not a request quota. |
-| Neuralwatt Max | $200 | 28.57 kWh/month | not published | 28.57 kWh/month; energy allocation, not a request quota. |
+| Neuralwatt Basic | $20 | 2.35 kWh/month | not published | $20/month buys 2.35 kWh at $8.50/kWh; covers about $23.53 of listed token prices; energy allowance, monthly; every request is held to its listed token price. |
+| Neuralwatt Standard | $50 | 6.25 kWh/month | not published | $50/month buys 6.25 kWh at $8.00/kWh; covers about $62.50 of listed token prices; energy allowance, monthly; every request is held to its listed token price. |
+| Neuralwatt Pro | $100 | 13.33 kWh/month | not published | $100/month buys 13.33 kWh at $7.50/kWh; covers about $133.33 of listed token prices; energy allowance, monthly; every request is held to its listed token price. |
+| Neuralwatt Max | $200 | 28.57 kWh/month | not published | $200/month buys 28.57 kWh at $7.00/kWh; covers about $285.71 of listed token prices; energy allowance, monthly; every request is held to its listed token price. |
 
 Source: [Neuralwatt](https://portal.neuralwatt.com/pricing).
 
@@ -182,7 +183,7 @@ Source: [OpenAI](https://developers.openai.com/codex/pricing).
 
 Source: [OpenCode](https://opencode.ai/console/go).
 
-### OpenRouter (retrieved 2026-10-28)
+### OpenRouter (retrieved 2026-12-15)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
@@ -243,11 +244,11 @@ Source: [Synthetic](https://synthetic.new/pricing).
 
 Source: [Z.ai](https://docs.z.ai/devpack/overview).
 
-### routing.run (retrieved 2026-10-28)
+### routing.run (retrieved 2026-12-15)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
-| routing.run Basic | $10 | $10 of usage value | not published | $10/month includes $10 routing credit; usage-based with no fixed request quota. |
+| routing.run Basic | $0 | not published | not published | Prepaid credits, pay-as-you-go from $5 minimum top-up; every model priced under list (30-80% below on the 2026-12-15 page); credits do not expire. |
 
 Source: [routing.run](https://routing.run/pricing).
 <!-- END GENERATED: subscription-plans -->

@@ -63,6 +63,9 @@ Nemotron 3 Super,1,Subscription,Synthetic Go (Nemotron-3-Super-120B),9.00,0.0018
 Nemotron 3 Super,2,Subscription,Synthetic Big (Nemotron-3-Super-120B),90.00,0.001891,
 Nemotron 3 Super,3,Subscription,Synthetic Standard (Nemotron-3-Super-120B),30.00,0.001891,
 Nemotron 3 Super,4,API,NVIDIA: Nemotron 3 Super,,0.002987,
+DeepSeek V4.1 Flash 1214,1,Subscription,OpenCode Go (DeepSeek V4.1 Flash 1214),10.00,0.000210,yes
+DeepSeek V4.1 Flash 1214,2,API,DeepSeek Direct: deepseek-flash (off-peak),,0.002997,
+DeepSeek V4.1 Flash 1214,3,API,DeepSeek Direct: deepseek-flash (peak),,0.005994,
 Qwen3.5 9B,1,Subscription,Regolo Scale (Qwen3.5 9B),352.00,0.002440,yes
 Qwen3.5 9B,2,Subscription,Regolo Pro (Qwen3.5 9B),186.00,0.002579,
 Qwen3.5 9B,3,Subscription,Regolo Boost (Qwen3.5 9B),98.00,0.002717,

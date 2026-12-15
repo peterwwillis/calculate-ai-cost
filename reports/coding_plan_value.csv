@@ -14,8 +14,7 @@ GitHub Copilot,GitHub Copilot Pro,10.00,373,37.3,0.84,Worse rate: 1.20x the pric
 GitHub Copilot,GitHub Copilot Pro+,39.00,"1,741",44.6,1.00,Best value tier
 Kimi,Kimi Moderato,19.00,"10,560",555.8,1.00,Best value tier
 Kimi,Kimi Allegretto,39.00,"17,600",451.3,0.81,Worse rate: 1.23x the price per request of Kimi Moderato (different lineup)
-MiniMax,MiniMax Plus,20.00,,,,Rate not published
-MiniMax,MiniMax Max,50.00,,,,Rate not published
+MiniMax,MiniMax Go,22.00,,,,Rate not published
 Ollama,Ollama Cloud Pro,20.00,,,,Rate not published
 OpenAI,ChatGPT Go,8.00,,,,Rate not published
 OpenAI,ChatGPT Plus,20.00,"12,320",616.0,1.00,Only quantified tier

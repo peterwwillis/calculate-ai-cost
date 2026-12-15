@@ -27,6 +27,7 @@ OpenCode Go (MiMo-V2.6-Pro),10.00,"3,019","2,012",yes
 ChatGPT Plus (GPT-6.1 Terra),20.00,"1,232","2,417",no
 Synthetic Go (Nemotron-3-Super-120B),9.00,"4,759","3,013",yes
 Z.ai Lite (GLM-5.3 benchmark),18.00,"4,074","3,249",yes
+OpenCode Go (DeepSeek V4.1 Flash 1214),10.00,"47,551","3,337",yes
 Synthetic Big (Kimi-K3),90.00,"3,538","3,344",yes
 Synthetic Go (GLM-4.7-Flash),9.00,"35,986","3,619",yes
 OpenCode Go (MiniMax M3.1 Flash),10.00,"7,366","3,683",yes
@@ -101,7 +102,6 @@ Regolo Scale (Brick v1 Beta),352.00,"144,262",,
 Regolo Pro (Brick v1 Beta),186.00,"72,131",,
 Regolo Scale (Mistral Small 4 119B),352.00,"72,131",,
 StepFun Flash Max,59.00,"71,073",,
-OpenCode Go (DeepSeek V4.1 Flash 1214),10.00,"47,551",,
 Kimi Vivace,199.00,"42,240",,
 Regolo Boost (Brick v1 Beta),98.00,"36,066",,
 Regolo Pro (Mistral Small 4 119B),186.00,"36,066",,
@@ -130,7 +130,4 @@ DevPass Lite,29.00,"1,443",,
 StepFun Flash Mini,6.99,"1,421",,
 Charm Hyper Shred Classic,20.00,"1,368",,
 Charm Hyper Shred Diet,10.00,985,,
-Baidu Comate Personal Flagship,41.53,688,,
 GitHub Copilot Pro,10.00,373,,
-routing.run Basic,10.00,249,,
-Baidu Comate Personal Professional,13.89,190,,

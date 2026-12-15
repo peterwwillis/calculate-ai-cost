@@ -1,11 +1,4 @@
 Provider,Provider ID,Plans,Last Confirmed,Age (days),Status,Source
-Neuralwatt,neuralwatt,4,2026-10-24,52,stale,https://portal.neuralwatt.com/pricing
-Baidu Comate,baidu,2,2026-10-28,48,stale,https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a
-BytePlus,byteplus,2,2026-10-28,48,stale,https://docs.byteplus.com/en/docs/ModelArk/1925114
-DeepSeek,deepseek,0,2026-10-28,48,stale,https://api-docs.deepseek.com/quick_start/pricing
-MiniMax,minimax,3,2026-10-28,48,stale,https://platform.minimax.io/docs/guides/pricing-token-plan
-OpenRouter,openrouter,2,2026-10-28,48,stale,https://openrouter.ai/docs/limits
-routing.run,routing-run,1,2026-10-28,48,stale,https://routing.run/pricing
 Awan LLM,awan,5,2026-12-13,2,current,https://awanllm.com/pricing
 Charm Hyper,charm,5,2026-12-13,2,current,https://hyper.charm.land/docs/plans-billing.md
 DevPass,devpass,3,2026-12-13,2,current,https://devpass.llmgateway.io/pricing
@@ -15,10 +8,17 @@ Standard Compute,standard-compute,3,2026-12-13,2,current,https://standardcompute
 OpenCode,opencode,1,2026-12-14,1,current,https://opencode.ai/console/go
 Alibaba Cloud,alibaba,1,2026-12-15,0,current,https://www.alibabacloud.com/help/en/model-studio/coding-plan
 Anthropic,anthropic,4,2026-12-15,0,current,https://claude.com/pricing
+Baidu Comate,baidu,2,2026-12-15,0,current,https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a
+BytePlus,byteplus,2,2026-12-15,0,current,https://docs.byteplus.com/en/docs/ModelArk/1925114
+DeepSeek,deepseek,0,2026-12-15,0,current,https://api-docs.deepseek.com/quick_start/pricing
 Featherless,featherless,1,2026-12-15,0,current,https://featherless.ai/docs/plans
 GitHub Copilot,github-copilot,4,2026-12-15,0,current,https://github.com/features/copilot/plans
 Kimi,kimi,4,2026-12-15,0,current,https://www.kimi.ai/help/membership/membership-pricing
+MiniMax,minimax,4,2026-12-15,0,current,https://platform.minimax.io/docs/guides/pricing-token-plan
+Neuralwatt,neuralwatt,4,2026-12-15,0,current,https://portal.neuralwatt.com/pricing
 OpenAI,openai,4,2026-12-15,0,current,https://developers.openai.com/codex/pricing
+OpenRouter,openrouter,2,2026-12-15,0,current,https://openrouter.ai/docs/limits
 StepFun,stepfun,4,2026-12-15,0,current,https://platform.stepfun.ai/docs/en/step-plan/overview
 Synthetic,synthetic,3,2026-12-15,0,current,https://synthetic.new/pricing
 Z.ai,zai,3,2026-12-15,0,current,https://docs.z.ai/devpack/overview
+routing.run,routing-run,1,2026-12-15,0,current,https://routing.run/pricing
