@@ -41,13 +41,6 @@ window.WIZARD_DATA = {
    "kind": "no-benchmark",
    "provider": "",
    "plan": "",
-   "model": "GPT-6.1 Luna",
-   "detail": "evidence C, no measured or estimated coding score; used by: ChatGPT Plus, ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $100, ChatGPT Pro $200, ChatGPT Pro $200"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
    "model": "GPT-6.2 Astra",
    "detail": "evidence D, no measured or estimated coding score; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
   },
@@ -160,13 +153,6 @@ window.WIZARD_DATA = {
    "kind": "no-benchmark",
    "provider": "",
    "plan": "",
-   "model": "Nemotron 3 Super",
-   "detail": "evidence C, no measured or estimated coding score; used by: Ollama Cloud Pro, Synthetic Big, Synthetic Big, Synthetic Go, Synthetic Go, Synthetic Standard, Synthetic Standard"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
    "model": "Qwen3.5 122B",
    "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
   },
@@ -183,13 +169,6 @@ window.WIZARD_DATA = {
    "plan": "",
    "model": "Qwen3.5 Plus",
    "detail": "evidence D, no measured or estimated coding score; used by: Alibaba Cloud Studio Pro"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
-   "model": "Qwen3.7 Plus",
-   "detail": "evidence C, no measured or estimated coding score; used by: Alibaba Cloud Studio Pro, OpenCode Go, OpenCode Go"
   },
   {
    "kind": "no-benchmark",
@@ -1553,6 +1532,16 @@ window.WIZARD_DATA = {
    "plans": 1
   },
   {
+   "name": "Qwen3.7 Plus",
+   "family": "qwen",
+   "tier": "capable",
+   "index": 59.0,
+   "swe": null,
+   "outputPrice": 0.8808,
+   "flash": false,
+   "plans": 2
+  },
+  {
    "name": "Kimi K2.7 Code",
    "family": "kimi",
    "tier": "capable",
@@ -1603,6 +1592,16 @@ window.WIZARD_DATA = {
    "plans": 2
   },
   {
+   "name": "GPT-6.1 Luna",
+   "family": "openai",
+   "tier": "capable",
+   "index": 51.1,
+   "swe": null,
+   "outputPrice": 1.2,
+   "flash": false,
+   "plans": 3
+  },
+  {
    "name": "MiniMax M3.1 Flash",
    "family": "minimax",
    "tier": "capable",
@@ -1641,6 +1640,16 @@ window.WIZARD_DATA = {
    "outputPrice": 0.28,
    "flash": false,
    "plans": 2
+  },
+  {
+   "name": "Nemotron 3 Super",
+   "family": "nvidia",
+   "tier": "budget",
+   "index": 45.0,
+   "swe": null,
+   "outputPrice": 0.4,
+   "flash": false,
+   "plans": 4
   },
   {
    "name": "GPT-5.4-mini",
@@ -1721,16 +1730,6 @@ window.WIZARD_DATA = {
    "outputPrice": 3.1999999999999997,
    "flash": false,
    "plans": 1
-  },
-  {
-   "name": "GPT-6.1 Luna",
-   "family": "openai",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": 1.2,
-   "flash": false,
-   "plans": 3
   },
   {
    "name": "GPT-OSS 20B",
@@ -1853,16 +1852,6 @@ window.WIZARD_DATA = {
    "plans": 1
   },
   {
-   "name": "Nemotron 3 Super",
-   "family": "nvidia",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": 0.4,
-   "flash": false,
-   "plans": 4
-  },
-  {
    "name": "Qwen3.5 122B",
    "family": "qwen",
    "tier": "unranked",
@@ -1891,16 +1880,6 @@ window.WIZARD_DATA = {
    "outputPrice": 1.56,
    "flash": false,
    "plans": 1
-  },
-  {
-   "name": "Qwen3.7 Plus",
-   "family": "qwen",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": 0.8808,
-   "flash": false,
-   "plans": 2
   },
   {
    "name": "Qwen3.8 Flash",
@@ -1992,6 +1971,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "Qwen3.7 Plus",
+     "family": "qwen",
+     "index": 59.0,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.8808,
+     "costPerSolved": null,
+     "tier": "capable",
+     "flash": false,
+     "evidence": "C",
+     "capacity": 90000.0,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
      "name": "Kimi K2.5",
      "family": "kimi",
      "index": 55.5,
@@ -2050,21 +2044,6 @@ window.WIZARD_DATA = {
      "capacity": 90000.0,
      "sharedCapacity": true,
      "scored": false
-    },
-    {
-     "name": "Qwen3.7 Plus",
-     "family": "qwen",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 0.8808,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "flash": false,
-     "evidence": "C",
-     "capacity": 90000.0,
-     "sharedCapacity": true,
-     "scored": false
     }
    ],
    "planCapacity": 90000.0,
@@ -2075,7 +2054,7 @@ window.WIZARD_DATA = {
    "requestsPerDollar": 1800.0,
    "free": false,
    "strength": 59.0,
-   "strengthModel": "Qwen3.6 Plus",
+   "strengthModel": "Qwen3.7 Plus",
    "tier": "capable",
    "tierModel": "Qwen3.6 Plus",
    "hasFlash": false,
@@ -2087,7 +2066,7 @@ window.WIZARD_DATA = {
     "minimax",
     "qwen"
    ],
-   "scoredModels": 2,
+   "scoredModels": 3,
    "hasLineup": true
   },
   {
@@ -3883,6 +3862,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "GPT-6.1 Luna",
+     "family": "openai",
+     "index": 51.1,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 1.2,
+     "costPerSolved": null,
+     "tier": "capable",
+     "flash": false,
+     "evidence": "C",
+     "capacity": 12320.0,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "GPT-5.4-mini",
      "family": "openai",
      "index": 32.1,
@@ -3896,21 +3890,6 @@ window.WIZARD_DATA = {
      "capacity": 12320.0,
      "sharedCapacity": true,
      "scored": true
-    },
-    {
-     "name": "GPT-6.1 Luna",
-     "family": "openai",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 1.2,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "flash": false,
-     "evidence": "C",
-     "capacity": 12320.0,
-     "sharedCapacity": false,
-     "scored": false
     }
    ],
    "planCapacity": 12320.0,
@@ -3930,7 +3909,7 @@ window.WIZARD_DATA = {
    "families": [
     "openai"
    ],
-   "scoredModels": 7,
+   "scoredModels": 8,
    "hasLineup": true
   },
   {
@@ -4036,6 +4015,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "GPT-6.1 Luna",
+     "family": "openai",
+     "index": 51.1,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 1.2,
+     "costPerSolved": null,
+     "tier": "capable",
+     "flash": false,
+     "evidence": "C",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "GPT-5.4-mini",
      "family": "openai",
      "index": 32.1,
@@ -4049,21 +4043,6 @@ window.WIZARD_DATA = {
      "capacity": null,
      "sharedCapacity": false,
      "scored": true
-    },
-    {
-     "name": "GPT-6.1 Luna",
-     "family": "openai",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 1.2,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "flash": false,
-     "evidence": "C",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": false
     }
    ],
    "planCapacity": null,
@@ -4083,7 +4062,7 @@ window.WIZARD_DATA = {
    "families": [
     "openai"
    ],
-   "scoredModels": 7,
+   "scoredModels": 8,
    "hasLineup": true
   },
   {
@@ -4189,6 +4168,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "GPT-6.1 Luna",
+     "family": "openai",
+     "index": 51.1,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 1.2,
+     "costPerSolved": null,
+     "tier": "capable",
+     "flash": false,
+     "evidence": "C",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "GPT-5.4-mini",
      "family": "openai",
      "index": 32.1,
@@ -4202,21 +4196,6 @@ window.WIZARD_DATA = {
      "capacity": null,
      "sharedCapacity": false,
      "scored": true
-    },
-    {
-     "name": "GPT-6.1 Luna",
-     "family": "openai",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 1.2,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "flash": false,
-     "evidence": "C",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": false
     }
    ],
    "planCapacity": null,
@@ -4236,7 +4215,7 @@ window.WIZARD_DATA = {
    "families": [
     "openai"
    ],
-   "scoredModels": 7,
+   "scoredModels": 8,
    "hasLineup": true
   },
   {
@@ -5581,6 +5560,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "Nemotron 3 Super",
+     "family": "nvidia",
+     "index": 45.0,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.4,
+     "costPerSolved": null,
+     "tier": "budget",
+     "flash": false,
+     "evidence": "C",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "gpt-oss-120b",
      "family": "openai",
      "index": null,
@@ -5594,21 +5588,6 @@ window.WIZARD_DATA = {
      "capacity": null,
      "sharedCapacity": false,
      "scored": true
-    },
-    {
-     "name": "Nemotron 3 Super",
-     "family": "nvidia",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 0.4,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "flash": false,
-     "evidence": "C",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": false
     }
    ],
    "planCapacity": null,
@@ -5635,7 +5614,7 @@ window.WIZARD_DATA = {
     "nvidia",
     "openai"
    ],
-   "scoredModels": 16,
+   "scoredModels": 17,
    "hasLineup": true
   },
   {
@@ -5797,6 +5776,21 @@ window.WIZARD_DATA = {
      "flash": false,
      "evidence": "A",
      "capacity": 4938.68,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "Qwen3.7 Plus",
+     "family": "qwen",
+     "index": 59.0,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.8808,
+     "costPerSolved": null,
+     "tier": "capable",
+     "flash": false,
+     "evidence": "C",
+     "capacity": 8287.29,
      "sharedCapacity": false,
      "scored": true
     },
@@ -5996,21 +5990,6 @@ window.WIZARD_DATA = {
      "scored": false
     },
     {
-     "name": "Qwen3.7 Plus",
-     "family": "qwen",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 0.8808,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "flash": false,
-     "evidence": "C",
-     "capacity": 8287.29,
-     "sharedCapacity": false,
-     "scored": false
-    },
-    {
      "name": "Qwen3.8 Flash",
      "family": "qwen",
      "index": null,
@@ -6086,7 +6065,7 @@ window.WIZARD_DATA = {
     "stepfun",
     "xai"
    ],
-   "scoredModels": 15,
+   "scoredModels": 16,
    "hasLineup": true
   },
   {
@@ -7564,6 +7543,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "Nemotron 3 Super",
+     "family": "nvidia",
+     "index": 45.0,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.4,
+     "costPerSolved": null,
+     "tier": "budget",
+     "flash": false,
+     "evidence": "C",
+     "capacity": 47593.0,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "GLM-4.7-Flash",
      "family": "glm",
      "index": null,
@@ -7592,21 +7586,6 @@ window.WIZARD_DATA = {
      "capacity": 359856.0,
      "sharedCapacity": false,
      "scored": true
-    },
-    {
-     "name": "Nemotron 3 Super",
-     "family": "nvidia",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 0.4,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "flash": false,
-     "evidence": "C",
-     "capacity": 47593.0,
-     "sharedCapacity": false,
-     "scored": false
     }
    ],
    "planCapacity": 359856.0,
@@ -7631,7 +7610,7 @@ window.WIZARD_DATA = {
     "openai",
     "qwen"
    ],
-   "scoredModels": 8,
+   "scoredModels": 9,
    "hasLineup": true
   },
   {
@@ -7737,6 +7716,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "Nemotron 3 Super",
+     "family": "nvidia",
+     "index": 45.0,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.4,
+     "costPerSolved": null,
+     "tier": "budget",
+     "flash": false,
+     "evidence": "C",
+     "capacity": 4759.0,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "GLM-4.7-Flash",
      "family": "glm",
      "index": null,
@@ -7765,21 +7759,6 @@ window.WIZARD_DATA = {
      "capacity": 35985.0,
      "sharedCapacity": false,
      "scored": true
-    },
-    {
-     "name": "Nemotron 3 Super",
-     "family": "nvidia",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 0.4,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "flash": false,
-     "evidence": "C",
-     "capacity": 4759.0,
-     "sharedCapacity": false,
-     "scored": false
     }
    ],
    "planCapacity": 35985.0,
@@ -7804,7 +7783,7 @@ window.WIZARD_DATA = {
     "openai",
     "qwen"
    ],
-   "scoredModels": 8,
+   "scoredModels": 9,
    "hasLineup": true
   },
   {
@@ -7910,6 +7889,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "Nemotron 3 Super",
+     "family": "nvidia",
+     "index": 45.0,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.4,
+     "costPerSolved": null,
+     "tier": "budget",
+     "flash": false,
+     "evidence": "C",
+     "capacity": 15864.0,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "GLM-4.7-Flash",
      "family": "glm",
      "index": null,
@@ -7938,21 +7932,6 @@ window.WIZARD_DATA = {
      "capacity": 119952.0,
      "sharedCapacity": false,
      "scored": true
-    },
-    {
-     "name": "Nemotron 3 Super",
-     "family": "nvidia",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 0.4,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "flash": false,
-     "evidence": "C",
-     "capacity": 15864.0,
-     "sharedCapacity": false,
-     "scored": false
     }
    ],
    "planCapacity": 119952.0,
@@ -7977,7 +7956,7 @@ window.WIZARD_DATA = {
     "openai",
     "qwen"
    ],
-   "scoredModels": 8,
+   "scoredModels": 9,
    "hasLineup": true
   },
   {

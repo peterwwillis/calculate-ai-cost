@@ -43,6 +43,22 @@ make        # regenerate CSV, reports, wizard payload and doc tables
 make test   # data invariants, and "the docs match the data"
 ```
 
+## The completeness audit
+
+Every `make` step runs `scripts/audit.py`, which checks that for each provider,
+plan and model the required facts exist: the model is registered, its price is
+known (registry or plan-row rates), its benchmark scores are known (measured or
+an explicitly marked lineage estimate), and the rate limit the plan applies to
+it is known (per-model row, plan-level quota, or a shared convertible pool).
+It also flags published request counts measured on a provider's own token
+profile, which cannot be compared across providers, and providers whose data is
+older than `provider_stale_after_days`.
+
+Every gap is printed as a `CRITICAL` line during generation, written to
+`reports/data_gaps.csv`, and shown as a banner on the picker page. A gap is
+either filled (its warning disappears) or stays visible with its reason - a
+silent build is never acceptable.
+
 `scripts/test_catalog.py` fails when a plan points at an unknown provider or
 model, two plans share an id or name, or two models claim the same OpenRouter
 id.

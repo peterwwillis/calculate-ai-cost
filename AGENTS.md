@@ -8,6 +8,13 @@
   reference models by id, so nothing is matched by name. `make test` (in
   particular `scripts/test_catalog.py`) checks that every reference resolves.
 
+- **Data gaps are never silent.** Every `make` step runs `scripts/audit.py`;
+  a missing price, benchmark score, rate limit or lineup is printed as a
+  `CRITICAL` line, listed in `reports/data_gaps.csv` and shown on the picker
+  page. When you add data, the warnings are the worklist: fill what sources
+  answer, and leave the rest visible with the reason no public source has it.
+  Do not invent numbers to silence a warning.
+
 - **Commit your work when you finish it.** Do not leave finished work uncommitted.
   After a change is complete and its checks pass, make one or more commits
   yourself, without being asked. Rules:

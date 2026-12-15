@@ -781,13 +781,13 @@
         "output": 1.2
       },
       "benchmark": {
-        "coding_index": null,
+        "coding_index": 51.1,
         "swe_verified": null,
         "terminal_bench": null,
         "cost_per_solved_usd": null,
         "evidence": "C",
-        "basis": "Lineage estimate from GPT-6 Luna (index 51.1) plus one generation",
-        "notes": "No index row published; ChatGPT Plus cheap tier",
+        "basis": "Lineage estimate: GPT-6 Luna measured index 51.1, one generation newer",
+        "notes": "No index row published; ChatGPT Plus cheap tier; Lineage estimate, always marked",
         "retrieved": "2026-12-13"
       },
       "prices_source": "OpenAI API pricing as recorded 2025-11-24 (docs evidence); 6.1 Luna is not on OpenRouter"
@@ -1063,8 +1063,8 @@
         "terminal_bench": null,
         "cost_per_solved_usd": null,
         "evidence": "C",
-        "basis": "Lineage estimate: one generation below Tencent Hy4 (index 60.7)",
-        "notes": "Tencent Hunyuan 295B-A21B coding/agent model (Jul 2026)",
+        "basis": "Lineage estimate: one generation below Tencent Hy4 (index 60.7): below capable floor",
+        "notes": "Tencent Hunyuan 295B-A21B coding/agent model (Jul 2026); Lineage estimate, always marked",
         "retrieved": "2026-12-13"
       }
     },
@@ -1643,13 +1643,13 @@
         "output": 0.4
       },
       "benchmark": {
-        "coding_index": null,
+        "coding_index": 45.0,
         "swe_verified": null,
         "terminal_bench": null,
         "cost_per_solved_usd": null,
         "evidence": "C",
-        "basis": "Lineage estimate below Nemotron 3 Ultra (index 45.0; SWE-bench Vals 69.0)",
-        "notes": "Same estimate as the NVFP4 listing; on Ollama Cloud",
+        "basis": "Lineage estimate: below Nemotron 3 Ultra (index 45.0)",
+        "notes": "Same estimate as the NVFP4 listing; on Ollama Cloud; Lineage estimate, always marked",
         "retrieved": "2026-12-13"
       },
       "prices_source": "openrouter_cache.json (nvidia/nemotron-3-super-120b-a12b, cached 2026-12-11)"
@@ -1804,13 +1804,13 @@
         "output": 0.8808
       },
       "benchmark": {
-        "coding_index": null,
+        "coding_index": 59.0,
         "swe_verified": null,
         "terminal_bench": null,
         "cost_per_solved_usd": null,
         "evidence": "C",
-        "basis": "Lineage estimate from Qwen3.6 Plus (index 59.0)",
-        "notes": "Single FrontierCode result; value not published",
+        "basis": "Lineage estimate: Qwen3.6 Plus measured index 59.0",
+        "notes": "Single FrontierCode result; value not published; Lineage estimate, always marked",
         "retrieved": "2026-12-13"
       },
       "prices_source": "openrouter_cache.json (qwen/qwen3.7-plus, cached 2026-12-11)"
