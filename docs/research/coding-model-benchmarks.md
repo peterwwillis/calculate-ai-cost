@@ -117,6 +117,31 @@ Kimi K2.7 Code $0.35.
   indexes can rank DeepSeek V4 Pro 0813 (96.4%) first. The data files keep
   both numbers rather than averaging them away.
 
+## Flash-named models (retrieved 2026-12-15)
+
+The flash filter matches models with "flash" in the name, so every flash-named
+model needs benchmark evidence. This pass closed what the boards could close:
+
+- **MiniMax M3.1 Flash** - Terminal-Bench 4.0 **25.8%** (Artificial Analysis via
+  TrustTheBench, snapshot 2026-12-14). MiniMax's own launch claims TB 4.0 38.1%;
+  the independent number is the one recorded. Index 50.9 unchanged.
+- **MiMo-V2.6-Flash** - Terminal-Bench 4.0 **16.1%** (Benchmark Almanac,
+  AA-sourced). Xiaomi's HF card reports DeepSWE v1.1 67.9%. Index 46.6 unchanged.
+- **Qwen3.8 Flash** - maker numbers only: SWE-Bench Pro 62.5% (via LLM Stats)
+  and DeepSWE 1.1 58.7% (Spezia). SWE-Bench Pro and DeepSWE are different
+  boards from the tracked ones, so no tracked score is recorded - evidence B
+  with the maker numbers in notes.
+- **Step 3.7 Flash** - maker launch blog (2026-05-29): SWE-Bench Pro 56.3%,
+  Terminal-Bench 2.1 59.5%, Hermes Agent 67.5%. Again different boards -
+  evidence B, notes only.
+- **Hy4 flash** - no coding board has measured the flash build (Tencent
+  published only pretraining bits-per-byte comparisons). Stays evidence D;
+  Dataconomy's composite "Coding 64.0" is not a tracked board.
+
+Version discipline: SWE-Bench Pro is not SWE-bench Verified, and
+Terminal-Bench 2.1 is not Terminal-Bench 4. Maker numbers on those boards are
+kept in notes, never written into the tracked columns.
+
 ## Sources (all retrieved December 13, 2026)
 
 - Vibe Coding Index / cost-per-solved rankings: <https://llmbenchmark.ai/rankings/vibe-coding>, <https://llmbenchmark.ai/best/cheapest-working-answer>, <https://llmbenchmark.ai/benchmarks/swe-bench-verified>
@@ -130,6 +155,7 @@ Kimi K2.7 Code $0.35.
 - gpt-oss-120b: <https://arxiv.org/html/2508.10925> (maker SWE-bench 62.4%)
 - MiMo-V2.5 retirement: <https://llmbenchmark.ai/models/xiaomi-mimo-v2-5>; scores <https://fluxevia.com/models/mimo-v2-5>, <https://www.gradually.ai/en/llm-comparison/mimo-v2.5-vs-mimo-v2.5-pro/>
 - Hy3 / Hy4: <https://huggingface.co/tencent/Hy3>, <https://models.opencode.ai/models/tencent/hy3/>
+- Flash pass (2026-12-15): MiniMax M3.1 Flash <https://trustthebench.com/models/minimax-m3-1-flash>, <https://llmbenchmark.ai/launches/minimax-minimax-m3-1-flash>; MiMo-V2.6-Flash <https://www.benchmarkalmanac.com/models/mimo-v2-6-flash/>, <https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/raw/main/README.md>; Qwen3.8 Flash <https://spezia.ai/models/qwen3.8-flash>, <https://llmbenchmark.ai/models/qwen3-8-flash>; Step 3.7 Flash <https://static.stepfun.com/blog/step-3.7-flash/>; Hy4 flash <https://github.com/Tencent-Hunyuan/Hy4-Flash>, <https://dataconomy.com/ai-models/tencent-hy4-flash/>
 - DeepSeek V4.1 Flash-1017: <https://modelspike.com/model/deepseek/deepseek-v4-1-flash>, <https://spec-kitty.ai/blog/benchmarking-open-weight-models-swe-bench>
 - Copilot Fusion plans/effort: <https://docs.github.com/en/copilot/concepts/models/copilot-fusion>, <https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/>, independent check <https://sxz.io/github-copilot-fusion-first-on-coding-agent-index-1-5-point-lead-terminal-bench-max-not-on-pro/>
 - BytePlus ModelArk lineup (saved page in this repo): [docs/Subscription overview _ ModelArk _ BytePlus.html](../Subscription%20overview%20_%20ModelArk%20_%20BytePlus.html)

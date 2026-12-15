@@ -175,7 +175,7 @@ window.WIZARD_DATA = {
    "provider": "",
    "plan": "",
    "model": "Qwen3.8 Flash",
-   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+   "detail": "evidence B, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
   },
   {
    "kind": "no-benchmark",
@@ -196,7 +196,7 @@ window.WIZARD_DATA = {
    "provider": "",
    "plan": "",
    "model": "Step 3.7 Flash",
-   "detail": "evidence D, no measured or estimated coding score; used by: StepFun Flash Max, StepFun Flash Mini, StepFun Flash Plus, StepFun Flash Pro"
+   "detail": "evidence B, no measured or estimated coding score; used by: StepFun Flash Max, StepFun Flash Mini, StepFun Flash Plus, StepFun Flash Pro"
   },
   {
    "kind": "no-benchmark",
@@ -945,9 +945,8 @@ window.WIZARD_DATA = {
   }
  },
  "flash": {
-  "max_output_price_per_million": 1.5,
-  "min_coding_index": 60,
-  "min_swe_verified": 85
+  "name_contains": "flash",
+  "min_tier": "strong"
  },
  "families": [
   {
@@ -5315,7 +5314,7 @@ window.WIZARD_DATA = {
      "family": "minimax",
      "index": 50.9,
      "swe": null,
-     "terminal": null,
+     "terminal": 25.8,
      "outputPrice": 0.6,
      "costPerSolved": null,
      "tier": "capable",
@@ -5360,7 +5359,7 @@ window.WIZARD_DATA = {
      "family": "mimo",
      "index": 46.6,
      "swe": null,
-     "terminal": null,
+     "terminal": 16.1,
      "outputPrice": 0.28,
      "costPerSolved": null,
      "tier": "budget",
@@ -5640,7 +5639,7 @@ window.WIZARD_DATA = {
      "family": "minimax",
      "index": 50.9,
      "swe": null,
-     "terminal": null,
+     "terminal": 25.8,
      "outputPrice": 0.6,
      "costPerSolved": null,
      "tier": "capable",
@@ -5670,7 +5669,7 @@ window.WIZARD_DATA = {
      "family": "mimo",
      "index": 46.6,
      "swe": null,
-     "terminal": null,
+     "terminal": 16.1,
      "outputPrice": 0.28,
      "costPerSolved": null,
      "tier": "budget",
@@ -5810,7 +5809,7 @@ window.WIZARD_DATA = {
      "costPerSolved": null,
      "tier": "unranked",
      "flash": false,
-     "evidence": "D",
+     "evidence": "B",
      "capacity": 11380.88,
      "sharedCapacity": false,
      "scored": false
@@ -6961,7 +6960,7 @@ window.WIZARD_DATA = {
      "costPerSolved": null,
      "tier": "unranked",
      "flash": false,
-     "evidence": "D",
+     "evidence": "B",
      "capacity": 71073.21,
      "sharedCapacity": true,
      "scored": false
@@ -7039,7 +7038,7 @@ window.WIZARD_DATA = {
      "costPerSolved": null,
      "tier": "unranked",
      "flash": false,
-     "evidence": "D",
+     "evidence": "B",
      "capacity": 1421.46,
      "sharedCapacity": true,
      "scored": false
@@ -7117,7 +7116,7 @@ window.WIZARD_DATA = {
      "costPerSolved": null,
      "tier": "unranked",
      "flash": false,
-     "evidence": "D",
+     "evidence": "B",
      "capacity": 5685.86,
      "sharedCapacity": true,
      "scored": false
@@ -7195,7 +7194,7 @@ window.WIZARD_DATA = {
      "costPerSolved": null,
      "tier": "unranked",
      "flash": false,
-     "evidence": "D",
+     "evidence": "B",
      "capacity": 28429.28,
      "sharedCapacity": true,
      "scored": false

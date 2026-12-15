@@ -986,8 +986,7 @@ def coding_picks_report(by_plan, outfile, rates=None):
         add("Flash plan - best flash coding models", i, plan, info["cost"],
             models_cell(flash, fmt_flash),
             "; ".join(c for c in caps if c),
-            "flash/value models only: output <= $"
-            f"{FLASH_OUTPUT_PRICE:.2f}/Mtok with an elite measured coding score")
+            "flash models only: models with \"flash\" in the name")
 
     for i, (plan, info, frontier) in enumerate(frontier_plans[:8], 1):
         add("Strongest plan - strongest coding models", i, plan, info["cost"],

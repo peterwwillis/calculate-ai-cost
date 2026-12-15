@@ -1146,11 +1146,13 @@
         "terminal_bench": null,
         "cost_per_solved_usd": null,
         "evidence": "D",
-        "basis": "No coding benchmark found",
+        "basis": "No coding board has measured the flash build; Tencent published only pretraining bits-per-byte comparisons of the base models",
         "notes": "On OpenCode Go (console 2026-12-14); cheap Hy4 tier - benchmark evidence not yet collected",
         "retrieved": "2026-12-13"
       },
-      "prices_source": "openrouter_cache.json (tencent/hy4-flash, cached 2026-12-11)"
+      "prices_source": "openrouter_cache.json (tencent/hy4-flash, cached 2026-12-11)",
+      "notes": "Dataconomy lists a composite 'Coding 64.0' (#55 of 219, 2026-12-09) that is not one of the tracked boards; qualitatively below Hy4 (index 60.7)",
+      "retrieved": "2026-12-15"
     },
     {
       "id": "kimi-k2-5",
@@ -1418,14 +1420,16 @@
       "benchmark": {
         "coding_index": 46.6,
         "swe_verified": null,
-        "terminal_bench": null,
+        "terminal_bench": 16.1,
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #80",
         "notes": "Current Xiaomi MiMo flash generation",
         "retrieved": "2026-12-13"
       },
-      "prices_source": "openrouter_cache.json (xiaomi/mimo-v2.6-flash, cached 2026-12-11)"
+      "prices_source": "openrouter_cache.json (xiaomi/mimo-v2.6-flash, cached 2026-12-11)",
+      "notes": "Vibe Coding Index #80; Terminal-Bench 4.0 16.1% (Benchmark Almanac, AA-sourced, 2026-12-15); Xiaomi reports DeepSWE v1.1 67.9% on the HF card",
+      "retrieved": "2026-12-15"
     },
     {
       "id": "mimo-v2-6-pro",
@@ -1550,14 +1554,16 @@
       "benchmark": {
         "coding_index": 50.9,
         "swe_verified": null,
-        "terminal_bench": null,
+        "terminal_bench": 25.8,
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #72",
         "notes": "On Ollama Cloud and MiniMax catalogs",
         "retrieved": "2026-12-13"
       },
-      "prices_source": "openrouter_cache.json (minimax/minimax-m3.1-flash, cached 2026-12-11)"
+      "prices_source": "openrouter_cache.json (minimax/minimax-m3.1-flash, cached 2026-12-11)",
+      "notes": "Vibe Coding Index #72; Terminal-Bench 4.0 25.8% (Artificial Analysis, TrustTheBench snapshot 2026-12-14); MiniMax's own launch claims TB 4.0 38.1% - the independent number is recorded",
+      "retrieved": "2026-12-15"
     },
     {
       "id": "minimax-m4",
@@ -1878,12 +1884,14 @@
         "swe_verified": null,
         "terminal_bench": null,
         "cost_per_solved_usd": null,
-        "evidence": "D",
-        "basis": "No coding benchmark found",
+        "evidence": "B",
+        "basis": "Maker-published boards only; none of the tracked boards (Vibe Coding Index, SWE-bench Verified, Terminal-Bench 4) has measured it",
         "notes": "On OpenCode Go (console 2026-12-14); cheap tier - benchmark evidence not yet collected",
         "retrieved": "2026-12-13"
       },
-      "prices_source": "openrouter_cache.json (qwen/qwen3.8-flash, cached 2026-12-11)"
+      "prices_source": "openrouter_cache.json (qwen/qwen3.8-flash, cached 2026-12-11)",
+      "notes": "SWE-Bench Pro 62.5% (maker, via LLM Stats) and DeepSWE 1.1 58.7% (Spezia, Dec 2026). SWE-Bench Pro and DeepSWE are different boards from the tracked SWE-bench Verified / Terminal-Bench 4, so no tracked score is recorded",
+      "retrieved": "2026-12-15"
     },
     {
       "id": "qwen3-8-max",
@@ -2009,12 +2017,14 @@
         "swe_verified": null,
         "terminal_bench": null,
         "cost_per_solved_usd": null,
-        "evidence": "D",
-        "basis": "No independent coding benchmark found",
+        "evidence": "B",
+        "basis": "Maker-published boards only; not the tracked boards",
         "notes": "StepFun multimodal reasoning model",
         "retrieved": "2026-12-13"
       },
-      "prices_source": "openrouter_cache.json (stepfun/step-3.7-flash, cached 2026-12-11)"
+      "prices_source": "openrouter_cache.json (stepfun/step-3.7-flash, cached 2026-12-11)",
+      "notes": "StepFun's launch blog (2026-05-29): SWE-Bench Pro 56.3%, Terminal-Bench 2.1 59.5%, Hermes Agent 67.5%, OpenClaw 67.0%. SWE-Bench Pro and Terminal-Bench 2.1 are different boards from the tracked ones",
+      "retrieved": "2026-12-15"
     },
     {
       "id": "step-5",
