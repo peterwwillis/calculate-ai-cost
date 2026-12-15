@@ -9,6 +9,7 @@ import urllib.request
 
 import audit
 import catalog
+import normalize
 
 # Outputs live at the repo root regardless of the caller's working directory.
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -60,19 +61,10 @@ _ZAI = catalog.assumptions()["zai_credit_multipliers"]
 ZAI_INPUT_MULTIPLIER = _ZAI["input"]
 ZAI_CACHED_INPUT_MULTIPLIER = _ZAI["cached_input"]
 ZAI_OUTPUT_MULTIPLIER = _ZAI["output"]
-ZAI_CREDITS_PER_BENCHMARK_REQUEST = (
-    (
-        (AVG_INPUT_TOKENS * (1.0 - CACHE_HIT_RATE) * ZAI_INPUT_MULTIPLIER)
-        + (AVG_INPUT_TOKENS * CACHE_HIT_RATE * ZAI_CACHED_INPUT_MULTIPLIER)
-        + (AVG_OUTPUT_TOKENS * ZAI_OUTPUT_MULTIPLIER)
-    )
-    / 10000
-)
-ZAI_CREDITS_PER_WORST_CASE_REQUEST = (
-    (AVG_INPUT_TOKENS * (1.0 - WORST_CASE_CACHE_HIT_RATE) * ZAI_INPUT_MULTIPLIER)
-    + (AVG_INPUT_TOKENS * WORST_CASE_CACHE_HIT_RATE * ZAI_CACHED_INPUT_MULTIPLIER)
-    + (AVG_OUTPUT_TOKENS * ZAI_OUTPUT_MULTIPLIER)
-) / 10000
+# The GLM-5.3 credit formula lives in normalize.py (zai_credit_pool routine).
+ZAI_CREDITS_PER_BENCHMARK_REQUEST = normalize.zai_credits_per_request()
+ZAI_CREDITS_PER_WORST_CASE_REQUEST = normalize.zai_credits_per_request(
+    worst_case=True)
 
 def get_openrouter_pricing():
     """Fetches OpenRouter pricing and uses a local JSON file as a cache."""
@@ -225,33 +217,14 @@ def _subscription_result(sub):
     benchmark_basis = None
     token_capacity = _token_capacities(sub)
 
-    # A provider that counts requests on its own token profile (OpenCode Go)
-    # cannot have that count compared with benchmark-derived counts: at the
-    # benchmark profile it would overrun the plan's own dollar budget. The
-    # comparable figure is what the budget buys at the benchmark profile,
-    # priced with the plan's own rates. The published count stays in the
-    # Limit columns and in the basis text.
-    if sub.get("usage_budget_usd") is not None and all(
-            sub.get(key) is not None for key in
-            ("worst_case_input_price_per_million",
-             "worst_case_cached_price_per_million",
-             "worst_case_output_price_per_million")):
-        budget_request_cost = (
-            (AVG_INPUT_TOKENS * (1.0 - CACHE_HIT_RATE)
-             * sub["worst_case_input_price_per_million"]
-             + AVG_INPUT_TOKENS * CACHE_HIT_RATE
-             * sub["worst_case_cached_price_per_million"]
-             + AVG_OUTPUT_TOKENS * sub["worst_case_output_price_per_million"]
-             ) / 1000000)
-        if budget_request_cost > 0:
-            benchmark_capacity = sub["usage_budget_usd"] / budget_request_cost
-            published = sub.get("limit_monthly")
-            published_note = (f"provider publishes {published:,} requests/month "
-                              f"on its own token profile"
-                              if published else "provider publishes no count")
-            benchmark_basis = (
-                f"Plan's ${sub['usage_budget_usd']:,.0f} model budget at the plan's "
-                f"own rates and the benchmark profile ({published_note})")
+    # Per-provider normalization first: each provider's published metering
+    # translated into benchmark requests by its own routine
+    # (scripts/normalize.py). Providers without a routine fall back to the
+    # generic conversions below.
+    normalized_capacity, normalized_basis, normalized_ok = normalize.normalize(sub)
+    if normalized_ok:
+        benchmark_capacity = normalized_capacity
+        benchmark_basis = normalized_basis
     elif token_capacity is not None:
         benchmark_capacity = token_capacity
         benchmark_basis = f"{BENCHMARK_REQUEST_TOKENS:,} tokens/request benchmark"

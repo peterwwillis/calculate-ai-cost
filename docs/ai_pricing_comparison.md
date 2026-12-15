@@ -195,10 +195,10 @@ Source: [OpenRouter](https://openrouter.ai/docs/limits).
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
-| Regolo Core | $43 | 20M/day; 600M/month | 12 models | EUR 39/month; 20M tokens/day and up to 600M tokens/month, before VAT. |
-| Regolo Boost | $98 | 50M/day; 1.5B/month | 12 models | EUR 89/month; 50M tokens/day and up to 1.5B tokens/month, before VAT. |
-| Regolo Pro | $186 | 100M/day; 3B/month | 12 models | EUR 169/month; 100M tokens/day and up to 3B tokens/month, before VAT. |
-| Regolo Scale | $352 | 200M/day; 6B/month | 12 models | EUR 319/month; 200M tokens/day and up to 6B tokens/month, before VAT. |
+| Regolo Core | $43 | 20M/day | 12 models | EUR 39/month; 20M tokens/day and up to 600M tokens/month, before VAT. |
+| Regolo Boost | $98 | 50M/day | 12 models | EUR 89/month; 50M tokens/day and up to 1.5B tokens/month, before VAT. |
+| Regolo Pro | $186 | 100M/day | 12 models | EUR 169/month; 100M tokens/day and up to 3B tokens/month, before VAT. |
+| Regolo Scale | $352 | 200M/day | 12 models | EUR 319/month; 200M tokens/day and up to 6B tokens/month, before VAT. |
 
 Source: [Regolo](https://regolo.ai/pricing/).
 

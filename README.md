@@ -77,22 +77,22 @@ These plans do not publish a universal request count. The CSV marks them with `E
 | GitHub Copilot Pro+ | $39 | $70 of usage value | $70 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($31/month) |
 | Kimi Allegretto | $39 | 500/5h; 150 monthly credits | Approximate Kimi Code estimate; 150 shared monthly agent credits; quota is shared with Kimi membership |
 | Baidu Comate Personal Flagship | $41.53 | CNY 199 agent credits | CNY 299/month with CNY 199 agent credits; USD values use 7.2 CNY/USD |
-| Regolo Core | $43 | 20M/day; 600M/month | EUR 39/month; 20M tokens/day and up to 600M tokens/month, before VAT |
+| Regolo Core | $43 | 20M/day | EUR 39/month; 20M tokens/day and up to 600M tokens/month, before VAT |
 | Charm Hyper Shred Energy | $50 | 250/5h; 400/week credits; 4 concurrent requests | $50/month; 400 Hypercredits/week (≈$20.00 inference/week); 250 credits per 5-hour window; 4 concurrent requests. |
 | StepFun Flash Max | $59 | 20B monthly credits | 20B monthly credits; tier repriced from $99/40B (verified 2026-12-15) |
 | Z.ai Pro | $72 | 12,000/5h credits; 60,000/week credits | 12,000/60,000 credits; request estimate uses GLM-5.3 and peak multipliers |
 | DevPass Pro | $79 | $158 of usage value | 2x provider-rate usage; 12% weekly frontier fair-use allowance |
 | Synthetic Big | $90 | 216M-22B/month | Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. |
-| Regolo Boost | $98 | 50M/day; 1.5B/month | EUR 89/month; 50M tokens/day and up to 1.5B tokens/month, before VAT |
+| Regolo Boost | $98 | 50M/day | EUR 89/month; 50M tokens/day and up to 1.5B tokens/month, before VAT |
 | Kimi Allegro | $99 | 800/5h; 360 monthly credits | Approximate Kimi Code estimate; 360 shared monthly agent credits; quota is shared with Kimi membership |
 | Charm Hyper Shred Nitro | $100 | 400/5h; 690/week credits; 8 concurrent requests | $100/month; 690 Hypercredits/week (≈$34.50 inference/week); 400 credits per 5-hour window; 8 concurrent requests. |
 | GitHub Copilot Max | $100 | $200 of usage value | $200 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($100/month) |
 | Z.ai Max | $160 | 28,000/5h credits; 140,000/week credits | 28,000/140,000 credits; request estimate uses GLM-5.3 and peak multipliers |
 | DevPass Max | $179 | $358 of usage value | 2x provider-rate usage; 15% weekly frontier fair-use allowance |
-| Regolo Pro | $186 | 100M/day; 3B/month | EUR 169/month; 100M tokens/day and up to 3B tokens/month, before VAT |
+| Regolo Pro | $186 | 100M/day | EUR 169/month; 100M tokens/day and up to 3B tokens/month, before VAT |
 | Kimi Vivace | $199 | 1,200/5h; 720 monthly credits | Approximate upper-tier Kimi Code estimate; 720 shared monthly agent credits; quota is shared with Kimi membership |
 | Charm Hyper Shred Animal | $200 | 700/5h; 1,200/week credits; 12 concurrent requests | $200/month; 1,200 Hypercredits/week (≈$60.00 inference/week); 700 credits per 5-hour window; 12 concurrent requests. |
-| Regolo Scale | $352 | 200M/day; 6B/month | EUR 319/month; 200M tokens/day and up to 6B tokens/month, before VAT |
+| Regolo Scale | $352 | 200M/day | EUR 319/month; 200M tokens/day and up to 6B tokens/month, before VAT |
 
 Sources: [Baidu Comate](https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a), [Charm Hyper](https://hyper.charm.land/docs/plans-billing.md), [DevPass](https://devpass.llmgateway.io/pricing), [GitHub Copilot](https://github.com/features/copilot/plans), [Kimi](https://www.kimi.ai/help/membership/membership-pricing), [OpenAI](https://developers.openai.com/codex/pricing), [OpenCode](https://opencode.ai/console/go), [Regolo](https://regolo.ai/pricing/), [StepFun](https://platform.stepfun.ai/docs/en/step-plan/overview), [Synthetic](https://synthetic.new/pricing), [Z.ai](https://docs.z.ai/devpack/overview), [routing.run](https://routing.run/pricing).
 <!-- END GENERATED: benchmark-estimates -->

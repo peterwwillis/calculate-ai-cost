@@ -20,10 +20,10 @@ Ollama,Ollama Cloud Pro,20.00,,,,Rate not published
 OpenAI,ChatGPT Go,8.00,,,,Rate not published
 OpenAI,ChatGPT Plus,20.00,"12,320",616.0,1.00,Only quantified tier
 OpenCode,OpenCode Go,10.00,"303,500","30,350.0",1.00,Only quantified tier
-Regolo,Regolo Core,43.00,"7,213",167.7,1.00,Only quantified tier
+Regolo,Regolo Core,43.00,"14,426",335.5,1.00,Only quantified tier
 StepFun,StepFun Flash Mini,6.99,"1,421",203.4,0.21,Worse rate: 4.82x the price per request of StepFun Flash Pro
 StepFun,StepFun Flash Plus,9.99,"5,686",569.2,0.58,Worse rate: 1.72x the price per request of StepFun Flash Pro
 StepFun,StepFun Flash Pro,29.00,"28,429",980.3,1.00,Best value tier
-Synthetic,Synthetic Go,9.00,"35,985","3,998.3",1.00,Tied rate and cheapest: buy this
-Synthetic,Synthetic Standard,30.00,"119,952","3,998.4",1.00,Best value tier
-Z.ai,Z.ai Lite,18.00,"2,543",141.3,1.00,Only quantified tier
+Synthetic,Synthetic Go,9.00,"35,986","3,998.4",1.00,Best value tier
+Synthetic,Synthetic Standard,30.00,"119,952","3,998.4",1.00,"Same rate, more capacity"
+Z.ai,Z.ai Lite,18.00,"4,074",226.3,1.00,Only quantified tier

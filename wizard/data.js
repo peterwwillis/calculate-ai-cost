@@ -14,14 +14,14 @@ window.WIZARD_DATA = {
    "provider": "",
    "plan": "",
    "model": "Apertus 70B",
-   "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+   "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
   },
   {
    "kind": "no-benchmark",
    "provider": "",
    "plan": "",
    "model": "Brick v1 Beta",
-   "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+   "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
   },
   {
    "kind": "no-benchmark",
@@ -63,7 +63,7 @@ window.WIZARD_DATA = {
    "provider": "",
    "plan": "",
    "model": "GPT-OSS 20B",
-   "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+   "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
   },
   {
    "kind": "no-benchmark",
@@ -133,7 +133,7 @@ window.WIZARD_DATA = {
    "provider": "",
    "plan": "",
    "model": "Mistral Small 4 119B",
-   "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+   "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
   },
   {
    "kind": "no-benchmark",
@@ -154,14 +154,14 @@ window.WIZARD_DATA = {
    "provider": "",
    "plan": "",
    "model": "Qwen3.5 122B",
-   "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+   "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
   },
   {
    "kind": "no-benchmark",
    "provider": "",
    "plan": "",
    "model": "Qwen3.5 9B",
-   "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+   "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
   },
   {
    "kind": "no-benchmark",
@@ -651,14 +651,14 @@ window.WIZARD_DATA = {
    "provider": "",
    "plan": "",
    "model": "Apertus 70B",
-   "detail": "used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+   "detail": "used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
   },
   {
    "kind": "no-price",
    "provider": "",
    "plan": "",
    "model": "Brick v1 Beta",
-   "detail": "used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+   "detail": "used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
   },
   {
    "kind": "no-price",
@@ -679,7 +679,7 @@ window.WIZARD_DATA = {
    "provider": "",
    "plan": "",
    "model": "Mistral Small 4 119B",
-   "detail": "used by: Regolo Boost, Regolo Core, Regolo Pro, Regolo Scale"
+   "detail": "used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
   },
   {
    "kind": "no-price",
@@ -862,195 +862,6 @@ window.WIZARD_DATA = {
    "plan": "Standard Compute Standard",
    "model": "",
    "detail": "quota basis 'variable_compute' publishes no numeric allowance; not comparable on capacity"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "Claude Haiku 5.5",
-   "detail": "the provider counts 19,250 requests/month on its own lighter token profile (benchmark profile would cost $37 of the $15 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "DeepSeek V4 Pro",
-   "detail": "the provider counts 5,200 requests/month on its own lighter token profile (benchmark profile would cost $47 of the $15 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "DeepSeek V4.1 Flash 1214",
-   "detail": "the provider counts 216,500 requests/month on its own lighter token profile (benchmark profile would cost $455 of the $100 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "GLM-5.3",
-   "detail": "the provider counts 13,200 requests/month on its own lighter token profile (benchmark profile would cost $399 of the $200 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "GLM-5.3-Flash",
-   "detail": "the provider counts 31,600 requests/month on its own lighter token profile (benchmark profile would cost $107 of the $60 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "GLM-5.4",
-   "detail": "the provider counts 990 requests/month on its own lighter token profile (benchmark profile would cost $30 of the $15 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "GPT-5.6 Luna",
-   "detail": "the provider counts 10,250 requests/month on its own lighter token profile (benchmark profile would cost $41 of the $15 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "GPT-6 Luna",
-   "detail": "the provider counts 21,150 requests/month on its own lighter token profile (benchmark profile would cost $40 of the $15 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "Gemini 4 Argon",
-   "detail": "the provider counts 710 requests/month on its own lighter token profile (benchmark profile would cost $47 of the $15 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "Grok 4.7",
-   "detail": "the provider counts 845 requests/month on its own lighter token profile (benchmark profile would cost $42 of the $15 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "Hy4",
-   "detail": "the provider counts 13,550 requests/month on its own lighter token profile (benchmark profile would cost $165 of the $60 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "Hy4 flash",
-   "detail": "the provider counts 303,500 requests/month on its own lighter token profile (benchmark profile would cost $323 of the $100 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "Kimi K3",
-   "detail": "the provider counts 490 requests/month on its own lighter token profile (benchmark profile would cost $28 of the $15 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "Kimi K3.1 Pro",
-   "detail": "the provider counts 2,940 requests/month on its own lighter token profile (benchmark profile would cost $112 of the $60 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "LongCat 2.5",
-   "detail": "the provider counts 57,000 requests/month on its own lighter token profile (benchmark profile would cost $240 of the $60 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "MiMo-V2.6-Flash",
-   "detail": "the provider counts 150,500 requests/month on its own lighter token profile (benchmark profile would cost $253 of the $60 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "MiMo-V2.6-Pro",
-   "detail": "the provider counts 16,300 requests/month on its own lighter token profile (benchmark profile would cost $81 of the $15 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "MiniMax M3",
-   "detail": "the provider counts 16,050 requests/month on its own lighter token profile (benchmark profile would cost $112 of the $60 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "MiniMax M3.1 Flash",
-   "detail": "the provider counts 19,400 requests/month on its own lighter token profile (benchmark profile would cost $53 of the $20 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "MiniMax M4",
-   "detail": "the provider counts 3,950 requests/month on its own lighter token profile (benchmark profile would cost $51 of the $15 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "Muse Spark 1.2 Contributor",
-   "detail": "the provider counts 226,500 requests/month on its own lighter token profile (benchmark profile would cost $272 of the $60 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "Muse Spark 1.3 Contributor",
-   "detail": "the provider counts 226,500 requests/month on its own lighter token profile (benchmark profile would cost $272 of the $60 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "Qwen3.7 Plus",
-   "detail": "the provider counts 21,550 requests/month on its own lighter token profile (benchmark profile would cost $156 of the $60 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "Qwen3.8 Flash",
-   "detail": "the provider counts 27,000 requests/month on its own lighter token profile (benchmark profile would cost $71 of the $30 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "Qwen3.8 Max",
-   "detail": "the provider counts 810 requests/month on its own lighter token profile (benchmark profile would cost $30 of the $15 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "Qwen4 Max",
-   "detail": "the provider counts 2,315 requests/month on its own lighter token profile (benchmark profile would cost $51 of the $15 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
-  },
-  {
-   "kind": "non-comparable-units",
-   "provider": "opencode",
-   "plan": "OpenCode Go",
-   "model": "Step 5",
-   "detail": "the provider counts 8,500 requests/month on its own lighter token profile (benchmark profile would cost $143 of the $60 budget); the calculator derives a comparable figure from the plan's dollar budget instead, so published counts are kept in the Limit columns and never compared as-is"
   },
   {
    "kind": "partial-price",
@@ -6151,8 +5962,8 @@ window.WIZARD_DATA = {
      "tier": "frontier",
      "flash": true,
      "evidence": "A",
-     "capacity": 18032.0,
-     "sharedCapacity": true,
+     "capacity": 3606.56,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6166,8 +5977,8 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": false,
      "evidence": "A",
-     "capacity": 18032.0,
-     "sharedCapacity": true,
+     "capacity": 9016.39,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6181,8 +5992,8 @@ window.WIZARD_DATA = {
      "tier": "capable",
      "flash": false,
      "evidence": "A",
-     "capacity": 18032.0,
-     "sharedCapacity": true,
+     "capacity": 3606.56,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6196,8 +6007,8 @@ window.WIZARD_DATA = {
      "tier": "capable",
      "flash": false,
      "evidence": "A",
-     "capacity": 18032.0,
-     "sharedCapacity": true,
+     "capacity": 6010.93,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6211,8 +6022,8 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "A",
-     "capacity": 18032.0,
-     "sharedCapacity": true,
+     "capacity": 18032.79,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6226,8 +6037,8 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "B",
-     "capacity": 18032.0,
-     "sharedCapacity": true,
+     "capacity": 18032.79,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6241,8 +6052,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 18032.0,
-     "sharedCapacity": true,
+     "capacity": 9016.39,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6256,8 +6067,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 18032.0,
-     "sharedCapacity": true,
+     "capacity": 36065.57,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6271,8 +6082,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 18032.0,
-     "sharedCapacity": true,
+     "capacity": 36065.57,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6286,8 +6097,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 18032.0,
-     "sharedCapacity": true,
+     "capacity": 18032.79,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6301,8 +6112,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 18032.0,
-     "sharedCapacity": true,
+     "capacity": 6010.93,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6316,17 +6127,17 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 18032.0,
-     "sharedCapacity": true,
+     "capacity": 36065.57,
+     "sharedCapacity": false,
      "scored": false
     }
    ],
-   "planCapacity": 18032.0,
+   "planCapacity": 36065.57,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
-   "capacity": 18032.0,
-   "capacityModel": "Apertus 70B",
-   "requestsPerDollar": 184.0,
+   "capacity": 36065.57,
+   "capacityModel": "Brick v1 Beta",
+   "requestsPerDollar": 368.0160204081633,
    "free": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
@@ -6371,8 +6182,8 @@ window.WIZARD_DATA = {
      "tier": "frontier",
      "flash": true,
      "evidence": "A",
-     "capacity": 7213.0,
-     "sharedCapacity": true,
+     "capacity": 1442.62,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6386,8 +6197,8 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": false,
      "evidence": "A",
-     "capacity": 7213.0,
-     "sharedCapacity": true,
+     "capacity": 3606.56,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6401,8 +6212,8 @@ window.WIZARD_DATA = {
      "tier": "capable",
      "flash": false,
      "evidence": "A",
-     "capacity": 7213.0,
-     "sharedCapacity": true,
+     "capacity": 1442.62,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6416,8 +6227,8 @@ window.WIZARD_DATA = {
      "tier": "capable",
      "flash": false,
      "evidence": "A",
-     "capacity": 7213.0,
-     "sharedCapacity": true,
+     "capacity": 2404.37,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6431,8 +6242,8 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "A",
-     "capacity": 7213.0,
-     "sharedCapacity": true,
+     "capacity": 7213.11,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6446,8 +6257,8 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "B",
-     "capacity": 7213.0,
-     "sharedCapacity": true,
+     "capacity": 7213.11,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6461,8 +6272,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 7213.0,
-     "sharedCapacity": true,
+     "capacity": 3606.56,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6476,8 +6287,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 7213.0,
-     "sharedCapacity": true,
+     "capacity": 14426.23,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6491,8 +6302,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 7213.0,
-     "sharedCapacity": true,
+     "capacity": 14426.23,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6506,8 +6317,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 7213.0,
-     "sharedCapacity": true,
+     "capacity": 7213.11,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6521,8 +6332,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 7213.0,
-     "sharedCapacity": true,
+     "capacity": 2404.37,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6536,17 +6347,17 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 7213.0,
-     "sharedCapacity": true,
+     "capacity": 14426.23,
+     "sharedCapacity": false,
      "scored": false
     }
    ],
-   "planCapacity": 7213.0,
+   "planCapacity": 14426.23,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
-   "capacity": 7213.0,
-   "capacityModel": "Apertus 70B",
-   "requestsPerDollar": 167.74418604651163,
+   "capacity": 14426.23,
+   "capacityModel": "Brick v1 Beta",
+   "requestsPerDollar": 335.49372093023254,
    "free": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
@@ -6591,8 +6402,8 @@ window.WIZARD_DATA = {
      "tier": "frontier",
      "flash": true,
      "evidence": "A",
-     "capacity": 36065.0,
-     "sharedCapacity": true,
+     "capacity": 7213.11,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6606,8 +6417,8 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": false,
      "evidence": "A",
-     "capacity": 36065.0,
-     "sharedCapacity": true,
+     "capacity": 18032.79,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6621,8 +6432,8 @@ window.WIZARD_DATA = {
      "tier": "capable",
      "flash": false,
      "evidence": "A",
-     "capacity": 36065.0,
-     "sharedCapacity": true,
+     "capacity": 7213.11,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6636,8 +6447,8 @@ window.WIZARD_DATA = {
      "tier": "capable",
      "flash": false,
      "evidence": "A",
-     "capacity": 36065.0,
-     "sharedCapacity": true,
+     "capacity": 12021.86,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6651,8 +6462,8 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "A",
-     "capacity": 36065.0,
-     "sharedCapacity": true,
+     "capacity": 36065.57,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6666,8 +6477,8 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "B",
-     "capacity": 36065.0,
-     "sharedCapacity": true,
+     "capacity": 36065.57,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6681,8 +6492,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 36065.0,
-     "sharedCapacity": true,
+     "capacity": 18032.79,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6696,8 +6507,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 36065.0,
-     "sharedCapacity": true,
+     "capacity": 72131.15,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6711,8 +6522,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 36065.0,
-     "sharedCapacity": true,
+     "capacity": 72131.15,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6726,8 +6537,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 36065.0,
-     "sharedCapacity": true,
+     "capacity": 36065.57,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6741,8 +6552,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 36065.0,
-     "sharedCapacity": true,
+     "capacity": 12021.86,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6756,17 +6567,17 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 36065.0,
-     "sharedCapacity": true,
+     "capacity": 72131.15,
+     "sharedCapacity": false,
      "scored": false
     }
    ],
-   "planCapacity": 36065.0,
+   "planCapacity": 72131.15,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
-   "capacity": 36065.0,
-   "capacityModel": "Apertus 70B",
-   "requestsPerDollar": 193.8978494623656,
+   "capacity": 72131.15,
+   "capacityModel": "Brick v1 Beta",
+   "requestsPerDollar": 387.80188172043006,
    "free": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
@@ -6811,8 +6622,8 @@ window.WIZARD_DATA = {
      "tier": "frontier",
      "flash": true,
      "evidence": "A",
-     "capacity": 72131.0,
-     "sharedCapacity": true,
+     "capacity": 14426.23,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6826,8 +6637,8 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": false,
      "evidence": "A",
-     "capacity": 72131.0,
-     "sharedCapacity": true,
+     "capacity": 36065.57,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6841,8 +6652,8 @@ window.WIZARD_DATA = {
      "tier": "capable",
      "flash": false,
      "evidence": "A",
-     "capacity": 72131.0,
-     "sharedCapacity": true,
+     "capacity": 14426.23,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6856,8 +6667,8 @@ window.WIZARD_DATA = {
      "tier": "capable",
      "flash": false,
      "evidence": "A",
-     "capacity": 72131.0,
-     "sharedCapacity": true,
+     "capacity": 24043.72,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6871,8 +6682,8 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "A",
-     "capacity": 72131.0,
-     "sharedCapacity": true,
+     "capacity": 72131.15,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6886,8 +6697,8 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "B",
-     "capacity": 72131.0,
-     "sharedCapacity": true,
+     "capacity": 72131.15,
+     "sharedCapacity": false,
      "scored": true
     },
     {
@@ -6901,8 +6712,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 72131.0,
-     "sharedCapacity": true,
+     "capacity": 36065.57,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6916,8 +6727,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 72131.0,
-     "sharedCapacity": true,
+     "capacity": 144262.3,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6931,8 +6742,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 72131.0,
-     "sharedCapacity": true,
+     "capacity": 144262.3,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6946,8 +6757,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 72131.0,
-     "sharedCapacity": true,
+     "capacity": 72131.15,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6961,8 +6772,8 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 72131.0,
-     "sharedCapacity": true,
+     "capacity": 24043.72,
+     "sharedCapacity": false,
      "scored": false
     },
     {
@@ -6976,17 +6787,17 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 72131.0,
-     "sharedCapacity": true,
+     "capacity": 144262.3,
+     "sharedCapacity": false,
      "scored": false
     }
    ],
-   "planCapacity": 72131.0,
+   "planCapacity": 144262.3,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
-   "capacity": 72131.0,
-   "capacityModel": "Apertus 70B",
-   "requestsPerDollar": 204.91761363636363,
+   "capacity": 144262.3,
+   "capacityModel": "Brick v1 Beta",
+   "requestsPerDollar": 409.83607954545454,
    "free": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
@@ -7463,7 +7274,7 @@ window.WIZARD_DATA = {
      "tier": "frontier",
      "flash": true,
      "evidence": "A",
-     "capacity": 12193.0,
+     "capacity": 12193.47,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7478,7 +7289,7 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": false,
      "evidence": "A",
-     "capacity": 19236.0,
+     "capacity": 19236.11,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7493,7 +7304,7 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": true,
      "evidence": "A",
-     "capacity": 132919.0,
+     "capacity": 132919.81,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7508,7 +7319,7 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": false,
      "evidence": "A",
-     "capacity": 3538.0,
+     "capacity": 3538.15,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7523,7 +7334,7 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": true,
      "evidence": "A",
-     "capacity": 50013.0,
+     "capacity": 50013.89,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7538,7 +7349,7 @@ window.WIZARD_DATA = {
      "tier": "capable",
      "flash": false,
      "evidence": "A",
-     "capacity": 132919.0,
+     "capacity": 132919.81,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7553,7 +7364,7 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "C",
-     "capacity": 47593.0,
+     "capacity": 47593.87,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7568,7 +7379,7 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "B",
-     "capacity": 359856.0,
+     "capacity": 359856.06,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7583,17 +7394,17 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "B",
-     "capacity": 359856.0,
+     "capacity": 359856.06,
      "sharedCapacity": false,
      "scored": true
     }
    ],
-   "planCapacity": 359856.0,
+   "planCapacity": 359856.06,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
-   "capacity": 359856.0,
+   "capacity": 359856.06,
    "capacityModel": "gpt-oss-120b",
-   "requestsPerDollar": 3998.4,
+   "requestsPerDollar": 3998.4006666666664,
    "free": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
@@ -7636,7 +7447,7 @@ window.WIZARD_DATA = {
      "tier": "frontier",
      "flash": true,
      "evidence": "A",
-     "capacity": 1219.0,
+     "capacity": 1219.35,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7651,7 +7462,7 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": false,
      "evidence": "A",
-     "capacity": 1923.0,
+     "capacity": 1923.61,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7666,7 +7477,7 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": true,
      "evidence": "A",
-     "capacity": 13291.0,
+     "capacity": 13291.98,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7681,7 +7492,7 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": false,
      "evidence": "A",
-     "capacity": 353.0,
+     "capacity": 353.82,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7696,7 +7507,7 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": true,
      "evidence": "A",
-     "capacity": 5001.0,
+     "capacity": 5001.39,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7711,7 +7522,7 @@ window.WIZARD_DATA = {
      "tier": "capable",
      "flash": false,
      "evidence": "A",
-     "capacity": 13291.0,
+     "capacity": 13291.98,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7726,7 +7537,7 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "C",
-     "capacity": 4759.0,
+     "capacity": 4759.39,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7741,7 +7552,7 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "B",
-     "capacity": 35985.0,
+     "capacity": 35985.61,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7756,17 +7567,17 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "B",
-     "capacity": 35985.0,
+     "capacity": 35985.61,
      "sharedCapacity": false,
      "scored": true
     }
    ],
-   "planCapacity": 35985.0,
+   "planCapacity": 35985.61,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
-   "capacity": 35985.0,
+   "capacity": 35985.61,
    "capacityModel": "gpt-oss-120b",
-   "requestsPerDollar": 3998.3333333333335,
+   "requestsPerDollar": 3998.4011111111113,
    "free": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
@@ -7809,7 +7620,7 @@ window.WIZARD_DATA = {
      "tier": "frontier",
      "flash": true,
      "evidence": "A",
-     "capacity": 4064.0,
+     "capacity": 4064.49,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7824,7 +7635,7 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": false,
      "evidence": "A",
-     "capacity": 6412.0,
+     "capacity": 6412.04,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7839,7 +7650,7 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": true,
      "evidence": "A",
-     "capacity": 44306.0,
+     "capacity": 44306.6,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7854,7 +7665,7 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": false,
      "evidence": "A",
-     "capacity": 1179.0,
+     "capacity": 1179.38,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7869,7 +7680,7 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": true,
      "evidence": "A",
-     "capacity": 16671.0,
+     "capacity": 16671.3,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7884,7 +7695,7 @@ window.WIZARD_DATA = {
      "tier": "capable",
      "flash": false,
      "evidence": "A",
-     "capacity": 44306.0,
+     "capacity": 44306.6,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7899,7 +7710,7 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "C",
-     "capacity": 15864.0,
+     "capacity": 15864.62,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7914,7 +7725,7 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "B",
-     "capacity": 119952.0,
+     "capacity": 119952.02,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7929,17 +7740,17 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "B",
-     "capacity": 119952.0,
+     "capacity": 119952.02,
      "sharedCapacity": false,
      "scored": true
     }
    ],
-   "planCapacity": 119952.0,
+   "planCapacity": 119952.02,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
-   "capacity": 119952.0,
+   "capacity": 119952.02,
    "capacityModel": "gpt-oss-120b",
-   "requestsPerDollar": 3998.4,
+   "requestsPerDollar": 3998.400666666667,
    "free": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
@@ -7982,7 +7793,7 @@ window.WIZARD_DATA = {
      "tier": "frontier",
      "flash": true,
      "evidence": "A",
-     "capacity": 2543.0,
+     "capacity": 4074.07,
      "sharedCapacity": false,
      "scored": true
     },
@@ -7997,7 +7808,7 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": false,
      "evidence": "A",
-     "capacity": 2543.0,
+     "capacity": 4074.07,
      "sharedCapacity": true,
      "scored": true
     },
@@ -8012,17 +7823,17 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": true,
      "evidence": "A",
-     "capacity": 2543.0,
+     "capacity": 4074.07,
      "sharedCapacity": true,
      "scored": true
     }
    ],
-   "planCapacity": 2543.0,
+   "planCapacity": 4074.07,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
-   "capacity": 2543.0,
+   "capacity": 4074.07,
    "capacityModel": "GLM-5.4",
-   "requestsPerDollar": 141.27777777777777,
+   "requestsPerDollar": 226.33722222222224,
    "free": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
@@ -8060,7 +7871,7 @@ window.WIZARD_DATA = {
      "tier": "frontier",
      "flash": true,
      "evidence": "A",
-     "capacity": 35644.0,
+     "capacity": 57037.04,
      "sharedCapacity": false,
      "scored": true
     },
@@ -8075,7 +7886,7 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": false,
      "evidence": "A",
-     "capacity": 35644.0,
+     "capacity": 57037.04,
      "sharedCapacity": true,
      "scored": true
     },
@@ -8090,17 +7901,17 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": true,
      "evidence": "A",
-     "capacity": 35644.0,
+     "capacity": 57037.04,
      "sharedCapacity": true,
      "scored": true
     }
    ],
-   "planCapacity": 35644.0,
+   "planCapacity": 57037.04,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
-   "capacity": 35644.0,
+   "capacity": 57037.04,
    "capacityModel": "GLM-5.4",
-   "requestsPerDollar": 222.775,
+   "requestsPerDollar": 356.4815,
    "free": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
@@ -8138,7 +7949,7 @@ window.WIZARD_DATA = {
      "tier": "frontier",
      "flash": true,
      "evidence": "A",
-     "capacity": 15276.0,
+     "capacity": 24444.44,
      "sharedCapacity": false,
      "scored": true
     },
@@ -8153,7 +7964,7 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": false,
      "evidence": "A",
-     "capacity": 15276.0,
+     "capacity": 24444.44,
      "sharedCapacity": true,
      "scored": true
     },
@@ -8168,17 +7979,17 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": true,
      "evidence": "A",
-     "capacity": 15276.0,
+     "capacity": 24444.44,
      "sharedCapacity": true,
      "scored": true
     }
    ],
-   "planCapacity": 15276.0,
+   "planCapacity": 24444.44,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
-   "capacity": 15276.0,
+   "capacity": 24444.44,
    "capacityModel": "GLM-5.4",
-   "requestsPerDollar": 212.16666666666666,
+   "requestsPerDollar": 339.50611111111107,
    "free": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",

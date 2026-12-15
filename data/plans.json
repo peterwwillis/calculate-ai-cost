@@ -863,16 +863,92 @@
         "qwen3-5-9b",
         "qwen3-8-27b"
       ],
-      "lineup_basis": "Full model list from regolo.ai/pricing#token-multipliers (supplied 2026-12-13): all 12 models included on Core/Boost/Pro/Scale, priced in EUR per 1M tokens. Core is EUR 39/mo (~$43) with 20M tokens/day and up to 600M/month; frontier models here are GLM-5.3, Qwen3.8-27B and GLM-5.2",
+      "lineup_basis": "regolo.ai/pricing (retrieved 2026-12-15): every plan includes all 12 library models; the daily allowance is denominated in allowance units consumed at a per-model multiplier, not raw tokens",
       "lineup_complete": true,
       "rows": [
         {
-          "solution": "Regolo Core",
+          "solution": "Regolo Core (Apertus 70B)",
+          "model": "Apertus 70B",
+          "model_id": "apertus-70b",
           "tokens_daily": 20000000,
-          "tokens_monthly": 600000000,
-          "plan_id": "regolo-core",
-          "provider": "regolo",
-          "model": ""
+          "notes": "EUR 39/month, 20M allowance units/day (up to 0.6B/month); Apertus 70B burns x2 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Core (Brick v1 Beta)",
+          "model": "Brick v1 Beta",
+          "model_id": "brick-v1-beta",
+          "tokens_daily": 20000000,
+          "notes": "EUR 39/month, 20M allowance units/day (up to 0.6B/month); Brick v1 Beta burns x0.5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Core (DeepSeek V4.1 Flash)",
+          "model": "DeepSeek V4.1 Flash",
+          "model_id": "deepseek-v4-1-flash",
+          "tokens_daily": 20000000,
+          "notes": "EUR 39/month, 20M allowance units/day (up to 0.6B/month); DeepSeek V4.1 Flash burns x3 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Core (Gemma 4 31B)",
+          "model": "Gemma 4 31B",
+          "model_id": "gemma-4-31b",
+          "tokens_daily": 20000000,
+          "notes": "EUR 39/month, 20M allowance units/day (up to 0.6B/month); Gemma 4 31B burns x1 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Core (GLM-5.2)",
+          "model": "GLM-5.2",
+          "model_id": "glm-5-2",
+          "tokens_daily": 20000000,
+          "notes": "EUR 39/month, 20M allowance units/day (up to 0.6B/month); GLM-5.2 burns x5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Core (GLM-5.3)",
+          "model": "GLM-5.3",
+          "model_id": "glm-5-3",
+          "tokens_daily": 20000000,
+          "notes": "EUR 39/month, 20M allowance units/day (up to 0.6B/month); GLM-5.3 burns x5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Core (gpt-oss-120b)",
+          "model": "gpt-oss-120b",
+          "model_id": "gpt-oss-120b",
+          "tokens_daily": 20000000,
+          "notes": "EUR 39/month, 20M allowance units/day (up to 0.6B/month); gpt-oss-120b burns x1 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Core (GPT-OSS 20B)",
+          "model": "GPT-OSS 20B",
+          "model_id": "gpt-oss-20b",
+          "tokens_daily": 20000000,
+          "notes": "EUR 39/month, 20M allowance units/day (up to 0.6B/month); GPT-OSS 20B burns x0.5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Core (Mistral Small 4 119B)",
+          "model": "Mistral Small 4 119B",
+          "model_id": "mistral-small-4-119b",
+          "tokens_daily": 20000000,
+          "notes": "EUR 39/month, 20M allowance units/day (up to 0.6B/month); Mistral Small 4 119B burns x1 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Core (Qwen3.5 122B)",
+          "model": "Qwen3.5 122B",
+          "model_id": "qwen3-5-122b",
+          "tokens_daily": 20000000,
+          "notes": "EUR 39/month, 20M allowance units/day (up to 0.6B/month); Qwen3.5 122B burns x3 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Core (Qwen3.5 9B)",
+          "model": "Qwen3.5 9B",
+          "model_id": "qwen3-5-9b",
+          "tokens_daily": 20000000,
+          "notes": "EUR 39/month, 20M allowance units/day (up to 0.6B/month); Qwen3.5 9B burns x0.5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Core (Qwen3.8-27B)",
+          "model": "Qwen3.8-27B",
+          "model_id": "qwen3-8-27b",
+          "tokens_daily": 20000000,
+          "notes": "EUR 39/month, 20M allowance units/day (up to 0.6B/month); Qwen3.8-27B burns x2 units per token; before VAT"
         }
       ]
     },
@@ -899,16 +975,92 @@
         "qwen3-5-9b",
         "qwen3-8-27b"
       ],
-      "lineup_basis": "Same 12-model Regolo catalog; over budget, listed for completeness",
+      "lineup_basis": "regolo.ai/pricing (retrieved 2026-12-15): every plan includes all 12 library models; the daily allowance is denominated in allowance units consumed at a per-model multiplier, not raw tokens",
       "lineup_complete": true,
       "rows": [
         {
-          "solution": "Regolo Boost",
+          "solution": "Regolo Boost (Apertus 70B)",
+          "model": "Apertus 70B",
+          "model_id": "apertus-70b",
           "tokens_daily": 50000000,
-          "tokens_monthly": 1500000000,
-          "plan_id": "regolo-boost",
-          "provider": "regolo",
-          "model": ""
+          "notes": "EUR 89/month, 50M allowance units/day (up to 1.5B/month); Apertus 70B burns x2 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Boost (Brick v1 Beta)",
+          "model": "Brick v1 Beta",
+          "model_id": "brick-v1-beta",
+          "tokens_daily": 50000000,
+          "notes": "EUR 89/month, 50M allowance units/day (up to 1.5B/month); Brick v1 Beta burns x0.5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Boost (DeepSeek V4.1 Flash)",
+          "model": "DeepSeek V4.1 Flash",
+          "model_id": "deepseek-v4-1-flash",
+          "tokens_daily": 50000000,
+          "notes": "EUR 89/month, 50M allowance units/day (up to 1.5B/month); DeepSeek V4.1 Flash burns x3 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Boost (Gemma 4 31B)",
+          "model": "Gemma 4 31B",
+          "model_id": "gemma-4-31b",
+          "tokens_daily": 50000000,
+          "notes": "EUR 89/month, 50M allowance units/day (up to 1.5B/month); Gemma 4 31B burns x1 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Boost (GLM-5.2)",
+          "model": "GLM-5.2",
+          "model_id": "glm-5-2",
+          "tokens_daily": 50000000,
+          "notes": "EUR 89/month, 50M allowance units/day (up to 1.5B/month); GLM-5.2 burns x5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Boost (GLM-5.3)",
+          "model": "GLM-5.3",
+          "model_id": "glm-5-3",
+          "tokens_daily": 50000000,
+          "notes": "EUR 89/month, 50M allowance units/day (up to 1.5B/month); GLM-5.3 burns x5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Boost (gpt-oss-120b)",
+          "model": "gpt-oss-120b",
+          "model_id": "gpt-oss-120b",
+          "tokens_daily": 50000000,
+          "notes": "EUR 89/month, 50M allowance units/day (up to 1.5B/month); gpt-oss-120b burns x1 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Boost (GPT-OSS 20B)",
+          "model": "GPT-OSS 20B",
+          "model_id": "gpt-oss-20b",
+          "tokens_daily": 50000000,
+          "notes": "EUR 89/month, 50M allowance units/day (up to 1.5B/month); GPT-OSS 20B burns x0.5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Boost (Mistral Small 4 119B)",
+          "model": "Mistral Small 4 119B",
+          "model_id": "mistral-small-4-119b",
+          "tokens_daily": 50000000,
+          "notes": "EUR 89/month, 50M allowance units/day (up to 1.5B/month); Mistral Small 4 119B burns x1 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Boost (Qwen3.5 122B)",
+          "model": "Qwen3.5 122B",
+          "model_id": "qwen3-5-122b",
+          "tokens_daily": 50000000,
+          "notes": "EUR 89/month, 50M allowance units/day (up to 1.5B/month); Qwen3.5 122B burns x3 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Boost (Qwen3.5 9B)",
+          "model": "Qwen3.5 9B",
+          "model_id": "qwen3-5-9b",
+          "tokens_daily": 50000000,
+          "notes": "EUR 89/month, 50M allowance units/day (up to 1.5B/month); Qwen3.5 9B burns x0.5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Boost (Qwen3.8-27B)",
+          "model": "Qwen3.8-27B",
+          "model_id": "qwen3-8-27b",
+          "tokens_daily": 50000000,
+          "notes": "EUR 89/month, 50M allowance units/day (up to 1.5B/month); Qwen3.8-27B burns x2 units per token; before VAT"
         }
       ]
     },
@@ -935,16 +1087,92 @@
         "qwen3-5-9b",
         "qwen3-8-27b"
       ],
-      "lineup_basis": "Same 12-model Regolo catalog; over budget, listed for completeness",
+      "lineup_basis": "regolo.ai/pricing (retrieved 2026-12-15): every plan includes all 12 library models; the daily allowance is denominated in allowance units consumed at a per-model multiplier, not raw tokens",
       "lineup_complete": true,
       "rows": [
         {
-          "solution": "Regolo Pro",
+          "solution": "Regolo Pro (Apertus 70B)",
+          "model": "Apertus 70B",
+          "model_id": "apertus-70b",
           "tokens_daily": 100000000,
-          "tokens_monthly": 3000000000,
-          "plan_id": "regolo-pro",
-          "provider": "regolo",
-          "model": ""
+          "notes": "EUR 169/month, 100M allowance units/day (up to 3B/month); Apertus 70B burns x2 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Pro (Brick v1 Beta)",
+          "model": "Brick v1 Beta",
+          "model_id": "brick-v1-beta",
+          "tokens_daily": 100000000,
+          "notes": "EUR 169/month, 100M allowance units/day (up to 3B/month); Brick v1 Beta burns x0.5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Pro (DeepSeek V4.1 Flash)",
+          "model": "DeepSeek V4.1 Flash",
+          "model_id": "deepseek-v4-1-flash",
+          "tokens_daily": 100000000,
+          "notes": "EUR 169/month, 100M allowance units/day (up to 3B/month); DeepSeek V4.1 Flash burns x3 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Pro (Gemma 4 31B)",
+          "model": "Gemma 4 31B",
+          "model_id": "gemma-4-31b",
+          "tokens_daily": 100000000,
+          "notes": "EUR 169/month, 100M allowance units/day (up to 3B/month); Gemma 4 31B burns x1 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Pro (GLM-5.2)",
+          "model": "GLM-5.2",
+          "model_id": "glm-5-2",
+          "tokens_daily": 100000000,
+          "notes": "EUR 169/month, 100M allowance units/day (up to 3B/month); GLM-5.2 burns x5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Pro (GLM-5.3)",
+          "model": "GLM-5.3",
+          "model_id": "glm-5-3",
+          "tokens_daily": 100000000,
+          "notes": "EUR 169/month, 100M allowance units/day (up to 3B/month); GLM-5.3 burns x5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Pro (gpt-oss-120b)",
+          "model": "gpt-oss-120b",
+          "model_id": "gpt-oss-120b",
+          "tokens_daily": 100000000,
+          "notes": "EUR 169/month, 100M allowance units/day (up to 3B/month); gpt-oss-120b burns x1 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Pro (GPT-OSS 20B)",
+          "model": "GPT-OSS 20B",
+          "model_id": "gpt-oss-20b",
+          "tokens_daily": 100000000,
+          "notes": "EUR 169/month, 100M allowance units/day (up to 3B/month); GPT-OSS 20B burns x0.5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Pro (Mistral Small 4 119B)",
+          "model": "Mistral Small 4 119B",
+          "model_id": "mistral-small-4-119b",
+          "tokens_daily": 100000000,
+          "notes": "EUR 169/month, 100M allowance units/day (up to 3B/month); Mistral Small 4 119B burns x1 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Pro (Qwen3.5 122B)",
+          "model": "Qwen3.5 122B",
+          "model_id": "qwen3-5-122b",
+          "tokens_daily": 100000000,
+          "notes": "EUR 169/month, 100M allowance units/day (up to 3B/month); Qwen3.5 122B burns x3 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Pro (Qwen3.5 9B)",
+          "model": "Qwen3.5 9B",
+          "model_id": "qwen3-5-9b",
+          "tokens_daily": 100000000,
+          "notes": "EUR 169/month, 100M allowance units/day (up to 3B/month); Qwen3.5 9B burns x0.5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Pro (Qwen3.8-27B)",
+          "model": "Qwen3.8-27B",
+          "model_id": "qwen3-8-27b",
+          "tokens_daily": 100000000,
+          "notes": "EUR 169/month, 100M allowance units/day (up to 3B/month); Qwen3.8-27B burns x2 units per token; before VAT"
         }
       ]
     },
@@ -971,16 +1199,92 @@
         "qwen3-5-9b",
         "qwen3-8-27b"
       ],
-      "lineup_basis": "Same 12-model Regolo catalog; over budget, listed for completeness",
+      "lineup_basis": "regolo.ai/pricing (retrieved 2026-12-15): every plan includes all 12 library models; the daily allowance is denominated in allowance units consumed at a per-model multiplier, not raw tokens",
       "lineup_complete": true,
       "rows": [
         {
-          "solution": "Regolo Scale",
+          "solution": "Regolo Scale (Apertus 70B)",
+          "model": "Apertus 70B",
+          "model_id": "apertus-70b",
           "tokens_daily": 200000000,
-          "tokens_monthly": 6000000000,
-          "plan_id": "regolo-scale",
-          "provider": "regolo",
-          "model": ""
+          "notes": "EUR 319/month, 200M allowance units/day (up to 6B/month); Apertus 70B burns x2 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Scale (Brick v1 Beta)",
+          "model": "Brick v1 Beta",
+          "model_id": "brick-v1-beta",
+          "tokens_daily": 200000000,
+          "notes": "EUR 319/month, 200M allowance units/day (up to 6B/month); Brick v1 Beta burns x0.5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Scale (DeepSeek V4.1 Flash)",
+          "model": "DeepSeek V4.1 Flash",
+          "model_id": "deepseek-v4-1-flash",
+          "tokens_daily": 200000000,
+          "notes": "EUR 319/month, 200M allowance units/day (up to 6B/month); DeepSeek V4.1 Flash burns x3 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Scale (Gemma 4 31B)",
+          "model": "Gemma 4 31B",
+          "model_id": "gemma-4-31b",
+          "tokens_daily": 200000000,
+          "notes": "EUR 319/month, 200M allowance units/day (up to 6B/month); Gemma 4 31B burns x1 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Scale (GLM-5.2)",
+          "model": "GLM-5.2",
+          "model_id": "glm-5-2",
+          "tokens_daily": 200000000,
+          "notes": "EUR 319/month, 200M allowance units/day (up to 6B/month); GLM-5.2 burns x5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Scale (GLM-5.3)",
+          "model": "GLM-5.3",
+          "model_id": "glm-5-3",
+          "tokens_daily": 200000000,
+          "notes": "EUR 319/month, 200M allowance units/day (up to 6B/month); GLM-5.3 burns x5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Scale (gpt-oss-120b)",
+          "model": "gpt-oss-120b",
+          "model_id": "gpt-oss-120b",
+          "tokens_daily": 200000000,
+          "notes": "EUR 319/month, 200M allowance units/day (up to 6B/month); gpt-oss-120b burns x1 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Scale (GPT-OSS 20B)",
+          "model": "GPT-OSS 20B",
+          "model_id": "gpt-oss-20b",
+          "tokens_daily": 200000000,
+          "notes": "EUR 319/month, 200M allowance units/day (up to 6B/month); GPT-OSS 20B burns x0.5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Scale (Mistral Small 4 119B)",
+          "model": "Mistral Small 4 119B",
+          "model_id": "mistral-small-4-119b",
+          "tokens_daily": 200000000,
+          "notes": "EUR 319/month, 200M allowance units/day (up to 6B/month); Mistral Small 4 119B burns x1 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Scale (Qwen3.5 122B)",
+          "model": "Qwen3.5 122B",
+          "model_id": "qwen3-5-122b",
+          "tokens_daily": 200000000,
+          "notes": "EUR 319/month, 200M allowance units/day (up to 6B/month); Qwen3.5 122B burns x3 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Scale (Qwen3.5 9B)",
+          "model": "Qwen3.5 9B",
+          "model_id": "qwen3-5-9b",
+          "tokens_daily": 200000000,
+          "notes": "EUR 319/month, 200M allowance units/day (up to 6B/month); Qwen3.5 9B burns x0.5 units per token; before VAT"
+        },
+        {
+          "solution": "Regolo Scale (Qwen3.8-27B)",
+          "model": "Qwen3.8-27B",
+          "model_id": "qwen3-8-27b",
+          "tokens_daily": 200000000,
+          "notes": "EUR 319/month, 200M allowance units/day (up to 6B/month); Qwen3.8-27B burns x2 units per token; before VAT"
         }
       ]
     },

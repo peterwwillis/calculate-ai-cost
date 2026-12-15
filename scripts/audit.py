@@ -26,6 +26,7 @@ import os
 from datetime import date, timedelta
 
 import catalog
+import normalize
 
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GAPS_CSV = os.path.join(ROOT_DIR, "reports", "data_gaps.csv")
@@ -172,6 +173,11 @@ def critical_warnings(as_of=None):
         for row in plan["rows"]:
             basis = row.get("quota_basis") or plan.get("quota_basis")
             if basis != "published_model_estimate":
+                continue
+            if normalize.has_routine(provider):
+                # the provider's own-profile counts are translated into
+                # benchmark units by its normalization routine; the count and
+                # the translation are both recorded, so no warning
                 continue
             rates = (row.get("worst_case_input_price_per_million"),
                      row.get("worst_case_cached_price_per_million"),
