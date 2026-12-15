@@ -77,12 +77,12 @@ def model_payload(model_id, bench_by_key, capacity, shared):
 
 
 def is_strong_flash(bench, tier, scored):
-    """The wizard's "strong flash model": cheap output AND a strong tier.
+    """The wizard's "strong flash model": named flash AND a strong tier.
 
-    is_flash_model() is the reports' wider cheap-plus-elite-score test, which
-    accepts a model that has an index of 60+ but no SWE-bench row. The wizard
-    promises a *strong* flash model, so it adds the tier floor: a cheap model
-    with no coding score, or one that is only capable tier, is not counted.
+    is_flash_model() is the name test ("flash" in the model's name). The
+    wizard promises a *strong* flash model, so it adds the tier floor: a
+    flash-named model with no coding score, or one that is only capable
+    tier, is not counted.
     """
     if not bench or not scored:
         return False

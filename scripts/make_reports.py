@@ -679,11 +679,10 @@ TIER_FRONTIER = _tier_threshold("frontier")
 TIER_STRONG = _tier_threshold("strong")
 TIER_CAPABLE = _tier_threshold("capable")
 
-# Flash/value tier: cheap output AND a measured elite coding score.
+# Flash/value tier: a model qualifies only when "flash" is in its name
+# (data/assumptions.json -> flash_model.name_contains).
 _FLASH = catalog.assumptions()["flash_model"]
-FLASH_OUTPUT_PRICE = _FLASH["max_output_price_per_million"]   # $/Mtok ceiling
-FLASH_MIN_INDEX = _FLASH["min_coding_index"]
-FLASH_MIN_SWE = _FLASH["min_swe_verified"]
+FLASH_NAME_SUBSTRING = _FLASH["name_contains"]
 
 # Monthly budget cap for the coding reports. Inclusive: a plan that costs
 # exactly BUDGET_CAP is in scope (the reports describe "sub-$51" plans).
@@ -727,13 +726,14 @@ def model_tier(b):
 
 
 def is_flash_model(b):
-    """True for the best-value cheap coders: cheap output + elite score."""
-    price = fnum(b.get("output_price"))
-    if price is None or price > FLASH_OUTPUT_PRICE:
-        return False
-    idx = fnum(b.get("coding_index")) or 0
-    swe = fnum(b.get("swe_verified")) or 0
-    return (swe >= FLASH_MIN_SWE) or (idx >= FLASH_MIN_INDEX and swe == 0)
+    """True only when "flash" appears in the model's name.
+
+    Nothing else qualifies: cheap output plus a good score is a cheap good
+    model, not a flash model. The name check is case-insensitive and covers
+    "flash", "Flash" and "FLASH" but not e.g. "hydra" or "flatfish".
+    """
+    name = (b.get("model") or "")
+    return FLASH_NAME_SUBSTRING in name.lower()
 
 
 def collect_plan_models(rows, bench_by_key, plans=None, budget_cap=BUDGET_CAP):

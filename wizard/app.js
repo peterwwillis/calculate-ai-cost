@@ -1172,8 +1172,6 @@
     set('legend-index', text('coding_index'));
     set('legend-swe', text('swe_verified', '%'));
     set('legend-terminal', text('terminal_bench', '%'));
-    set('legend-flash-price',
-        DATA.flash.max_output_price_per_million.toFixed(2));
     set('legend-request-tokens',
         DATA.benchmarkRequestTokens.toLocaleString('en-US'));
   }

@@ -44,10 +44,9 @@
     }
   },
   "flash_model": {
-    "_comment": "The 'strong flash' test: cheap output plus an elite measured coding score.",
-    "max_output_price_per_million": 1.5,
-    "min_coding_index": 60,
-    "min_swe_verified": 85
+    "_comment": "The 'strong flash' test: the model's name contains 'flash' AND it reaches the strong tier (measured or an explicitly marked lineage estimate).",
+    "name_contains": "flash",
+    "min_tier": "strong"
   },
   "budget_cap_usd": 50.0,
   "value_tie_waste_usd": 0.5,
