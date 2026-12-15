@@ -862,6 +862,9 @@
   function notesHtml(plan) {
     var body = [];
     if (plan.notes) body.push(esc(plan.notes));
+    if (plan.retrieved) {
+      body.push('<em>Prices confirmed ' + esc(plan.retrieved) + '.</em>');
+    }
     if (plan.source) {
       body.push('<a href="' + esc(plan.source) + '" target="_blank" ' +
         'rel="noopener noreferrer">' + esc(plan.source.replace(/^https?:\/\//, '')) +

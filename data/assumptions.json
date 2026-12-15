@@ -5,7 +5,7 @@
     "input_tokens": 60000,
     "output_tokens": 1000,
     "cache_hit_rate": 0.85,
-    "worst_case_cache_hit_rate": 0.50
+    "worst_case_cache_hit_rate": 0.5
   },
   "working_month": {
     "days_per_month": 22,
@@ -15,9 +15,9 @@
   "benchmark_model": {
     "_comment": "Direct-API reference used to convert published credits into requests.",
     "name": "GPT-6.1 Terra",
-    "prompt_price_per_token": 0.000002,
-    "cached_prompt_price_per_token": 0.0000002,
-    "completion_price_per_token": 0.000012
+    "prompt_price_per_token": 2e-06,
+    "cached_prompt_price_per_token": 2e-07,
+    "completion_price_per_token": 1.2e-05
   },
   "zai_credit_multipliers": {
     "_comment": "GLM-5.3 credit multipliers at peak pricing; off-peak is half.",
@@ -27,17 +27,37 @@
   },
   "coding_tiers": {
     "_comment": "A model reaches a tier when any listed score meets its threshold. null = not used.",
-    "frontier": {"coding_index": 74, "swe_verified": 95, "terminal_bench": 60},
-    "strong": {"coding_index": 63, "swe_verified": 85, "terminal_bench": null},
-    "capable": {"coding_index": 50, "swe_verified": 75, "terminal_bench": null}
+    "frontier": {
+      "coding_index": 74,
+      "swe_verified": 95,
+      "terminal_bench": 60
+    },
+    "strong": {
+      "coding_index": 63,
+      "swe_verified": 85,
+      "terminal_bench": null
+    },
+    "capable": {
+      "coding_index": 50,
+      "swe_verified": 75,
+      "terminal_bench": null
+    }
   },
   "flash_model": {
     "_comment": "The 'strong flash' test: cheap output plus an elite measured coding score.",
-    "max_output_price_per_million": 1.50,
+    "max_output_price_per_million": 1.5,
     "min_coding_index": 60,
     "min_swe_verified": 85
   },
   "budget_cap_usd": 50.0,
-  "value_tie_waste_usd": 0.50,
-  "budget_tiers_usd": [0, 10, 20, 50, 100, 200]
+  "value_tie_waste_usd": 0.5,
+  "budget_tiers_usd": [
+    0,
+    10,
+    20,
+    50,
+    100,
+    200
+  ],
+  "provider_stale_after_days": 30
 }

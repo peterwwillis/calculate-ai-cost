@@ -1,0 +1,24 @@
+Provider,Provider ID,Plans,Last Confirmed,Age (days),Status,Source
+Neuralwatt,neuralwatt,4,2026-10-24,52,stale,https://portal.neuralwatt.com/pricing
+Synthetic,synthetic,3,2026-10-24,52,stale,https://synthetic.new/pricing
+Alibaba Cloud,alibaba,1,2026-10-28,48,stale,https://www.alibabacloud.com/help/en/model-studio/coding-plan
+Anthropic,anthropic,4,2026-10-28,48,stale,https://claude.com/pricing
+Baidu Comate,baidu,2,2026-10-28,48,stale,https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a
+BytePlus,byteplus,2,2026-10-28,48,stale,https://docs.byteplus.com/en/docs/ModelArk/1925114
+DeepSeek,deepseek,0,2026-10-28,48,stale,https://api-docs.deepseek.com/quick_start/pricing
+GitHub Copilot,github-copilot,4,2026-10-28,48,stale,https://github.com/features/copilot/plans
+MiniMax,minimax,3,2026-10-28,48,stale,https://platform.minimax.io/docs/guides/pricing-token-plan
+OpenAI,openai,4,2026-10-28,48,stale,https://developers.openai.com/codex/pricing
+OpenRouter,openrouter,2,2026-10-28,48,stale,https://openrouter.ai/docs/limits
+routing.run,routing-run,1,2026-10-28,48,stale,https://routing.run/pricing
+Awan LLM,awan,5,2026-12-13,2,current,https://awanllm.com/pricing
+Charm Hyper,charm,5,2026-12-13,2,current,https://hyper.charm.land/docs/plans-billing.md
+DevPass,devpass,3,2026-12-13,2,current,https://devpass.llmgateway.io/pricing
+Featherless,featherless,1,2026-12-13,2,current,https://featherless.ai/docs/plans
+Kimi,kimi,4,2026-12-13,2,current,https://www.kimi.ai/help/membership/membership-pricing
+Ollama,ollama,1,2026-12-13,2,current,https://ollama.com/pricing
+Regolo,regolo,4,2026-12-13,2,current,https://regolo.ai/pricing/
+Standard Compute,standard-compute,3,2026-12-13,2,current,https://standardcompute.com/
+StepFun,stepfun,4,2026-12-13,2,current,https://platform.stepfun.ai/docs/en/step-plan/overview
+OpenCode,opencode,1,2026-12-14,1,current,https://opencode.ai/console/go
+Z.ai,zai,3,2026-12-14,1,current,https://docs.z.ai/devpack/overview

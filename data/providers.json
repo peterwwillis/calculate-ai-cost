@@ -1,28 +1,152 @@
 {
-  "_comment": "Provider registry. Plans name a provider id; the source URL records where its prices came from.",
+  "_comment": "Provider registry. 'retrieved' is the date this repo's data for that provider was last confirmed against the source URL - not the date of the last code change.",
   "providers": [
-    {"id": "github-copilot", "label": "GitHub Copilot", "source": "https://github.com/features/copilot/plans", "retrieved": "2026-12-14"},
-    {"id": "openai", "label": "OpenAI", "name_prefixes": ["ChatGPT"], "source": "https://developers.openai.com/codex/pricing", "retrieved": "2026-12-14"},
-    {"id": "anthropic", "label": "Anthropic", "name_prefixes": ["Claude"], "source": "https://claude.com/pricing", "retrieved": "2026-12-14"},
-    {"id": "minimax", "label": "MiniMax", "source": "https://platform.minimax.io/docs/guides/pricing-token-plan", "retrieved": "2026-12-14"},
-    {"id": "openrouter", "label": "OpenRouter", "source": "https://openrouter.ai/docs/limits", "retrieved": "2026-12-14"},
-    {"id": "kimi", "label": "Kimi", "source": "https://www.kimi.ai/help/membership/membership-pricing", "retrieved": "2026-12-14"},
-    {"id": "alibaba", "label": "Alibaba Cloud", "source": "https://www.alibabacloud.com/help/en/model-studio/coding-plan", "retrieved": "2026-12-14"},
-    {"id": "zai", "label": "Z.ai", "source": "https://docs.z.ai/devpack/overview", "retrieved": "2026-12-14"},
-    {"id": "regolo", "label": "Regolo", "source": "https://regolo.ai/pricing/", "retrieved": "2026-12-14"},
-    {"id": "stepfun", "label": "StepFun", "source": "https://platform.stepfun.ai/docs/en/step-plan/overview", "retrieved": "2026-12-14"},
-    {"id": "baidu", "label": "Baidu Comate", "source": "https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a", "retrieved": "2026-12-14"},
-    {"id": "byteplus", "label": "BytePlus", "source": "https://docs.byteplus.com/en/docs/ModelArk/1925114", "retrieved": "2026-12-14"},
-    {"id": "routing-run", "label": "routing.run", "source": "https://routing.run/pricing", "retrieved": "2026-12-14"},
-    {"id": "standard-compute", "label": "Standard Compute", "source": "https://standardcompute.com/", "retrieved": "2026-12-14"},
-    {"id": "featherless", "label": "Featherless", "source": "https://featherless.ai/docs/plans", "retrieved": "2026-12-14"},
-    {"id": "devpass", "label": "DevPass", "source": "https://devpass.llmgateway.io/pricing", "retrieved": "2026-12-14"},
-    {"id": "ollama", "label": "Ollama", "name_prefixes": ["Ollama Cloud"], "source": "https://ollama.com/pricing", "retrieved": "2026-12-14"},
-    {"id": "neuralwatt", "label": "Neuralwatt", "source": "https://portal.neuralwatt.com/pricing", "retrieved": "2026-12-14"},
-    {"id": "awan", "label": "Awan LLM", "source": "https://awanllm.com/pricing", "retrieved": "2026-12-14"},
-    {"id": "synthetic", "label": "Synthetic", "source": "https://synthetic.new/pricing", "retrieved": "2026-12-14"},
-    {"id": "charm", "label": "Charm Hyper", "source": "https://hyper.charm.land/docs/plans-billing.html", "retrieved": "2026-12-14"},
-    {"id": "opencode", "label": "OpenCode", "source": "https://opencode.ai/console/go", "retrieved": "2026-12-14"},
-    {"id": "deepseek", "label": "DeepSeek", "source": "https://api-docs.deepseek.com/quick_start/pricing", "retrieved": "2026-12-14"}
+    {
+      "id": "github-copilot",
+      "label": "GitHub Copilot",
+      "source": "https://github.com/features/copilot/plans",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "id": "openai",
+      "label": "OpenAI",
+      "name_prefixes": [
+        "ChatGPT"
+      ],
+      "source": "https://developers.openai.com/codex/pricing",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "id": "anthropic",
+      "label": "Anthropic",
+      "name_prefixes": [
+        "Claude"
+      ],
+      "source": "https://claude.com/pricing",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "id": "minimax",
+      "label": "MiniMax",
+      "source": "https://platform.minimax.io/docs/guides/pricing-token-plan",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "id": "openrouter",
+      "label": "OpenRouter",
+      "source": "https://openrouter.ai/docs/limits",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "id": "kimi",
+      "label": "Kimi",
+      "source": "https://www.kimi.ai/help/membership/membership-pricing",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "id": "alibaba",
+      "label": "Alibaba Cloud",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "id": "zai",
+      "label": "Z.ai",
+      "source": "https://docs.z.ai/devpack/overview",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "regolo",
+      "label": "Regolo",
+      "source": "https://regolo.ai/pricing/",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "id": "stepfun",
+      "label": "StepFun",
+      "source": "https://platform.stepfun.ai/docs/en/step-plan/overview",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "id": "baidu",
+      "label": "Baidu Comate",
+      "source": "https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "id": "byteplus",
+      "label": "BytePlus",
+      "source": "https://docs.byteplus.com/en/docs/ModelArk/1925114",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "id": "routing-run",
+      "label": "routing.run",
+      "source": "https://routing.run/pricing",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "id": "standard-compute",
+      "label": "Standard Compute",
+      "source": "https://standardcompute.com/",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "id": "featherless",
+      "label": "Featherless",
+      "source": "https://featherless.ai/docs/plans",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "id": "devpass",
+      "label": "DevPass",
+      "source": "https://devpass.llmgateway.io/pricing",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "id": "ollama",
+      "label": "Ollama",
+      "name_prefixes": [
+        "Ollama Cloud"
+      ],
+      "source": "https://ollama.com/pricing",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "id": "neuralwatt",
+      "label": "Neuralwatt",
+      "source": "https://portal.neuralwatt.com/pricing",
+      "retrieved": "2026-10-24"
+    },
+    {
+      "id": "awan",
+      "label": "Awan LLM",
+      "source": "https://awanllm.com/pricing",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "id": "synthetic",
+      "label": "Synthetic",
+      "source": "https://synthetic.new/pricing",
+      "retrieved": "2026-10-24"
+    },
+    {
+      "id": "charm",
+      "label": "Charm Hyper",
+      "source": "https://hyper.charm.land/docs/plans-billing.md",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "id": "opencode",
+      "label": "OpenCode",
+      "source": "https://opencode.ai/console/go",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "deepseek",
+      "label": "DeepSeek",
+      "source": "https://api-docs.deepseek.com/quick_start/pricing",
+      "retrieved": "2026-10-28"
+    }
   ]
 }

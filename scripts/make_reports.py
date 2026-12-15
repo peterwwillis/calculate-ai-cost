@@ -9,6 +9,7 @@ import csv
 import json
 import os
 import re
+from datetime import date
 
 import catalog
 
@@ -1178,6 +1179,48 @@ def coding_plan_value_report(rows, by_plan, outfile):
     return path, len(out)
 
 
+def data_freshness_report(outfile, as_of=None):
+    """Report: how old is each provider's data?
+
+    Every provider carries the date its prices were last confirmed against the
+    source page. This report compares that with the age limit in
+    data/assumptions.json, so a stale provider is visible instead of implied by
+    a price table that nobody re-checked.
+    """
+    as_of_date = as_of or date.today()
+    limit = catalog.assumptions()["provider_stale_after_days"]
+    plans_by_provider = {}
+    for plan in catalog.plan_catalog():
+        plans_by_provider.setdefault(plan["provider_id"], []).append(plan["name"])
+
+    out = []
+    for provider in catalog.providers():
+        retrieved = provider.get("retrieved") or ""
+        age = ""
+        status = "no date"
+        if retrieved:
+            age_days = (as_of_date - date.fromisoformat(retrieved)).days
+            age = age_days
+            status = "stale" if age_days > limit else "current"
+        out.append({
+            "Provider": provider["label"],
+            "Provider ID": provider["id"],
+            "Plans": len(plans_by_provider.get(provider["id"], [])),
+            "Last Confirmed": retrieved,
+            "Age (days)": age if age != "" else "",
+            "Status": status,
+            "Source": provider["source"],
+        })
+
+    out.sort(key=lambda r: (-(r["Age (days)"] if r["Age (days)"] != "" else 10**6),
+                            r["Provider"]))
+    header = ["Provider", "Provider ID", "Plans", "Last Confirmed", "Age (days)",
+              "Status", "Source"]
+    path = write_report(outfile, header, out)
+    stale = [r["Provider"] for r in out if r["Status"] == "stale"]
+    return path, len(out), stale, limit
+
+
 def write_report(name, header, rows):
     os.makedirs(REPORTS_DIR, exist_ok=True)
     path = os.path.join(REPORTS_DIR, name)
@@ -1252,6 +1295,11 @@ def main():
 
     path, n_rows = coding_plan_value_report(rows, by_plan, "coding_plan_value.csv")
     print(f"{path}: {n_rows} plan rows")
+
+    path, n_rows, stale, limit = data_freshness_report("data_freshness.csv")
+    print(f"{path}: {n_rows} providers, stale after {limit} days")
+    if stale:
+        print(f"STALE ({len(stale)}): " + ", ".join(stale))
 
 
 if __name__ == "__main__":

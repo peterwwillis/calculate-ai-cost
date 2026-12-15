@@ -92,8 +92,11 @@ def is_strong_flash(bench, tier, scored):
 
 def new_plan(entry):
     """Wizard payload for one plan, from data/plans.json."""
+    retrieved = (catalog.provider(entry["provider_id"])["retrieved"]
+                 if entry["provider_id"] else "")
     return {
         "name": entry["name"],
+        "retrieved": retrieved,
         "provider": entry["provider"],
         "cost": entry["cost"],
         "estimate": entry["estimate"],

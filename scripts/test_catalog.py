@@ -56,10 +56,19 @@ class CatalogTests(unittest.TestCase):
         for item in catalog.models():
             self.assertEqual(catalog.model_id_for(item["name"]), item["id"])
 
+    def test_every_provider_has_a_retrieval_date(self):
+        from datetime import date
+        for provider in catalog.providers():
+            self.assertRegex(provider.get("retrieved", ""), r"^\d{4}-\d{2}-\d{2}$",
+                             provider["label"])
+            self.assertLessEqual(date.fromisoformat(provider["retrieved"]),
+                                 date.today(), provider["label"])
+
     def test_assumptions_are_present(self):
         assumptions = catalog.assumptions()
         for key in ("request_profile", "working_month", "benchmark_model",
-                    "coding_tiers", "flash_model", "budget_cap_usd"):
+                    "coding_tiers", "flash_model", "budget_cap_usd",
+                    "provider_stale_after_days"):
             self.assertIn(key, assumptions)
 
 
