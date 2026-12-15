@@ -667,7 +667,8 @@
       metrics.push({ value: 'free', label: 'no monthly fee' });
     } else {
       metrics.push({
-        value: row.value === null || !isFinite(row.value) ? '\u2014' : fmtInt(row.value),
+        value: row.value === null || !isFinite(row.value) ? '\u2014'
+          : tokens(row.value * DATA.benchmarkRequestTokens),
         label: 'tokens per $1'
       });
     }
@@ -701,6 +702,7 @@
         : ', ' + tokens(row.capacity) + ' a month');
     }
     if (metric === 'capacity') return tokens(value);
+    if (metric === 'value') return tokens(value * DATA.benchmarkRequestTokens);
     return fmtInt(value) + ' ' + METRIC_LABEL[metric];
   }
 
@@ -712,6 +714,7 @@
     if (metric === 'overall') return isFinite(value) ? value.toFixed(2) : 'none';
     if (metric === 'strength') return fmtNumber(value);
     if (value === Number.POSITIVE_INFINITY) return 'unlimited';
+    if (metric === 'value') return tokens(value * DATA.benchmarkRequestTokens);
     return fmtInt(value);
   }
 

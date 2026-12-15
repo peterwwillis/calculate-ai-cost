@@ -41,6 +41,17 @@ class TokenDisplayTests(unittest.TestCase):
         self.assertIn("capacity: 'tokens per month'", self.source)
         self.assertNotIn("value: 'requests per $1'", self.source)
 
+    def test_value_metric_is_multiplied_by_the_request_profile(self):
+        """A 'tokens per $1' card whose number is raw requests was the
+        half-fix this rule exists for: value and capacity are request
+        counts, so every display of them multiplies by the profile."""
+        count = self.source.count("* DATA.benchmarkRequestTokens")
+        self.assertGreaterEqual(count, 3,
+            f"expected the value metric converted in metricsHtml, fmtMetric "
+            f"and bareMetric; found {count}")
+        self.assertIn(
+            "tokens(row.value * DATA.benchmarkRequestTokens)", self.source)
+
 
 if __name__ == "__main__":
     unittest.main()
