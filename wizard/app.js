@@ -8,6 +8,24 @@
   'use strict';
 
   var DATA = window.WIZARD_DATA;
+  /* Convert every capacity in the payload from benchmark requests to tokens
+     ONCE, here. The payload stores requests (the comparable unit); every
+     display below wants tokens. Doing it at load means no display site can
+     forget the 61k-token profile - the bug this replaces was three display
+     sites each needing their own multiply and two of them missing it. */
+  (function () {
+    var perRequest = DATA.benchmarkRequestTokens;
+    DATA.plans.forEach(function (plan) {
+      if (plan.capacity !== null && plan.capacity !== undefined) {
+        plan.capacity = plan.capacity * perRequest;
+      }
+      plan.models.forEach(function (model) {
+        if (model.capacity !== null && model.capacity !== undefined) {
+          model.capacity = model.capacity * perRequest;
+        }
+      });
+    });
+  })();
   var TIER_RANK = { frontier: 4, strong: 3, capable: 2, budget: 1, unranked: 0 };
   var TIER_LABEL = {
     frontier: 'Frontier', strong: 'Strong', capable: 'Capable',
@@ -40,11 +58,11 @@
     { value: 'strong', label: 'Strong tier' },
     { value: 'frontier', label: 'Frontier tier' }
   ];
-  /* Capacity filters work on the payload's benchmark-request figure; the
-     labels name the unit so the filter and the display cannot disagree. */
+  /* Capacity filters compare against the token figure the page displays:
+     1k benchmark requests is 61M tokens. */
   var CAPACITIES = [
-    { value: null, label: 'Any' }, { value: 1000, label: '\u2265 1k req' },
-    { value: 5000, label: '\u2265 5k req' }, { value: 20000, label: '\u2265 20k req' }
+    { value: null, label: 'Any' }, { value: 1000 * 61000, label: '\u2265 60M' },
+    { value: 5000 * 61000, label: '\u2265 300M' }, { value: 20000 * 61000, label: '\u2265 1.2B' }
   ];
   var SORTS = [
     { value: 'overall', label: 'Best overall (value \u00d7 strength)', metric: 'overall' },
@@ -510,6 +528,7 @@
     row.tier = topTier ? topTier.tier : plan.tier;
 
     if (row.capacity !== null) {
+      // capacity is already tokens here, so value is tokens per $1 directly
       row.value = plan.cost > 0 ? row.capacity / plan.cost : Number.POSITIVE_INFINITY;
     }
     return row;
@@ -668,7 +687,7 @@
     } else {
       metrics.push({
         value: row.value === null || !isFinite(row.value) ? '\u2014'
-          : tokens(row.value * DATA.benchmarkRequestTokens),
+          : tokens(row.value),
         label: 'tokens per $1'
       });
     }
@@ -702,7 +721,7 @@
         : ', ' + tokens(row.capacity) + ' a month');
     }
     if (metric === 'capacity') return tokens(value);
-    if (metric === 'value') return tokens(value * DATA.benchmarkRequestTokens);
+    if (metric === 'value') return tokens(value);
     return fmtInt(value) + ' ' + METRIC_LABEL[metric];
   }
 
@@ -714,18 +733,19 @@
     if (metric === 'overall') return isFinite(value) ? value.toFixed(2) : 'none';
     if (metric === 'strength') return fmtNumber(value);
     if (value === Number.POSITIVE_INFINITY) return 'unlimited';
-    if (metric === 'value') return tokens(value * DATA.benchmarkRequestTokens);
+    if (metric === 'value') return tokens(value);
     return fmtInt(value);
   }
 
   /* A pair of capacity figures, used when price or a free tier decided. */
   function capacityPhrase(winner, loser) {
-    var mine = winner.capacity === null ? null : fmtInt(winner.capacity);
-    var theirs = loser.capacity === null ? null : fmtInt(loser.capacity);
+    var mine = winner.capacity === null ? null : tokens(winner.capacity);
+    var theirs = loser.capacity === null ? null : tokens(loser.capacity);
     if (mine === null && theirs === null) return 'no published capacity either way';
     if (mine === null) return 'no published capacity';
-    if (theirs === null) return mine + ' against no published capacity';
-    return mine + ' against ' + theirs + ' tokens a month';
+    if (theirs === null) return mine + ' tokens against no published capacity';
+    return mine + ' tokens against ' + theirs + ' tokens a month';
+
   }
 
   function metricGetter(metric) {
@@ -985,7 +1005,7 @@
           ? ' and ' + (state.excluded.length - names.length) + ' more' : ''));
     }
     if (state.minCapacity !== null) {
-      parts.push('\u2265 ' + fmtInt(state.minCapacity) + ' benchmark requests a month');
+      parts.push('\u2265 ' + tokens(state.minCapacity) + ' tokens a month');
     }
     parts.push('ranked by ' + sortOption().label.toLowerCase());
     return parts.join(' \u00b7 ');

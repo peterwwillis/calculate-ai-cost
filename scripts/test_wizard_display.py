@@ -41,16 +41,21 @@ class TokenDisplayTests(unittest.TestCase):
         self.assertIn("capacity: 'tokens per month'", self.source)
         self.assertNotIn("value: 'requests per $1'", self.source)
 
-    def test_value_metric_is_multiplied_by_the_request_profile(self):
-        """A 'tokens per $1' card whose number is raw requests was the
-        half-fix this rule exists for: value and capacity are request
-        counts, so every display of them multiplies by the profile."""
-        count = self.source.count("* DATA.benchmarkRequestTokens")
-        self.assertGreaterEqual(count, 3,
-            f"expected the value metric converted in metricsHtml, fmtMetric "
-            f"and bareMetric; found {count}")
-        self.assertIn(
-            "tokens(row.value * DATA.benchmarkRequestTokens)", self.source)
+    def test_capacities_are_converted_once_at_load(self):
+        """The half-fix this rule exists for: display sites formatting raw
+        request counts. The payload's capacities must be multiplied by the
+        request profile in one place, before any display touches them."""
+        self.assertIn("plan.capacity = plan.capacity * perRequest", self.source,
+                      "plan capacities must be converted at load")
+        self.assertIn("model.capacity = model.capacity * perRequest", self.source,
+                      "model capacities must be converted at load")
+
+    def test_no_display_formats_a_raw_capacity_with_fmtint(self):
+        """fmtInt on a capacity means an unconverted request count would
+        print as 93,985 instead of 5.7B."""
+        self.assertNotIn("fmtInt(winner.capacity)", self.source)
+        self.assertNotIn("fmtInt(loser.capacity)", self.source)
+        self.assertNotIn("fmtInt(row.capacity)", self.source)
 
 
 if __name__ == "__main__":
