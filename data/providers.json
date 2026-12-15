@@ -5,7 +5,7 @@
       "id": "github-copilot",
       "label": "GitHub Copilot",
       "source": "https://github.com/features/copilot/plans",
-      "retrieved": "2026-10-28"
+      "retrieved": "2026-12-15"
     },
     {
       "id": "openai",
@@ -14,7 +14,7 @@
         "ChatGPT"
       ],
       "source": "https://developers.openai.com/codex/pricing",
-      "retrieved": "2026-10-28"
+      "retrieved": "2026-12-15"
     },
     {
       "id": "anthropic",
@@ -23,7 +23,7 @@
         "Claude"
       ],
       "source": "https://claude.com/pricing",
-      "retrieved": "2026-10-28"
+      "retrieved": "2026-12-15"
     },
     {
       "id": "minimax",
@@ -41,19 +41,19 @@
       "id": "kimi",
       "label": "Kimi",
       "source": "https://www.kimi.ai/help/membership/membership-pricing",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-15"
     },
     {
       "id": "alibaba",
       "label": "Alibaba Cloud",
       "source": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
-      "retrieved": "2026-10-28"
+      "retrieved": "2026-12-15"
     },
     {
       "id": "zai",
       "label": "Z.ai",
       "source": "https://docs.z.ai/devpack/overview",
-      "retrieved": "2026-12-14"
+      "retrieved": "2026-12-15"
     },
     {
       "id": "regolo",
@@ -65,7 +65,7 @@
       "id": "stepfun",
       "label": "StepFun",
       "source": "https://platform.stepfun.ai/docs/en/step-plan/overview",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-15"
     },
     {
       "id": "baidu",
@@ -95,7 +95,7 @@
       "id": "featherless",
       "label": "Featherless",
       "source": "https://featherless.ai/docs/plans",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-15"
     },
     {
       "id": "devpass",
@@ -128,7 +128,7 @@
       "id": "synthetic",
       "label": "Synthetic",
       "source": "https://synthetic.new/pricing",
-      "retrieved": "2026-10-24"
+      "retrieved": "2026-12-15"
     },
     {
       "id": "charm",

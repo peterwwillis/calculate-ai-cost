@@ -69,11 +69,6 @@ GLM-5.3,8,Subscription,Synthetic Standard (GLM-5.3),30.00,0.007382,
 GLM-5.3,9,Subscription,Synthetic Go (GLM-5.3),9.00,0.007383,
 Hy4,1,Subscription,OpenCode Go (Hy4),10.00,0.000738,yes
 Hy4,2,API,Tencent: Hy4,,0.006075,
-GPT-5.4-mini,1,Subscription,"ChatGPT Pro $200 (GPT-5.4-mini, 20x)",200.00,0.004735,yes
-GPT-5.4-mini,2,API,OpenAI: GPT-5.4 Mini (batch),,0.007538,
-GPT-5.4-mini,3,Subscription,"ChatGPT Pro $100 (GPT-5.4-mini, 5x)",100.00,0.009470,
-GPT-5.4-mini,4,Subscription,ChatGPT Plus (GPT-5.4-mini),20.00,0.009470,
-GPT-5.4-mini,5,API,OpenAI: GPT-5.4 Mini,,0.015075,
 GPT-6.1 Terra,1,Subscription,ChatGPT Pro ($100) (GPT-6.1 Terra),100.00,,yes
 GPT-6.1 Terra,2,Subscription,ChatGPT Pro ($200) (GPT-6.1 Terra),200.00,,
 GPT-6.1 Terra,3,API,OpenAI: GPT-6.1 Terra (batch),,0.008275,
@@ -93,6 +88,13 @@ GPT-6.1 Sol,2,Subscription,ChatGPT Pro ($200) (GPT-6.1 Sol),200.00,,
 GPT-6.1 Sol,3,API,OpenAI: GPT-6.1 Sol (batch),,0.016550,
 GPT-6.1 Sol,4,API,OpenAI: GPT-6.1 Sol,,0.033100,
 GPT-6.1 Sol,5,Subscription,ChatGPT Plus (GPT-6.1 Sol),20.00,0.037879,
+GPT-6.2 Sol,1,Subscription,ChatGPT Pro ($100) (GPT-6.2 Sol),100.00,,yes
+GPT-6.2 Sol,2,Subscription,ChatGPT Pro ($200) (GPT-6.2 Sol),200.00,,
+GPT-6.2 Sol,3,API,OpenAI: GPT-6.2 Sol (batch),,0.016550,
+GPT-6.2 Sol,4,API,OpenAI: GPT-6.2 Sol Pro (batch),,0.016550,
+GPT-6.2 Sol,5,API,OpenAI: GPT-6.2 Sol,,0.033100,
+GPT-6.2 Sol,6,API,OpenAI: GPT-6.2 Sol Pro,,0.033100,
+GPT-6.2 Sol,7,Subscription,ChatGPT Plus (GPT-6.2 Sol),20.00,0.033445,
 Step 5,1,Subscription,OpenCode Go (Step 5),10.00,0.001176,yes
 Step 5,2,API,StepFun: Step 5,,0.016800,
 GPT-6 Sol,1,Subscription,ChatGPT Pro ($100) (GPT-6 Sol),100.00,,yes
@@ -102,11 +104,6 @@ GPT-6 Sol,4,Subscription,ChatGPT Plus (GPT-6 Sol),20.00,0.037879,
 GPT-6 Sol,5,API,OpenAI: GPT-6 Sol,,0.038200,
 Qwen4 Max,1,Subscription,OpenCode Go (Qwen4 Max),10.00,0.004320,yes
 Qwen4 Max,2,API,Qwen: Qwen4 Max,,0.020734,
-GPT-5.4,1,Subscription,"ChatGPT Pro $200 (GPT-5.4, 20x)",200.00,0.014205,yes
-GPT-5.4,2,API,OpenAI: GPT-5.4 (batch),,0.025125,
-GPT-5.4,3,Subscription,"ChatGPT Pro $100 (GPT-5.4, 5x)",100.00,0.028409,
-GPT-5.4,4,Subscription,ChatGPT Plus (GPT-5.4),20.00,0.028409,
-GPT-5.4,5,API,OpenAI: GPT-5.4,,0.050250,
 Kimi K3,1,Subscription,OpenCode Go (Kimi K3),10.00,0.020408,yes
 Kimi K3,2,Subscription,Synthetic Big (Kimi-K3),90.00,0.025438,
 Kimi K3,3,Subscription,Synthetic Standard (Kimi-K3),30.00,0.025445,
@@ -121,11 +118,18 @@ Gemini 4 Argon,3,API,Google: Gemini 4 Argon,,0.066200,
 Grok 4.7,1,Subscription,OpenCode Go (Grok 4.7),10.00,0.011834,yes
 Grok 4.7,2,API,SpaceXSI: Grok 4.7 (batch),,0.039600,
 Grok 4.7,3,API,SpaceXSI: Grok 4.7,,0.049500,
-GPT-5.5,1,Subscription,"ChatGPT Pro $200 (GPT-5.5, 20x)",200.00,0.018939,yes
-GPT-5.5,2,Subscription,"ChatGPT Pro $100 (GPT-5.5, 5x)",100.00,0.037879,
-GPT-5.5,3,Subscription,ChatGPT Plus (GPT-5.5),20.00,0.037879,
-GPT-5.5,4,API,OpenAI: GPT-5.5 (batch),,0.050250,
-GPT-5.5,5,API,OpenAI: GPT-5.5,,0.100500,
+GPT-6.2 Astra,1,Subscription,ChatGPT Pro ($100) (GPT-6.2 Astra),100.00,,yes
+GPT-6.2 Astra,2,Subscription,ChatGPT Pro ($200) (GPT-6.2 Astra),200.00,,
+GPT-6.2 Astra,3,API,OpenAI: GPT-6.2 Astra (batch),,0.066200,
+GPT-6.2 Astra,4,API,OpenAI: GPT-6.2 Astra Pro (batch),,0.066200,
+GPT-6.2 Astra,5,Subscription,ChatGPT Plus (GPT-6.2 Astra),20.00,0.094787,
+GPT-6.2 Astra,6,API,OpenAI: GPT-6.2 Astra,,0.132400,
+GPT-6.2 Astra,7,API,OpenAI: GPT-6.2 Astra Pro,,0.132400,
+GPT-6.3 Astra,1,Subscription,ChatGPT Pro ($100) (GPT-6.3 Astra),100.00,,yes
+GPT-6.3 Astra,2,Subscription,ChatGPT Pro ($200) (GPT-6.3 Astra),200.00,,
+GPT-6.3 Astra,3,Subscription,ChatGPT Plus (GPT-6.3 Astra),20.00,0.031596,
+GPT-6.3 Astra,4,API,OpenAI: GPT-6.3 Astra (batch),,0.066200,
+GPT-6.3 Astra,5,API,OpenAI: GPT-6.3 Astra,,0.132400,
 GPT-6 Astra,1,Subscription,ChatGPT Pro ($100) (GPT-6 Astra),100.00,,yes
 GPT-6 Astra,2,Subscription,ChatGPT Pro ($200) (GPT-6 Astra),200.00,,
 GPT-6 Astra,3,API,OpenAI: GPT-6 Astra (batch),,0.095500,

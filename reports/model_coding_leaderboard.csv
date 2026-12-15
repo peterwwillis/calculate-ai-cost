@@ -10,11 +10,11 @@ Rank,Model,Tier,Coding Index,SWE-bench Verified (%),Terminal-Bench 4 (%),Evidenc
 9,GLM-5.1,strong,63.5,76.4,,A,4.40,0.60,BytePlus Lite; BytePlus Pro,Vibe Coding Index #33; SWE-bench Vals 76.4
 10,GLM-5.2,capable,59.7,82.8,,A,4.40,0.86,"Regolo Core (shared plan capacity 7,213/mo); BytePlus Lite; BytePlus Pro; Ollama Cloud Pro",Vibe Coding Index #43; SWE-bench Vals 82.8
 11,GLM-5.3,frontier,65.7,95.4,,A,4.40,0.36,"Z.ai Lite (2,543/mo); Regolo Core (shared plan capacity 7,213/mo); Ollama Cloud Pro; OpenCode Go (13,200/mo); Synthetic Go (1,219/mo); Synthetic Standard (4,064/mo); Charm Hyper Shred Diet (shared plan capacity 985/mo); Charm Hyper Shred Classic (shared plan capacity 1,368/mo); Charm Hyper Shred Energy (shared plan capacity 2,189/mo)",Vibe Coding Index #29; SWE-bench Vals 95.4
-12,GLM-5.3-Flash,strong,54.0,92.0,37.4,A,0.50,0.02,"Ollama Cloud Pro; OpenCode Go (31,600/mo); Synthetic Go (5,001/mo); Synthetic Standard (16,671/mo); Charm Hyper Shred Diet (shared plan capacity 985/mo); Charm Hyper Shred Classic (shared plan capacity 1,368/mo); Charm Hyper Shred Energy (shared plan capacity 2,189/mo)",Vibe Coding Index #63; SWE-bench Vals 92.0; $0.02 per solved task
-13,GLM-5.4,strong,64.3,,,A,,,"Ollama Cloud Pro; OpenCode Go (990/mo); Charm Hyper Shred Diet (shared plan capacity 985/mo); Charm Hyper Shred Classic (shared plan capacity 1,368/mo); Charm Hyper Shred Energy (shared plan capacity 2,189/mo)",Vibe Coding Index #31 (Dec 2026); On Charm Hyper Shred tiers (live /v1/models probe 2026-12-13)
-14,GPT-5.4,capable,61.9,,,A,15.00,,ChatGPT Plus (704/mo),Vibe Coding Index #37
-15,GPT-5.4-mini,budget,32.1,,,A,4.50,,"ChatGPT Plus (2,112/mo)",Vibe Coding Index #95
-16,GPT-5.5,strong,66.9,,,A,30.00,,ChatGPT Plus (528/mo),Vibe Coding Index #25
+12,GLM-5.3-Flash,strong,54.0,92.0,37.4,A,0.50,0.02,"Z.ai Lite (shared plan capacity 2,543/mo); Ollama Cloud Pro; OpenCode Go (31,600/mo); Synthetic Go (5,001/mo); Synthetic Standard (16,671/mo); Charm Hyper Shred Diet (shared plan capacity 985/mo); Charm Hyper Shred Classic (shared plan capacity 1,368/mo); Charm Hyper Shred Energy (shared plan capacity 2,189/mo)",Vibe Coding Index #63; SWE-bench Vals 92.0; $0.02 per solved task
+13,GLM-5.4,strong,64.3,,,A,,,"Z.ai Lite (shared plan capacity 2,543/mo); Ollama Cloud Pro; OpenCode Go (990/mo); Charm Hyper Shred Diet (shared plan capacity 985/mo); Charm Hyper Shred Classic (shared plan capacity 1,368/mo); Charm Hyper Shred Energy (shared plan capacity 2,189/mo)",Vibe Coding Index #31 (Dec 2026); On Charm Hyper Shred tiers (live /v1/models probe 2026-12-13)
+14,GPT-5.4,capable,61.9,,,A,15.00,,"ChatGPT Plus (shared plan capacity 12,320/mo)",Vibe Coding Index #37
+15,GPT-5.4-mini,budget,32.1,,,A,4.50,,"ChatGPT Plus (shared plan capacity 12,320/mo)",Vibe Coding Index #95
+16,GPT-5.5,strong,66.9,,,A,30.00,,"ChatGPT Plus (shared plan capacity 12,320/mo)",Vibe Coding Index #25
 17,GPT-5.6 Luna,strong,48.6,93.0,11.6,A,1.20,0.04,"OpenCode Go (10,250/mo)",Vibe Coding Index #77; SWE-bench Vals 93.0; $0.04 per solved task; Older generation; still a capable budget coder
 18,GPT-6 Astra,frontier,81.0,,59.6,A,50.00,,ChatGPT Plus (176/mo),Vibe Coding Index #8; Astra family leads Terminal-Bench at the 6.3 build (68.2% Codex max)
 19,GPT-6 Luna,capable,51.1,,,A,0.50,,"ChatGPT Go; OpenCode Go (21,150/mo)",Vibe Coding Index #70; ChatGPT Go model
@@ -22,7 +22,7 @@ Rank,Model,Tier,Coding Index,SWE-bench Verified (%),Terminal-Bench 4 (%),Evidenc
 21,GPT-6.1 Sol,frontier,76.6,,55.0,A,10.00,,ChatGPT Plus (528/mo),Vibe Coding Index #12
 22,GPT-6.1 Terra,frontier,74.3,,49.5,A,5.00,,"ChatGPT Plus (1,232/mo)",Vibe Coding Index #16
 23,Hy4,capable,60.7,,,A,1.25,,"Ollama Cloud Pro; OpenCode Go (13,550/mo)",Vibe Coding Index #42; Tencent Hunyuan successor to Hy3; on Ollama Cloud (pricing page 2026-12-13)
-24,Kimi K2.5,capable,55.5,70.0,,A,,0.24,BytePlus Lite; BytePlus Pro,Vibe Coding Index #59; SWE-bench Vals 70.0; BytePlus ModelArk lineup
+24,Kimi K2.5,capable,55.5,70.0,,A,,0.24,Alibaba Cloud Studio Pro; BytePlus Lite; BytePlus Pro,Vibe Coding Index #59; SWE-bench Vals 70.0; BytePlus ModelArk lineup
 25,Kimi K2.6,strong,63.4,76.2,,A,,0.35,Ollama Cloud Pro,Vibe Coding Index #34; SWE-bench Vals 76.2
 26,Kimi K2.7 Code,capable,56.5,78.2,,A,,0.35,Ollama Cloud Pro,Vibe Coding Index #54; SWE-bench Vals 78.2
 27,Kimi K3,strong,58.2,93.3,17.2,A,15.00,0.81,"Kimi Moderato (shared plan capacity 10,560/mo); Ollama Cloud Pro; OpenCode Go (490/mo); Synthetic Go (353/mo); Synthetic Standard (1,179/mo); Charm Hyper Shred Diet (shared plan capacity 985/mo); Charm Hyper Shred Classic (shared plan capacity 1,368/mo); Charm Hyper Shred Energy (shared plan capacity 2,189/mo)",Vibe Coding Index #48; SWE-bench Vals 93.3; weak Terminal-Bench 4 (17.2%); Retiring from Kimi Code on 2026-12-18; mid-tier agentic
@@ -32,16 +32,16 @@ Rank,Model,Tier,Coding Index,SWE-bench Verified (%),Terminal-Bench 4 (%),Evidenc
 31,MiniMax M2.7,capable,55.6,73.8,,A,1.80,0.64,MiniMax Plus; MiniMax Max,Vibe Coding Index #58; SWE-bench Vals 73.8
 32,MiniMax M3,capable,29.3,75.0,,A,,0.56,"MiniMax Plus; MiniMax Max; Ollama Cloud Pro; OpenCode Go (16,050/mo); Charm Hyper Shred Diet (shared plan capacity 985/mo); Charm Hyper Shred Classic (shared plan capacity 1,368/mo); Charm Hyper Shred Energy (shared plan capacity 2,189/mo)",Vibe Coding Index #96; SWE-bench Vals 75.0; vendor SWE-bench Verified 80.5 + SWE-bench Pro 59.0 (Claude Code harness); Vendor scores higher than independent Vals run
 33,MiniMax M3.1 Flash,capable,50.9,,,A,0.60,,"Ollama Cloud Pro; OpenCode Go (19,400/mo)",Vibe Coding Index #72; On Ollama Cloud and MiniMax catalogs
-34,Qwen3.8 Max,strong,64.1,85.6,,A,6.00,,"OpenCode Go (810/mo); Charm Hyper Shred Diet (shared plan capacity 985/mo); Charm Hyper Shred Classic (shared plan capacity 1,368/mo); Charm Hyper Shred Energy (shared plan capacity 2,189/mo)",Vibe Coding Index #32 (0902 build); SWE-bench Vals 85.6
-35,Qwen3.8-27B,strong,72.2,86.0,,A,2.55,1.26,"Regolo Core (shared plan capacity 7,213/mo); Synthetic Go (1,923/mo); Synthetic Standard (6,412/mo); Charm Hyper Shred Diet (shared plan capacity 985/mo); Charm Hyper Shred Classic (shared plan capacity 1,368/mo); Charm Hyper Shred Energy (shared plan capacity 2,189/mo)",Vibe Coding Index #18; SWE-bench Vals 86.0; Strongest open-weight Qwen on the boards
-36,Copilot Fusion,frontier,,,71.2,B,,,"GitHub Copilot Pro+ (shared plan capacity 1,741/mo)",Terminal-Bench 4.1 #1 at 71.2% (agent harness); AA Coding Agent Index #1 at ~1/3 the cost per task of Claude Code + Opus 5.5; Router not a model; Max effort requires Copilot Pro+ or above
-37,GLM-4.7-Flash,budget,,59.2,,B,0.50,,"Synthetic Go (35,985/mo); Synthetic Standard (119,952/mo)",Maker SWE-bench Verified 59.2 (model card Jan 2026); 30B-A3B lightweight; older generation; capacity filler only
-38,gpt-oss-120b,budget,,62.4,,B,,0.55,"Regolo Core (shared plan capacity 7,213/mo); Ollama Cloud Pro; Synthetic Go (35,985/mo); Synthetic Standard (119,952/mo); Charm Hyper Shred Diet (shared plan capacity 985/mo); Charm Hyper Shred Classic (shared plan capacity 1,368/mo); Charm Hyper Shred Energy (shared plan capacity 2,189/mo)",Maker SWE-bench Verified 62.4 (high reasoning; model card corroborated); Open weights since Aug 2025; budget tier
-39,GPT-6.1 Luna,unranked,,,,C,,,"ChatGPT Plus (12,320/mo)",Lineage estimate from GPT-6 Luna (index 51.1) plus one generation; No index row published; ChatGPT Plus cheap tier
-40,Nemotron 3 Super,unranked,,,,C,,,Ollama Cloud Pro,Lineage estimate below Nemotron 3 Ultra (index 45.0; SWE-bench Vals 69.0); Same estimate as the NVFP4 listing; on Ollama Cloud
-41,NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4,unranked,,,,C,,,"Synthetic Go (4,759/mo); Synthetic Standard (15,864/mo)",Lineage estimate below Nemotron 3 Ultra (index 45.0; SWE-bench Vals 69.0); NVFP4 quantized; no direct coding benchmark found
-42,Qwen3.7 Plus,unranked,,,,C,,,"OpenCode Go (21,550/mo)",Lineage estimate from Qwen3.6 Plus (index 59.0); Single FrontierCode result; value not published
-43,Alibaba Cloud Studio Pro (lineup not itemized),unranked,,,,D,,,Alibaba Cloud Studio Pro,"Model-invocation quota (6,000/5h, 45,000/week, 90,000/month); the lineup is not published in the calculator sources, so it stays unscored"
+34,Qwen3.6 Plus,capable,59.0,73.4,,A,1.95,1.19,Alibaba Cloud Studio Pro,Vibe Coding Index #45; SWE-bench Vals 73.4
+35,Qwen3.8 Max,strong,64.1,85.6,,A,6.00,,"OpenCode Go (810/mo); Charm Hyper Shred Diet (shared plan capacity 985/mo); Charm Hyper Shred Classic (shared plan capacity 1,368/mo); Charm Hyper Shred Energy (shared plan capacity 2,189/mo)",Vibe Coding Index #32 (0902 build); SWE-bench Vals 85.6
+36,Qwen3.8-27B,strong,72.2,86.0,,A,2.55,1.26,"Regolo Core (shared plan capacity 7,213/mo); Synthetic Go (1,923/mo); Synthetic Standard (6,412/mo); Charm Hyper Shred Diet (shared plan capacity 985/mo); Charm Hyper Shred Classic (shared plan capacity 1,368/mo); Charm Hyper Shred Energy (shared plan capacity 2,189/mo)",Vibe Coding Index #18; SWE-bench Vals 86.0; Strongest open-weight Qwen on the boards
+37,Copilot Fusion,frontier,,,71.2,B,,,"GitHub Copilot Pro+ (shared plan capacity 1,741/mo)",Terminal-Bench 4.1 #1 at 71.2% (agent harness); AA Coding Agent Index #1 at ~1/3 the cost per task of Claude Code + Opus 5.5; Router not a model; Max effort requires Copilot Pro+ or above
+38,GLM-4.7-Flash,budget,,59.2,,B,0.50,,"Synthetic Go (35,985/mo); Synthetic Standard (119,952/mo)",Maker SWE-bench Verified 59.2 (model card Jan 2026); 30B-A3B lightweight; older generation; capacity filler only
+39,gpt-oss-120b,budget,,62.4,,B,,0.55,"Regolo Core (shared plan capacity 7,213/mo); Ollama Cloud Pro; Synthetic Go (35,985/mo); Synthetic Standard (119,952/mo); Charm Hyper Shred Diet (shared plan capacity 985/mo); Charm Hyper Shred Classic (shared plan capacity 1,368/mo); Charm Hyper Shred Energy (shared plan capacity 2,189/mo)",Maker SWE-bench Verified 62.4 (high reasoning; model card corroborated); Open weights since Aug 2025; budget tier
+40,GPT-6.1 Luna,unranked,,,,C,,,"ChatGPT Plus (12,320/mo)",Lineage estimate from GPT-6 Luna (index 51.1) plus one generation; No index row published; ChatGPT Plus cheap tier
+41,Nemotron 3 Super,unranked,,,,C,,,Ollama Cloud Pro,Lineage estimate below Nemotron 3 Ultra (index 45.0; SWE-bench Vals 69.0); Same estimate as the NVFP4 listing; on Ollama Cloud
+42,NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4,unranked,,,,C,,,"Synthetic Go (4,759/mo); Synthetic Standard (15,864/mo)",Lineage estimate below Nemotron 3 Ultra (index 45.0; SWE-bench Vals 69.0); NVFP4 quantized; no direct coding benchmark found
+43,Qwen3.7 Plus,unranked,,,,C,,,"Alibaba Cloud Studio Pro; OpenCode Go (21,550/mo)",Lineage estimate from Qwen3.6 Plus (index 59.0); Single FrontierCode result; value not published
 44,Apertus 70B,unranked,,,,D,,,"Regolo Core (shared plan capacity 7,213/mo)",No coding benchmark found; On Regolo token plans
 45,Baidu Comate Personal Flagship (lineup not itemized),unranked,,,,D,,,Baidu Comate Personal Flagship,Agent-credit plan (CNY 199 monthly); lineup not itemized in calculator sources
 46,Baidu Comate Personal Professional (lineup not itemized),unranked,,,,D,,,Baidu Comate Personal Professional,Agent-credit plan (CNY 55 monthly); lineup not itemized in calculator sources
@@ -54,27 +54,30 @@ Rank,Model,Tier,Coding Index,SWE-bench Verified (%),Terminal-Bench 4 (%),Evidenc
 53,Gemini 4 Argon,unranked,,,,D,,,OpenCode Go (710/mo),No coding benchmark found; On OpenCode Go (console 2026-12-14); benchmark evidence not yet collected
 54,GitHub Copilot Free (lineup not itemized),unranked,,,,D,,,GitHub Copilot Free,"Free tier: 50 chat/agent requests plus 2,000 completions per month"
 55,GitHub Copilot Pro (lineup not itemized),unranked,,,,D,,,GitHub Copilot Pro,Copilot multi-model lineup not itemized in calculator sources; $15 monthly credits
-56,GPT-OSS 20B,unranked,,,,D,,,"Regolo Core (shared plan capacity 7,213/mo)",No coding benchmark found; On Regolo token plans
-57,Grok 4.7,unranked,,,,D,,,OpenCode Go (845/mo),No coding benchmark found; On OpenCode Go (console 2026-12-14); replaces Grok 4.5 which the plan dropped
-58,Hy4 flash,unranked,,,,D,,,"OpenCode Go (303,500/mo)",No coding benchmark found; On OpenCode Go (console 2026-12-14); cheap Hy4 tier - benchmark evidence not yet collected
-59,Llama 3.1 70B,unranked,,,,D,,,Awan LLM Lite; Awan LLM Core; Awan LLM Plus; Awan LLM Pro,"No coding benchmark in the Dec 2026 index; Awan LLM ""large models"" pool; pre-agentic-generation model"
-60,Llama 3.1 8B,unranked,,,,D,,,Awan LLM Lite; Awan LLM Core; Awan LLM Plus; Awan LLM Pro,"No coding benchmark in the Dec 2026 index; Awan LLM ""small models"" pool"
-61,LongCat 2.5,unranked,,,,D,,,"OpenCode Go (57,000/mo)",No coding benchmark found; On OpenCode Go (console 2026-12-14); no OpenRouter price entry either
-62,MiniMax M4,unranked,,,,D,,,"OpenCode Go (3,950/mo)",No coding benchmark found; On OpenCode Go (console 2026-12-14); benchmark evidence not yet collected
-63,Mistral Small 4 119B,unranked,,,,D,,,"Regolo Core (shared plan capacity 7,213/mo)",No coding benchmark found; On Regolo token plans
-64,Muse Spark 1.2 Contributor,unranked,,,,D,,,"OpenCode Go (226,500/mo)",No coding benchmark found; On OpenCode Go (console 2026-12-14); trains on request data; limited regions
-65,Muse Spark 1.3 Contributor,unranked,,,,D,,,"OpenCode Go (226,500/mo)",No coding benchmark found; On OpenCode Go (console 2026-12-14); trains on request data; limited regions
-66,Neuralwatt Basic (lineup not itemized),unranked,,,,D,,,Neuralwatt Basic,Energy-allowance plan (2.35 kWh); lineup not itemized in calculator sources
-67,Neuralwatt Standard (lineup not itemized),unranked,,,,D,,,Neuralwatt Standard,"Energy-allowance plan (6.25 kWh) with access to all models; billing is per kWh of GPU work, so no fixed model lineup or request denominator exists"
-68,OpenRouter Free ($10+ credits) (lineup not itemized),unranked,,,,D,,,OpenRouter Free ($10+ credits),Free model variants; requires at least $10 lifetime credits
-69,OpenRouter Free (lineup not itemized),unranked,,,,D,,,OpenRouter Free,"Free tier: 50 free-model requests/day (1,000/day with $10 lifetime credits); free-model variants only"
-70,Qwen3.5 122B,unranked,,,,D,,,"Regolo Core (shared plan capacity 7,213/mo)",No coding benchmark found; On Regolo token plans
-71,Qwen3.5 9B,unranked,,,,D,,,"Regolo Core (shared plan capacity 7,213/mo)",No coding benchmark found; On Regolo token plans
-72,Qwen3.8 Flash,unranked,,,,D,,,"OpenCode Go (27,000/mo)",No coding benchmark found; On OpenCode Go (console 2026-12-14); cheap tier - benchmark evidence not yet collected
-73,Qwen4 Max,unranked,,,,D,,,"OpenCode Go (2,315/mo)",No coding benchmark found; On OpenCode Go (console 2026-12-14); benchmark evidence not yet collected
-74,routing.run Basic (lineup not itemized),unranked,,,,D,,,routing.run Basic,$10 routing credit at live provider prices; lineup not itemized in calculator sources
-75,Seed-Code,unranked,,,,D,,,BytePlus Lite; BytePlus Pro,No coding benchmark found; BytePlus ModelArk lineup
-76,Standard Compute Economy (lineup not itemized),unranked,,,,D,,,Standard Compute Economy,"User finding 2026-12-13: Standard Compute effectively charges API list prices - the monthly budget is metered at provider rates with no subscription discount, so it is a pay-as-you-go wallet rather than a discounted coding plan. Unscored for that reason, not for missing model data"
-77,Step 3.7 Flash,unranked,,,,D,,,"StepFun Flash Mini (shared plan capacity 1,421/mo); StepFun Flash Plus (shared plan capacity 5,686/mo); StepFun Flash Pro (shared plan capacity 28,429/mo)",No independent coding benchmark found; StepFun multimodal reasoning model
-78,Step 5,unranked,,,,D,,,"StepFun Flash Mini (shared plan capacity 1,421/mo); StepFun Flash Plus (shared plan capacity 5,686/mo); StepFun Flash Pro (shared plan capacity 28,429/mo); OpenCode Go (8,500/mo)",No independent coding benchmark found; StepFun flagship agentic model (step-5; 1M context; vendor lists coding)
-79,Step 5 Preview,unranked,,,,D,,,"StepFun Flash Mini (shared plan capacity 1,421/mo); StepFun Flash Plus (shared plan capacity 5,686/mo); StepFun Flash Pro (shared plan capacity 28,429/mo)",No independent coding benchmark found; StepFun flagship (step-5-preview)
+56,GLM-5,unranked,,,,D,3.20,,Alibaba Cloud Studio Pro,No coding benchmark found; Alibaba Cloud Coding Plan featured model; older GLM generation
+57,GPT-OSS 20B,unranked,,,,D,,,"Regolo Core (shared plan capacity 7,213/mo)",No coding benchmark found; On Regolo token plans
+58,Grok 4.7,unranked,,,,D,,,OpenCode Go (845/mo),No coding benchmark found; On OpenCode Go (console 2026-12-14); replaces Grok 4.5 which the plan dropped
+59,Hy4 flash,unranked,,,,D,,,"OpenCode Go (303,500/mo)",No coding benchmark found; On OpenCode Go (console 2026-12-14); cheap Hy4 tier - benchmark evidence not yet collected
+60,Llama 3.1 70B,unranked,,,,D,,,Awan LLM Lite; Awan LLM Core; Awan LLM Plus; Awan LLM Pro,"No coding benchmark in the Dec 2026 index; Awan LLM ""large models"" pool; pre-agentic-generation model"
+61,Llama 3.1 8B,unranked,,,,D,,,Awan LLM Lite; Awan LLM Core; Awan LLM Plus; Awan LLM Pro,"No coding benchmark in the Dec 2026 index; Awan LLM ""small models"" pool"
+62,LongCat 2.5,unranked,,,,D,,,"OpenCode Go (57,000/mo)",No coding benchmark found; On OpenCode Go (console 2026-12-14); no OpenRouter price entry either
+63,MiniMax M2.5,unranked,,,,D,1.20,,Alibaba Cloud Studio Pro,No coding benchmark found; Alibaba Cloud Coding Plan featured model; two generations behind M3
+64,MiniMax M4,unranked,,,,D,,,"OpenCode Go (3,950/mo)",No coding benchmark found; On OpenCode Go (console 2026-12-14); benchmark evidence not yet collected
+65,Mistral Small 4 119B,unranked,,,,D,,,"Regolo Core (shared plan capacity 7,213/mo)",No coding benchmark found; On Regolo token plans
+66,Muse Spark 1.2 Contributor,unranked,,,,D,,,"OpenCode Go (226,500/mo)",No coding benchmark found; On OpenCode Go (console 2026-12-14); trains on request data; limited regions
+67,Muse Spark 1.3 Contributor,unranked,,,,D,,,"OpenCode Go (226,500/mo)",No coding benchmark found; On OpenCode Go (console 2026-12-14); trains on request data; limited regions
+68,Neuralwatt Basic (lineup not itemized),unranked,,,,D,,,Neuralwatt Basic,Energy-allowance plan (2.35 kWh); lineup not itemized in calculator sources
+69,Neuralwatt Standard (lineup not itemized),unranked,,,,D,,,Neuralwatt Standard,"Energy-allowance plan (6.25 kWh) with access to all models; billing is per kWh of GPU work, so no fixed model lineup or request denominator exists"
+70,OpenRouter Free ($10+ credits) (lineup not itemized),unranked,,,,D,,,OpenRouter Free ($10+ credits),Free model variants; requires at least $10 lifetime credits
+71,OpenRouter Free (lineup not itemized),unranked,,,,D,,,OpenRouter Free,"Free tier: 50 free-model requests/day (1,000/day with $10 lifetime credits); free-model variants only"
+72,Qwen3.5 122B,unranked,,,,D,,,"Regolo Core (shared plan capacity 7,213/mo)",No coding benchmark found; On Regolo token plans
+73,Qwen3.5 9B,unranked,,,,D,,,"Regolo Core (shared plan capacity 7,213/mo)",No coding benchmark found; On Regolo token plans
+74,Qwen3.5 Plus,unranked,,,,D,1.80,,Alibaba Cloud Studio Pro,No coding benchmark found; Alibaba Cloud Coding Plan more-models entry; image understanding
+75,Qwen3.8 Flash,unranked,,,,D,,,"OpenCode Go (27,000/mo)",No coding benchmark found; On OpenCode Go (console 2026-12-14); cheap tier - benchmark evidence not yet collected
+76,Qwen4 Max,unranked,,,,D,,,"OpenCode Go (2,315/mo)",No coding benchmark found; On OpenCode Go (console 2026-12-14); benchmark evidence not yet collected
+77,routing.run Basic (lineup not itemized),unranked,,,,D,,,routing.run Basic,$10 routing credit at live provider prices; lineup not itemized in calculator sources
+78,Seed-Code,unranked,,,,D,,,BytePlus Lite; BytePlus Pro,No coding benchmark found; BytePlus ModelArk lineup
+79,Standard Compute Economy (lineup not itemized),unranked,,,,D,,,Standard Compute Economy,"User finding 2026-12-13: Standard Compute effectively charges API list prices - the monthly budget is metered at provider rates with no subscription discount, so it is a pay-as-you-go wallet rather than a discounted coding plan. Unscored for that reason, not for missing model data"
+80,Step 3.7 Flash,unranked,,,,D,,,"StepFun Flash Mini (shared plan capacity 1,421/mo); StepFun Flash Plus (shared plan capacity 5,686/mo); StepFun Flash Pro (shared plan capacity 28,429/mo)",No independent coding benchmark found; StepFun multimodal reasoning model
+81,Step 5,unranked,,,,D,,,"StepFun Flash Mini (shared plan capacity 1,421/mo); StepFun Flash Plus (shared plan capacity 5,686/mo); StepFun Flash Pro (shared plan capacity 28,429/mo); OpenCode Go (8,500/mo)",No independent coding benchmark found; StepFun flagship agentic model (step-5; 1M context; vendor lists coding)
+82,Step 5 Preview,unranked,,,,D,,,"StepFun Flash Mini (shared plan capacity 1,421/mo); StepFun Flash Plus (shared plan capacity 5,686/mo); StepFun Flash Pro (shared plan capacity 28,429/mo)",No independent coding benchmark found; StepFun flagship (step-5-preview)

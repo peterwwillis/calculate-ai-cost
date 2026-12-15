@@ -18,7 +18,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark found",
-        "notes": "On Regolo token plans"
+        "notes": "On Regolo token plans",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -38,7 +39,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark found",
-        "notes": "On Regolo token plans"
+        "notes": "On Regolo token plans",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -61,7 +63,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #3; official SWE-bench Verified board top-5 (Fable 5.1); Terminal-Bench 4.1 65.8% (Claude Code max)",
-        "notes": "Claude Pro and above"
+        "notes": "Claude Pro and above",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -82,7 +85,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark found",
-        "notes": "On OpenCode Go (console 2026-12-14); small Haiku tier - benchmark evidence not yet collected"
+        "notes": "On OpenCode Go (console 2026-12-14); small Haiku tier - benchmark evidence not yet collected",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -105,7 +109,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #2 (Dec 2026); official SWE-bench Verified board #1 (Kaggle/swebench.com Dec 2026); Terminal-Bench 4.1 65.8% (Claude Code max)",
-        "notes": "Claude Pro and above"
+        "notes": "Claude Pro and above",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -128,7 +133,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #7; official SWE-bench Verified board #2; Terminal-Bench 4.1 63.9% (Claude Code max)",
-        "notes": "Claude Pro and above"
+        "notes": "Claude Pro and above",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -146,7 +152,8 @@
         "cost_per_solved_usd": null,
         "evidence": "B",
         "basis": "Terminal-Bench 4.1 #1 at 71.2% (agent harness); AA Coding Agent Index #1 at ~1/3 the cost per task of Claude Code + Opus 5.5",
-        "notes": "Router not a model; Max effort requires Copilot Pro+ or above"
+        "notes": "Router not a model; Max effort requires Copilot Pro+ or above",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -168,7 +175,8 @@
         "cost_per_solved_usd": 0.01,
         "evidence": "A",
         "basis": "Vibe Coding Index #84; SWE-bench Vals 88.8 (0731 build)",
-        "notes": "Cheapest per solved task of 75 measured models"
+        "notes": "Cheapest per solved task of 75 measured models",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -190,7 +198,8 @@
         "cost_per_solved_usd": 0.1,
         "evidence": "A",
         "basis": "Vibe Coding Index #67; SWE-bench Verified 96.4% (0813 build; independent boards #1 as of Dec 5 2026)",
-        "notes": "SWE-bench elite but low multi-board index (weak Terminal-Bench 4); $0.10 per solved task"
+        "notes": "SWE-bench elite but low multi-board index (weak Terminal-Bench 4); $0.10 per solved task",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -216,7 +225,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #73",
-        "notes": "Base V4.1 Flash build; the 1017 build scores higher"
+        "notes": "Base V4.1 Flash build; the 1017 build scores higher",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -234,7 +244,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark found",
-        "notes": "On OpenCode Go 2026-12-14 as the newer 1214 build; benchmark evidence not yet collected"
+        "notes": "On OpenCode Go 2026-12-14 as the newer 1214 build; benchmark evidence not yet collected",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -259,7 +270,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #35; SWE-bench Pro v2 (Hard) 89.7% #1 of 5; DeepSWE v1.1 74.2-77%",
-        "notes": "Best cheap coder of Dec 2026 (1017 build); OpenCode Go now serves the 1214 build"
+        "notes": "Best cheap coder of Dec 2026 (1017 build); OpenCode Go now serves the 1214 build",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -280,7 +292,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark found",
-        "notes": "On OpenCode Go (console 2026-12-14); benchmark evidence not yet collected"
+        "notes": "On OpenCode Go (console 2026-12-14); benchmark evidence not yet collected",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -302,7 +315,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #99",
-        "notes": "On Regolo token plans"
+        "notes": "On Regolo token plans",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -322,7 +336,8 @@
         "cost_per_solved_usd": 0.29,
         "evidence": "A",
         "basis": "Vibe Coding Index #61; SWE-bench Vals 69.4",
-        "notes": ""
+        "notes": "",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -346,7 +361,33 @@
         "cost_per_solved_usd": null,
         "evidence": "B",
         "basis": "Maker SWE-bench Verified 59.2 (model card Jan 2026)",
-        "notes": "30B-A3B lightweight; older generation; capacity filler only"
+        "notes": "30B-A3B lightweight; older generation; capacity filler only",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "glm-5",
+      "name": "GLM-5",
+      "family": "glm",
+      "family_label": "Z.ai GLM",
+      "aliases": [
+        "glm-5"
+      ],
+      "openrouter_ids": [
+        "z-ai/glm-5"
+      ],
+      "prices_per_million": {
+        "output": 3.2
+      },
+      "benchmark": {
+        "coding_index": null,
+        "swe_verified": null,
+        "terminal_bench": null,
+        "cost_per_solved_usd": null,
+        "evidence": "D",
+        "basis": "No coding benchmark found",
+        "notes": "Alibaba Cloud Coding Plan featured model; older GLM generation",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -368,7 +409,8 @@
         "cost_per_solved_usd": 0.6,
         "evidence": "A",
         "basis": "Vibe Coding Index #33; SWE-bench Vals 76.4",
-        "notes": ""
+        "notes": "",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -392,7 +434,8 @@
         "cost_per_solved_usd": 0.86,
         "evidence": "A",
         "basis": "Vibe Coding Index #43; SWE-bench Vals 82.8",
-        "notes": ""
+        "notes": "",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -418,7 +461,8 @@
         "cost_per_solved_usd": 0.36,
         "evidence": "A",
         "basis": "Vibe Coding Index #29; SWE-bench Vals 95.4",
-        "notes": ""
+        "notes": "",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -443,7 +487,8 @@
         "cost_per_solved_usd": 0.02,
         "evidence": "A",
         "basis": "Vibe Coding Index #63; SWE-bench Vals 92.0; $0.02 per solved task",
-        "notes": ""
+        "notes": "",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -463,7 +508,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #31 (Dec 2026)",
-        "notes": "On Charm Hyper Shred tiers (live /v1/models probe 2026-12-13)"
+        "notes": "On Charm Hyper Shred tiers (live /v1/models probe 2026-12-13)",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -486,7 +532,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #37",
-        "notes": ""
+        "notes": "",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -509,7 +556,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #95",
-        "notes": ""
+        "notes": "",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -532,7 +580,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #25",
-        "notes": ""
+        "notes": "",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -555,7 +604,8 @@
         "cost_per_solved_usd": 0.04,
         "evidence": "A",
         "basis": "Vibe Coding Index #77; SWE-bench Vals 93.0; $0.04 per solved task",
-        "notes": "Older generation; still a capable budget coder"
+        "notes": "Older generation; still a capable budget coder",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -578,7 +628,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #8",
-        "notes": "Astra family leads Terminal-Bench at the 6.3 build (68.2% Codex max)"
+        "notes": "Astra family leads Terminal-Bench at the 6.3 build (68.2% Codex max)",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -601,7 +652,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #70",
-        "notes": "ChatGPT Go model"
+        "notes": "ChatGPT Go model",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -624,7 +676,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #23",
-        "notes": ""
+        "notes": "",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -642,7 +695,8 @@
         "cost_per_solved_usd": null,
         "evidence": "C",
         "basis": "Lineage estimate from GPT-6 Luna (index 51.1) plus one generation",
-        "notes": "No index row published; ChatGPT Plus cheap tier"
+        "notes": "No index row published; ChatGPT Plus cheap tier",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -665,7 +719,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #12",
-        "notes": ""
+        "notes": "",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -688,7 +743,90 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #16",
-        "notes": ""
+        "notes": "",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "gpt-6-2-astra",
+      "name": "GPT-6.2 Astra",
+      "family": "openai",
+      "family_label": "OpenAI GPT",
+      "aliases": [
+        "gpt-6.2-astra"
+      ],
+      "openrouter_ids": [
+        "openai/gpt-6.2-astra",
+        "openai/gpt-6.2-astra-pro",
+        "openai/gpt-6.2-astra:batch",
+        "openai/gpt-6.2-astra-pro:batch"
+      ],
+      "prices_per_million": {
+        "output": 40.0
+      },
+      "benchmark": {
+        "coding_index": null,
+        "swe_verified": null,
+        "terminal_bench": null,
+        "cost_per_solved_usd": null,
+        "evidence": "D",
+        "basis": "No independent coding benchmark found",
+        "notes": "OpenAI Codex frontier agent model; on ChatGPT Plus from 2026-12-15",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "gpt-6-2-sol",
+      "name": "GPT-6.2 Sol",
+      "family": "openai",
+      "family_label": "OpenAI GPT",
+      "aliases": [
+        "gpt-6.2-sol"
+      ],
+      "openrouter_ids": [
+        "openai/gpt-6.2-sol",
+        "openai/gpt-6.2-sol-pro",
+        "openai/gpt-6.2-sol:batch",
+        "openai/gpt-6.2-sol-pro:batch"
+      ],
+      "prices_per_million": {
+        "output": 10.0
+      },
+      "benchmark": {
+        "coding_index": null,
+        "swe_verified": null,
+        "terminal_bench": null,
+        "cost_per_solved_usd": null,
+        "evidence": "D",
+        "basis": "No independent coding benchmark found",
+        "notes": "OpenAI Codex flagship reasoning model; on ChatGPT Plus from 2026-12-15",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "family": "openai",
+      "family_label": "OpenAI GPT",
+      "aliases": [
+        "gpt-6.3-astra"
+      ],
+      "openrouter_ids": [
+        "openai/gpt-6.3-astra",
+        "openai/gpt-6.3-astra:batch"
+      ],
+      "prices_per_million": {
+        "output": 40.0
+      },
+      "benchmark": {
+        "coding_index": null,
+        "swe_verified": null,
+        "terminal_bench": null,
+        "cost_per_solved_usd": null,
+        "evidence": "D",
+        "basis": "No independent coding benchmark found",
+        "notes": "OpenAI Codex newest frontier agent model; rolling out on Plus from 2026-12-15",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -711,7 +849,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark found",
-        "notes": "On Regolo token plans"
+        "notes": "On Regolo token plans",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -734,7 +873,8 @@
         "cost_per_solved_usd": 0.55,
         "evidence": "B",
         "basis": "Maker SWE-bench Verified 62.4 (high reasoning; model card corroborated)",
-        "notes": "Open weights since Aug 2025; budget tier"
+        "notes": "Open weights since Aug 2025; budget tier",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -756,7 +896,8 @@
         "cost_per_solved_usd": 0.62,
         "evidence": "A",
         "basis": "Vibe Coding Index #79; SWE-bench Vals 86.6; Terminal-Bench 2.1 79.3 (older bench version)",
-        "notes": "Mid-tier by Dec 2026 boards despite strong SWE-bench"
+        "notes": "Mid-tier by Dec 2026 boards despite strong SWE-bench",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -777,7 +918,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark found",
-        "notes": "On OpenCode Go (console 2026-12-14); replaces Grok 4.5 which the plan dropped"
+        "notes": "On OpenCode Go (console 2026-12-14); replaces Grok 4.5 which the plan dropped",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -797,7 +939,8 @@
         "cost_per_solved_usd": null,
         "evidence": "C",
         "basis": "Lineage estimate: one generation below Tencent Hy4 (index 60.7)",
-        "notes": "Tencent Hunyuan 295B-A21B coding/agent model (Jul 2026)"
+        "notes": "Tencent Hunyuan 295B-A21B coding/agent model (Jul 2026)",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -819,7 +962,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #42",
-        "notes": "Tencent Hunyuan successor to Hy3; on Ollama Cloud (pricing page 2026-12-13)"
+        "notes": "Tencent Hunyuan successor to Hy3; on Ollama Cloud (pricing page 2026-12-13)",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -839,7 +983,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark found",
-        "notes": "On OpenCode Go (console 2026-12-14); cheap Hy4 tier - benchmark evidence not yet collected"
+        "notes": "On OpenCode Go (console 2026-12-14); cheap Hy4 tier - benchmark evidence not yet collected",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -859,7 +1004,8 @@
         "cost_per_solved_usd": 0.24,
         "evidence": "A",
         "basis": "Vibe Coding Index #59; SWE-bench Vals 70.0",
-        "notes": "BytePlus ModelArk lineup"
+        "notes": "BytePlus ModelArk lineup",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -879,7 +1025,8 @@
         "cost_per_solved_usd": 0.35,
         "evidence": "A",
         "basis": "Vibe Coding Index #34; SWE-bench Vals 76.2",
-        "notes": ""
+        "notes": "",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -899,7 +1046,8 @@
         "cost_per_solved_usd": 0.35,
         "evidence": "A",
         "basis": "Vibe Coding Index #54; SWE-bench Vals 78.2",
-        "notes": ""
+        "notes": "",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -924,7 +1072,8 @@
         "cost_per_solved_usd": 0.81,
         "evidence": "A",
         "basis": "Vibe Coding Index #48; SWE-bench Vals 93.3; weak Terminal-Bench 4 (17.2%)",
-        "notes": "Retiring from Kimi Code on 2026-12-18; mid-tier agentic"
+        "notes": "Retiring from Kimi Code on 2026-12-18; mid-tier agentic",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -947,7 +1096,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #14 (TB4 63.6%); DeepSWE v1.1 75.5% and Terminal-Bench 4.0 65.7% (vendor-run Claude-Code harness); top of AA Terminal-Bench 4.0",
-        "notes": "Moonshot flagship (Oct 2026); on Kimi Code Plus/Moderato and above"
+        "notes": "Moonshot flagship (Oct 2026); on Kimi Code Plus/Moderato and above",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -965,7 +1115,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark in the Dec 2026 index",
-        "notes": "Awan LLM \"large models\" pool; pre-agentic-generation model"
+        "notes": "Awan LLM \"large models\" pool; pre-agentic-generation model",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -983,7 +1134,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark in the Dec 2026 index",
-        "notes": "Awan LLM \"small models\" pool"
+        "notes": "Awan LLM \"small models\" pool",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1001,7 +1153,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark found",
-        "notes": "On OpenCode Go (console 2026-12-14); no OpenRouter price entry either"
+        "notes": "On OpenCode Go (console 2026-12-14); no OpenRouter price entry either",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1021,7 +1174,8 @@
         "cost_per_solved_usd": null,
         "evidence": "B",
         "basis": "SWE-bench Vals 71.0",
-        "notes": "Retired from OpenRouter 2026-11-24"
+        "notes": "Retired from OpenRouter 2026-11-24",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1039,7 +1193,8 @@
         "cost_per_solved_usd": null,
         "evidence": "B",
         "basis": "SWE-bench Vals 74.0",
-        "notes": "Retired from OpenRouter 2026-11-24"
+        "notes": "Retired from OpenRouter 2026-11-24",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1061,7 +1216,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #80",
-        "notes": "Current Xiaomi MiMo flash generation"
+        "notes": "Current Xiaomi MiMo flash generation",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1083,7 +1239,33 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #57",
-        "notes": "Current Xiaomi MiMo generation (V2.5 retired 2026-11-24)"
+        "notes": "Current Xiaomi MiMo generation (V2.5 retired 2026-11-24)",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "minimax-m2-5",
+      "name": "MiniMax M2.5",
+      "family": "minimax",
+      "family_label": "MiniMax",
+      "aliases": [
+        "minimax-m2.5"
+      ],
+      "openrouter_ids": [
+        "minimax/minimax-m2.5"
+      ],
+      "prices_per_million": {
+        "output": 1.2
+      },
+      "benchmark": {
+        "coding_index": null,
+        "swe_verified": null,
+        "terminal_bench": null,
+        "cost_per_solved_usd": null,
+        "evidence": "D",
+        "basis": "No coding benchmark found",
+        "notes": "Alibaba Cloud Coding Plan featured model; two generations behind M3",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1105,7 +1287,8 @@
         "cost_per_solved_usd": 0.64,
         "evidence": "A",
         "basis": "Vibe Coding Index #58; SWE-bench Vals 73.8",
-        "notes": ""
+        "notes": "",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1126,7 +1309,8 @@
         "cost_per_solved_usd": 0.56,
         "evidence": "A",
         "basis": "Vibe Coding Index #96; SWE-bench Vals 75.0; vendor SWE-bench Verified 80.5 + SWE-bench Pro 59.0 (Claude Code harness)",
-        "notes": "Vendor scores higher than independent Vals run"
+        "notes": "Vendor scores higher than independent Vals run",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1148,7 +1332,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #72",
-        "notes": "On Ollama Cloud and MiniMax catalogs"
+        "notes": "On Ollama Cloud and MiniMax catalogs",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1168,7 +1353,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark found",
-        "notes": "On OpenCode Go (console 2026-12-14); benchmark evidence not yet collected"
+        "notes": "On OpenCode Go (console 2026-12-14); benchmark evidence not yet collected",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1188,7 +1374,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark found",
-        "notes": "On Regolo token plans"
+        "notes": "On Regolo token plans",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1208,7 +1395,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark found",
-        "notes": "On OpenCode Go (console 2026-12-14); trains on request data; limited regions"
+        "notes": "On OpenCode Go (console 2026-12-14); trains on request data; limited regions",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1228,7 +1416,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark found",
-        "notes": "On OpenCode Go (console 2026-12-14); trains on request data; limited regions"
+        "notes": "On OpenCode Go (console 2026-12-14); trains on request data; limited regions",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1246,7 +1435,8 @@
         "cost_per_solved_usd": null,
         "evidence": "C",
         "basis": "Lineage estimate below Nemotron 3 Ultra (index 45.0; SWE-bench Vals 69.0)",
-        "notes": "Same estimate as the NVFP4 listing; on Ollama Cloud"
+        "notes": "Same estimate as the NVFP4 listing; on Ollama Cloud",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1266,7 +1456,8 @@
         "cost_per_solved_usd": null,
         "evidence": "C",
         "basis": "Lineage estimate below Nemotron 3 Ultra (index 45.0; SWE-bench Vals 69.0)",
-        "notes": "NVFP4 quantized; no direct coding benchmark found"
+        "notes": "NVFP4 quantized; no direct coding benchmark found",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1286,7 +1477,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark found",
-        "notes": "On Regolo token plans"
+        "notes": "On Regolo token plans",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1308,7 +1500,34 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark found",
-        "notes": "On Regolo token plans"
+        "notes": "On Regolo token plans",
+        "retrieved": "2026-12-13"
+      }
+    },
+    {
+      "id": "qwen3-5-plus",
+      "name": "Qwen3.5 Plus",
+      "family": "qwen",
+      "family_label": "Qwen",
+      "aliases": [
+        "qwen3.5-plus"
+      ],
+      "openrouter_ids": [
+        "qwen/qwen3.5-plus-02-15",
+        "qwen/qwen3.5-plus-20260420"
+      ],
+      "prices_per_million": {
+        "output": 1.8
+      },
+      "benchmark": {
+        "coding_index": null,
+        "swe_verified": null,
+        "terminal_bench": null,
+        "cost_per_solved_usd": null,
+        "evidence": "D",
+        "basis": "No coding benchmark found",
+        "notes": "Alibaba Cloud Coding Plan more-models entry; image understanding",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1330,7 +1549,8 @@
         "cost_per_solved_usd": 1.19,
         "evidence": "A",
         "basis": "Vibe Coding Index #45; SWE-bench Vals 73.4",
-        "notes": ""
+        "notes": "",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1352,7 +1572,8 @@
         "cost_per_solved_usd": 4.69,
         "evidence": "A",
         "basis": "Vibe Coding Index #44; SWE-bench Vals 68.8",
-        "notes": ""
+        "notes": "",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1373,7 +1594,8 @@
         "cost_per_solved_usd": null,
         "evidence": "C",
         "basis": "Lineage estimate from Qwen3.6 Plus (index 59.0)",
-        "notes": "Single FrontierCode result; value not published"
+        "notes": "Single FrontierCode result; value not published",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1393,7 +1615,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark found",
-        "notes": "On OpenCode Go (console 2026-12-14); cheap tier - benchmark evidence not yet collected"
+        "notes": "On OpenCode Go (console 2026-12-14); cheap tier - benchmark evidence not yet collected",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1413,7 +1636,8 @@
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #32 (0902 build); SWE-bench Vals 85.6",
-        "notes": ""
+        "notes": "",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1439,7 +1663,8 @@
         "cost_per_solved_usd": 1.26,
         "evidence": "A",
         "basis": "Vibe Coding Index #18; SWE-bench Vals 86.0",
-        "notes": "Strongest open-weight Qwen on the boards"
+        "notes": "Strongest open-weight Qwen on the boards",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1459,7 +1684,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark found",
-        "notes": "On OpenCode Go (console 2026-12-14); benchmark evidence not yet collected"
+        "notes": "On OpenCode Go (console 2026-12-14); benchmark evidence not yet collected",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1477,7 +1703,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No coding benchmark found",
-        "notes": "BytePlus ModelArk lineup"
+        "notes": "BytePlus ModelArk lineup",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1497,7 +1724,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No independent coding benchmark found",
-        "notes": "StepFun multimodal reasoning model"
+        "notes": "StepFun multimodal reasoning model",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1517,7 +1745,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No independent coding benchmark found",
-        "notes": "StepFun flagship agentic model (step-5; 1M context; vendor lists coding)"
+        "notes": "StepFun flagship agentic model (step-5; 1M context; vendor lists coding)",
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -1535,7 +1764,8 @@
         "cost_per_solved_usd": null,
         "evidence": "D",
         "basis": "No independent coding benchmark found",
-        "notes": "StepFun flagship (step-5-preview)"
+        "notes": "StepFun flagship (step-5-preview)",
+        "retrieved": "2026-12-13"
       }
     }
   ]

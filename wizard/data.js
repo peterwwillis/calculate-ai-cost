@@ -32,22 +32,22 @@ window.WIZARD_DATA = {
  },
  "families": [
   {
+   "id": "glm",
+   "label": "Z.ai GLM",
+   "models": 47,
+   "plans": 18
+  },
+  {
    "id": "openai",
    "label": "OpenAI GPT",
    "models": 43,
    "plans": 17
   },
   {
-   "id": "glm",
-   "label": "Z.ai GLM",
-   "models": 40,
-   "plans": 17
-  },
-  {
    "id": "qwen",
    "label": "Qwen",
-   "models": 25,
-   "plans": 11
+   "models": 28,
+   "plans": 12
   },
   {
    "id": "deepseek",
@@ -58,20 +58,20 @@ window.WIZARD_DATA = {
   {
    "id": "kimi",
    "label": "Kimi",
-   "models": 20,
-   "plans": 12
+   "models": 21,
+   "plans": 13
+  },
+  {
+   "id": "minimax",
+   "label": "MiniMax",
+   "models": 13,
+   "plans": 8
   },
   {
    "id": "stepfun",
    "label": "StepFun",
    "models": 13,
    "plans": 5
-  },
-  {
-   "id": "minimax",
-   "label": "MiniMax",
-   "models": 12,
-   "plans": 7
   },
   {
    "id": "llama",
@@ -291,7 +291,7 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": null,
    "flash": false,
-   "plans": 5
+   "plans": 8
   },
   {
    "name": "Qwen3.8 Max",
@@ -351,7 +351,7 @@ window.WIZARD_DATA = {
    "swe": 92.0,
    "outputPrice": 0.5,
    "flash": true,
-   "plans": 8
+   "plans": 11
   },
   {
    "name": "GPT-5.6 Luna",
@@ -404,6 +404,16 @@ window.WIZARD_DATA = {
    "plans": 7
   },
   {
+   "name": "Qwen3.6 Plus",
+   "family": "qwen",
+   "tier": "capable",
+   "index": 59.0,
+   "swe": 73.4,
+   "outputPrice": 1.95,
+   "flash": false,
+   "plans": 1
+  },
+  {
    "name": "Kimi K2.7 Code",
    "family": "kimi",
    "tier": "capable",
@@ -441,7 +451,7 @@ window.WIZARD_DATA = {
    "swe": 70.0,
    "outputPrice": null,
    "flash": false,
-   "plans": 2
+   "plans": 3
   },
   {
    "name": "GPT-6 Luna",
@@ -574,6 +584,16 @@ window.WIZARD_DATA = {
    "plans": 1
   },
   {
+   "name": "GLM-5",
+   "family": "glm",
+   "tier": "unranked",
+   "index": null,
+   "swe": null,
+   "outputPrice": 3.2,
+   "flash": false,
+   "plans": 1
+  },
+  {
    "name": "GPT-6.1 Luna",
    "family": "openai",
    "tier": "unranked",
@@ -650,6 +670,16 @@ window.WIZARD_DATA = {
    "index": null,
    "swe": null,
    "outputPrice": null,
+   "flash": false,
+   "plans": 1
+  },
+  {
+   "name": "MiniMax M2.5",
+   "family": "minimax",
+   "tier": "unranked",
+   "index": null,
+   "swe": null,
+   "outputPrice": 1.2,
    "flash": false,
    "plans": 1
   },
@@ -734,6 +764,16 @@ window.WIZARD_DATA = {
    "plans": 4
   },
   {
+   "name": "Qwen3.5 Plus",
+   "family": "qwen",
+   "tier": "unranked",
+   "index": null,
+   "swe": null,
+   "outputPrice": 1.8,
+   "flash": false,
+   "plans": 1
+  },
+  {
    "name": "Qwen3.7 Plus",
    "family": "qwen",
    "tier": "unranked",
@@ -741,7 +781,7 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": null,
    "flash": false,
-   "plans": 1
+   "plans": 2
   },
   {
    "name": "Qwen3.8 Flash",
@@ -807,35 +847,133 @@ window.WIZARD_DATA = {
  "plans": [
   {
    "name": "Alibaba Cloud Studio Pro",
+   "retrieved": "2026-12-15",
    "provider": "Alibaba Cloud",
    "cost": 50.0,
    "estimate": false,
    "quotaBasis": "published_request",
-   "notes": "Each query may consume multiple model calls; Lite is no longer available to new subscribers",
+   "notes": "Each prompt deducts quota per model call (5-10 per simple task); quota replenishes daily at 00:00 UTC+8; limited-time offer. Lite is no longer available to new subscribers",
    "source": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
    "concurrency": null,
    "usageValue": null,
-   "models": [],
+   "models": [
+    {
+     "name": "Qwen3.6 Plus",
+     "family": "qwen",
+     "index": 59.0,
+     "swe": 73.4,
+     "terminal": null,
+     "outputPrice": 1.95,
+     "costPerSolved": 1.19,
+     "tier": "capable",
+     "flash": false,
+     "evidence": "A",
+     "capacity": 90000.0,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "Kimi K2.5",
+     "family": "kimi",
+     "index": 55.5,
+     "swe": 70.0,
+     "terminal": null,
+     "outputPrice": null,
+     "costPerSolved": 0.24,
+     "tier": "capable",
+     "flash": false,
+     "evidence": "A",
+     "capacity": 90000.0,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "GLM-5",
+     "family": "glm",
+     "index": null,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 3.2,
+     "costPerSolved": null,
+     "tier": "unranked",
+     "flash": false,
+     "evidence": "D",
+     "capacity": 90000.0,
+     "sharedCapacity": true,
+     "scored": false
+    },
+    {
+     "name": "MiniMax M2.5",
+     "family": "minimax",
+     "index": null,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 1.2,
+     "costPerSolved": null,
+     "tier": "unranked",
+     "flash": false,
+     "evidence": "D",
+     "capacity": 90000.0,
+     "sharedCapacity": true,
+     "scored": false
+    },
+    {
+     "name": "Qwen3.5 Plus",
+     "family": "qwen",
+     "index": null,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 1.8,
+     "costPerSolved": null,
+     "tier": "unranked",
+     "flash": false,
+     "evidence": "D",
+     "capacity": 90000.0,
+     "sharedCapacity": true,
+     "scored": false
+    },
+    {
+     "name": "Qwen3.7 Plus",
+     "family": "qwen",
+     "index": null,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": null,
+     "costPerSolved": null,
+     "tier": "unranked",
+     "flash": false,
+     "evidence": "C",
+     "capacity": 90000.0,
+     "sharedCapacity": true,
+     "scored": false
+    }
+   ],
    "planCapacity": 90000.0,
    "capacityBasis": "published quota",
-   "lineupPartial": true,
+   "lineupPartial": false,
    "capacity": 90000.0,
-   "capacityModel": null,
+   "capacityModel": "Qwen3.7 Plus",
    "requestsPerDollar": 1800.0,
    "free": false,
-   "strength": null,
-   "strengthModel": null,
-   "tier": "unranked",
-   "tierModel": null,
+   "strength": 59.0,
+   "strengthModel": "Qwen3.6 Plus",
+   "tier": "capable",
+   "tierModel": "Qwen3.6 Plus",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
-   "families": [],
-   "scoredModels": 0,
-   "hasLineup": false
+   "families": [
+    "glm",
+    "kimi",
+    "minimax",
+    "qwen"
+   ],
+   "scoredModels": 2,
+   "hasLineup": true
   },
   {
    "name": "Awan LLM Core",
+   "retrieved": "2026-12-13",
    "provider": "Awan LLM",
    "cost": 5.0,
    "estimate": false,
@@ -898,6 +1036,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Awan LLM Lite",
+   "retrieved": "2026-12-13",
    "provider": "Awan LLM",
    "cost": 0.0,
    "estimate": false,
@@ -960,6 +1099,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Awan LLM Max",
+   "retrieved": "2026-12-13",
    "provider": "Awan LLM",
    "cost": 80.0,
    "estimate": false,
@@ -1022,6 +1162,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Awan LLM Plus",
+   "retrieved": "2026-12-13",
    "provider": "Awan LLM",
    "cost": 10.0,
    "estimate": false,
@@ -1084,6 +1225,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Awan LLM Pro",
+   "retrieved": "2026-12-13",
    "provider": "Awan LLM",
    "cost": 20.0,
    "estimate": false,
@@ -1146,6 +1288,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Baidu Comate Personal Flagship",
+   "retrieved": "2026-10-28",
    "provider": "Baidu Comate",
    "cost": 41.53,
    "estimate": true,
@@ -1175,6 +1318,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Baidu Comate Personal Professional",
+   "retrieved": "2026-10-28",
    "provider": "Baidu Comate",
    "cost": 13.89,
    "estimate": true,
@@ -1204,6 +1348,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "BytePlus Lite",
+   "retrieved": "2026-10-28",
    "provider": "BytePlus",
    "cost": 10.0,
    "estimate": false,
@@ -1329,6 +1474,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "BytePlus Pro",
+   "retrieved": "2026-10-28",
    "provider": "BytePlus",
    "cost": 50.0,
    "estimate": false,
@@ -1454,6 +1600,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Charm Hyper Shred Animal",
+   "retrieved": "2026-12-13",
    "provider": "Charm Hyper",
    "cost": 200.0,
    "estimate": true,
@@ -1483,6 +1630,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Charm Hyper Shred Classic",
+   "retrieved": "2026-12-13",
    "provider": "Charm Hyper",
    "cost": 20.0,
    "estimate": true,
@@ -1685,6 +1833,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Charm Hyper Shred Diet",
+   "retrieved": "2026-12-13",
    "provider": "Charm Hyper",
    "cost": 10.0,
    "estimate": true,
@@ -1887,6 +2036,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Charm Hyper Shred Energy",
+   "retrieved": "2026-12-13",
    "provider": "Charm Hyper",
    "cost": 50.0,
    "estimate": true,
@@ -2089,6 +2239,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Charm Hyper Shred Nitro",
+   "retrieved": "2026-12-13",
    "provider": "Charm Hyper",
    "cost": 100.0,
    "estimate": true,
@@ -2118,6 +2269,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "ChatGPT Go",
+   "retrieved": "2026-12-15",
    "provider": "OpenAI",
    "cost": 8.0,
    "estimate": false,
@@ -2165,6 +2317,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "ChatGPT Plus",
+   "retrieved": "2026-12-15",
    "provider": "OpenAI",
    "cost": 20.0,
    "estimate": true,
@@ -2245,8 +2398,8 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": false,
      "evidence": "A",
-     "capacity": 528.0,
-     "sharedCapacity": false,
+     "capacity": 12320.0,
+     "sharedCapacity": true,
      "scored": true
     },
     {
@@ -2260,8 +2413,8 @@ window.WIZARD_DATA = {
      "tier": "capable",
      "flash": false,
      "evidence": "A",
-     "capacity": 704.0,
-     "sharedCapacity": false,
+     "capacity": 12320.0,
+     "sharedCapacity": true,
      "scored": true
     },
     {
@@ -2275,8 +2428,8 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "A",
-     "capacity": 2112.0,
-     "sharedCapacity": false,
+     "capacity": 12320.0,
+     "sharedCapacity": true,
      "scored": true
     },
     {
@@ -2317,6 +2470,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "ChatGPT Pro $100",
+   "retrieved": "2026-12-15",
    "provider": "OpenAI",
    "cost": 100.0,
    "estimate": true,
@@ -2397,7 +2551,7 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": false,
      "evidence": "A",
-     "capacity": 2640.0,
+     "capacity": null,
      "sharedCapacity": false,
      "scored": true
     },
@@ -2412,7 +2566,7 @@ window.WIZARD_DATA = {
      "tier": "capable",
      "flash": false,
      "evidence": "A",
-     "capacity": 3520.0,
+     "capacity": null,
      "sharedCapacity": false,
      "scored": true
     },
@@ -2427,7 +2581,7 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "A",
-     "capacity": 10560.0,
+     "capacity": null,
      "sharedCapacity": false,
      "scored": true
     },
@@ -2447,12 +2601,12 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
-   "planCapacity": 10560.0,
-   "capacityBasis": "benchmark estimate",
+   "planCapacity": null,
+   "capacityBasis": "none",
    "lineupPartial": false,
-   "capacity": 10560.0,
-   "capacityModel": "GPT-5.4-mini",
-   "requestsPerDollar": 105.6,
+   "capacity": null,
+   "capacityModel": null,
+   "requestsPerDollar": null,
    "free": false,
    "strength": 81.0,
    "strengthModel": "GPT-6 Astra",
@@ -2469,6 +2623,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "ChatGPT Pro $200",
+   "retrieved": "2026-12-15",
    "provider": "OpenAI",
    "cost": 200.0,
    "estimate": true,
@@ -2549,7 +2704,7 @@ window.WIZARD_DATA = {
      "tier": "strong",
      "flash": false,
      "evidence": "A",
-     "capacity": 10560.0,
+     "capacity": null,
      "sharedCapacity": false,
      "scored": true
     },
@@ -2564,7 +2719,7 @@ window.WIZARD_DATA = {
      "tier": "capable",
      "flash": false,
      "evidence": "A",
-     "capacity": 14080.0,
+     "capacity": null,
      "sharedCapacity": false,
      "scored": true
     },
@@ -2579,7 +2734,7 @@ window.WIZARD_DATA = {
      "tier": "budget",
      "flash": false,
      "evidence": "A",
-     "capacity": 42240.0,
+     "capacity": null,
      "sharedCapacity": false,
      "scored": true
     },
@@ -2599,12 +2754,12 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
-   "planCapacity": 42240.0,
-   "capacityBasis": "benchmark estimate",
+   "planCapacity": null,
+   "capacityBasis": "none",
    "lineupPartial": false,
-   "capacity": 42240.0,
-   "capacityModel": "GPT-5.4-mini",
-   "requestsPerDollar": 211.2,
+   "capacity": null,
+   "capacityModel": null,
+   "requestsPerDollar": null,
    "free": false,
    "strength": 81.0,
    "strengthModel": "GPT-6 Astra",
@@ -2621,6 +2776,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Claude Free",
+   "retrieved": "2026-12-15",
    "provider": "Anthropic",
    "cost": 0.0,
    "estimate": false,
@@ -2649,41 +2805,13 @@ window.WIZARD_DATA = {
    "hasLineup": false
   },
   {
-   "name": "Claude Max 20x",
-   "provider": "Anthropic",
-   "cost": 200.0,
-   "estimate": false,
-   "quotaBasis": "variable_usage",
-   "notes": "20x Pro usage; no fixed request count published",
-   "source": "https://claude.com/pricing",
-   "concurrency": null,
-   "usageValue": null,
-   "models": [],
-   "planCapacity": null,
-   "capacityBasis": "none",
-   "lineupPartial": true,
-   "capacity": null,
-   "capacityModel": null,
-   "requestsPerDollar": null,
-   "free": false,
-   "strength": null,
-   "strengthModel": null,
-   "tier": "unranked",
-   "tierModel": null,
-   "hasFlash": false,
-   "flashModel": null,
-   "flashIndex": null,
-   "families": [],
-   "scoredModels": 0,
-   "hasLineup": false
-  },
-  {
    "name": "Claude Max 5x",
+   "retrieved": "2026-12-15",
    "provider": "Anthropic",
    "cost": 100.0,
    "estimate": false,
    "quotaBasis": "variable_usage",
-   "notes": "5x Pro usage; no fixed request count published",
+   "notes": "5x Pro usage every 5 hours and weekly; $100/month in API credits",
    "source": "https://claude.com/pricing",
    "concurrency": null,
    "usageValue": null,
@@ -2708,6 +2836,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Claude Pro",
+   "retrieved": "2026-12-15",
    "provider": "Anthropic",
    "cost": 20.0,
    "estimate": false,
@@ -2784,7 +2913,38 @@ window.WIZARD_DATA = {
    "hasLineup": true
   },
   {
+   "name": "Claude Ultra",
+   "retrieved": "2026-12-15",
+   "provider": "Anthropic",
+   "cost": 200.0,
+   "estimate": false,
+   "quotaBasis": "variable_usage",
+   "notes": "20x Pro usage every week; no 5-hour limit for verified accounts; $200/month in API credits",
+   "source": "https://claude.com/pricing",
+   "concurrency": null,
+   "usageValue": null,
+   "models": [],
+   "planCapacity": null,
+   "capacityBasis": "none",
+   "lineupPartial": true,
+   "capacity": null,
+   "capacityModel": null,
+   "requestsPerDollar": null,
+   "free": false,
+   "strength": null,
+   "strengthModel": null,
+   "tier": "unranked",
+   "tierModel": null,
+   "hasFlash": false,
+   "flashModel": null,
+   "flashIndex": null,
+   "families": [],
+   "scoredModels": 0,
+   "hasLineup": false
+  },
+  {
    "name": "DevPass Lite",
+   "retrieved": "2026-12-13",
    "provider": "DevPass",
    "cost": 29.0,
    "estimate": true,
@@ -2814,6 +2974,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "DevPass Max",
+   "retrieved": "2026-12-13",
    "provider": "DevPass",
    "cost": 179.0,
    "estimate": true,
@@ -2843,6 +3004,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "DevPass Pro",
+   "retrieved": "2026-12-13",
    "provider": "DevPass",
    "cost": 79.0,
    "estimate": true,
@@ -2872,6 +3034,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Featherless Chat",
+   "retrieved": "2026-12-15",
    "provider": "Featherless",
    "cost": 25.0,
    "estimate": false,
@@ -2901,19 +3064,20 @@ window.WIZARD_DATA = {
   },
   {
    "name": "GitHub Copilot Free",
+   "retrieved": "2026-12-15",
    "provider": "GitHub Copilot",
    "cost": 0.0,
-   "estimate": false,
-   "quotaBasis": "published_request",
-   "notes": "50 chat/agent requests per month; 2,000 completions are separate",
+   "estimate": true,
+   "quotaBasis": "variable_usage",
+   "notes": "Limited chat and agent usage (no published request count); 2,000 inline suggestions per month",
    "source": "https://github.com/features/copilot/plans",
    "concurrency": null,
    "usageValue": null,
    "models": [],
-   "planCapacity": 50.0,
-   "capacityBasis": "published quota",
+   "planCapacity": null,
+   "capacityBasis": "none",
    "lineupPartial": true,
-   "capacity": 50.0,
+   "capacity": null,
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": true,
@@ -2930,11 +3094,12 @@ window.WIZARD_DATA = {
   },
   {
    "name": "GitHub Copilot Max",
+   "retrieved": "2026-12-15",
    "provider": "GitHub Copilot",
    "cost": 100.0,
    "estimate": true,
    "quotaBasis": "credit_allowance",
-   "notes": "$200 monthly AI credits; request count varies by model and task",
+   "notes": "$200 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($100/month)",
    "source": "https://github.com/features/copilot/plans",
    "concurrency": null,
    "usageValue": 200.0,
@@ -2959,11 +3124,12 @@ window.WIZARD_DATA = {
   },
   {
    "name": "GitHub Copilot Pro",
+   "retrieved": "2026-12-15",
    "provider": "GitHub Copilot",
    "cost": 10.0,
    "estimate": true,
    "quotaBasis": "credit_allowance",
-   "notes": "$15 monthly AI credits; request count varies by model and task",
+   "notes": "$15 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($5/month)",
    "source": "https://github.com/features/copilot/plans",
    "concurrency": null,
    "usageValue": 15.0,
@@ -2988,11 +3154,12 @@ window.WIZARD_DATA = {
   },
   {
    "name": "GitHub Copilot Pro+",
+   "retrieved": "2026-12-15",
    "provider": "GitHub Copilot",
    "cost": 39.0,
    "estimate": true,
    "quotaBasis": "credit_allowance",
-   "notes": "$70 monthly AI credits; request count varies by model and task",
+   "notes": "$70 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($31/month)",
    "source": "https://github.com/features/copilot/plans",
    "concurrency": null,
    "usageValue": 70.0,
@@ -3035,6 +3202,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Kimi Allegretto",
+   "retrieved": "2026-12-15",
    "provider": "Kimi",
    "cost": 39.0,
    "estimate": true,
@@ -3082,6 +3250,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Kimi Allegro",
+   "retrieved": "2026-12-15",
    "provider": "Kimi",
    "cost": 99.0,
    "estimate": true,
@@ -3111,6 +3280,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Kimi Moderato",
+   "retrieved": "2026-12-15",
    "provider": "Kimi",
    "cost": 19.0,
    "estimate": true,
@@ -3173,6 +3343,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Kimi Vivace",
+   "retrieved": "2026-12-15",
    "provider": "Kimi",
    "cost": 199.0,
    "estimate": true,
@@ -3202,6 +3373,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "MiniMax Max",
+   "retrieved": "2026-10-28",
    "provider": "MiniMax",
    "cost": 50.0,
    "estimate": false,
@@ -3264,6 +3436,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "MiniMax Plus",
+   "retrieved": "2026-10-28",
    "provider": "MiniMax",
    "cost": 20.0,
    "estimate": false,
@@ -3326,6 +3499,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "MiniMax Ultra",
+   "retrieved": "2026-10-28",
    "provider": "MiniMax",
    "cost": 120.0,
    "estimate": false,
@@ -3355,6 +3529,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Neuralwatt Basic",
+   "retrieved": "2026-10-24",
    "provider": "Neuralwatt",
    "cost": 20.0,
    "estimate": false,
@@ -3384,6 +3559,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Neuralwatt Max",
+   "retrieved": "2026-10-24",
    "provider": "Neuralwatt",
    "cost": 200.0,
    "estimate": false,
@@ -3413,6 +3589,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Neuralwatt Pro",
+   "retrieved": "2026-10-24",
    "provider": "Neuralwatt",
    "cost": 100.0,
    "estimate": false,
@@ -3442,6 +3619,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Neuralwatt Standard",
+   "retrieved": "2026-10-24",
    "provider": "Neuralwatt",
    "cost": 50.0,
    "estimate": false,
@@ -3471,6 +3649,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Ollama Cloud Pro",
+   "retrieved": "2026-12-13",
    "provider": "Ollama",
    "cost": 20.0,
    "estimate": false,
@@ -3765,6 +3944,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "OpenCode Go",
+   "retrieved": "2026-12-14",
    "provider": "OpenCode",
    "cost": 10.0,
    "estimate": true,
@@ -4215,6 +4395,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "OpenRouter Free",
+   "retrieved": "2026-10-28",
    "provider": "OpenRouter",
    "cost": 0.0,
    "estimate": false,
@@ -4244,6 +4425,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "OpenRouter Free ($10+ credits)",
+   "retrieved": "2026-10-28",
    "provider": "OpenRouter",
    "cost": 0.0,
    "estimate": false,
@@ -4273,6 +4455,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Regolo Boost",
+   "retrieved": "2026-12-13",
    "provider": "Regolo",
    "cost": 98.0,
    "estimate": true,
@@ -4492,6 +4675,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Regolo Core",
+   "retrieved": "2026-12-13",
    "provider": "Regolo",
    "cost": 43.0,
    "estimate": true,
@@ -4711,6 +4895,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Regolo Pro",
+   "retrieved": "2026-12-13",
    "provider": "Regolo",
    "cost": 186.0,
    "estimate": true,
@@ -4930,6 +5115,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Regolo Scale",
+   "retrieved": "2026-12-13",
    "provider": "Regolo",
    "cost": 352.0,
    "estimate": true,
@@ -5149,6 +5335,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "routing.run Basic",
+   "retrieved": "2026-10-28",
    "provider": "routing.run",
    "cost": 10.0,
    "estimate": true,
@@ -5178,6 +5365,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Standard Compute Economy",
+   "retrieved": "2026-12-13",
    "provider": "Standard Compute",
    "cost": 39.0,
    "estimate": false,
@@ -5207,6 +5395,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Standard Compute Max",
+   "retrieved": "2026-12-13",
    "provider": "Standard Compute",
    "cost": 249.0,
    "estimate": false,
@@ -5236,6 +5425,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Standard Compute Standard",
+   "retrieved": "2026-12-13",
    "provider": "Standard Compute",
    "cost": 89.0,
    "estimate": false,
@@ -5265,14 +5455,15 @@ window.WIZARD_DATA = {
   },
   {
    "name": "StepFun Flash Max",
+   "retrieved": "2026-12-15",
    "provider": "StepFun",
-   "cost": 99.0,
+   "cost": 59.0,
    "estimate": true,
    "quotaBasis": "credit_allowance",
-   "notes": "40B monthly credits; old request-based Coding Plan replaced by Token Plan",
+   "notes": "20B monthly credits; tier repriced from $99/40B (verified 2026-12-15)",
    "source": "https://platform.stepfun.ai/docs/en/step-plan/overview",
    "concurrency": null,
-   "usageValue": 5714.29,
+   "usageValue": 2857.14,
    "models": [
     {
      "name": "Step 3.7 Flash",
@@ -5285,7 +5476,7 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 142146.41,
+     "capacity": 71073.21,
      "sharedCapacity": true,
      "scored": false
     },
@@ -5300,7 +5491,7 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 142146.41,
+     "capacity": 71073.21,
      "sharedCapacity": true,
      "scored": false
     },
@@ -5315,17 +5506,17 @@ window.WIZARD_DATA = {
      "tier": "unranked",
      "flash": false,
      "evidence": "D",
-     "capacity": 142146.41,
+     "capacity": 71073.21,
      "sharedCapacity": true,
      "scored": false
     }
    ],
-   "planCapacity": 142146.41,
+   "planCapacity": 71073.21,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
-   "capacity": 142146.41,
+   "capacity": 71073.21,
    "capacityModel": "Step 5",
-   "requestsPerDollar": 1435.8223232323232,
+   "requestsPerDollar": 1204.6306779661018,
    "free": false,
    "strength": null,
    "strengthModel": null,
@@ -5342,11 +5533,12 @@ window.WIZARD_DATA = {
   },
   {
    "name": "StepFun Flash Mini",
+   "retrieved": "2026-12-15",
    "provider": "StepFun",
    "cost": 6.99,
    "estimate": true,
    "quotaBasis": "credit_allowance",
-   "notes": "400M monthly credits; old request-based Coding Plan replaced by Token Plan",
+   "notes": "400M monthly credits; no longer available for new purchases (grandfathered subscribers keep the tier)",
    "source": "https://platform.stepfun.ai/docs/en/step-plan/overview",
    "concurrency": null,
    "usageValue": 57.14,
@@ -5419,6 +5611,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "StepFun Flash Plus",
+   "retrieved": "2026-12-15",
    "provider": "StepFun",
    "cost": 9.99,
    "estimate": true,
@@ -5496,6 +5689,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "StepFun Flash Pro",
+   "retrieved": "2026-12-15",
    "provider": "StepFun",
    "cost": 29.0,
    "estimate": true,
@@ -5573,11 +5767,12 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Synthetic Big",
+   "retrieved": "2026-12-15",
    "provider": "Synthetic",
    "cost": 90.0,
    "estimate": true,
    "quotaBasis": "benchmark_tokens",
-   "notes": "Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast mode (2x credits and speed) and Infinite mode (uncounted, slower, DeepSeek V4.1 Flash only) included.",
+   "notes": "Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast mode (2x credits and speed) and Infinite mode (uncounted, slower, DeepSeek V4.1 Flash only) are included with Big and Bigger ($300/month, untracked).",
    "source": "https://synthetic.new/pricing",
    "concurrency": null,
    "usageValue": null,
@@ -5745,11 +5940,12 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Synthetic Go",
+   "retrieved": "2026-12-15",
    "provider": "Synthetic",
    "cost": 9.0,
    "estimate": true,
    "quotaBasis": "benchmark_tokens",
-   "notes": "Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast mode (2x credits and speed) and Infinite mode (uncounted, slower, DeepSeek V4.1 Flash only) included.",
+   "notes": "Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast and Infinite modes need the Big plan or higher.",
    "source": "https://synthetic.new/pricing",
    "concurrency": null,
    "usageValue": null,
@@ -5917,11 +6113,12 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Synthetic Standard",
+   "retrieved": "2026-12-15",
    "provider": "Synthetic",
    "cost": 30.0,
    "estimate": true,
    "quotaBasis": "benchmark_tokens",
-   "notes": "Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast mode (2x credits and speed) and Infinite mode (uncounted, slower, DeepSeek V4.1 Flash only) included.",
+   "notes": "Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast and Infinite modes need the Big plan or higher.",
    "source": "https://synthetic.new/pricing",
    "concurrency": null,
    "usageValue": null,
@@ -6089,6 +6286,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Z.ai Lite",
+   "retrieved": "2026-12-15",
    "provider": "Z.ai",
    "cost": 18.0,
    "estimate": true,
@@ -6112,30 +6310,61 @@ window.WIZARD_DATA = {
      "capacity": 2543.0,
      "sharedCapacity": false,
      "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 64.3,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": null,
+     "costPerSolved": null,
+     "tier": "strong",
+     "flash": false,
+     "evidence": "A",
+     "capacity": 2543.0,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.3-Flash",
+     "family": "glm",
+     "index": 54.0,
+     "swe": 92.0,
+     "terminal": 37.4,
+     "outputPrice": 0.5,
+     "costPerSolved": 0.02,
+     "tier": "strong",
+     "flash": true,
+     "evidence": "A",
+     "capacity": 2543.0,
+     "sharedCapacity": true,
+     "scored": true
     }
    ],
    "planCapacity": 2543.0,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
    "capacity": 2543.0,
-   "capacityModel": "GLM-5.3",
+   "capacityModel": "GLM-5.4",
    "requestsPerDollar": 141.27777777777777,
    "free": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
    "tierModel": "GLM-5.3",
-   "hasFlash": false,
-   "flashModel": null,
-   "flashIndex": null,
+   "hasFlash": true,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 54.0,
    "families": [
     "glm"
    ],
-   "scoredModels": 1,
+   "scoredModels": 3,
    "hasLineup": true
   },
   {
    "name": "Z.ai Max",
+   "retrieved": "2026-12-15",
    "provider": "Z.ai",
    "cost": 160.0,
    "estimate": true,
@@ -6159,30 +6388,61 @@ window.WIZARD_DATA = {
      "capacity": 35644.0,
      "sharedCapacity": false,
      "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 64.3,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": null,
+     "costPerSolved": null,
+     "tier": "strong",
+     "flash": false,
+     "evidence": "A",
+     "capacity": 35644.0,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.3-Flash",
+     "family": "glm",
+     "index": 54.0,
+     "swe": 92.0,
+     "terminal": 37.4,
+     "outputPrice": 0.5,
+     "costPerSolved": 0.02,
+     "tier": "strong",
+     "flash": true,
+     "evidence": "A",
+     "capacity": 35644.0,
+     "sharedCapacity": true,
+     "scored": true
     }
    ],
    "planCapacity": 35644.0,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
    "capacity": 35644.0,
-   "capacityModel": "GLM-5.3",
+   "capacityModel": "GLM-5.4",
    "requestsPerDollar": 222.775,
    "free": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
    "tierModel": "GLM-5.3",
-   "hasFlash": false,
-   "flashModel": null,
-   "flashIndex": null,
+   "hasFlash": true,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 54.0,
    "families": [
     "glm"
    ],
-   "scoredModels": 1,
+   "scoredModels": 3,
    "hasLineup": true
   },
   {
    "name": "Z.ai Pro",
+   "retrieved": "2026-12-15",
    "provider": "Z.ai",
    "cost": 72.0,
    "estimate": true,
@@ -6206,26 +6466,56 @@ window.WIZARD_DATA = {
      "capacity": 15276.0,
      "sharedCapacity": false,
      "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 64.3,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": null,
+     "costPerSolved": null,
+     "tier": "strong",
+     "flash": false,
+     "evidence": "A",
+     "capacity": 15276.0,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.3-Flash",
+     "family": "glm",
+     "index": 54.0,
+     "swe": 92.0,
+     "terminal": 37.4,
+     "outputPrice": 0.5,
+     "costPerSolved": 0.02,
+     "tier": "strong",
+     "flash": true,
+     "evidence": "A",
+     "capacity": 15276.0,
+     "sharedCapacity": true,
+     "scored": true
     }
    ],
    "planCapacity": 15276.0,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
    "capacity": 15276.0,
-   "capacityModel": "GLM-5.3",
+   "capacityModel": "GLM-5.4",
    "requestsPerDollar": 212.16666666666666,
    "free": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
    "tierModel": "GLM-5.3",
-   "hasFlash": false,
-   "flashModel": null,
-   "flashIndex": null,
+   "hasFlash": true,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 54.0,
    "families": [
     "glm"
    ],
-   "scoredModels": 1,
+   "scoredModels": 3,
    "hasLineup": true
   }
  ]

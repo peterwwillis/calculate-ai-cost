@@ -1,4 +1,5 @@
 Provider,Plan,Monthly Cost ($),Benchmark Requests/mo,Requests per $,Value vs Best Tier (x),Tier Verdict
+Alibaba Cloud,Alibaba Cloud Studio Pro,50.00,"90,000","1,800.0",1.00,Only quantified tier
 Anthropic,Claude Pro,20.00,,,,Rate not published
 Awan LLM,Awan LLM Lite,0.00,,,,Rate not published
 Awan LLM,Awan LLM Core,5.00,,,,Rate not published

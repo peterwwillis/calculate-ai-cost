@@ -33,26 +33,26 @@ the model lineup is. "not published" means the provider does not list the
 models a plan covers, so the reports keep the gap visible instead of guessing.
 
 <!-- BEGIN GENERATED: subscription-plans -->
-### Alibaba Cloud (retrieved 2026-12-14)
+### Alibaba Cloud (retrieved 2026-12-15)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
-| Alibaba Cloud Studio Pro | $50 | 6,000/5h; 45,000/week; 90,000/month | not published | Each query may consume multiple model calls; Lite is no longer available to new subscribers. |
+| Alibaba Cloud Studio Pro | $50 | 6,000/5h; 45,000/week; 90,000/month | 6 models | Each prompt deducts quota per model call (5-10 per simple task); quota replenishes daily at 00:00 UTC+8; limited-time offer. Lite is no longer available to new subscribers. |
 
 Source: [Alibaba Cloud](https://www.alibabacloud.com/help/en/model-studio/coding-plan).
 
-### Anthropic (retrieved 2026-12-14)
+### Anthropic (retrieved 2026-12-15)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
 | Claude Free | $0 | not published | not published | No fixed message count; usage depends on model, task, and context. |
 | Claude Pro | $20 | not published | 3 models | $17/month effective annual price is documented separately. |
-| Claude Max 5x | $100 | not published | not published | 5x Pro usage; no fixed request count published. |
-| Claude Max 20x | $200 | not published | not published | 20x Pro usage; no fixed request count published. |
+| Claude Max 5x | $100 | not published | not published | 5x Pro usage every 5 hours and weekly; $100/month in API credits. |
+| Claude Ultra | $200 | not published | not published | 20x Pro usage every week; no 5-hour limit for verified accounts; $200/month in API credits. |
 
 Source: [Anthropic](https://claude.com/pricing).
 
-### Awan LLM (retrieved 2026-12-14)
+### Awan LLM (retrieved 2026-12-13)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
@@ -64,7 +64,7 @@ Source: [Anthropic](https://claude.com/pricing).
 
 Source: [Awan LLM](https://awanllm.com/pricing).
 
-### Baidu Comate (retrieved 2026-12-14)
+### Baidu Comate (retrieved 2026-10-28)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
@@ -73,7 +73,7 @@ Source: [Awan LLM](https://awanllm.com/pricing).
 
 Source: [Baidu Comate](https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a).
 
-### BytePlus (retrieved 2026-12-14)
+### BytePlus (retrieved 2026-10-28)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
@@ -82,7 +82,7 @@ Source: [Baidu Comate](https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a).
 
 Source: [BytePlus](https://docs.byteplus.com/en/docs/ModelArk/1925114).
 
-### Charm Hyper (retrieved 2026-12-14)
+### Charm Hyper (retrieved 2026-12-13)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
@@ -92,9 +92,9 @@ Source: [BytePlus](https://docs.byteplus.com/en/docs/ModelArk/1925114).
 | Charm Hyper Shred Nitro | $100 | 400/5h; 690/week credits; 8 concurrent requests | not published | $100/month; 690 Hypercredits/week (≈$34.50 inference/week); 400 credits per 5-hour window; 8 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available. |
 | Charm Hyper Shred Animal | $200 | 700/5h; 1,200/week credits; 12 concurrent requests | not published | $200/month; 1,200 Hypercredits/week (≈$60.00 inference/week); 700 credits per 5-hour window; 12 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available. |
 
-Source: [Charm Hyper](https://hyper.charm.land/docs/plans-billing.html).
+Source: [Charm Hyper](https://hyper.charm.land/docs/plans-billing.md).
 
-### DevPass (retrieved 2026-12-14)
+### DevPass (retrieved 2026-12-13)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
@@ -104,7 +104,7 @@ Source: [Charm Hyper](https://hyper.charm.land/docs/plans-billing.html).
 
 Source: [DevPass](https://devpass.llmgateway.io/pricing).
 
-### Featherless (retrieved 2026-12-14)
+### Featherless (retrieved 2026-12-15)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
@@ -112,18 +112,18 @@ Source: [DevPass](https://devpass.llmgateway.io/pricing).
 
 Source: [Featherless](https://featherless.ai/docs/plans).
 
-### GitHub Copilot (retrieved 2026-12-14)
+### GitHub Copilot (retrieved 2026-12-15)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
-| GitHub Copilot Free | $0 | 50/month | not published | 50 chat/agent requests per month; 2,000 completions are separate. |
-| GitHub Copilot Pro | $10 | $15 of usage value | not published | $15 monthly AI credits; request count varies by model and task. |
-| GitHub Copilot Pro+ | $39 | $70 of usage value | 1 model listed | $70 monthly AI credits; request count varies by model and task. |
-| GitHub Copilot Max | $100 | $200 of usage value | not published | $200 monthly AI credits; request count varies by model and task. |
+| GitHub Copilot Free | $0 | not published | not published | Limited chat and agent usage (no published request count); 2,000 inline suggestions per month. |
+| GitHub Copilot Pro | $10 | $15 of usage value | not published | $15 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($5/month). |
+| GitHub Copilot Pro+ | $39 | $70 of usage value | 1 model listed | $70 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($31/month). |
+| GitHub Copilot Max | $100 | $200 of usage value | not published | $200 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($100/month). |
 
 Source: [GitHub Copilot](https://github.com/features/copilot/plans).
 
-### Kimi (retrieved 2026-12-14)
+### Kimi (retrieved 2026-12-15)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
@@ -134,7 +134,7 @@ Source: [GitHub Copilot](https://github.com/features/copilot/plans).
 
 Source: [Kimi](https://www.kimi.ai/help/membership/membership-pricing).
 
-### MiniMax (retrieved 2026-12-14)
+### MiniMax (retrieved 2026-10-28)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
@@ -144,7 +144,7 @@ Source: [Kimi](https://www.kimi.ai/help/membership/membership-pricing).
 
 Source: [MiniMax](https://platform.minimax.io/docs/guides/pricing-token-plan).
 
-### Neuralwatt (retrieved 2026-12-14)
+### Neuralwatt (retrieved 2026-10-24)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
@@ -155,7 +155,7 @@ Source: [MiniMax](https://platform.minimax.io/docs/guides/pricing-token-plan).
 
 Source: [Neuralwatt](https://portal.neuralwatt.com/pricing).
 
-### Ollama (retrieved 2026-12-14)
+### Ollama (retrieved 2026-12-13)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
@@ -163,14 +163,14 @@ Source: [Neuralwatt](https://portal.neuralwatt.com/pricing).
 
 Source: [Ollama](https://ollama.com/pricing).
 
-### OpenAI (retrieved 2026-12-14)
+### OpenAI (retrieved 2026-12-15)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
 | ChatGPT Go | $8 | not published | 1 model | GPT-6 Luna at Standard speed in the desktop app, subject to rollout. |
 | ChatGPT Plus | $20 | 5-350/5h | 8 models | Published range: 15-150 local messages per 5h. |
-| ChatGPT Pro $100 | $100 | 75-300/5h | 8 models | No fixed request count published; 5x Pro usage. |
-| ChatGPT Pro $200 | $200 | 300-1,200/5h | 8 models | No fixed request count published; 20x Pro usage. |
+| ChatGPT Pro $100 | $100 | not published | 8 models | No fixed request count published; 5x Pro usage. |
+| ChatGPT Pro $200 | $200 | not published | 8 models | No fixed request count published; 20x Pro usage. |
 
 Source: [OpenAI](https://developers.openai.com/codex/pricing).
 
@@ -182,7 +182,7 @@ Source: [OpenAI](https://developers.openai.com/codex/pricing).
 
 Source: [OpenCode](https://opencode.ai/console/go).
 
-### OpenRouter (retrieved 2026-12-14)
+### OpenRouter (retrieved 2026-10-28)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
@@ -191,7 +191,7 @@ Source: [OpenCode](https://opencode.ai/console/go).
 
 Source: [OpenRouter](https://openrouter.ai/docs/limits).
 
-### Regolo (retrieved 2026-12-14)
+### Regolo (retrieved 2026-12-13)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
@@ -202,7 +202,7 @@ Source: [OpenRouter](https://openrouter.ai/docs/limits).
 
 Source: [Regolo](https://regolo.ai/pricing/).
 
-### Standard Compute (retrieved 2026-12-14)
+### Standard Compute (retrieved 2026-12-13)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
@@ -212,38 +212,38 @@ Source: [Regolo](https://regolo.ai/pricing/).
 
 Source: [Standard Compute](https://standardcompute.com/).
 
-### StepFun (retrieved 2026-12-14)
+### StepFun (retrieved 2026-12-15)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
-| StepFun Flash Mini | $6.99 | 400M monthly credits | 3 models | 400M monthly credits; old request-based Coding Plan replaced by Token Plan. |
+| StepFun Flash Mini | $6.99 | 400M monthly credits | 3 models | 400M monthly credits; no longer available for new purchases (grandfathered subscribers keep the tier). |
 | StepFun Flash Plus | $9.99 | 1.6B monthly credits | 3 models | 1.6B monthly credits; old request-based Coding Plan replaced by Token Plan. |
 | StepFun Flash Pro | $29 | 8B monthly credits | 3 models | 8B monthly credits; old request-based Coding Plan replaced by Token Plan. |
-| StepFun Flash Max | $99 | 40B monthly credits | 3 models | 40B monthly credits; old request-based Coding Plan replaced by Token Plan. |
+| StepFun Flash Max | $59 | 20B monthly credits | 3 models | 20B monthly credits; tier repriced from $99/40B (verified 2026-12-15). |
 
 Source: [StepFun](https://platform.stepfun.ai/docs/en/step-plan/overview).
 
-### Synthetic (retrieved 2026-12-14)
+### Synthetic (retrieved 2026-12-15)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
-| Synthetic Go | $9 | 21.6M-2.2B/month | 9 models | Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast mode (2x credits and speed) and Infinite mode (uncounted, slower, DeepSeek V4.1 Flash only) included. |
-| Synthetic Standard | $30 | 71.9M-7.32B/month | 9 models | Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast mode (2x credits and speed) and Infinite mode (uncounted, slower, DeepSeek V4.1 Flash only) included. |
-| Synthetic Big | $90 | 216M-22B/month | 9 models | Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast mode (2x credits and speed) and Infinite mode (uncounted, slower, DeepSeek V4.1 Flash only) included. |
+| Synthetic Go | $9 | 21.6M-2.2B/month | 9 models | Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast and Infinite modes need the Big plan or higher. |
+| Synthetic Standard | $30 | 71.9M-7.32B/month | 9 models | Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast and Infinite modes need the Big plan or higher. |
+| Synthetic Big | $90 | 216M-22B/month | 9 models | Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast mode (2x credits and speed) and Infinite mode (uncounted, slower, DeepSeek V4.1 Flash only) are included with Big and Bigger ($300/month, untracked). |
 
 Source: [Synthetic](https://synthetic.new/pricing).
 
-### Z.ai (retrieved 2026-12-14)
+### Z.ai (retrieved 2026-12-15)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
-| Z.ai Lite | $18 | 2,000/5h credits; 10,000/week credits | 1 model | 2,000/10,000 credits; request estimate uses GLM-5.3 and peak multipliers. |
-| Z.ai Pro | $72 | 12,000/5h credits; 60,000/week credits | 1 model | 12,000/60,000 credits; request estimate uses GLM-5.3 and peak multipliers. |
-| Z.ai Max | $160 | 28,000/5h credits; 140,000/week credits | 1 model | 28,000/140,000 credits; request estimate uses GLM-5.3 and peak multipliers. |
+| Z.ai Lite | $18 | 2,000/5h credits; 10,000/week credits | 3 models | 2,000/10,000 credits; request estimate uses GLM-5.3 and peak multipliers. |
+| Z.ai Pro | $72 | 12,000/5h credits; 60,000/week credits | 3 models | 12,000/60,000 credits; request estimate uses GLM-5.3 and peak multipliers. |
+| Z.ai Max | $160 | 28,000/5h credits; 140,000/week credits | 3 models | 28,000/140,000 credits; request estimate uses GLM-5.3 and peak multipliers. |
 
 Source: [Z.ai](https://docs.z.ai/devpack/overview).
 
-### routing.run (retrieved 2026-12-14)
+### routing.run (retrieved 2026-10-28)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |

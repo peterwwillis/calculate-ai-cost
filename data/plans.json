@@ -7,20 +7,21 @@
       "provider": "github-copilot",
       "cost": 0.0,
       "source": "https://github.com/features/copilot/plans",
-      "notes": "50 chat/agent requests per month; 2,000 completions are separate",
-      "quota_basis": "published_request",
+      "notes": "Limited chat and agent usage (no published request count); 2,000 inline suggestions per month",
+      "quota_basis": "variable_usage",
       "lineup": [],
       "lineup_basis": "Free tier: 50 chat/agent requests plus 2,000 completions per month",
       "lineup_complete": true,
       "rows": [
         {
           "solution": "GitHub Copilot Free",
-          "limit_monthly": 50,
           "plan_id": "github-copilot-free",
           "provider": "github-copilot",
-          "model": ""
+          "model": "",
+          "notes": "Limited chat and agent usage; 2,000 inline suggestions per month"
         }
-      ]
+      ],
+      "estimate": true
     },
     {
       "id": "github-copilot-pro",
@@ -28,7 +29,7 @@
       "provider": "github-copilot",
       "cost": 10.0,
       "source": "https://github.com/features/copilot/plans",
-      "notes": "$15 monthly AI credits; request count varies by model and task",
+      "notes": "$15 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($5/month)",
       "quota_basis": "credit_allowance",
       "estimate": true,
       "lineup": [],
@@ -50,7 +51,7 @@
       "provider": "github-copilot",
       "cost": 39.0,
       "source": "https://github.com/features/copilot/plans",
-      "notes": "$70 monthly AI credits; request count varies by model and task",
+      "notes": "$70 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($31/month)",
       "quota_basis": "credit_allowance",
       "estimate": true,
       "lineup": [
@@ -74,7 +75,7 @@
       "provider": "github-copilot",
       "cost": 100.0,
       "source": "https://github.com/features/copilot/plans",
-      "notes": "$200 monthly AI credits; request count varies by model and task",
+      "notes": "$200 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($100/month)",
       "quota_basis": "credit_allowance",
       "estimate": true,
       "lineup": [],
@@ -179,31 +180,25 @@
           "provider": "openai"
         },
         {
-          "solution": "ChatGPT Plus (GPT-5.5)",
-          "limit_per_5h": 15,
-          "notes": "Published range: 15-80 local messages per 5h",
-          "model": "GPT-5.5",
-          "model_id": "gpt-5-5",
-          "plan_id": "chatgpt-plus",
-          "provider": "openai"
+          "solution": "ChatGPT Plus (GPT-6.3 Astra)",
+          "model": "GPT-6.3 Astra",
+          "model_id": "gpt-6-3-astra",
+          "limit_per_5h": 18,
+          "notes": "Published range: 18-150 local messages per 5h"
         },
         {
-          "solution": "ChatGPT Plus (GPT-5.4)",
-          "limit_per_5h": 20,
-          "notes": "Published range: 20-100 local messages per 5h",
-          "model": "GPT-5.4",
-          "model_id": "gpt-5-4",
-          "plan_id": "chatgpt-plus",
-          "provider": "openai"
+          "solution": "ChatGPT Plus (GPT-6.2 Astra)",
+          "model": "GPT-6.2 Astra",
+          "model_id": "gpt-6-2-astra",
+          "limit_per_5h": 6,
+          "notes": "Published range: 6-50 local messages per 5h"
         },
         {
-          "solution": "ChatGPT Plus (GPT-5.4-mini)",
-          "limit_per_5h": 60,
-          "notes": "Published range: 60-350 local messages per 5h",
-          "model": "GPT-5.4-mini",
-          "model_id": "gpt-5-4-mini",
-          "plan_id": "chatgpt-plus",
-          "provider": "openai"
+          "solution": "ChatGPT Plus (GPT-6.2 Sol)",
+          "model": "GPT-6.2 Sol",
+          "model_id": "gpt-6-2-sol",
+          "limit_per_5h": 17,
+          "notes": "Published range: 17-180 local messages per 5h"
         }
       ]
     },
@@ -273,34 +268,28 @@
           "provider": "openai"
         },
         {
-          "solution": "ChatGPT Pro $100 (GPT-5.5, 5x)",
-          "limit_per_5h": 75,
-          "quota_basis": "published_range_lower_bound",
-          "notes": "Published range: 75-400 local messages per 5h",
-          "model": "GPT-5.5",
-          "model_id": "gpt-5-5",
-          "plan_id": "chatgpt-pro-100",
-          "provider": "openai"
+          "solution": "ChatGPT Pro ($100) (GPT-6.3 Astra)",
+          "model": "GPT-6.3 Astra",
+          "model_id": "gpt-6-3-astra",
+          "quota_basis": "variable_usage",
+          "estimate": true,
+          "notes": "No fixed request count published; 5x Pro usage"
         },
         {
-          "solution": "ChatGPT Pro $100 (GPT-5.4, 5x)",
-          "limit_per_5h": 100,
-          "quota_basis": "published_range_lower_bound",
-          "notes": "Published range: 100-500 local messages per 5h",
-          "model": "GPT-5.4",
-          "model_id": "gpt-5-4",
-          "plan_id": "chatgpt-pro-100",
-          "provider": "openai"
+          "solution": "ChatGPT Pro ($100) (GPT-6.2 Astra)",
+          "model": "GPT-6.2 Astra",
+          "model_id": "gpt-6-2-astra",
+          "quota_basis": "variable_usage",
+          "estimate": true,
+          "notes": "No fixed request count published; 5x Pro usage"
         },
         {
-          "solution": "ChatGPT Pro $100 (GPT-5.4-mini, 5x)",
-          "limit_per_5h": 300,
-          "quota_basis": "published_range_lower_bound",
-          "notes": "Published range: 300-1,750 local messages per 5h",
-          "model": "GPT-5.4-mini",
-          "model_id": "gpt-5-4-mini",
-          "plan_id": "chatgpt-pro-100",
-          "provider": "openai"
+          "solution": "ChatGPT Pro ($100) (GPT-6.2 Sol)",
+          "model": "GPT-6.2 Sol",
+          "model_id": "gpt-6-2-sol",
+          "quota_basis": "variable_usage",
+          "estimate": true,
+          "notes": "No fixed request count published; 5x Pro usage"
         }
       ]
     },
@@ -370,34 +359,28 @@
           "provider": "openai"
         },
         {
-          "solution": "ChatGPT Pro $200 (GPT-5.5, 20x)",
-          "limit_per_5h": 300,
-          "quota_basis": "published_range_lower_bound",
-          "notes": "Published range: 300-1,600 local messages per 5h",
-          "model": "GPT-5.5",
-          "model_id": "gpt-5-5",
-          "plan_id": "chatgpt-pro-200",
-          "provider": "openai"
+          "solution": "ChatGPT Pro ($200) (GPT-6.3 Astra)",
+          "model": "GPT-6.3 Astra",
+          "model_id": "gpt-6-3-astra",
+          "quota_basis": "variable_usage",
+          "estimate": true,
+          "notes": "No fixed request count published; 20x Pro usage"
         },
         {
-          "solution": "ChatGPT Pro $200 (GPT-5.4, 20x)",
-          "limit_per_5h": 400,
-          "quota_basis": "published_range_lower_bound",
-          "notes": "Published range: 400-2,000 local messages per 5h",
-          "model": "GPT-5.4",
-          "model_id": "gpt-5-4",
-          "plan_id": "chatgpt-pro-200",
-          "provider": "openai"
+          "solution": "ChatGPT Pro ($200) (GPT-6.2 Astra)",
+          "model": "GPT-6.2 Astra",
+          "model_id": "gpt-6-2-astra",
+          "quota_basis": "variable_usage",
+          "estimate": true,
+          "notes": "No fixed request count published; 20x Pro usage"
         },
         {
-          "solution": "ChatGPT Pro $200 (GPT-5.4-mini, 20x)",
-          "limit_per_5h": 1200,
-          "quota_basis": "published_range_lower_bound",
-          "notes": "Published range: 1,200-7,000 local messages per 5h",
-          "model": "GPT-5.4-mini",
-          "model_id": "gpt-5-4-mini",
-          "plan_id": "chatgpt-pro-200",
-          "provider": "openai"
+          "solution": "ChatGPT Pro ($200) (GPT-6.2 Sol)",
+          "model": "GPT-6.2 Sol",
+          "model_id": "gpt-6-2-sol",
+          "quota_basis": "variable_usage",
+          "estimate": true,
+          "notes": "No fixed request count published; 20x Pro usage"
         }
       ]
     },
@@ -451,7 +434,7 @@
       "provider": "anthropic",
       "cost": 100.0,
       "source": "https://claude.com/pricing",
-      "notes": "5x Pro usage; no fixed request count published",
+      "notes": "5x Pro usage every 5 hours and weekly; $100/month in API credits",
       "quota_basis": "variable_usage",
       "lineup": [],
       "lineup_basis": "",
@@ -466,12 +449,12 @@
       ]
     },
     {
-      "id": "claude-max-20x",
-      "name": "Claude Max 20x",
+      "id": "claude-ultra",
+      "name": "Claude Ultra",
       "provider": "anthropic",
       "cost": 200.0,
       "source": "https://claude.com/pricing",
-      "notes": "20x Pro usage; no fixed request count published",
+      "notes": "20x Pro usage every week; no 5-hour limit for verified accounts; $200/month in API credits",
       "quota_basis": "variable_usage",
       "lineup": [],
       "lineup_basis": "",
@@ -696,10 +679,17 @@
       "provider": "alibaba",
       "cost": 50.0,
       "source": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
-      "notes": "Each query may consume multiple model calls; Lite is no longer available to new subscribers",
+      "notes": "Each prompt deducts quota per model call (5-10 per simple task); quota replenishes daily at 00:00 UTC+8; limited-time offer. Lite is no longer available to new subscribers",
       "quota_basis": "published_request",
-      "lineup": [],
-      "lineup_basis": "Model-invocation quota (6,000/5h, 45,000/week, 90,000/month); the lineup is not published in the calculator sources, so it stays unscored",
+      "lineup": [
+        "qwen3-7-plus",
+        "qwen3-6-plus",
+        "kimi-k2-5",
+        "glm-5",
+        "minimax-m2-5",
+        "qwen3-5-plus"
+      ],
+      "lineup_basis": "Coding plan overview (retrieved 2026-12-15): featured models qwen3.7-plus, qwen3.6-plus, kimi-k2.5, glm-5 and MiniMax-M2.5; more models qwen3.5-plus",
       "lineup_complete": true,
       "rows": [
         {
@@ -709,7 +699,8 @@
           "limit_monthly": 90000,
           "plan_id": "alibaba-cloud-studio-pro",
           "provider": "alibaba",
-          "model": ""
+          "model": "",
+          "notes": "Each prompt deducts quota per model call (5-10 per simple task); quota replenishes daily at 00:00 UTC+8; limited-time offer"
         }
       ]
     },
@@ -723,9 +714,11 @@
       "quota_basis": "benchmark_credits",
       "estimate": true,
       "lineup": [
-        "glm-5-3"
+        "glm-5-4",
+        "glm-5-3",
+        "glm-5-3-flash"
       ],
-      "lineup_basis": "Master CSV Z.ai Lite benchmark row uses GLM-5.3",
+      "lineup_basis": "docs.z.ai/devpack/overview: all plans support GLM-5.4, GLM-5.3 and GLM-5.3-Flash (retrieved 2026-12-14)",
       "lineup_complete": true,
       "rows": [
         {
@@ -750,9 +743,11 @@
       "quota_basis": "benchmark_credits",
       "estimate": true,
       "lineup": [
-        "glm-5-3"
+        "glm-5-4",
+        "glm-5-3",
+        "glm-5-3-flash"
       ],
-      "lineup_basis": "Per-model rows: the provider publishes an allowance for each of these models",
+      "lineup_basis": "docs.z.ai/devpack/overview: all plans support GLM-5.4, GLM-5.3 and GLM-5.3-Flash (retrieved 2026-12-14)",
       "lineup_complete": true,
       "rows": [
         {
@@ -777,9 +772,11 @@
       "quota_basis": "benchmark_credits",
       "estimate": true,
       "lineup": [
-        "glm-5-3"
+        "glm-5-4",
+        "glm-5-3",
+        "glm-5-3-flash"
       ],
-      "lineup_basis": "Per-model rows: the provider publishes an allowance for each of these models",
+      "lineup_basis": "docs.z.ai/devpack/overview: all plans support GLM-5.4, GLM-5.3 and GLM-5.3-Flash (retrieved 2026-12-14)",
       "lineup_complete": true,
       "rows": [
         {
@@ -944,7 +941,7 @@
       "provider": "stepfun",
       "cost": 6.99,
       "source": "https://platform.stepfun.ai/docs/en/step-plan/overview",
-      "notes": "400M monthly credits; old request-based Coding Plan replaced by Token Plan",
+      "notes": "400M monthly credits; no longer available for new purchases (grandfathered subscribers keep the tier)",
       "quota_basis": "credit_allowance",
       "estimate": true,
       "lineup": [
@@ -952,7 +949,7 @@
         "step-5-preview",
         "step-3-7-flash"
       ],
-      "lineup_basis": "platform.stepfun.ai model overview (retrieved 2026-12-13): the Token Plan covers StepFun's own models - Step 5 (step-5, 1M context, flagship for agentic work), Step 5 Preview (step-5-preview) and Step 3.7 Flash. Monthly credit allowances: 400M (Mini), 1.6B (Plus), 8B (Pro), 40B (Max). None of these has an independent coding benchmark yet",
+      "lineup_basis": "platform.stepfun.ai Step Plan overview (retrieved 2026-12-15): Step 5, Step 5 Preview and Step 3.7 Flash; peak hours cost 2x credits on Step 5 and Step 5 Preview",
       "lineup_complete": true,
       "rows": [
         {
@@ -961,7 +958,8 @@
           "credits_per_usd": 7000000,
           "plan_id": "stepfun-flash-mini",
           "provider": "stepfun",
-          "model": ""
+          "model": "",
+          "notes": "400M monthly credits; closed to new purchases on 2026-11-24"
         }
       ]
     },
@@ -979,7 +977,7 @@
         "step-5-preview",
         "step-3-7-flash"
       ],
-      "lineup_basis": "Same Step 5 / Step 5 Preview / Step 3.7 Flash lineup; credit allowance differs by tier",
+      "lineup_basis": "platform.stepfun.ai Step Plan overview (retrieved 2026-12-15): Step 5, Step 5 Preview and Step 3.7 Flash; peak hours cost 2x credits on Step 5 and Step 5 Preview",
       "lineup_complete": true,
       "rows": [
         {
@@ -1006,7 +1004,7 @@
         "step-5-preview",
         "step-3-7-flash"
       ],
-      "lineup_basis": "Same Step 5 / Step 5 Preview / Step 3.7 Flash lineup; credit allowance differs by tier",
+      "lineup_basis": "platform.stepfun.ai Step Plan overview (retrieved 2026-12-15): Step 5, Step 5 Preview and Step 3.7 Flash; peak hours cost 2x credits on Step 5 and Step 5 Preview",
       "lineup_complete": true,
       "rows": [
         {
@@ -1023,9 +1021,9 @@
       "id": "stepfun-flash-max",
       "name": "StepFun Flash Max",
       "provider": "stepfun",
-      "cost": 99.0,
+      "cost": 59.0,
       "source": "https://platform.stepfun.ai/docs/en/step-plan/overview",
-      "notes": "40B monthly credits; old request-based Coding Plan replaced by Token Plan",
+      "notes": "20B monthly credits; tier repriced from $99/40B (verified 2026-12-15)",
       "quota_basis": "credit_allowance",
       "estimate": true,
       "lineup": [
@@ -1033,16 +1031,17 @@
         "step-5-preview",
         "step-3-7-flash"
       ],
-      "lineup_basis": "Same Step 5 / Step 5 Preview / Step 3.7 Flash lineup; credit allowance differs by tier",
+      "lineup_basis": "platform.stepfun.ai Step Plan overview (retrieved 2026-12-15): Step 5, Step 5 Preview and Step 3.7 Flash; peak hours cost 2x credits on Step 5 and Step 5 Preview",
       "lineup_complete": true,
       "rows": [
         {
           "solution": "StepFun Flash Max",
-          "credits_monthly": 40000000000,
+          "credits_monthly": 20000000000,
           "credits_per_usd": 7000000,
           "plan_id": "stepfun-flash-max",
           "provider": "stepfun",
-          "model": ""
+          "model": "",
+          "notes": "20B monthly credits; old $99/40B tier replaced (verified 2026-12-15)"
         }
       ]
     },
@@ -2157,7 +2156,7 @@
       "provider": "synthetic",
       "cost": 9.0,
       "source": "https://synthetic.new/pricing",
-      "notes": "Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast mode (2x credits and speed) and Infinite mode (uncounted, slower, DeepSeek V4.1 Flash only) included.",
+      "notes": "Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast and Infinite modes need the Big plan or higher.",
       "quota_basis": "benchmark_tokens",
       "estimate": true,
       "lineup": [
@@ -2258,7 +2257,7 @@
       "provider": "synthetic",
       "cost": 30.0,
       "source": "https://synthetic.new/pricing",
-      "notes": "Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast mode (2x credits and speed) and Infinite mode (uncounted, slower, DeepSeek V4.1 Flash only) included.",
+      "notes": "Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast and Infinite modes need the Big plan or higher.",
       "quota_basis": "benchmark_tokens",
       "estimate": true,
       "lineup": [
@@ -2359,7 +2358,7 @@
       "provider": "synthetic",
       "cost": 90.0,
       "source": "https://synthetic.new/pricing",
-      "notes": "Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast mode (2x credits and speed) and Infinite mode (uncounted, slower, DeepSeek V4.1 Flash only) included.",
+      "notes": "Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast mode (2x credits and speed) and Infinite mode (uncounted, slower, DeepSeek V4.1 Flash only) are included with Big and Bigger ($300/month, untracked).",
       "quota_basis": "benchmark_tokens",
       "estimate": true,
       "lineup": [
