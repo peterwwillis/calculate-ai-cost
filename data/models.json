@@ -54,6 +54,8 @@
         "anthropic/claude-fable-5.2:batch"
       ],
       "prices_per_million": {
+        "input": 8.0,
+        "cached_input": 0.19999999999999998,
         "output": 40.0
       },
       "benchmark": {
@@ -65,7 +67,8 @@
         "basis": "Vibe Coding Index #3; official SWE-bench Verified board top-5 (Fable 5.1); Terminal-Bench 4.1 65.8% (Claude Code max)",
         "notes": "Claude Pro and above",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (anthropic/claude-fable-5.2, cached 2026-12-11)"
     },
     {
       "id": "claude-haiku-5-5",
@@ -77,7 +80,11 @@
         "anthropic/claude-haiku-5.5",
         "anthropic/claude-haiku-5.5:batch"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 0.09999999999999999,
+        "cached_input": 0.01,
+        "output": 0.5
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -87,7 +94,8 @@
         "basis": "No coding benchmark found",
         "notes": "On OpenCode Go (console 2026-12-14); small Haiku tier - benchmark evidence not yet collected",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (anthropic/claude-haiku-5.5, cached 2026-12-11)"
     },
     {
       "id": "claude-opus-5-5",
@@ -100,6 +108,8 @@
         "anthropic/claude-opus-5.5:batch"
       ],
       "prices_per_million": {
+        "input": 4.0,
+        "cached_input": 0.19999999999999998,
         "output": 20.0
       },
       "benchmark": {
@@ -111,7 +121,8 @@
         "basis": "Vibe Coding Index #2 (Dec 2026); official SWE-bench Verified board #1 (Kaggle/swebench.com Dec 2026); Terminal-Bench 4.1 65.8% (Claude Code max)",
         "notes": "Claude Pro and above",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (anthropic/claude-opus-5.5, cached 2026-12-11)"
     },
     {
       "id": "claude-sonnet-5-5",
@@ -124,6 +135,8 @@
         "anthropic/claude-sonnet-5.5:batch"
       ],
       "prices_per_million": {
+        "input": 2.0,
+        "cached_input": 0.09999999999999999,
         "output": 10.0
       },
       "benchmark": {
@@ -135,7 +148,8 @@
         "basis": "Vibe Coding Index #7; official SWE-bench Verified board #2; Terminal-Bench 4.1 63.9% (Claude Code max)",
         "notes": "Claude Pro and above",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (anthropic/claude-sonnet-5.5, cached 2026-12-11)"
     },
     {
       "id": "copilot-fusion",
@@ -166,7 +180,9 @@
         "deepseek/deepseek-v4-flash"
       ],
       "prices_per_million": {
-        "output": 0.27
+        "input": 0.09,
+        "cached_input": 0.018,
+        "output": 0.18
       },
       "benchmark": {
         "coding_index": 43.4,
@@ -177,7 +193,8 @@
         "basis": "Vibe Coding Index #84; SWE-bench Vals 88.8 (0731 build)",
         "notes": "Cheapest per solved task of 75 measured models",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (deepseek/deepseek-v4-flash, cached 2026-12-11)"
     },
     {
       "id": "deepseek-v4-pro",
@@ -189,7 +206,9 @@
         "deepseek/deepseek-v4-pro"
       ],
       "prices_per_million": {
-        "output": 3.96
+        "input": 0.36011,
+        "cached_input": 0.24,
+        "output": 1.5791
       },
       "benchmark": {
         "coding_index": 51.9,
@@ -200,7 +219,8 @@
         "basis": "Vibe Coding Index #67; SWE-bench Verified 96.4% (0813 build; independent boards #1 as of Dec 5 2026)",
         "notes": "SWE-bench elite but low multi-board index (weak Terminal-Bench 4); $0.10 per solved task",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (deepseek/deepseek-v4-pro, cached 2026-12-11)"
     },
     {
       "id": "deepseek-v4-1-flash",
@@ -216,7 +236,9 @@
         "deepseek/deepseek-v4.1-flash:batch"
       ],
       "prices_per_million": {
-        "output": 0.86
+        "input": 0.049999999999999996,
+        "cached_input": 0.018,
+        "output": 0.48
       },
       "benchmark": {
         "coding_index": 50.3,
@@ -227,7 +249,8 @@
         "basis": "Vibe Coding Index #73",
         "notes": "Base V4.1 Flash build; the 1017 build scores higher",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (deepseek/deepseek-v4.1-flash, cached 2026-12-11)"
     },
     {
       "id": "deepseek-v4-1-flash-1214",
@@ -237,6 +260,8 @@
       "aliases": [],
       "openrouter_ids": [],
       "prices_per_million": {
+        "input": 0.15,
+        "cached_input": 0.003,
         "output": 0.6
       },
       "benchmark": {
@@ -248,7 +273,8 @@
         "basis": "Lineage estimate from the measured 1017 build of the same model",
         "notes": "Newer 1214 build served by OpenCode Go; no independent board entry yet, so it inherits the 1017 build's index 63.0 and Terminal-Bench 31.8 (1017 measured SWE Pro v2 Hard 89.7%). Treat as 'at least the 1017 build', not as measurements. Output price is OpenCode Go's own rate.",
         "retrieved": "2026-12-15"
-      }
+      },
+      "prices_source": "OpenCode Go's own published rate for this build (data/plans.json, retrieved 2026-12-14)"
     },
     {
       "id": "deepseek-v4-1-flash-1017",
@@ -263,7 +289,9 @@
         "deepseek/deepseek-v4.1-flash-1017:batch"
       ],
       "prices_per_million": {
-        "output": 0.69
+        "input": 0.045,
+        "cached_input": 0.0025,
+        "output": 0.25
       },
       "benchmark": {
         "coding_index": 63.0,
@@ -274,7 +302,8 @@
         "basis": "Vibe Coding Index #35; SWE-bench Pro v2 (Hard) 89.7% #1 of 5; DeepSWE v1.1 74.2-77%",
         "notes": "Best cheap coder of Dec 2026 (1017 build); OpenCode Go now serves the 1214 build",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (deepseek/deepseek-v4.1-flash-1017, cached 2026-12-11)"
     },
     {
       "id": "gemini-4-argon",
@@ -286,7 +315,11 @@
         "google/gemini-4-argon",
         "google/gemini-4-argon:batch"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 4.0,
+        "cached_input": 0.19999999999999998,
+        "output": 20.0
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -296,7 +329,8 @@
         "basis": "No coding benchmark found",
         "notes": "On OpenCode Go (console 2026-12-14); benchmark evidence not yet collected",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (google/gemini-4-argon, cached 2026-12-11)"
     },
     {
       "id": "gemma-4-31b",
@@ -306,9 +340,12 @@
       "aliases": [
         "gemma4-31b"
       ],
-      "openrouter_ids": [],
+      "openrouter_ids": [
+        "google/gemma-4-31b-it"
+      ],
       "prices_per_million": {
-        "output": 0.34
+        "input": 0.2,
+        "output": 0.4
       },
       "benchmark": {
         "coding_index": 21.9,
@@ -319,7 +356,8 @@
         "basis": "Vibe Coding Index #99",
         "notes": "On Regolo token plans",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (google/gemma-4-31b-it, cached 2026-12-11)"
     },
     {
       "id": "glm-4-7",
@@ -330,7 +368,11 @@
       "openrouter_ids": [
         "z-ai/glm-4.7"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 0.39999999999999997,
+        "cached_input": 0.08,
+        "output": 1.75
+      },
       "benchmark": {
         "coding_index": 55.1,
         "swe_verified": 69.4,
@@ -340,7 +382,8 @@
         "basis": "Vibe Coding Index #61; SWE-bench Vals 69.4",
         "notes": "",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (z-ai/glm-4.7, cached 2026-12-11)"
     },
     {
       "id": "glm-4-7-flash",
@@ -354,7 +397,8 @@
         "z-ai/glm-4.7-flash"
       ],
       "prices_per_million": {
-        "output": 0.5
+        "input": 0.060500000000000005,
+        "output": 0.39999999999999997
       },
       "benchmark": {
         "coding_index": null,
@@ -365,7 +409,8 @@
         "basis": "Maker SWE-bench Verified 59.2 (model card Jan 2026)",
         "notes": "30B-A3B lightweight; older generation; capacity filler only",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (z-ai/glm-4.7-flash, cached 2026-12-11)"
     },
     {
       "id": "glm-5",
@@ -379,7 +424,9 @@
         "z-ai/glm-5"
       ],
       "prices_per_million": {
-        "output": 3.2
+        "input": 1.0,
+        "cached_input": 0.19999999999999998,
+        "output": 3.1999999999999997
       },
       "benchmark": {
         "coding_index": null,
@@ -390,7 +437,8 @@
         "basis": "No coding benchmark found",
         "notes": "Alibaba Cloud Coding Plan featured model; older GLM generation",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (z-ai/glm-5, cached 2026-12-11)"
     },
     {
       "id": "glm-5-1",
@@ -402,7 +450,9 @@
         "z-ai/glm-5.1"
       ],
       "prices_per_million": {
-        "output": 4.4
+        "input": 0.9393999999999999,
+        "cached_input": 0.17445999999999998,
+        "output": 2.9524
       },
       "benchmark": {
         "coding_index": 63.5,
@@ -413,7 +463,8 @@
         "basis": "Vibe Coding Index #33; SWE-bench Vals 76.4",
         "notes": "",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (z-ai/glm-5.1, cached 2026-12-11)"
     },
     {
       "id": "glm-5-2",
@@ -427,7 +478,9 @@
         "z-ai/glm-5.2"
       ],
       "prices_per_million": {
-        "output": 4.4
+        "input": 0.007,
+        "cached_input": 0.006,
+        "output": 5.800000000000001
       },
       "benchmark": {
         "coding_index": 59.7,
@@ -438,7 +491,8 @@
         "basis": "Vibe Coding Index #43; SWE-bench Vals 82.8",
         "notes": "",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (z-ai/glm-5.2, cached 2026-12-11)"
     },
     {
       "id": "glm-5-3",
@@ -454,7 +508,9 @@
         "z-ai/glm-5.3:batch"
       ],
       "prices_per_million": {
-        "output": 4.4
+        "input": 0.0697,
+        "cached_input": 0.0689,
+        "output": 1.4
       },
       "benchmark": {
         "coding_index": 65.7,
@@ -465,7 +521,8 @@
         "basis": "Vibe Coding Index #29; SWE-bench Vals 95.4",
         "notes": "",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (z-ai/glm-5.3, cached 2026-12-11)"
     },
     {
       "id": "glm-5-3-flash",
@@ -480,7 +537,9 @@
         "z-ai/glm-5.3-flash:batch"
       ],
       "prices_per_million": {
-        "output": 0.5
+        "input": 0.074,
+        "cached_input": 0.02,
+        "output": 0.24
       },
       "benchmark": {
         "coding_index": 54.0,
@@ -491,7 +550,8 @@
         "basis": "Vibe Coding Index #63; SWE-bench Vals 92.0; $0.02 per solved task",
         "notes": "",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (z-ai/glm-5.3-flash, cached 2026-12-11)"
     },
     {
       "id": "glm-5-4",
@@ -502,7 +562,11 @@
       "openrouter_ids": [
         "z-ai/glm-5.4"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 1.4,
+        "cached_input": 0.26,
+        "output": 4.4
+      },
       "benchmark": {
         "coding_index": 64.3,
         "swe_verified": null,
@@ -512,7 +576,8 @@
         "basis": "Vibe Coding Index #31 (Dec 2026)",
         "notes": "On Charm Hyper Shred tiers (live /v1/models probe 2026-12-13)",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (z-ai/glm-5.4, cached 2026-12-11)"
     },
     {
       "id": "gpt-5-4",
@@ -525,6 +590,8 @@
         "openai/gpt-5.4:batch"
       ],
       "prices_per_million": {
+        "input": 2.5,
+        "cached_input": 0.25,
         "output": 15.0
       },
       "benchmark": {
@@ -536,7 +603,8 @@
         "basis": "Vibe Coding Index #37",
         "notes": "",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (openai/gpt-5.4, cached 2026-12-11)"
     },
     {
       "id": "gpt-5-4-mini",
@@ -549,6 +617,8 @@
         "openai/gpt-5.4-mini:batch"
       ],
       "prices_per_million": {
+        "input": 0.75,
+        "cached_input": 0.075,
         "output": 4.5
       },
       "benchmark": {
@@ -560,7 +630,8 @@
         "basis": "Vibe Coding Index #95",
         "notes": "",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (openai/gpt-5.4-mini, cached 2026-12-11)"
     },
     {
       "id": "gpt-5-5",
@@ -573,6 +644,8 @@
         "openai/gpt-5.5:batch"
       ],
       "prices_per_million": {
+        "input": 5.0,
+        "cached_input": 0.5,
         "output": 30.0
       },
       "benchmark": {
@@ -584,7 +657,8 @@
         "basis": "Vibe Coding Index #25",
         "notes": "",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (openai/gpt-5.5, cached 2026-12-11)"
     },
     {
       "id": "gpt-5-6-luna",
@@ -597,6 +671,8 @@
         "openai/gpt-5.6-luna:batch"
       ],
       "prices_per_million": {
+        "input": 0.19999999999999998,
+        "cached_input": 0.02,
         "output": 1.2
       },
       "benchmark": {
@@ -608,7 +684,8 @@
         "basis": "Vibe Coding Index #77; SWE-bench Vals 93.0; $0.04 per solved task",
         "notes": "Older generation; still a capable budget coder",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (openai/gpt-5.6-luna, cached 2026-12-11)"
     },
     {
       "id": "gpt-6-astra",
@@ -621,6 +698,8 @@
         "openai/gpt-6-astra:batch"
       ],
       "prices_per_million": {
+        "input": 10.0,
+        "cached_input": 1.0,
         "output": 50.0
       },
       "benchmark": {
@@ -632,7 +711,8 @@
         "basis": "Vibe Coding Index #8",
         "notes": "Astra family leads Terminal-Bench at the 6.3 build (68.2% Codex max)",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (openai/gpt-6-astra, cached 2026-12-11)"
     },
     {
       "id": "gpt-6-luna",
@@ -645,6 +725,8 @@
         "openai/gpt-6-luna:batch"
       ],
       "prices_per_million": {
+        "input": 0.09999999999999999,
+        "cached_input": 0.01,
         "output": 0.5
       },
       "benchmark": {
@@ -656,7 +738,8 @@
         "basis": "Vibe Coding Index #70",
         "notes": "ChatGPT Go model",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (openai/gpt-6-luna, cached 2026-12-11)"
     },
     {
       "id": "gpt-6-sol",
@@ -669,6 +752,8 @@
         "openai/gpt-6-sol:batch"
       ],
       "prices_per_million": {
+        "input": 2.0,
+        "cached_input": 0.19999999999999998,
         "output": 10.0
       },
       "benchmark": {
@@ -680,7 +765,8 @@
         "basis": "Vibe Coding Index #23",
         "notes": "",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (openai/gpt-6-sol, cached 2026-12-11)"
     },
     {
       "id": "gpt-6-1-luna",
@@ -689,7 +775,11 @@
       "family_label": "OpenAI GPT",
       "aliases": [],
       "openrouter_ids": [],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 0.2,
+        "cached_input": 0.02,
+        "output": 1.2
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -699,7 +789,8 @@
         "basis": "Lineage estimate from GPT-6 Luna (index 51.1) plus one generation",
         "notes": "No index row published; ChatGPT Plus cheap tier",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "OpenAI API pricing as recorded 2025-11-24 (docs evidence); 6.1 Luna is not on OpenRouter"
     },
     {
       "id": "gpt-6-1-sol",
@@ -712,6 +803,8 @@
         "openai/gpt-6.1-sol:batch"
       ],
       "prices_per_million": {
+        "input": 2.0,
+        "cached_input": 0.09999999999999999,
         "output": 10.0
       },
       "benchmark": {
@@ -723,7 +816,8 @@
         "basis": "Vibe Coding Index #12",
         "notes": "",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (openai/gpt-6.1-sol, cached 2026-12-11)"
     },
     {
       "id": "gpt-6-1-terra",
@@ -736,6 +830,8 @@
         "openai/gpt-6.1-terra:batch"
       ],
       "prices_per_million": {
+        "input": 1.0,
+        "cached_input": 0.049999999999999996,
         "output": 5.0
       },
       "benchmark": {
@@ -747,7 +843,8 @@
         "basis": "Vibe Coding Index #16",
         "notes": "",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (openai/gpt-6.1-terra, cached 2026-12-11)"
     },
     {
       "id": "gpt-6-2-astra",
@@ -764,6 +861,8 @@
         "openai/gpt-6.2-astra-pro:batch"
       ],
       "prices_per_million": {
+        "input": 8.0,
+        "cached_input": 0.39999999999999997,
         "output": 40.0
       },
       "benchmark": {
@@ -775,7 +874,8 @@
         "basis": "No independent coding benchmark found",
         "notes": "OpenAI Codex frontier agent model; on ChatGPT Plus from 2026-12-15",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (openai/gpt-6.2-astra, cached 2026-12-11)"
     },
     {
       "id": "gpt-6-2-sol",
@@ -792,6 +892,8 @@
         "openai/gpt-6.2-sol-pro:batch"
       ],
       "prices_per_million": {
+        "input": 2.0,
+        "cached_input": 0.09999999999999999,
         "output": 10.0
       },
       "benchmark": {
@@ -803,7 +905,8 @@
         "basis": "No independent coding benchmark found",
         "notes": "OpenAI Codex flagship reasoning model; on ChatGPT Plus from 2026-12-15",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (openai/gpt-6.2-sol, cached 2026-12-11)"
     },
     {
       "id": "gpt-6-3-astra",
@@ -818,6 +921,8 @@
         "openai/gpt-6.3-astra:batch"
       ],
       "prices_per_million": {
+        "input": 8.0,
+        "cached_input": 0.39999999999999997,
         "output": 40.0
       },
       "benchmark": {
@@ -829,7 +934,8 @@
         "basis": "No independent coding benchmark found",
         "notes": "OpenAI Codex newest frontier agent model; rolling out on Plus from 2026-12-15",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (openai/gpt-6.3-astra, cached 2026-12-11)"
     },
     {
       "id": "gpt-oss-20b",
@@ -843,7 +949,11 @@
         "openai/gpt-oss-20b",
         "openai/gpt-oss-20b:batch"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 0.03,
+        "cached_input": 0.03,
+        "output": 0.13
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -853,7 +963,8 @@
         "basis": "No coding benchmark found",
         "notes": "On Regolo token plans",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (openai/gpt-oss-20b, cached 2026-12-11)"
     },
     {
       "id": "gpt-oss-120b",
@@ -867,7 +978,10 @@
         "openai/gpt-oss-120b",
         "openai/gpt-oss-120b:batch"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 0.09,
+        "output": 0.36
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": 62.4,
@@ -877,7 +991,8 @@
         "basis": "Maker SWE-bench Verified 62.4 (high reasoning; model card corroborated)",
         "notes": "Open weights since Aug 2025; budget tier",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (openai/gpt-oss-120b, cached 2026-12-11)"
     },
     {
       "id": "grok-4-5",
@@ -889,6 +1004,8 @@
         "x-ai/grok-4.5"
       ],
       "prices_per_million": {
+        "input": 2.0,
+        "cached_input": 0.3,
         "output": 6.0
       },
       "benchmark": {
@@ -900,7 +1017,8 @@
         "basis": "Vibe Coding Index #79; SWE-bench Vals 86.6; Terminal-Bench 2.1 79.3 (older bench version)",
         "notes": "Mid-tier by Dec 2026 boards despite strong SWE-bench",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (x-ai/grok-4.5, cached 2026-12-11)"
     },
     {
       "id": "grok-4-7",
@@ -912,7 +1030,11 @@
         "x-ai/grok-4.7",
         "x-ai/grok-4.7:batch"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 2.0,
+        "cached_input": 0.5,
+        "output": 6.0
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -922,7 +1044,8 @@
         "basis": "No coding benchmark found",
         "notes": "On OpenCode Go (console 2026-12-14); replaces Grok 4.5 which the plan dropped",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (x-ai/grok-4.7, cached 2026-12-11)"
     },
     {
       "id": "hy3",
@@ -955,7 +1078,9 @@
         "tencent/hy4"
       ],
       "prices_per_million": {
-        "output": 1.25
+        "input": 0.417,
+        "cached_input": 0.020999999999999998,
+        "output": 1.2505
       },
       "benchmark": {
         "coding_index": 60.7,
@@ -966,7 +1091,8 @@
         "basis": "Vibe Coding Index #42",
         "notes": "Tencent Hunyuan successor to Hy3; on Ollama Cloud (pricing page 2026-12-13)",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (tencent/hy4, cached 2026-12-11)"
     },
     {
       "id": "hy4-flash",
@@ -977,7 +1103,11 @@
       "openrouter_ids": [
         "tencent/hy4-flash"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 0.07,
+        "cached_input": 0.003,
+        "output": 0.28099999999999997
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -987,7 +1117,8 @@
         "basis": "No coding benchmark found",
         "notes": "On OpenCode Go (console 2026-12-14); cheap Hy4 tier - benchmark evidence not yet collected",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (tencent/hy4-flash, cached 2026-12-11)"
     },
     {
       "id": "kimi-k2-5",
@@ -998,7 +1129,11 @@
       "openrouter_ids": [
         "moonshotai/kimi-k2.5"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 0.5,
+        "cached_input": 0.15,
+        "output": 2.5
+      },
       "benchmark": {
         "coding_index": 55.5,
         "swe_verified": 70.0,
@@ -1008,7 +1143,8 @@
         "basis": "Vibe Coding Index #59; SWE-bench Vals 70.0",
         "notes": "BytePlus ModelArk lineup",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (moonshotai/kimi-k2.5, cached 2026-12-11)"
     },
     {
       "id": "kimi-k2-6",
@@ -1019,7 +1155,11 @@
       "openrouter_ids": [
         "moonshotai/kimi-k2.6"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 0.65,
+        "cached_input": 0.15,
+        "output": 3.41
+      },
       "benchmark": {
         "coding_index": 63.4,
         "swe_verified": 76.2,
@@ -1029,7 +1169,8 @@
         "basis": "Vibe Coding Index #34; SWE-bench Vals 76.2",
         "notes": "",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (moonshotai/kimi-k2.6, cached 2026-12-11)"
     },
     {
       "id": "kimi-k2-7-code",
@@ -1040,7 +1181,11 @@
       "openrouter_ids": [
         "moonshotai/kimi-k2.7-code"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 0.63,
+        "cached_input": 0.15,
+        "output": 3.5
+      },
       "benchmark": {
         "coding_index": 56.5,
         "swe_verified": 78.2,
@@ -1050,7 +1195,8 @@
         "basis": "Vibe Coding Index #54; SWE-bench Vals 78.2",
         "notes": "",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (moonshotai/kimi-k2.7-code, cached 2026-12-11)"
     },
     {
       "id": "kimi-k3",
@@ -1065,7 +1211,9 @@
         "moonshotai/kimi-k3:batch"
       ],
       "prices_per_million": {
-        "output": 15.0
+        "input": 0.192,
+        "cached_input": 0.182,
+        "output": 15.9
       },
       "benchmark": {
         "coding_index": 58.2,
@@ -1076,7 +1224,8 @@
         "basis": "Vibe Coding Index #48; SWE-bench Vals 93.3; weak Terminal-Bench 4 (17.2%)",
         "notes": "Retiring from Kimi Code on 2026-12-18; mid-tier agentic",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (moonshotai/kimi-k3, cached 2026-12-11)"
     },
     {
       "id": "kimi-k3-1-pro",
@@ -1089,7 +1238,9 @@
         "moonshotai/kimi-k3.1-pro:batch"
       ],
       "prices_per_million": {
-        "output": 10.0
+        "input": 0.253,
+        "cached_input": 0.18,
+        "output": 8.1
       },
       "benchmark": {
         "coding_index": 75.1,
@@ -1100,7 +1251,8 @@
         "basis": "Vibe Coding Index #14 (TB4 63.6%); DeepSWE v1.1 75.5% and Terminal-Bench 4.0 65.7% (vendor-run Claude-Code harness); top of AA Terminal-Bench 4.0",
         "notes": "Moonshot flagship (Oct 2026); on Kimi Code Plus/Moderato and above",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (moonshotai/kimi-k3.1-pro, cached 2026-12-11)"
     },
     {
       "id": "llama-3-1-70b",
@@ -1108,8 +1260,13 @@
       "family": "llama",
       "family_label": "Meta Llama",
       "aliases": [],
-      "openrouter_ids": [],
-      "prices_per_million": {},
+      "openrouter_ids": [
+        "meta-llama/llama-3.1-70b-instruct"
+      ],
+      "prices_per_million": {
+        "input": 0.72,
+        "output": 0.72
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -1119,7 +1276,8 @@
         "basis": "No coding benchmark in the Dec 2026 index",
         "notes": "Awan LLM \"large models\" pool; pre-agentic-generation model",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (meta-llama/llama-3.1-70b-instruct, cached 2026-12-11)"
     },
     {
       "id": "llama-3-1-8b",
@@ -1127,8 +1285,14 @@
       "family": "llama",
       "family_label": "Meta Llama",
       "aliases": [],
-      "openrouter_ids": [],
-      "prices_per_million": {},
+      "openrouter_ids": [
+        "meta-llama/llama-3.1-8b-instruct"
+      ],
+      "prices_per_million": {
+        "input": 0.05,
+        "cached_input": 0.025,
+        "output": 0.08
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -1138,7 +1302,8 @@
         "basis": "No coding benchmark in the Dec 2026 index",
         "notes": "Awan LLM \"small models\" pool",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (meta-llama/llama-3.1-8b-instruct, cached 2026-12-11)"
     },
     {
       "id": "longcat-2-5",
@@ -1147,7 +1312,11 @@
       "family_label": "Meituan LongCat",
       "aliases": [],
       "openrouter_ids": [],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 0.3,
+        "cached_input": 0.006,
+        "output": 1.2
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -1157,7 +1326,8 @@
         "basis": "No coding benchmark found",
         "notes": "On OpenCode Go (console 2026-12-14); no OpenRouter price entry either",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "OpenCode Go's own published rate (data/plans.json, retrieved 2026-12-14)"
     },
     {
       "id": "mimo-v2-5",
@@ -1209,6 +1379,8 @@
         "xiaomi/mimo-v2.6-flash"
       ],
       "prices_per_million": {
+        "input": 0.14,
+        "cached_input": 0.0028,
         "output": 0.28
       },
       "benchmark": {
@@ -1220,7 +1392,8 @@
         "basis": "Vibe Coding Index #80",
         "notes": "Current Xiaomi MiMo flash generation",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (xiaomi/mimo-v2.6-flash, cached 2026-12-11)"
     },
     {
       "id": "mimo-v2-6-pro",
@@ -1232,6 +1405,8 @@
         "xiaomi/mimo-v2.6-pro"
       ],
       "prices_per_million": {
+        "input": 0.435,
+        "cached_input": 0.0036,
         "output": 0.87
       },
       "benchmark": {
@@ -1243,7 +1418,8 @@
         "basis": "Vibe Coding Index #57",
         "notes": "Current Xiaomi MiMo generation (V2.5 retired 2026-11-24)",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (xiaomi/mimo-v2.6-pro, cached 2026-12-11)"
     },
     {
       "id": "minimax-m2-5",
@@ -1257,6 +1433,8 @@
         "minimax/minimax-m2.5"
       ],
       "prices_per_million": {
+        "input": 0.3,
+        "cached_input": 0.06,
         "output": 1.2
       },
       "benchmark": {
@@ -1268,7 +1446,8 @@
         "basis": "No coding benchmark found",
         "notes": "Alibaba Cloud Coding Plan featured model; two generations behind M3",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (minimax/minimax-m2.5, cached 2026-12-11)"
     },
     {
       "id": "minimax-m2-7",
@@ -1280,7 +1459,8 @@
         "minimax/minimax-m2.7"
       ],
       "prices_per_million": {
-        "output": 1.8
+        "input": 0.6,
+        "output": 1.7999999999999998
       },
       "benchmark": {
         "coding_index": 55.6,
@@ -1291,7 +1471,8 @@
         "basis": "Vibe Coding Index #58; SWE-bench Vals 73.8",
         "notes": "",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (minimax/minimax-m2.7, cached 2026-12-11)"
     },
     {
       "id": "minimax-m3",
@@ -1303,7 +1484,11 @@
         "minimax/minimax-m3",
         "minimax/minimax-m3:batch"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 0.3,
+        "cached_input": 0.06,
+        "output": 1.2
+      },
       "benchmark": {
         "coding_index": 29.3,
         "swe_verified": 75.0,
@@ -1313,7 +1498,8 @@
         "basis": "Vibe Coding Index #96; SWE-bench Vals 75.0; vendor SWE-bench Verified 80.5 + SWE-bench Pro 59.0 (Claude Code harness)",
         "notes": "Vendor scores higher than independent Vals run",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (minimax/minimax-m3, cached 2026-12-11)"
     },
     {
       "id": "minimax-m3-1-flash",
@@ -1325,6 +1511,8 @@
         "minimax/minimax-m3.1-flash"
       ],
       "prices_per_million": {
+        "input": 0.15,
+        "cached_input": 0.015,
         "output": 0.6
       },
       "benchmark": {
@@ -1336,7 +1524,8 @@
         "basis": "Vibe Coding Index #72",
         "notes": "On Ollama Cloud and MiniMax catalogs",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (minimax/minimax-m3.1-flash, cached 2026-12-11)"
     },
     {
       "id": "minimax-m4",
@@ -1347,7 +1536,11 @@
       "openrouter_ids": [
         "minimax/minimax-m4"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 0.7999999999999999,
+        "cached_input": 0.049999999999999996,
+        "output": 3.1
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -1357,7 +1550,8 @@
         "basis": "No coding benchmark found",
         "notes": "On OpenCode Go (console 2026-12-14); benchmark evidence not yet collected",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (minimax/minimax-m4, cached 2026-12-11)"
     },
     {
       "id": "mistral-small-4-119b",
@@ -1389,7 +1583,11 @@
       "openrouter_ids": [
         "meta/muse-spark-1.2-contributor"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 0.09999999999999999,
+        "cached_input": 0.002,
+        "output": 0.19999999999999998
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -1399,7 +1597,8 @@
         "basis": "No coding benchmark found",
         "notes": "On OpenCode Go (console 2026-12-14); trains on request data; limited regions",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (meta/muse-spark-1.2-contributor, cached 2026-12-11)"
     },
     {
       "id": "muse-spark-1-3-contributor",
@@ -1410,7 +1609,11 @@
       "openrouter_ids": [
         "meta/muse-spark-1.3-contributor"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 0.09999999999999999,
+        "cached_input": 0.002,
+        "output": 0.19999999999999998
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -1420,16 +1623,25 @@
         "basis": "No coding benchmark found",
         "notes": "On OpenCode Go (console 2026-12-14); trains on request data; limited regions",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (meta/muse-spark-1.3-contributor, cached 2026-12-11)"
     },
     {
       "id": "nemotron-3-super",
       "name": "Nemotron 3 Super",
       "family": "nvidia",
       "family_label": "NVIDIA Nemotron",
-      "aliases": [],
-      "openrouter_ids": [],
-      "prices_per_million": {},
+      "aliases": [
+        "NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+        "nvidia-nemotron-3-super-120b-a12b-nvfp4"
+      ],
+      "openrouter_ids": [
+        "nvidia/nemotron-3-super-120b-a12b"
+      ],
+      "prices_per_million": {
+        "input": 0.075,
+        "output": 0.4
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -1439,28 +1651,8 @@
         "basis": "Lineage estimate below Nemotron 3 Ultra (index 45.0; SWE-bench Vals 69.0)",
         "notes": "Same estimate as the NVFP4 listing; on Ollama Cloud",
         "retrieved": "2026-12-13"
-      }
-    },
-    {
-      "id": "nvidia-nemotron-3-super-120b-a12b-nvfp4",
-      "name": "NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
-      "family": "nvidia",
-      "family_label": "NVIDIA Nemotron",
-      "aliases": [
-        "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4"
-      ],
-      "openrouter_ids": [],
-      "prices_per_million": {},
-      "benchmark": {
-        "coding_index": null,
-        "swe_verified": null,
-        "terminal_bench": null,
-        "cost_per_solved_usd": null,
-        "evidence": "C",
-        "basis": "Lineage estimate below Nemotron 3 Ultra (index 45.0; SWE-bench Vals 69.0)",
-        "notes": "NVFP4 quantized; no direct coding benchmark found",
-        "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (nvidia/nemotron-3-super-120b-a12b, cached 2026-12-11)"
     },
     {
       "id": "qwen3-5-122b",
@@ -1470,8 +1662,13 @@
       "aliases": [
         "qwen3.5-122b"
       ],
-      "openrouter_ids": [],
-      "prices_per_million": {},
+      "openrouter_ids": [
+        "qwen/qwen3.5-122b-a10b"
+      ],
+      "prices_per_million": {
+        "input": 0.26,
+        "output": 2.08
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -1481,7 +1678,8 @@
         "basis": "No coding benchmark found",
         "notes": "On Regolo token plans",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (qwen/qwen3.5-122b-a10b, cached 2026-12-11)"
     },
     {
       "id": "qwen3-5-9b",
@@ -1494,7 +1692,11 @@
       "openrouter_ids": [
         "qwen/qwen3.5-9b"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 0.08499999999999999,
+        "cached_input": 0.0765,
+        "output": 0.125
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -1504,7 +1706,8 @@
         "basis": "No coding benchmark found",
         "notes": "On Regolo token plans",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (qwen/qwen3.5-9b, cached 2026-12-11)"
     },
     {
       "id": "qwen3-5-plus",
@@ -1519,7 +1722,8 @@
         "qwen/qwen3.5-plus-20260420"
       ],
       "prices_per_million": {
-        "output": 1.8
+        "input": 0.26,
+        "output": 1.56
       },
       "benchmark": {
         "coding_index": null,
@@ -1530,7 +1734,8 @@
         "basis": "No coding benchmark found",
         "notes": "Alibaba Cloud Coding Plan more-models entry; image understanding",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (qwen/qwen3.5-plus-02-15, cached 2026-12-11)"
     },
     {
       "id": "qwen3-6-plus",
@@ -1542,6 +1747,7 @@
         "qwen/qwen3.6-plus"
       ],
       "prices_per_million": {
+        "input": 0.325,
         "output": 1.95
       },
       "benchmark": {
@@ -1553,7 +1759,8 @@
         "basis": "Vibe Coding Index #45; SWE-bench Vals 73.4",
         "notes": "",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (qwen/qwen3.6-plus, cached 2026-12-11)"
     },
     {
       "id": "qwen3-7-max",
@@ -1565,7 +1772,9 @@
         "qwen/qwen3.7-max"
       ],
       "prices_per_million": {
-        "output": 4.42
+        "input": 1.475,
+        "cached_input": 0.295,
+        "output": 4.425
       },
       "benchmark": {
         "coding_index": 59.3,
@@ -1576,7 +1785,8 @@
         "basis": "Vibe Coding Index #44; SWE-bench Vals 68.8",
         "notes": "",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (qwen/qwen3.7-max, cached 2026-12-11)"
     },
     {
       "id": "qwen3-7-plus",
@@ -1588,7 +1798,11 @@
         "qwen/qwen3.7-plus",
         "qwen/qwen3.7-plus:batch"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 0.2208,
+        "cached_input": 0.0448,
+        "output": 0.8808
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -1598,7 +1812,8 @@
         "basis": "Lineage estimate from Qwen3.6 Plus (index 59.0)",
         "notes": "Single FrontierCode result; value not published",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (qwen/qwen3.7-plus, cached 2026-12-11)"
     },
     {
       "id": "qwen3-8-flash",
@@ -1609,7 +1824,11 @@
       "openrouter_ids": [
         "qwen/qwen3.8-flash"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 0.15,
+        "cached_input": 0.016,
+        "output": 0.47
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -1619,7 +1838,8 @@
         "basis": "No coding benchmark found",
         "notes": "On OpenCode Go (console 2026-12-14); cheap tier - benchmark evidence not yet collected",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (qwen/qwen3.8-flash, cached 2026-12-11)"
     },
     {
       "id": "qwen3-8-max",
@@ -1627,8 +1847,12 @@
       "family": "qwen",
       "family_label": "Qwen",
       "aliases": [],
-      "openrouter_ids": [],
+      "openrouter_ids": [
+        "qwen/qwen3.8-max-0902"
+      ],
       "prices_per_million": {
+        "input": 2.0,
+        "cached_input": 0.25,
         "output": 6.0
       },
       "benchmark": {
@@ -1640,7 +1864,8 @@
         "basis": "Vibe Coding Index #32 (0902 build); SWE-bench Vals 85.6",
         "notes": "",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (qwen/qwen3.8-max-0902, cached 2026-12-11)"
     },
     {
       "id": "qwen3-8-27b",
@@ -1656,7 +1881,9 @@
         "qwen/qwen3.8-27b:batch"
       ],
       "prices_per_million": {
-        "output": 2.55
+        "input": 0.06,
+        "cached_input": 0.059,
+        "output": 1.96
       },
       "benchmark": {
         "coding_index": 72.2,
@@ -1667,7 +1894,8 @@
         "basis": "Vibe Coding Index #18; SWE-bench Vals 86.0",
         "notes": "Strongest open-weight Qwen on the boards",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (qwen/qwen3.8-27b, cached 2026-12-11)"
     },
     {
       "id": "qwen4-max",
@@ -1678,7 +1906,11 @@
       "openrouter_ids": [
         "qwen/qwen4-max"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 1.4249999999999998,
+        "cached_input": 0.07125000000000001,
+        "output": 4.2749999999999995
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -1688,7 +1920,8 @@
         "basis": "No coding benchmark found",
         "notes": "On OpenCode Go (console 2026-12-14); benchmark evidence not yet collected",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (qwen/qwen4-max, cached 2026-12-11)"
     },
     {
       "id": "seed-code",
@@ -1718,7 +1951,11 @@
       "openrouter_ids": [
         "stepfun/step-3.7-flash"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 0.19999999999999998,
+        "cached_input": 0.04,
+        "output": 1.15
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -1728,7 +1965,8 @@
         "basis": "No independent coding benchmark found",
         "notes": "StepFun multimodal reasoning model",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (stepfun/step-3.7-flash, cached 2026-12-11)"
     },
     {
       "id": "step-5",
@@ -1739,7 +1977,11 @@
       "openrouter_ids": [
         "stepfun/step-5"
       ],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "input": 1.0,
+        "cached_input": 0.09999999999999999,
+        "output": 2.7
+      },
       "benchmark": {
         "coding_index": null,
         "swe_verified": null,
@@ -1749,7 +1991,8 @@
         "basis": "No independent coding benchmark found",
         "notes": "StepFun flagship agentic model (step-5; 1M context; vendor lists coding)",
         "retrieved": "2026-12-13"
-      }
+      },
+      "prices_source": "openrouter_cache.json (stepfun/step-5, cached 2026-12-11)"
     },
     {
       "id": "step-5-preview",

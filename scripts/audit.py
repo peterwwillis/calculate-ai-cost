@@ -170,7 +170,8 @@ def critical_warnings(as_of=None):
         # OpenCode failure class: counts measured on the provider's own lighter
         # token profile cannot be compared with benchmark-derived counts.
         for row in plan["rows"]:
-            if row.get("quota_basis") != "published_model_estimate":
+            basis = row.get("quota_basis") or plan.get("quota_basis")
+            if basis != "published_model_estimate":
                 continue
             rates = (row.get("worst_case_input_price_per_million"),
                      row.get("worst_case_cached_price_per_million"),
@@ -190,10 +191,12 @@ def critical_warnings(as_of=None):
             if monthly * cost > budget * 1.05:
                 warn("non-comparable-units", provider=provider, plan=plan["name"],
                      model=row.get("model") or "", detail=(
-                         f"{monthly:,} requests/month at the benchmark profile costs "
-                         f"${monthly * cost:,.0f}, over the plan's ${budget:,.0f} "
-                         "budget: the provider's count assumes a lighter token "
-                         "profile and cannot be compared as-is"))
+                         f"the provider counts {monthly:,} requests/month on its own "
+                         f"lighter token profile (benchmark profile would cost "
+                         f"${monthly * cost:,.0f} of the ${budget:,.0f} budget); "
+                         "the calculator derives a comparable figure from the "
+                         "plan's dollar budget instead, so published counts are "
+                         "kept in the Limit columns and never compared as-is"))
 
     # 5. provider data freshness
     limit = catalog.assumptions()["provider_stale_after_days"]

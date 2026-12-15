@@ -47,8 +47,8 @@ Source: [Alibaba Cloud](https://www.alibabacloud.com/help/en/model-studio/coding
 | :--- | ---: | :--- | :--- | :--- |
 | Claude Free | $0 | not published | not published | No fixed message count; usage depends on model, task, and context. |
 | Claude Pro | $20 | not published | 3 models | $17/month effective annual price is documented separately. |
-| Claude Max 5x | $100 | not published | not published | 5x Pro usage every 5 hours and weekly; $100/month in API credits. |
-| Claude Ultra | $200 | not published | not published | 20x Pro usage every week; no 5-hour limit for verified accounts; $200/month in API credits. |
+| Claude Max 5x | $100 | not published | 3 models | 5x Pro usage every 5 hours and weekly; $100/month in API credits. |
+| Claude Ultra | $200 | not published | 3 models | 20x Pro usage every week; no 5-hour limit for verified accounts; $200/month in API credits. |
 
 Source: [Anthropic](https://claude.com/pricing).
 
@@ -89,8 +89,8 @@ Source: [BytePlus](https://docs.byteplus.com/en/docs/ModelArk/1925114).
 | Charm Hyper Shred Diet | $10 | 100/5h; 180/week credits; 2 concurrent requests | 11 models | $10/month; 180 Hypercredits/week (≈$9.00 inference/week); 100 credits per 5-hour window; 2 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available. |
 | Charm Hyper Shred Classic | $20 | 150/5h; 250/week credits; 3 concurrent requests | 11 models | $20/month; 250 Hypercredits/week (≈$12.50 inference/week); 150 credits per 5-hour window; 3 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available. |
 | Charm Hyper Shred Energy | $50 | 250/5h; 400/week credits; 4 concurrent requests | 11 models | $50/month; 400 Hypercredits/week (≈$20.00 inference/week); 250 credits per 5-hour window; 4 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available. |
-| Charm Hyper Shred Nitro | $100 | 400/5h; 690/week credits; 8 concurrent requests | not published | $100/month; 690 Hypercredits/week (≈$34.50 inference/week); 400 credits per 5-hour window; 8 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available. |
-| Charm Hyper Shred Animal | $200 | 700/5h; 1,200/week credits; 12 concurrent requests | not published | $200/month; 1,200 Hypercredits/week (≈$60.00 inference/week); 700 credits per 5-hour window; 12 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available. |
+| Charm Hyper Shred Nitro | $100 | 400/5h; 690/week credits; 8 concurrent requests | 11 models | $100/month; 690 Hypercredits/week (≈$34.50 inference/week); 400 credits per 5-hour window; 8 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available. |
+| Charm Hyper Shred Animal | $200 | 700/5h; 1,200/week credits; 12 concurrent requests | 11 models | $200/month; 1,200 Hypercredits/week (≈$60.00 inference/week); 700 credits per 5-hour window; 12 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available. |
 
 Source: [Charm Hyper](https://hyper.charm.land/docs/plans-billing.md).
 
@@ -117,9 +117,9 @@ Source: [Featherless](https://featherless.ai/docs/plans).
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Copilot Free | $0 | not published | not published | Limited chat and agent usage (no published request count); 2,000 inline suggestions per month. |
-| GitHub Copilot Pro | $10 | $15 of usage value | not published | $15 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($5/month). |
+| GitHub Copilot Pro | $10 | $15 of usage value | 1 model | $15 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($5/month). |
 | GitHub Copilot Pro+ | $39 | $70 of usage value | 1 model listed | $70 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($31/month). |
-| GitHub Copilot Max | $100 | $200 of usage value | not published | $200 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($100/month). |
+| GitHub Copilot Max | $100 | $200 of usage value | 1 model | $200 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($100/month). |
 
 Source: [GitHub Copilot](https://github.com/features/copilot/plans).
 
@@ -129,8 +129,8 @@ Source: [GitHub Copilot](https://github.com/features/copilot/plans).
 | :--- | ---: | :--- | :--- | :--- |
 | Kimi Moderato | $19 | 300/5h; 60 monthly credits | 2 models | Approximate lower-tier Kimi Code estimate; 60 shared monthly agent credits; Code docs publish roughly 300-1,200 requests per 5h. |
 | Kimi Allegretto | $39 | 500/5h; 150 monthly credits | 1 model | Approximate Kimi Code estimate; 150 shared monthly agent credits; quota is shared with Kimi membership. |
-| Kimi Allegro | $99 | 800/5h; 360 monthly credits | not published | Approximate Kimi Code estimate; 360 shared monthly agent credits; quota is shared with Kimi membership. |
-| Kimi Vivace | $199 | 1,200/5h; 720 monthly credits | not published | Approximate upper-tier Kimi Code estimate; 720 shared monthly agent credits; quota is shared with Kimi membership. |
+| Kimi Allegro | $99 | 800/5h; 360 monthly credits | 2 models | Approximate Kimi Code estimate; 360 shared monthly agent credits; quota is shared with Kimi membership. |
+| Kimi Vivace | $199 | 1,200/5h; 720 monthly credits | 2 models | Approximate upper-tier Kimi Code estimate; 720 shared monthly agent credits; quota is shared with Kimi membership. |
 
 Source: [Kimi](https://www.kimi.ai/help/membership/membership-pricing).
 
@@ -140,7 +140,7 @@ Source: [Kimi](https://www.kimi.ai/help/membership/membership-pricing).
 | :--- | ---: | :--- | :--- | :--- |
 | MiniMax Plus | $20 | not published | 2 models listed | 3-4 agent usage descriptor; no fixed request quota. |
 | MiniMax Max | $50 | not published | 2 models listed | 4-5 agent usage descriptor; no fixed request quota. |
-| MiniMax Ultra | $120 | not published | not published | 6-7 agent usage descriptor; no fixed request quota. |
+| MiniMax Ultra | $120 | not published | 2 models | 6-7 agent usage descriptor; no fixed request quota. |
 
 Source: [MiniMax](https://platform.minimax.io/docs/guides/pricing-token-plan).
 

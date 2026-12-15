@@ -10,7 +10,8 @@ BytePlus,BytePlus Pro,50.00,"120,000","2,400.0",1.00,"Same rate, more capacity"
 Charm Hyper,Charm Hyper Shred Diet,10.00,985,98.5,1.00,Best value tier
 Charm Hyper,Charm Hyper Shred Classic,20.00,"1,368",68.4,0.69,Worse rate: 1.44x the price per request of Charm Hyper Shred Diet
 Charm Hyper,Charm Hyper Shred Energy,50.00,"2,189",43.8,0.44,Worse rate: 2.25x the price per request of Charm Hyper Shred Diet
-GitHub Copilot,GitHub Copilot Pro+,39.00,"1,741",44.6,1.00,Only quantified tier
+GitHub Copilot,GitHub Copilot Pro,10.00,373,37.3,0.84,Worse rate: 1.20x the price per request of GitHub Copilot Pro+
+GitHub Copilot,GitHub Copilot Pro+,39.00,"1,741",44.6,1.00,Best value tier
 Kimi,Kimi Moderato,19.00,"10,560",555.8,1.00,Best value tier
 Kimi,Kimi Allegretto,39.00,"17,600",451.3,0.81,Worse rate: 1.23x the price per request of Kimi Moderato (different lineup)
 MiniMax,MiniMax Plus,20.00,,,,Rate not published

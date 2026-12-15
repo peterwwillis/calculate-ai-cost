@@ -32,9 +32,11 @@
       "notes": "$15 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($5/month)",
       "quota_basis": "credit_allowance",
       "estimate": true,
-      "lineup": [],
-      "lineup_basis": "Copilot multi-model lineup not itemized in calculator sources; $15 monthly credits",
-      "lineup_complete": false,
+      "lineup": [
+        "copilot-fusion"
+      ],
+      "lineup_basis": "GitHub Copilot plans page (retrieved 2026-12-15): Fusion Standard on all paid plans; Fusion High on Pro+, Fusion Max on Max",
+      "lineup_complete": true,
       "rows": [
         {
           "solution": "GitHub Copilot Pro",
@@ -43,6 +45,9 @@
           "provider": "github-copilot",
           "model": ""
         }
+      ],
+      "row_model_ids": [
+        "copilot-fusion"
       ]
     },
     {
@@ -78,8 +83,10 @@
       "notes": "$200 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($100/month)",
       "quota_basis": "credit_allowance",
       "estimate": true,
-      "lineup": [],
-      "lineup_basis": "Over budget; listed for completeness only",
+      "lineup": [
+        "copilot-fusion"
+      ],
+      "lineup_basis": "GitHub Copilot plans page (retrieved 2026-12-15): Fusion Standard on all paid plans; Fusion High on Pro+, Fusion Max on Max",
       "lineup_complete": true,
       "rows": [
         {
@@ -89,6 +96,9 @@
           "provider": "github-copilot",
           "model": ""
         }
+      ],
+      "row_model_ids": [
+        "copilot-fusion"
       ]
     },
     {
@@ -436,9 +446,13 @@
       "source": "https://claude.com/pricing",
       "notes": "5x Pro usage every 5 hours and weekly; $100/month in API credits",
       "quota_basis": "variable_usage",
-      "lineup": [],
-      "lineup_basis": "",
-      "lineup_complete": false,
+      "lineup": [
+        "claude-opus-5-5",
+        "claude-sonnet-5-5",
+        "claude-fable-5-2"
+      ],
+      "lineup_basis": "Claude plans page (retrieved 2026-12-15): Max and Ultra include everything in Pro; Pro exposes Fable, Opus, Sonnet and Haiku",
+      "lineup_complete": true,
       "rows": [
         {
           "solution": "Claude Max 5x",
@@ -446,6 +460,11 @@
           "provider": "anthropic",
           "model": ""
         }
+      ],
+      "row_model_ids": [
+        "claude-fable-5-2",
+        "claude-opus-5-5",
+        "claude-sonnet-5-5"
       ]
     },
     {
@@ -456,9 +475,13 @@
       "source": "https://claude.com/pricing",
       "notes": "20x Pro usage every week; no 5-hour limit for verified accounts; $200/month in API credits",
       "quota_basis": "variable_usage",
-      "lineup": [],
-      "lineup_basis": "",
-      "lineup_complete": false,
+      "lineup": [
+        "claude-opus-5-5",
+        "claude-sonnet-5-5",
+        "claude-fable-5-2"
+      ],
+      "lineup_basis": "Claude plans page (retrieved 2026-12-15): Max and Ultra include everything in Pro; Pro exposes Fable, Opus, Sonnet and Haiku",
+      "lineup_complete": true,
       "rows": [
         {
           "solution": "Claude Max 20x",
@@ -466,6 +489,11 @@
           "provider": "anthropic",
           "model": ""
         }
+      ],
+      "row_model_ids": [
+        "claude-fable-5-2",
+        "claude-opus-5-5",
+        "claude-sonnet-5-5"
       ]
     },
     {
@@ -522,9 +550,12 @@
       "source": "https://platform.minimax.io/docs/guides/pricing-token-plan",
       "notes": "6-7 agent usage descriptor; no fixed request quota",
       "quota_basis": "variable_usage",
-      "lineup": [],
-      "lineup_basis": "",
-      "lineup_complete": false,
+      "lineup": [
+        "minimax-m2-7",
+        "minimax-m3"
+      ],
+      "lineup_basis": "MiniMax token plan tiers share one catalog; Plus/Max basis: current-generation MiniMax coding models M2.7 and M3",
+      "lineup_complete": true,
       "rows": [
         {
           "solution": "MiniMax Ultra",
@@ -532,6 +563,10 @@
           "provider": "minimax",
           "model": ""
         }
+      ],
+      "row_model_ids": [
+        "minimax-m2-7",
+        "minimax-m3"
       ]
     },
     {
@@ -636,9 +671,12 @@
       "notes": "Approximate Kimi Code estimate; 360 shared monthly agent credits; quota is shared with Kimi membership",
       "quota_basis": "benchmark_request",
       "estimate": true,
-      "lineup": [],
-      "lineup_basis": "",
-      "lineup_complete": false,
+      "lineup": [
+        "kimi-k3-1-pro",
+        "kimi-k3"
+      ],
+      "lineup_basis": "Kimi Code docs tier table (retrieved 2026-12-15): K3.1 Pro and K3 access from Moderato up; 1M context and Highspeed from Allegretto up",
+      "lineup_complete": true,
       "rows": [
         {
           "solution": "Kimi Allegro",
@@ -648,6 +686,10 @@
           "provider": "kimi",
           "model": ""
         }
+      ],
+      "row_model_ids": [
+        "kimi-k3",
+        "kimi-k3-1-pro"
       ]
     },
     {
@@ -659,9 +701,12 @@
       "notes": "Approximate upper-tier Kimi Code estimate; 720 shared monthly agent credits; quota is shared with Kimi membership",
       "quota_basis": "benchmark_request",
       "estimate": true,
-      "lineup": [],
-      "lineup_basis": "",
-      "lineup_complete": false,
+      "lineup": [
+        "kimi-k3-1-pro",
+        "kimi-k3"
+      ],
+      "lineup_basis": "Kimi Code docs tier table (retrieved 2026-12-15): K3.1 Pro and K3 access from Moderato up; 1M context and Highspeed from Allegretto up",
+      "lineup_complete": true,
       "rows": [
         {
           "solution": "Kimi Vivace",
@@ -671,6 +716,10 @@
           "provider": "kimi",
           "model": ""
         }
+      ],
+      "row_model_ids": [
+        "kimi-k3",
+        "kimi-k3-1-pro"
       ]
     },
     {
@@ -2166,7 +2215,7 @@
         "deepseek-v4-1-flash",
         "deepseek-v4-1-flash-1017",
         "glm-5-3",
-        "nvidia-nemotron-3-super-120b-a12b-nvfp4",
+        "nemotron-3-super",
         "qwen3-8-27b",
         "kimi-k3"
       ],
@@ -2229,7 +2278,7 @@
           "solution": "Synthetic Go (Nemotron-3-Super-120B)",
           "model": "NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
           "tokens_monthly": 290322581,
-          "model_id": "nvidia-nemotron-3-super-120b-a12b-nvfp4",
+          "model_id": "nemotron-3-super",
           "plan_id": "synthetic-go",
           "provider": "synthetic"
         },
@@ -2267,7 +2316,7 @@
         "deepseek-v4-1-flash",
         "deepseek-v4-1-flash-1017",
         "glm-5-3",
-        "nvidia-nemotron-3-super-120b-a12b-nvfp4",
+        "nemotron-3-super",
         "qwen3-8-27b",
         "kimi-k3"
       ],
@@ -2330,7 +2379,7 @@
           "solution": "Synthetic Standard (Nemotron-3-Super-120B)",
           "model": "NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
           "tokens_monthly": 967741935,
-          "model_id": "nvidia-nemotron-3-super-120b-a12b-nvfp4",
+          "model_id": "nemotron-3-super",
           "plan_id": "synthetic-standard",
           "provider": "synthetic"
         },
@@ -2368,7 +2417,7 @@
         "deepseek-v4-1-flash",
         "deepseek-v4-1-flash-1017",
         "glm-5-3",
-        "nvidia-nemotron-3-super-120b-a12b-nvfp4",
+        "nemotron-3-super",
         "qwen3-8-27b",
         "kimi-k3"
       ],
@@ -2431,7 +2480,7 @@
           "solution": "Synthetic Big (Nemotron-3-Super-120B)",
           "model": "NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
           "tokens_monthly": 2903225806,
-          "model_id": "nvidia-nemotron-3-super-120b-a12b-nvfp4",
+          "model_id": "nemotron-3-super",
           "plan_id": "synthetic-big",
           "provider": "synthetic"
         },
@@ -2573,9 +2622,21 @@
       "notes": "$100/month; 690 Hypercredits/week (\u2248$34.50 inference/week); 400 credits per 5-hour window; 8 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available.",
       "quota_basis": "credit_allowance",
       "estimate": true,
-      "lineup": [],
-      "lineup_basis": "",
-      "lineup_complete": false,
+      "lineup": [
+        "deepseek-v4-pro",
+        "glm-5-3",
+        "glm-5-4",
+        "kimi-k3-1-pro",
+        "kimi-k3",
+        "deepseek-v4-1-flash-1017",
+        "glm-5-3-flash",
+        "minimax-m3",
+        "qwen3-8-max",
+        "qwen3-8-27b",
+        "gpt-oss-120b"
+      ],
+      "lineup_basis": "Charm docs: every Shred tier includes all available models and Prism (same catalog as Diet/Classic/Energy, probe 2026-12-13)",
+      "lineup_complete": true,
       "rows": [
         {
           "solution": "Charm Hyper Shred Nitro",
@@ -2587,6 +2648,19 @@
           "provider": "charm",
           "model": ""
         }
+      ],
+      "row_model_ids": [
+        "deepseek-v4-1-flash-1017",
+        "deepseek-v4-pro",
+        "glm-5-3",
+        "glm-5-3-flash",
+        "glm-5-4",
+        "gpt-oss-120b",
+        "kimi-k3",
+        "kimi-k3-1-pro",
+        "minimax-m3",
+        "qwen3-8-27b",
+        "qwen3-8-max"
       ]
     },
     {
@@ -2598,9 +2672,21 @@
       "notes": "$200/month; 1,200 Hypercredits/week (\u2248$60.00 inference/week); 700 credits per 5-hour window; 12 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available.",
       "quota_basis": "credit_allowance",
       "estimate": true,
-      "lineup": [],
-      "lineup_basis": "",
-      "lineup_complete": false,
+      "lineup": [
+        "deepseek-v4-pro",
+        "glm-5-3",
+        "glm-5-4",
+        "kimi-k3-1-pro",
+        "kimi-k3",
+        "deepseek-v4-1-flash-1017",
+        "glm-5-3-flash",
+        "minimax-m3",
+        "qwen3-8-max",
+        "qwen3-8-27b",
+        "gpt-oss-120b"
+      ],
+      "lineup_basis": "Charm docs: every Shred tier includes all available models and Prism (same catalog as Diet/Classic/Energy, probe 2026-12-13)",
+      "lineup_complete": true,
       "rows": [
         {
           "solution": "Charm Hyper Shred Animal",
@@ -2612,6 +2698,19 @@
           "provider": "charm",
           "model": ""
         }
+      ],
+      "row_model_ids": [
+        "deepseek-v4-1-flash-1017",
+        "deepseek-v4-pro",
+        "glm-5-3",
+        "glm-5-3-flash",
+        "glm-5-4",
+        "gpt-oss-120b",
+        "kimi-k3",
+        "kimi-k3-1-pro",
+        "minimax-m3",
+        "qwen3-8-27b",
+        "qwen3-8-max"
       ]
     }
   ],

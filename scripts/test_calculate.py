@@ -56,9 +56,15 @@ class SubscriptionDataTests(unittest.TestCase):
 
         result = _subscription_result(self.subscriptions["OpenCode Go (DeepSeek V4.1 Flash 1214)"])
         self.assertEqual(result["Quota_Basis"], "published_model_estimate")
+        # the published count keeps its own columns
         self.assertEqual(result["Limit_5h"], 43300)
         self.assertEqual(result["Limit_Monthly"], 216500)
-        self.assertEqual(result["Benchmark_Monthly_Requests"], 216500)
+        # the comparable figure is what the plan's own $100 budget buys at the
+        # benchmark profile with the plan's own rates - the provider counts
+        # requests on its own lighter token profile, so 216,500 cannot be
+        # compared across providers (it would cost $455 of a $100 budget)
+        self.assertAlmostEqual(result["Benchmark_Monthly_Requests"], 47551.12, places=1)
+        self.assertIn("own token profile", result["Benchmark_Basis"])
         self.assertEqual(result["Model_Usage_Budget_USD"], 100.0)
         self.assertEqual(result["Benchmark_Tokens_Per_Request"], 61000)
 

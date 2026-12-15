@@ -224,7 +224,35 @@ def _subscription_result(sub):
     benchmark_capacity = None
     benchmark_basis = None
     token_capacity = _token_capacities(sub)
-    if token_capacity is not None:
+
+    # A provider that counts requests on its own token profile (OpenCode Go)
+    # cannot have that count compared with benchmark-derived counts: at the
+    # benchmark profile it would overrun the plan's own dollar budget. The
+    # comparable figure is what the budget buys at the benchmark profile,
+    # priced with the plan's own rates. The published count stays in the
+    # Limit columns and in the basis text.
+    if sub.get("usage_budget_usd") is not None and all(
+            sub.get(key) is not None for key in
+            ("worst_case_input_price_per_million",
+             "worst_case_cached_price_per_million",
+             "worst_case_output_price_per_million")):
+        budget_request_cost = (
+            (AVG_INPUT_TOKENS * (1.0 - CACHE_HIT_RATE)
+             * sub["worst_case_input_price_per_million"]
+             + AVG_INPUT_TOKENS * CACHE_HIT_RATE
+             * sub["worst_case_cached_price_per_million"]
+             + AVG_OUTPUT_TOKENS * sub["worst_case_output_price_per_million"]
+             ) / 1000000)
+        if budget_request_cost > 0:
+            benchmark_capacity = sub["usage_budget_usd"] / budget_request_cost
+            published = sub.get("limit_monthly")
+            published_note = (f"provider publishes {published:,} requests/month "
+                              f"on its own token profile"
+                              if published else "provider publishes no count")
+            benchmark_basis = (
+                f"Plan's ${sub['usage_budget_usd']:,.0f} model budget at the plan's "
+                f"own rates and the benchmark profile ({published_note})")
+    elif token_capacity is not None:
         benchmark_capacity = token_capacity
         benchmark_basis = f"{BENCHMARK_REQUEST_TOKENS:,} tokens/request benchmark"
     elif sub.get("benchmark_value_usd") is not None and BENCHMARK_REQUEST_COST > 0:
