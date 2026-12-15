@@ -34,6 +34,15 @@ change breaks one of these, the test fails with the DESIGN.md section named.
 - **Flash toggle**: "strong flash model" requires "flash" **in the model's
   name** plus a strong-tier score. A plan with no flash-named model in its
   lineup cannot rank while the toggle is on. [test: flash_toggle]
+
+  Two classes are easy to confuse, and the toggle means only the second:
+  *cheap fast small* is a price class (output at or under $1.50/Mtok) that
+  includes Claude Haiku 5.5, the GPT Luna tiers and gpt-oss-120b - real
+  models, but most score capable tier or below. A *strong flash* model
+  performs very well while staying cheap and fast: flash-named AND strong
+  tier (measured, or an explicitly marked lineage estimate). The Haiku class
+  fails the performance half, not the price half, so it stays out - which is
+  the point of the toggle.
 - **Published only**: hides plans whose capacity is an estimate.
   [test: published_only]
 - **Minimum capacity**: hides plans whose displayed capacity is below the

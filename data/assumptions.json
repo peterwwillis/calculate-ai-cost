@@ -44,7 +44,7 @@
     }
   },
   "flash_model": {
-    "_comment": "The 'strong flash' test: the model's name contains 'flash' AND it reaches the strong tier (measured or an explicitly marked lineage estimate).",
+    "_comment": "Two different classes. 'Cheap fast small' is a price/perf class: output <= max_output_price_per_million, e.g. Claude Haiku, GPT-6 Luna, gpt-oss-120b - useful models, but most score capable tier or below. A 'strong flash' model is one that performs very well while still cheap and fast: it must (a) be flash-named, the literal marker providers use for the cheap/fast class, and (b) reach the strong tier. Haiku-class models fail (b), not (a).",
     "name_contains": "flash",
     "min_tier": "strong"
   },
