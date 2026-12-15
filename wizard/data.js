@@ -324,6 +324,16 @@ window.WIZARD_DATA = {
    "plans": 1
   },
   {
+   "name": "DeepSeek V4.1 Flash 1214",
+   "family": "deepseek",
+   "tier": "strong",
+   "index": 63.0,
+   "swe": null,
+   "outputPrice": 0.6,
+   "flash": true,
+   "plans": 1
+  },
+  {
    "name": "DeepSeek V4.1 Flash-1017",
    "family": "deepseek",
    "tier": "strong",
@@ -566,16 +576,6 @@ window.WIZARD_DATA = {
   {
    "name": "Claude Haiku 5.5",
    "family": "claude",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": null,
-   "flash": false,
-   "plans": 1
-  },
-  {
-   "name": "DeepSeek V4.1 Flash 1214",
-   "family": "deepseek",
    "tier": "unranked",
    "index": null,
    "swe": null,
@@ -4030,6 +4030,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "DeepSeek V4.1 Flash 1214",
+     "family": "deepseek",
+     "index": 63.0,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.6,
+     "costPerSolved": null,
+     "tier": "strong",
+     "flash": true,
+     "evidence": "C",
+     "capacity": 216500.0,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "Kimi K3",
      "family": "kimi",
      "index": 58.2,
@@ -4176,21 +4191,6 @@ window.WIZARD_DATA = {
      "flash": false,
      "evidence": "D",
      "capacity": 19250.0,
-     "sharedCapacity": false,
-     "scored": false
-    },
-    {
-     "name": "DeepSeek V4.1 Flash 1214",
-     "family": "deepseek",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": null,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "flash": false,
-     "evidence": "D",
-     "capacity": 216500.0,
      "sharedCapacity": false,
      "scored": false
     },
@@ -4372,8 +4372,8 @@ window.WIZARD_DATA = {
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
    "hasFlash": true,
-   "flashModel": "GLM-5.3-Flash",
-   "flashIndex": 54.0,
+   "flashModel": "DeepSeek V4.1 Flash 1214",
+   "flashIndex": 63.0,
    "families": [
     "claude",
     "deepseek",
@@ -4390,7 +4390,7 @@ window.WIZARD_DATA = {
     "stepfun",
     "xai"
    ],
-   "scoredModels": 14,
+   "scoredModels": 15,
    "hasLineup": true
   },
   {

@@ -236,16 +236,18 @@
       "family_label": "DeepSeek",
       "aliases": [],
       "openrouter_ids": [],
-      "prices_per_million": {},
+      "prices_per_million": {
+        "output": 0.6
+      },
       "benchmark": {
-        "coding_index": null,
+        "coding_index": 63.0,
         "swe_verified": null,
-        "terminal_bench": null,
+        "terminal_bench": 31.8,
         "cost_per_solved_usd": null,
-        "evidence": "D",
-        "basis": "No coding benchmark found",
-        "notes": "On OpenCode Go 2026-12-14 as the newer 1214 build; benchmark evidence not yet collected",
-        "retrieved": "2026-12-13"
+        "evidence": "C",
+        "basis": "Lineage estimate from the measured 1017 build of the same model",
+        "notes": "Newer 1214 build served by OpenCode Go; no independent board entry yet, so it inherits the 1017 build's index 63.0 and Terminal-Bench 31.8 (1017 measured SWE Pro v2 Hard 89.7%). Treat as 'at least the 1017 build', not as measurements. Output price is OpenCode Go's own rate.",
+        "retrieved": "2026-12-15"
       }
     },
     {

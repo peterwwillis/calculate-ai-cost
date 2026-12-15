@@ -65,6 +65,7 @@ fast; re-verify before relying on them.
 | Qwen3.8-27B | 72.2 | 86.0% | - |
 | GLM-5.3 | 65.7 | 95.4% | - |
 | DeepSeek V4.1 Flash-1017 | 63.0 | (Pro v2 Hard 89.7%) | 31.8% |
+| DeepSeek V4.1 Flash-1214 | (63.0)* | (89.7%)* | (31.8%)* |
 | GLM-5.3-Flash | 54.0 | 92.0% | 37.4% |
 | DeepSeek V4 Flash (0731) | 43.4 | 88.8% | - |
 | GPT-5.6 Luna | 48.6 | 93.0% | - |
@@ -96,6 +97,12 @@ Kimi K2.7 Code $0.35.
   OpenRouter on 2026-11-24.
 - **Hy3** is Tencent Hunyuan's 295B-A21B coding/agent model (Jul 2026); no
   direct coding score, so it carries a lineage estimate below Hy4 (index 60.7).
+- **DeepSeek V4.1 Flash-1214** (2026-12-15): the 1214 build has no independent
+  board entry yet. It inherits the 1017 build's scores (index 63.0, SWE Pro v2
+  Hard 89.7%, Terminal-Bench 31.8%) as a lineage estimate, marked with an
+  asterisk above, because it is a later build of the same model and OpenCode
+  Go now serves it. Until a board measures the 1214 build directly, treat its
+  scores as "at least the 1017 build", not as measurements.
 - **Charm Hyper** correction (2026-12-13): earlier notes treated "all
   available models" as no published lineup. Wrong - Charm publishes a
   hand-picked coding catalog at hyper.charm.land/docs/models (public
