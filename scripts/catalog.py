@@ -160,6 +160,45 @@ def benchmark_by_key():
     return {norm(row["model"]): row for row in benchmark_rows()}
 
 
+def benchmark_categories():
+    """The picker wizard's benchmark categories, their benchmarks and floors."""
+    return assumptions()["benchmark_categories"]
+
+
+def category_scores(model_entry):
+    """category id -> score for one model record; None when unscored.
+
+    A category score is the mean of the model's scores on that category's
+    benchmarks (missing benchmarks are skipped, never counted as zero).
+    'coding' is the model's coding_index - the three-measure coding rule in
+    coding_tiers stays the tier test for it. The generic score is the mean of
+    the model's category scores.
+    """
+    cats = benchmark_categories()
+    benchmark = model_entry.get("benchmark") or {}
+    by_benchmark = benchmark.get("scores") or {}
+    bench_category = {bid: meta["category"]
+                      for bid, meta in cats["benchmarks"].items()}
+    buckets = {}
+    for benchmark_id, value in by_benchmark.items():
+        category = bench_category.get(benchmark_id)
+        if category and value is not None:
+            buckets.setdefault(category, []).append(value)
+
+    scores = {}
+    for category in cats["categories"]:
+        if category.get("rule") == "coding_tiers":
+            scores[category["id"]] = benchmark.get("coding_index")
+            continue
+        values = buckets.get(category["id"], [])
+        scores[category["id"]] = (round(sum(values) / len(values), 1)
+                                   if values else None)
+    present = [value for value in scores.values() if value is not None]
+    scores[cats["generic"]["id"]] = (round(sum(present) / len(present), 1)
+                                      if present else None)
+    return scores
+
+
 def plans():
     """Every subscription plan (see data/plans.json)."""
     return load_json("plans.json")["plans"]

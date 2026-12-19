@@ -73,6 +73,49 @@ class WizardPayloadTests(unittest.TestCase):
         self.assertEqual(family_of("zai-org/GLM-4.7-Flash")["id"], "glm")
         self.assertEqual(family_of("openai/gpt-oss-120b")["id"], "openai")
 
+    # ---- benchmark categories ---------------------------------------
+
+    def test_categories_and_generic_are_in_the_payload(self):
+        categories = self.payload["categories"]
+        self.assertEqual([c["id"] for c in categories],
+                         ["coding", "reasoning", "math", "knowledge", "agentic"])
+        generic = self.payload["generic"]
+        self.assertEqual(generic["id"], "overall")
+        for entry in categories + [generic]:
+            self.assertTrue(entry["label"], entry["id"])
+            self.assertTrue(entry["legend"], entry["id"])
+            for tier in ("frontier", "strong", "capable"):
+                self.assertIn(tier, entry["floors"], entry["id"])
+        # the coding rule keeps its three measures in the legend
+        coding = categories[0]
+        self.assertIn("SWE-bench Verified", coding["legend"])
+        self.assertIn("Terminal-Bench", coding["legend"])
+
+    def test_every_model_carries_scores_and_tiers_per_category(self):
+        ids = [c["id"] for c in self.payload["categories"]]
+        ids.append(self.payload["generic"]["id"])
+        for model in self.payload["models"]:
+            for category_id in ids:
+                self.assertIn(category_id, model["scores"], model["name"])
+                self.assertIn(category_id, model["tiers"], model["name"])
+            for tier in model["tiers"].values():
+                self.assertIn(tier, ("frontier", "strong", "capable",
+                                     "budget", "unranked"), model["name"])
+
+    def test_plan_models_match_the_model_catalog_scores(self):
+        catalogued = {m["name"]: m for m in self.payload["models"]}
+        for plan in self.plans:
+            for model in plan["models"]:
+                self.assertEqual(model["scores"], catalogued[model["name"]]["scores"],
+                                 model["name"])
+
+    def test_some_models_are_scored_in_every_category(self):
+        for category_id in ("coding", "reasoning", "math", "knowledge",
+                            "agentic", "overall"):
+            scored = [m for m in self.payload["models"]
+                      if m["scores"].get(category_id) is not None]
+            self.assertGreater(len(scored), 20, category_id)
+
 
 if __name__ == "__main__":
     unittest.main()

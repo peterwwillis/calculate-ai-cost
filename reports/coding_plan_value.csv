@@ -1,5 +1,6 @@
 Provider,Plan,Monthly Cost ($),Benchmark Requests/mo,Requests per $,Value vs Best Tier (x),Tier Verdict
 Alibaba Cloud,Alibaba Cloud Studio Pro,50.00,"90,000","1,800.0",1.00,Only quantified tier
+Anthropic,Claude Free,0.00,,,,Rate not published
 Anthropic,Claude Pro,20.00,,,,Rate not published
 Awan LLM,Awan LLM Lite,0.00,,,,Rate not published
 Awan LLM,Awan LLM Core,5.00,,,,Rate not published
@@ -19,7 +20,10 @@ Ollama,Ollama Cloud Pro,20.00,,,,Rate not published
 OpenAI,ChatGPT Go,8.00,,,,Rate not published
 OpenAI,ChatGPT Plus,20.00,"12,320",616.0,1.00,Only quantified tier
 OpenCode,OpenCode Go,10.00,"303,500","30,350.0",1.00,Only quantified tier
+OpenRouter,OpenRouter Free,0.00,,,,Rate not published
+OpenRouter,OpenRouter Free ($10+ credits),0.00,,,,Rate not published
 Regolo,Regolo Core,43.00,"14,426",335.5,1.00,Only quantified tier
+routing.run,routing.run Basic,0.00,,,,Rate not published
 StepFun,StepFun Flash Mini,6.99,"1,421",203.4,0.21,Worse rate: 4.82x the price per request of StepFun Flash Pro
 StepFun,StepFun Flash Plus,9.99,"5,686",569.2,0.58,Worse rate: 1.72x the price per request of StepFun Flash Pro
 StepFun,StepFun Flash Pro,29.00,"28,429",980.3,1.00,Best value tier

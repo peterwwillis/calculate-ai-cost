@@ -149,8 +149,8 @@ class WizardBrowserTests(unittest.TestCase):
         app_js = open(os.path.join(ROOT, "wizard", "app.js"), encoding="utf-8").read()
         self.assertIn("plan.capacity = plan.capacity * perRequest", app_js)
         first = self.state()["firstCard"]
-        self.assertTrue(any(unit in first for unit in ("M/mo", "B/mo")),
-                        f"no token-formatted capacity on the top card:\n{first}")
+        self.assertRegex(first.replace("\n", " "), r"\d+(\.\d+)?[BM]",
+                         f"no token-formatted capacity on the top card:\n{first}")
         self.assertNotIn("requests/mo", first)
 
     def test_no_raw_request_display(self):
@@ -164,18 +164,59 @@ class WizardBrowserTests(unittest.TestCase):
         self.assertFalse(hits["requestsMo"])
 
     def test_legend_matches_payload(self):
-        """DESIGN.md 1: tier floors in the legend come from the payload."""
-        floors = self.payload()["tiers"]
-        legend = eval_js("""({
-  index: document.getElementById('legend-index').textContent,
-  swe: document.getElementById('legend-swe').textContent,
-  terminal: document.getElementById('legend-terminal').textContent
-})""")
-        order = ("frontier", "strong", "capable")
-        self.assertEqual(legend["index"],
-                         " / ".join(str(floors[t]["coding_index"]) for t in order))
-        self.assertEqual(legend["swe"],
-                         " / ".join(f"{floors[t]['swe_verified']}%" for t in order))
+        """DESIGN.md 1: the tier rules and floors in the strength hint come
+        from the payload, and follow the selected benchmark category."""
+        data = self.payload()
+        hint = eval_js("document.getElementById('strength-hint').textContent")
+        self.assertIn(data["generic"]["legend"], hint)
+        self.click_chip("category-chips", "Reasoning")
+        category = next(c for c in data["categories"] if c["id"] == "reasoning")
+        hint = eval_js("document.getElementById('strength-hint').textContent")
+        self.assertIn(category["legend"], hint)
+        for tier in ("frontier", "strong", "capable"):
+            self.assertIn(str(category["floors"][tier]), category["legend"])
+
+    def test_category_selector(self):
+        """DESIGN.md 2: the benchmark selector sits above the budget, offers
+        Generic plus every payload category, and starts on Generic."""
+        data = self.payload()
+        labels = eval_js(
+            '[...document.querySelectorAll("#category-chips button")]'
+            '.map(b => b.textContent.trim())')
+        self.assertEqual(labels[0], data["generic"]["label"])
+        for category in data["categories"]:
+            self.assertIn(category["label"], labels)
+        above = eval_js("""(function(){
+          const cats = document.getElementById('category-chips');
+          const budget = document.getElementById('budget-chips');
+          return !!(cats.compareDocumentPosition(budget)
+            & Node.DOCUMENT_POSITION_FOLLOWING);
+        })()""")
+        self.assertTrue(above, "category chips must come above the budget")
+        pressed = eval_js(
+            '[...document.querySelectorAll("#category-chips button")]'
+            '.filter(b => b.getAttribute("aria-pressed") === "true")'
+            '.map(b => b.textContent.trim())')
+        self.assertEqual(pressed, [data["generic"]["label"]])
+
+    def test_category_changes_ranking(self):
+        """DESIGN.md 2: picking a category changes the score and the tier
+        floors, mirrors to the hash, and reset clears it."""
+        self.click_chip("category-chips", "Agentic")
+        self.assertIn("b=agentic", ab("eval", "--stdin", stdin="location.hash"))
+        self.assertIn("Agentic", self.state()["query"])
+        data = self.payload()
+        self.click_chip("strength-chips", "Frontier")
+        cards = self.card_texts()
+        self.assertTrue(cards, "no plan ranked under the agentic frontier floor")
+        frontier = {m["name"] for p in data["plans"] for m in p["models"]
+                    if m["tiers"].get("agentic") == "frontier"}
+        self.assertTrue(frontier)
+        for card in cards:
+            self.assertTrue(any(name in card for name in frontier),
+                            f"plan without an agentic frontier model ranked:\n{card[:200]}")
+        ab("click", "#reset")
+        self.assertEqual(eval_js("location.hash || '(empty)'"), "(empty)")
 
     def test_warning_banner(self):
         """DESIGN.md 1: data gaps render above the results with a count and
@@ -309,7 +350,38 @@ class WizardBrowserTests(unittest.TestCase):
         self.set_sort("strength")
         block = eval_js("document.getElementById('unranked').innerText")
         self.assertIn("Not ranked", block)
-        self.assertIn("no coding benchmark", block)
+        self.assertIn("no generic benchmark", block)
+
+    def test_empty_ranked_shows_plans(self):
+        """DESIGN.md 3: when nothing can be ranked, matching plans still show
+        as cards with their reason - never an empty list."""
+        # Apertus 70B has no benchmark score at all, so nothing can rank
+        self.click_chip("family-chips", "Apertus")
+        data = self.payload()
+        apertus_plans = [p["name"] for p in data["plans"]
+                         if any(m["family"] == "apertus" for m in p["models"])]
+        self.assertTrue(apertus_plans, "no Apertus plan in the payload")
+        cards = self.card_texts()
+        self.assertEqual(len(cards), len(apertus_plans),
+                         f"expected a fallback card per matching plan:\n{cards}")
+        for card in cards:
+            self.assertIn("Not ranked", card)
+        # the separate Not ranked block would repeat the same plans
+        self.assertEqual(eval_js("document.getElementById('unranked').innerText"), "")
+
+    def test_free_budget_shows_plans(self):
+        """DESIGN.md 3: the Free budget lists every free plan, never an empty
+        list (free plans have published lineups now)."""
+        self.click_budget("Free")
+        data = self.payload()
+        free_plans = [p["name"] for p in data["plans"] if p["cost"] == 0]
+        self.assertTrue(free_plans)
+        # textContent, so the collapsed "Not ranked" block counts too
+        page = eval_js("document.body.textContent")
+        for name in free_plans:
+            self.assertIn(name, page)
+        for cost in self.card_costs():
+            self.assertEqual(cost.strip(), "Free", f"paid plan under Free: {cost}")
 
     # ---- 4. explanations ---------------------------------------------
 
@@ -327,7 +399,7 @@ class WizardBrowserTests(unittest.TestCase):
 
     def test_unscored_supply_warning(self):
         """DESIGN.md 4: an allowance from an unscored model is called out."""
-        self.assertIn("has no coding score", self.body_text())
+        self.assertIn("has no generic score", self.body_text())
 
     # ---- 5. state and URL ---------------------------------------------
 

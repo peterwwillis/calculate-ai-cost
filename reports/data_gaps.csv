@@ -1,15 +1,15 @@
 Severity,Kind,Provider,Plan,Model,Detail
 CRITICAL,no-benchmark,,,Apertus 70B,"evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
 CRITICAL,no-benchmark,,,Brick v1 Beta,"evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
-CRITICAL,no-benchmark,,,Claude Haiku 5.5,"evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+CRITICAL,no-benchmark,,,Claude Haiku 5.5,"evidence D, no measured or estimated coding score; used by: Claude Free, OpenCode Go, OpenCode Go, routing.run Basic"
 CRITICAL,no-benchmark,,,Dola Seed 2.0,"evidence D, no measured or estimated coding score; unused"
 CRITICAL,no-benchmark,,,GLM-5,"evidence D, no measured or estimated coding score; used by: Alibaba Cloud Studio Pro"
 CRITICAL,no-benchmark,,,GPT-6.2 Astra,"evidence D, no measured or estimated coding score; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
 CRITICAL,no-benchmark,,,GPT-6.2 Sol,"evidence D, no measured or estimated coding score; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
 CRITICAL,no-benchmark,,,GPT-6.3 Astra,"evidence D, no measured or estimated coding score; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
 CRITICAL,no-benchmark,,,GPT-OSS 20B,"evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
-CRITICAL,no-benchmark,,,Gemini 4 Argon,"evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
-CRITICAL,no-benchmark,,,Grok 4.7,"evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+CRITICAL,no-benchmark,,,Gemini 4 Argon,"evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go, routing.run Basic"
+CRITICAL,no-benchmark,,,Grok 4.7,"evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go, routing.run Basic"
 CRITICAL,no-benchmark,,,Hy3,"evidence C, no measured or estimated coding score; unused"
 CRITICAL,no-benchmark,,,Llama 3.1 70B,"evidence D, no measured or estimated coding score; used by: Awan LLM Core, Awan LLM Lite, Awan LLM Max, Awan LLM Plus, Awan LLM Pro"
 CRITICAL,no-benchmark,,,Llama 3.1 8B,"evidence D, no measured or estimated coding score; used by: Awan LLM Core, Awan LLM Lite, Awan LLM Max, Awan LLM Plus, Awan LLM Pro"
@@ -22,30 +22,28 @@ CRITICAL,no-benchmark,,,Muse Spark 1.3 Contributor,"evidence D, no measured or e
 CRITICAL,no-benchmark,,,Qwen3.5 122B,"evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
 CRITICAL,no-benchmark,,,Qwen3.5 9B,"evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
 CRITICAL,no-benchmark,,,Qwen3.5 Plus,"evidence D, no measured or estimated coding score; used by: Alibaba Cloud Studio Pro"
-CRITICAL,no-benchmark,,,Qwen3.8 Flash,"evidence B, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+CRITICAL,no-benchmark,,,Qwen3.8 Flash,"evidence B, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go, routing.run Basic"
 CRITICAL,no-benchmark,,,Qwen4 Max,"evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
 CRITICAL,no-benchmark,,,Seed-Code,"evidence D, no measured or estimated coding score; used by: BytePlus Lite, BytePlus Pro"
 CRITICAL,no-benchmark,,,Step 3.7 Flash,"evidence B, no measured or estimated coding score; used by: StepFun Flash Max, StepFun Flash Mini, StepFun Flash Plus, StepFun Flash Pro"
 CRITICAL,no-benchmark,,,Step 5,"evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go, StepFun Flash Max, StepFun Flash Mini, StepFun Flash Plus, StepFun Flash Pro"
 CRITICAL,no-benchmark,,,Step 5 Preview,"evidence D, no measured or estimated coding score; used by: StepFun Flash Max, StepFun Flash Mini, StepFun Flash Plus, StepFun Flash Pro"
-CRITICAL,no-lineup,anthropic,Claude Free,,lineup not published (Free tier: variable usage of older Claude models; no published quota; no Claude Code); model comparison impossible for this plan
 CRITICAL,no-lineup,baidu,Baidu Comate Personal Flagship,,lineup not published (Agent-credit plan (CNY 199 monthly); lineup not itemized in calculator sources); model comparison impossible for this plan
 CRITICAL,no-lineup,baidu,Baidu Comate Personal Professional,,lineup not published (Agent-credit plan (CNY 55 monthly); lineup not itemized in calculator sources); model comparison impossible for this plan
 CRITICAL,no-lineup,devpass,DevPass Lite,,"lineup not published (Pricing page (browser-retrieved 2026-12-13): all 100+ models - Claude, GPT-5, Gemini, GLM, Qwen - at provider list rates; versions not pinned (page examples are older generation); frontier fair-use capped at 10% of credits per week; unscored until versions are pinned); model comparison impossible for this plan"
 CRITICAL,no-lineup,devpass,DevPass Max,,lineup not published (Provider-rate metered access; over budget; listed for completeness only); model comparison impossible for this plan
 CRITICAL,no-lineup,devpass,DevPass Pro,,lineup not published (Provider-rate metered access; over budget; listed for completeness only); model comparison impossible for this plan
 CRITICAL,no-lineup,featherless,Featherless Chat,,"lineup not published (55k+ open-weight catalog (browser-retrieved 2026-12-13, featherless.ai/models); Chat tier is the consumer tier - small models, 32K context, 4 concurrent units; no frontier coding lineup at this tier); model comparison impossible for this plan"
-CRITICAL,no-lineup,github-copilot,GitHub Copilot Free,,"lineup not published (Free tier: 50 chat/agent requests plus 2,000 completions per month); model comparison impossible for this plan"
+CRITICAL,no-lineup,github-copilot,GitHub Copilot Free,,"lineup not published (Free tier: 50 chat/agent requests plus 2,000 completions per month; GitHub docs (retrieved 2026-12-19): Copilot Free has auto model selection only, no fixed model lineup (auto picks across families subject to plan restrictions)); model comparison impossible for this plan"
 CRITICAL,no-lineup,neuralwatt,Neuralwatt Basic,,lineup not published (Energy-billed inference: billing is per kWh of GPU work and never above the listed token price; no fixed model allowance applies); model comparison impossible for this plan
 CRITICAL,no-lineup,neuralwatt,Neuralwatt Max,,lineup not published (Energy-billed inference: billing is per kWh of GPU work and never above the listed token price; no fixed model allowance applies); model comparison impossible for this plan
 CRITICAL,no-lineup,neuralwatt,Neuralwatt Pro,,lineup not published (Energy-billed inference: billing is per kWh of GPU work and never above the listed token price; no fixed model allowance applies); model comparison impossible for this plan
 CRITICAL,no-lineup,neuralwatt,Neuralwatt Standard,,lineup not published (Energy-billed inference: billing is per kWh of GPU work and never above the listed token price; no fixed model allowance applies); model comparison impossible for this plan
-CRITICAL,no-lineup,openrouter,OpenRouter Free,,"lineup not published (Free tier: 50 free-model requests/day (1,000/day with $10 lifetime credits); free-model variants only); model comparison impossible for this plan"
-CRITICAL,no-lineup,openrouter,OpenRouter Free ($10+ credits),,lineup not published (no basis); model comparison impossible for this plan
-CRITICAL,no-lineup,routing-run,routing.run Basic,,lineup not published (routing.run pricing page (retrieved 2026-12-15): 29 models from 12 labs at 30-80% under list; the exact catalog is at api.routing.run/v1/pricing); model comparison impossible for this plan
 CRITICAL,no-lineup,standard-compute,Standard Compute Economy,,"lineup not published (User finding 2026-12-13: Standard Compute effectively charges API list prices - the monthly budget is metered at provider rates with no subscription discount, so it is a pay-as-you-go wallet rather than a discounted coding plan. Unscored for that reason, not for missing model data); model comparison impossible for this plan"
 CRITICAL,no-lineup,standard-compute,Standard Compute Max,,lineup not published (no basis); model comparison impossible for this plan
 CRITICAL,no-lineup,standard-compute,Standard Compute Standard,,lineup not published (no basis); model comparison impossible for this plan
+CRITICAL,no-model-rate-limit,anthropic,Claude Free,Claude Haiku 5.5,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,anthropic,Claude Free,Claude Sonnet 5.5,in the lineup but the plan publishes no limit for it
 CRITICAL,no-model-rate-limit,anthropic,Claude Max 5x,Claude Fable 5.2,in the lineup but the plan publishes no limit for it
 CRITICAL,no-model-rate-limit,anthropic,Claude Max 5x,Claude Opus 5.5,in the lineup but the plan publishes no limit for it
 CRITICAL,no-model-rate-limit,anthropic,Claude Max 5x,Claude Sonnet 5.5,in the lineup but the plan publishes no limit for it
@@ -96,6 +94,28 @@ CRITICAL,no-model-rate-limit,openai,ChatGPT Pro $100,GPT-5.5,in the lineup but t
 CRITICAL,no-model-rate-limit,openai,ChatGPT Pro $200,GPT-5.4,in the lineup but the plan publishes no limit for it
 CRITICAL,no-model-rate-limit,openai,ChatGPT Pro $200,GPT-5.4-mini,in the lineup but the plan publishes no limit for it
 CRITICAL,no-model-rate-limit,openai,ChatGPT Pro $200,GPT-5.5,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Claude Fable 5.2,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Claude Haiku 5.5,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Claude Opus 5.5,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Claude Sonnet 5.5,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,DeepSeek V4 Pro,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,DeepSeek V4.1 Flash,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,GLM-5.3,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,GLM-5.3-Flash,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,GPT-6 Astra,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,GPT-6 Luna,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,GPT-6.1 Sol,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,GPT-6.1 Terra,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Gemini 4 Argon,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Grok 4.7,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Kimi K2.7 Code,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Kimi K3,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Kimi K3.1 Pro,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,MiMo-V2.6-Pro,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,MiniMax M3,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Qwen3.8 Flash,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Qwen3.8 Max,in the lineup but the plan publishes no limit for it
+CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,gpt-oss-120b,in the lineup but the plan publishes no limit for it
 CRITICAL,no-price,,,Apertus 70B,"used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
 CRITICAL,no-price,,,Brick v1 Beta,"used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
 CRITICAL,no-price,,,Copilot Fusion,"used by: GitHub Copilot Max, GitHub Copilot Pro, GitHub Copilot Pro+"

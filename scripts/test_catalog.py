@@ -68,8 +68,63 @@ class CatalogTests(unittest.TestCase):
         assumptions = catalog.assumptions()
         for key in ("request_profile", "working_month", "benchmark_model",
                     "coding_tiers", "flash_model", "budget_cap_usd",
-                    "provider_stale_after_days"):
+                    "provider_stale_after_days", "benchmark_categories"):
             self.assertIn(key, assumptions)
+
+    # ---- benchmark categories ---------------------------------------
+
+    def test_category_benchmarks_are_registered_and_scored(self):
+        cats = catalog.benchmark_categories()
+        categories = {c["id"] for c in cats["categories"]}
+        self.assertIn("coding", categories)
+        for benchmark_id, meta in cats["benchmarks"].items():
+            self.assertIn(meta["category"], categories, benchmark_id)
+            self.assertTrue(meta["label"], benchmark_id)
+        # every score a model carries belongs to a registered benchmark
+        for model in catalog.models():
+            for benchmark_id in (model.get("benchmark") or {}).get("scores") or {}:
+                self.assertIn(benchmark_id, cats["benchmarks"], model["name"])
+
+    def test_category_score_is_the_mean_of_its_benchmarks(self):
+        cats = catalog.benchmark_categories()
+        by_benchmark = {bid: meta["category"]
+                        for bid, meta in cats["benchmarks"].items()}
+        for model in catalog.models():
+            scores = catalog.category_scores(model)
+            raw = (model.get("benchmark") or {}).get("scores") or {}
+            for category in cats["categories"]:
+                if category["id"] == "coding":
+                    continue
+                values = [v for bid, v in raw.items()
+                          if by_benchmark.get(bid) == category["id"]]
+                if not values:
+                    self.assertIsNone(scores[category["id"]], model["name"])
+                else:
+                    self.assertAlmostEqual(
+                        scores[category["id"]],
+                        round(sum(values) / len(values), 1), places=1,
+                        msg=model["name"])
+
+    def test_coding_category_keeps_the_coding_index(self):
+        for model in catalog.models():
+            index = (model.get("benchmark") or {}).get("coding_index")
+            self.assertEqual(catalog.category_scores(model)["coding"], index,
+                             model["name"])
+
+    def test_generic_score_is_the_mean_of_the_categories(self):
+        generic = catalog.benchmark_categories()["generic"]["id"]
+        category_ids = [c["id"] for c in
+                        catalog.benchmark_categories()["categories"]]
+        for model in catalog.models():
+            scores = catalog.category_scores(model)
+            present = [scores[cid] for cid in category_ids
+                       if scores[cid] is not None]
+            if not present:
+                self.assertIsNone(scores[generic], model["name"])
+            else:
+                self.assertAlmostEqual(scores[generic],
+                                       round(sum(present) / len(present), 1),
+                                       places=1, msg=model["name"])
 
 
 if __name__ == "__main__":

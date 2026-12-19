@@ -50,6 +50,86 @@ def family_of(model_name):
     return {"id": "other", "label": "Other"}
 
 
+def category_tiers(scores, bench):
+    """category id -> tier for one model, from its category scores.
+
+    'coding' keeps the three-measure rule (coding index, SWE-bench Verified or
+    Terminal-Bench); every other category compares its score with that
+    category's floors; the generic score compares with the generic floors.
+    """
+    cats = catalog.benchmark_categories()
+    floors = {c["id"]: c.get("floors") for c in cats["categories"]}
+    floors[cats["generic"]["id"]] = cats["generic"]["floors"]
+    tiers = {}
+    for category_id, score in scores.items():
+        if category_id == "coding":
+            tiers[category_id] = (model_tier(bench) if bench else "unranked")
+            continue
+        tiers[category_id] = tier_for_score(score, floors.get(category_id))
+    return tiers
+
+
+def tier_for_score(score, floors):
+    """frontier / strong / capable / budget / unranked from one score."""
+    if score is None or not floors:
+        return "unranked"
+    if score >= floors["frontier"]:
+        return "frontier"
+    if score >= floors["strong"]:
+        return "strong"
+    if score >= floors["capable"]:
+        return "capable"
+    return "budget"
+
+
+def _floors_text(floors):
+    return f"{floors['frontier']} / {floors['strong']} / {floors['capable']}"
+
+
+def _coding_legend():
+    """The coding tier rule in words, from data/assumptions.json."""
+    tiers = catalog.assumptions()["coding_tiers"]
+    order = ("frontier", "strong", "capable")
+    index = " / ".join(str(tiers[t]["coding_index"]) for t in order)
+    swe = " / ".join(f"{tiers[t]['swe_verified']}%" for t in order)
+    terminal = "/".join(
+        str(tiers[t]["terminal_bench"]) for t in order
+        if tiers[t]["terminal_bench"])
+    return (f"coding index \u2265 {index}, SWE-bench Verified \u2265 {swe}, "
+            f"or Terminal-Bench \u2265 {terminal}%")
+
+
+def category_payload():
+    """Categories for the picker: labels, floors and the tier rule in words."""
+    cats = catalog.benchmark_categories()
+    out = []
+    for category in cats["categories"]:
+        if category.get("rule") == "coding_tiers":
+            floors = {"frontier": catalog.assumptions()["coding_tiers"]["frontier"]["coding_index"],
+                      "strong": catalog.assumptions()["coding_tiers"]["strong"]["coding_index"],
+                      "capable": catalog.assumptions()["coding_tiers"]["capable"]["coding_index"]}
+            legend = _coding_legend()
+        else:
+            floors = category["floors"]
+            legend = f"{category['label'].lower()} score \u2265 {_floors_text(floors)}"
+        out.append({
+            "id": category["id"],
+            "label": category["label"],
+            "description": category.get("description", ""),
+            "floors": floors,
+            "legend": legend,
+        })
+    generic = cats["generic"]
+    return out, {
+        "id": generic["id"],
+        "label": generic["label"],
+        "description": generic.get("description", ""),
+        "floors": generic["floors"],
+        "legend": (f"generic score \u2265 {_floors_text(generic['floors'])} "
+                   "(the mean of the model's category scores)"),
+    }
+
+
 def model_payload(model_id, bench_by_key, capacity, shared):
     """Wizard payload for one model id."""
     entry = catalog.model(model_id)
@@ -59,6 +139,7 @@ def model_payload(model_id, bench_by_key, capacity, shared):
     index = fnum(bench.get("coding_index"))
     tier = model_tier(bench) if bench else "unranked"
     scored = bench_primary_score(bench) is not None if bench else False
+    scores = catalog.category_scores(entry)
     return {
         "name": display,
         "family": family["id"],
@@ -68,6 +149,8 @@ def model_payload(model_id, bench_by_key, capacity, shared):
         "outputPrice": fnum(bench.get("output_price")),
         "costPerSolved": fnum(bench.get("cost_per_solved")),
         "tier": tier,
+        "scores": scores,
+        "tiers": category_tiers(scores, bench),
         "flash": is_strong_flash(bench, tier, scored),
         "evidence": (bench.get("evidence") or "").strip() or None,
         "capacity": capacity,
@@ -279,6 +362,8 @@ def model_catalog(plans):
                     "swe": model["swe"],
                     "outputPrice": model["outputPrice"],
                     "flash": model["flash"],
+                    "scores": model["scores"],
+                    "tiers": model["tiers"],
                     "plans": 0,
                 }
             entry["plans"] += 1
@@ -306,6 +391,7 @@ def build_payload():
     _bench_rows, bench_by_key = load_model_benchmarks()
     entries = load_plan_catalog()
     plans = collect_plans(rows, bench_by_key, entries)
+    categories, generic = category_payload()
     return {
         "generated": GENERATED_AGAINST,
         "benchmarkRequestTokens": catalog.tokens_per_request(),
@@ -331,6 +417,8 @@ def build_payload():
         "flash": {key: value for key, value
                   in catalog.assumptions()["flash_model"].items()
                   if not key.startswith("_")},
+        "categories": categories,
+        "generic": generic,
         "families": family_catalog(plans),
         "models": model_catalog(plans),
         "plans": sorted(plans.values(), key=lambda p: p["name"].lower()),

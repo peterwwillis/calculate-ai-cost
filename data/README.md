@@ -15,9 +15,9 @@ data/  ->  scripts/calculate.py  ->  subscription_vs_api_comparison.csv
 
 | File | Holds | Edit when |
 | :--- | :--- | :--- |
-| `assumptions.json` | request profile (60k input, 1k output, 85% cache hit), working month, benchmark model, Z.ai credit multipliers, coding tier floors, flash thresholds, budget cap, tie window, budget tiers | a modelling assumption changes |
+| `assumptions.json` | request profile (60k input, 1k output, 85% cache hit), working month, benchmark model, Z.ai credit multipliers, coding tier floors, benchmark categories and tier floors (with their benchmarks), flash thresholds, budget cap, tie window, budget tiers | a modelling assumption changes |
 | `providers.json` | provider `id`, `label`, `source` URL, `retrieved` date, optional `name_prefixes` | a new provider appears, or its pricing page moves |
-| `models.json` | model `id`, display `name`, `family`, `aliases`, `openrouter_ids`, `prices_per_million`, `benchmark` scores with an `evidence` grade | a model is added, repriced or rescored |
+| `models.json` | model `id`, display `name`, `family`, `aliases`, `openrouter_ids`, `prices_per_million`, `benchmark` scores with an `evidence` grade and the per-benchmark `scores` behind each picker category | a model is added, repriced or rescored |
 | `plans.json` | every subscription `plan` (cost, provider, source, notes, `lineup`) with its published `rows`, plus hand-maintained `api_offers` | a plan is added, repriced or changes its lineup |
 
 ## Rules

@@ -271,6 +271,7 @@ Below $0.50 the two plans count as the same deal and the cheaper one is listed f
 | `model_coding_leaderboard.csv` | Every model on every subscription up to $50/month (inclusive) with its measured coding score, evidence grade, and tier? |
 | `coding_plan_value.csv` | For each provider, which tier is the best value per dollar — and does a bigger tier buy more capacity at a *worse* rate? |
 | `docs/research/coding-model-benchmarks.md` | Measured coding benchmark comparison with sources, retrieval dates, and the update method |
+| `docs/research/benchmark-categories.md` | Sources, licences and coverage for the picker's benchmark categories (coding, reasoning, math, knowledge, agentic) |
 | `budget_tiers.csv` | Best options at fixed $0-$200 monthly budgets? |
 | `subscription_value_ranking.csv` | Which paid plan gives the most benchmark tokens per dollar? |
 | `subscription_worst_case_ranking.csv` | Same, under the conservative 50%-cache scenario? |
@@ -307,11 +308,13 @@ GPT-6.1 Sol/Terra, Kimi K3.1 Pro, Copilot Fusion, DeepSeek V4 Pro, GLM-5.3).
 ### Subscription Picker Page
 
 [wizard/index.html](./wizard/index.html) is a static page that answers the
-buying question interactively. You set a monthly budget, the model families
-you want, individual models to leave out, a minimum model tier, an optional
-strong-flash-model requirement, and a minimum monthly capacity. The plan list
-re-ranks on every change, sorted by combined value and strength, requests per
-dollar, capacity, model strength, or price.
+buying question interactively. You pick the benchmark categories to judge
+strength on (coding, reasoning, math, knowledge, agentic — or none for the
+generic score), a monthly budget, the model families you want, individual
+models to leave out, a minimum model tier, an optional strong-flash-model
+requirement, and a minimum monthly capacity. The plan list re-ranks on every
+change, sorted by combined value and strength, tokens per dollar, capacity,
+model strength, or price.
 
 ```bash
 make          # calculate, reports, wizard payload and docs

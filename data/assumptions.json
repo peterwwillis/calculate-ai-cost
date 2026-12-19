@@ -48,6 +48,66 @@
     "name_contains": "flash",
     "min_tier": "strong"
   },
+  "benchmark_categories": {
+    "_comment": "The benchmark selector in the picker wizard (/wizard). A model's score in a category is the mean of its scores on that category's benchmarks (data/models.json -> benchmark.scores); a benchmark it was not run on is skipped, never counted as zero. 'coding' uses the coding index and the three-measure rule from coding_tiers. With no category selected the wizard uses the generic score: the mean of the model's category scores. Floors sit near the 15th / 30th / 55th percentile of the models scored in that category (rounded). Scores come from the Epoch AI benchmarking hub, CC BY 4.0, retrieved 2026-12-19; external benchmarks in the hub keep their own licence, so credit the leaderboard too (see docs/research/benchmark-categories.md).",
+    "source": "Epoch AI, 'Capabilities & benchmarking'. Published online at epoch.ai. Retrieved from https://epoch.ai/benchmarks (CC BY 4.0)",
+    "retrieved": "2026-12-19",
+    "generic": {
+      "id": "overall",
+      "label": "Generic",
+      "description": "mean of the model's category scores",
+      "floors": {"frontier": 69, "strong": 60, "capable": 53}
+    },
+    "categories": [
+      {
+        "id": "coding",
+        "label": "Coding",
+        "description": "Writing, editing and repairing real code (coding index; also SWE-bench Verified or Terminal-Bench)",
+        "rule": "coding_tiers"
+      },
+      {
+        "id": "reasoning",
+        "label": "Reasoning",
+        "description": "Problem solving that cannot be answered from memory: decision theory, conceptual arguments, chess and mystery puzzles, trick questions, ARC-AGI-2",
+        "floors": {"frontier": 76, "strong": 61, "capable": 46}
+      },
+      {
+        "id": "math",
+        "label": "Math",
+        "description": "Competition and research mathematics: mock AIME, FrontierMath tiers 1-4, Lean proof writing",
+        "floors": {"frontier": 92, "strong": 77, "capable": 63}
+      },
+      {
+        "id": "knowledge",
+        "label": "Knowledge",
+        "description": "Graduate-level science questions (GPQA Diamond) and short-form factual accuracy (SimpleQA Verified)",
+        "floors": {"frontier": 86, "strong": 76, "capable": 68}
+      },
+      {
+        "id": "agentic",
+        "label": "Agentic & tool use",
+        "description": "Multi-step tasks in a simulated environment: professional workflows, floor plans from photos, a 3D maze game",
+        "floors": {"frontier": 53, "strong": 46, "capable": 40}
+      }
+    ],
+    "benchmarks": {
+      "dtbench": {"label": "DTBench", "category": "reasoning", "url": "https://epoch.ai/benchmarks/dtbench"},
+      "lmca": {"label": "LMCA", "category": "reasoning", "url": "https://epoch.ai/benchmarks/lmca"},
+      "chess_puzzles": {"label": "Chess Puzzles", "category": "reasoning", "url": "https://epoch.ai/benchmarks/chess-puzzles"},
+      "mystery_game_puzzles": {"label": "Mystery Game Puzzles", "category": "reasoning", "url": "https://epoch.ai/benchmarks/mystery-game-puzzles"},
+      "simplebench": {"label": "SimpleBench", "category": "reasoning", "url": "https://epoch.ai/benchmarks/simplebench"},
+      "arc_agi_2": {"label": "ARC-AGI-2", "category": "reasoning", "url": "https://epoch.ai/benchmarks/arc-agi-2"},
+      "otis_mock_aime": {"label": "OTIS Mock AIME 2024-2025", "category": "math", "url": "https://epoch.ai/benchmarks/otis-mock-aime-2024-2025"},
+      "frontiermath_tiers_1_3": {"label": "FrontierMath Tiers 1-3 (v2)", "category": "math", "url": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2"},
+      "frontiermath_tier_4": {"label": "FrontierMath Tier 4 (v2)", "category": "math", "url": "https://epoch.ai/benchmarks/frontiermath-tier-4-v2"},
+      "proofbench": {"label": "ProofBench", "category": "math", "url": "https://epoch.ai/benchmarks/proofbench"},
+      "gpqa_diamond": {"label": "GPQA Diamond", "category": "knowledge", "url": "https://epoch.ai/benchmarks/gpqa-diamond"},
+      "simpleqa_verified": {"label": "SimpleQA Verified", "category": "knowledge", "url": "https://epoch.ai/benchmarks/simpleqa-verified"},
+      "apex_agents": {"label": "APEX-Agents", "category": "agentic", "url": "https://epoch.ai/benchmarks/apex-agents"},
+      "blueprint_bench_2": {"label": "Blueprint-Bench 2", "category": "agentic", "url": "https://epoch.ai/benchmarks/blueprint-bench-2"},
+      "mazebench": {"label": "MazeBench v1.1", "category": "agentic", "url": "https://epoch.ai/benchmarks/mazebench"}
+    }
+  },
   "budget_cap_usd": 50.0,
   "value_tie_waste_usd": 0.5,
   "budget_tiers_usd": [

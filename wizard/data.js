@@ -28,7 +28,7 @@ window.WIZARD_DATA = {
    "provider": "",
    "plan": "",
    "model": "Claude Haiku 5.5",
-   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+   "detail": "evidence D, no measured or estimated coding score; used by: Claude Free, OpenCode Go, OpenCode Go, routing.run Basic"
   },
   {
    "kind": "no-benchmark",
@@ -77,14 +77,14 @@ window.WIZARD_DATA = {
    "provider": "",
    "plan": "",
    "model": "Gemini 4 Argon",
-   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go, routing.run Basic"
   },
   {
    "kind": "no-benchmark",
    "provider": "",
    "plan": "",
    "model": "Grok 4.7",
-   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go, routing.run Basic"
   },
   {
    "kind": "no-benchmark",
@@ -175,7 +175,7 @@ window.WIZARD_DATA = {
    "provider": "",
    "plan": "",
    "model": "Qwen3.8 Flash",
-   "detail": "evidence B, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
+   "detail": "evidence B, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go, routing.run Basic"
   },
   {
    "kind": "no-benchmark",
@@ -211,13 +211,6 @@ window.WIZARD_DATA = {
    "plan": "",
    "model": "Step 5 Preview",
    "detail": "evidence D, no measured or estimated coding score; used by: StepFun Flash Max, StepFun Flash Mini, StepFun Flash Plus, StepFun Flash Pro"
-  },
-  {
-   "kind": "no-lineup",
-   "provider": "anthropic",
-   "plan": "Claude Free",
-   "model": "",
-   "detail": "lineup not published (Free tier: variable usage of older Claude models; no published quota; no Claude Code); model comparison impossible for this plan"
   },
   {
    "kind": "no-lineup",
@@ -266,7 +259,7 @@ window.WIZARD_DATA = {
    "provider": "github-copilot",
    "plan": "GitHub Copilot Free",
    "model": "",
-   "detail": "lineup not published (Free tier: 50 chat/agent requests plus 2,000 completions per month); model comparison impossible for this plan"
+   "detail": "lineup not published (Free tier: 50 chat/agent requests plus 2,000 completions per month; GitHub docs (retrieved 2026-12-19): Copilot Free has auto model selection only, no fixed model lineup (auto picks across families subject to plan restrictions)); model comparison impossible for this plan"
   },
   {
    "kind": "no-lineup",
@@ -298,27 +291,6 @@ window.WIZARD_DATA = {
   },
   {
    "kind": "no-lineup",
-   "provider": "openrouter",
-   "plan": "OpenRouter Free",
-   "model": "",
-   "detail": "lineup not published (Free tier: 50 free-model requests/day (1,000/day with $10 lifetime credits); free-model variants only); model comparison impossible for this plan"
-  },
-  {
-   "kind": "no-lineup",
-   "provider": "openrouter",
-   "plan": "OpenRouter Free ($10+ credits)",
-   "model": "",
-   "detail": "lineup not published (no basis); model comparison impossible for this plan"
-  },
-  {
-   "kind": "no-lineup",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "",
-   "detail": "lineup not published (routing.run pricing page (retrieved 2026-12-15): 29 models from 12 labs at 30-80% under list; the exact catalog is at api.routing.run/v1/pricing); model comparison impossible for this plan"
-  },
-  {
-   "kind": "no-lineup",
    "provider": "standard-compute",
    "plan": "Standard Compute Economy",
    "model": "",
@@ -337,6 +309,20 @@ window.WIZARD_DATA = {
    "plan": "Standard Compute Standard",
    "model": "",
    "detail": "lineup not published (no basis); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "anthropic",
+   "plan": "Claude Free",
+   "model": "Claude Haiku 5.5",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "anthropic",
+   "plan": "Claude Free",
+   "model": "Claude Sonnet 5.5",
+   "detail": "in the lineup but the plan publishes no limit for it"
   },
   {
    "kind": "no-model-rate-limit",
@@ -689,6 +675,160 @@ window.WIZARD_DATA = {
    "detail": "in the lineup but the plan publishes no limit for it"
   },
   {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "Claude Fable 5.2",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "Claude Haiku 5.5",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "Claude Opus 5.5",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "Claude Sonnet 5.5",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "DeepSeek V4 Pro",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "DeepSeek V4.1 Flash",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "GLM-5.3",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "GLM-5.3-Flash",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "GPT-6 Astra",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "GPT-6 Luna",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "GPT-6.1 Sol",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "GPT-6.1 Terra",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "Gemini 4 Argon",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "Grok 4.7",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "Kimi K2.7 Code",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "Kimi K3",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "Kimi K3.1 Pro",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "MiMo-V2.6-Pro",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "MiniMax M3",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "Qwen3.8 Flash",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "Qwen3.8 Max",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
+   "kind": "no-model-rate-limit",
+   "provider": "routing-run",
+   "plan": "routing.run Basic",
+   "model": "gpt-oss-120b",
+   "detail": "in the lineup but the plan publishes no limit for it"
+  },
+  {
    "kind": "no-price",
    "provider": "",
    "plan": "",
@@ -948,54 +1088,122 @@ window.WIZARD_DATA = {
   "name_contains": "flash",
   "min_tier": "strong"
  },
+ "categories": [
+  {
+   "id": "coding",
+   "label": "Coding",
+   "description": "Writing, editing and repairing real code (coding index; also SWE-bench Verified or Terminal-Bench)",
+   "floors": {
+    "frontier": 74,
+    "strong": 63,
+    "capable": 50
+   },
+   "legend": "coding index \u2265 74 / 63 / 50, SWE-bench Verified \u2265 95% / 85% / 75%, or Terminal-Bench \u2265 60%"
+  },
+  {
+   "id": "reasoning",
+   "label": "Reasoning",
+   "description": "Problem solving that cannot be answered from memory: decision theory, conceptual arguments, chess and mystery puzzles, trick questions, ARC-AGI-2",
+   "floors": {
+    "frontier": 76,
+    "strong": 61,
+    "capable": 46
+   },
+   "legend": "reasoning score \u2265 76 / 61 / 46"
+  },
+  {
+   "id": "math",
+   "label": "Math",
+   "description": "Competition and research mathematics: mock AIME, FrontierMath tiers 1-4, Lean proof writing",
+   "floors": {
+    "frontier": 92,
+    "strong": 77,
+    "capable": 63
+   },
+   "legend": "math score \u2265 92 / 77 / 63"
+  },
+  {
+   "id": "knowledge",
+   "label": "Knowledge",
+   "description": "Graduate-level science questions (GPQA Diamond) and short-form factual accuracy (SimpleQA Verified)",
+   "floors": {
+    "frontier": 86,
+    "strong": 76,
+    "capable": 68
+   },
+   "legend": "knowledge score \u2265 86 / 76 / 68"
+  },
+  {
+   "id": "agentic",
+   "label": "Agentic & tool use",
+   "description": "Multi-step tasks in a simulated environment: professional workflows, floor plans from photos, a 3D maze game",
+   "floors": {
+    "frontier": 53,
+    "strong": 46,
+    "capable": 40
+   },
+   "legend": "agentic & tool use score \u2265 53 / 46 / 40"
+  }
+ ],
+ "generic": {
+  "id": "overall",
+  "label": "Generic",
+  "description": "mean of the model's category scores",
+  "floors": {
+   "frontier": 69,
+   "strong": 60,
+   "capable": 53
+  },
+  "legend": "generic score \u2265 69 / 60 / 53 (the mean of the model's category scores)"
+ },
  "families": [
   {
    "id": "glm",
    "label": "Z.ai GLM",
-   "models": 53,
-   "plans": 20
+   "models": 57,
+   "plans": 23
   },
   {
    "id": "openai",
    "label": "OpenAI GPT",
-   "models": 47,
-   "plans": 21
+   "models": 52,
+   "plans": 22
   },
   {
    "id": "qwen",
    "label": "Qwen",
-   "models": 32,
-   "plans": 14
+   "models": 34,
+   "plans": 15
   },
   {
    "id": "deepseek",
    "label": "DeepSeek",
-   "models": 32,
-   "plans": 20
+   "models": 34,
+   "plans": 21
   },
   {
    "id": "kimi",
    "label": "Kimi",
-   "models": 29,
-   "plans": 17
+   "models": 32,
+   "plans": 18
   },
   {
    "id": "minimax",
    "label": "MiniMax",
-   "models": 19,
-   "plans": 12
+   "models": 20,
+   "plans": 13
+  },
+  {
+   "id": "claude",
+   "label": "Anthropic Claude",
+   "models": 16,
+   "plans": 6
   },
   {
    "id": "stepfun",
    "label": "StepFun",
    "models": 13,
    "plans": 5
-  },
-  {
-   "id": "claude",
-   "label": "Anthropic Claude",
-   "models": 10,
-   "plans": 4
   },
   {
    "id": "llama",
@@ -1006,8 +1214,14 @@ window.WIZARD_DATA = {
   {
    "id": "google",
    "label": "Google",
+   "models": 8,
+   "plans": 8
+  },
+  {
+   "id": "mimo",
+   "label": "Xiaomi MiMo",
    "models": 5,
-   "plans": 5
+   "plans": 3
   },
   {
    "id": "apertus",
@@ -1028,12 +1242,6 @@ window.WIZARD_DATA = {
    "plans": 4
   },
   {
-   "id": "mimo",
-   "label": "Xiaomi MiMo",
-   "models": 4,
-   "plans": 2
-  },
-  {
    "id": "nvidia",
    "label": "NVIDIA Nemotron",
    "models": 4,
@@ -1052,15 +1260,15 @@ window.WIZARD_DATA = {
    "plans": 2
   },
   {
+   "id": "xai",
+   "label": "xAI Grok",
+   "models": 2,
+   "plans": 2
+  },
+  {
    "id": "meta",
    "label": "Meta Muse",
    "models": 2,
-   "plans": 1
-  },
-  {
-   "id": "xai",
-   "label": "xAI Grok",
-   "models": 1,
    "plans": 1
   },
   {
@@ -1079,7 +1287,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 20.0,
    "flash": false,
-   "plans": 3
+   "scores": {
+    "coding": 84.6,
+    "reasoning": 80.9,
+    "math": 96.5,
+    "knowledge": 81.4,
+    "agentic": 44.6,
+    "overall": 77.6
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "frontier",
+    "math": "frontier",
+    "knowledge": "strong",
+    "agentic": "capable",
+    "overall": "frontier"
+   },
+   "plans": 4
   },
   {
    "name": "Claude Fable 5.2",
@@ -1089,7 +1313,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 40.0,
    "flash": false,
-   "plans": 3
+   "scores": {
+    "coding": 84.4,
+    "reasoning": 87.6,
+    "math": 98.7,
+    "knowledge": 94.0,
+    "agentic": 52.9,
+    "overall": 83.5
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "frontier",
+    "math": "frontier",
+    "knowledge": "frontier",
+    "agentic": "strong",
+    "overall": "frontier"
+   },
+   "plans": 4
   },
   {
    "name": "Claude Sonnet 5.5",
@@ -1099,7 +1339,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 10.0,
    "flash": false,
-   "plans": 3
+   "scores": {
+    "coding": 81.6,
+    "reasoning": 74.9,
+    "math": 92.3,
+    "knowledge": 71.0,
+    "agentic": 39.6,
+    "overall": 71.9
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "strong",
+    "math": "frontier",
+    "knowledge": "capable",
+    "agentic": "budget",
+    "overall": "frontier"
+   },
+   "plans": 5
   },
   {
    "name": "GPT-6 Astra",
@@ -1109,7 +1365,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 50.0,
    "flash": false,
-   "plans": 3
+   "scores": {
+    "coding": 81.0,
+    "reasoning": 83.5,
+    "math": 97.6,
+    "knowledge": 85.7,
+    "agentic": 44.5,
+    "overall": 78.5
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "frontier",
+    "math": "frontier",
+    "knowledge": "strong",
+    "agentic": "capable",
+    "overall": "frontier"
+   },
+   "plans": 4
   },
   {
    "name": "GPT-6.1 Sol",
@@ -1119,7 +1391,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 10.0,
    "flash": false,
-   "plans": 3
+   "scores": {
+    "coding": 76.6,
+    "reasoning": 80.7,
+    "math": 98.2,
+    "knowledge": 84.7,
+    "agentic": 37.4,
+    "overall": 75.5
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "frontier",
+    "math": "frontier",
+    "knowledge": "strong",
+    "agentic": "budget",
+    "overall": "frontier"
+   },
+   "plans": 4
   },
   {
    "name": "Kimi K3.1 Pro",
@@ -1129,7 +1417,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 8.1,
    "flash": false,
-   "plans": 11
+   "scores": {
+    "coding": 75.1,
+    "reasoning": 75.5,
+    "math": 91.0,
+    "knowledge": null,
+    "agentic": 33.8,
+    "overall": 68.8
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "strong",
+    "math": "strong",
+    "knowledge": "unranked",
+    "agentic": "budget",
+    "overall": "strong"
+   },
+   "plans": 12
   },
   {
    "name": "GPT-6.1 Terra",
@@ -1139,7 +1443,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 5.0,
    "flash": false,
-   "plans": 3
+   "scores": {
+    "coding": 74.3,
+    "reasoning": 70.7,
+    "math": 94.5,
+    "knowledge": 75.8,
+    "agentic": 39.5,
+    "overall": 71.0
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "strong",
+    "math": "frontier",
+    "knowledge": "capable",
+    "agentic": "budget",
+    "overall": "frontier"
+   },
+   "plans": 4
   },
   {
    "name": "GLM-5.3",
@@ -1149,7 +1469,23 @@ window.WIZARD_DATA = {
    "swe": 95.4,
    "outputPrice": 1.4,
    "flash": false,
-   "plans": 17
+   "scores": {
+    "coding": 65.7,
+    "reasoning": 55.9,
+    "math": 59.5,
+    "knowledge": 66.0,
+    "agentic": 56.6,
+    "overall": 60.7
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "capable",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "frontier",
+    "overall": "strong"
+   },
+   "plans": 20
   },
   {
    "name": "DeepSeek V4 Pro",
@@ -1159,7 +1495,23 @@ window.WIZARD_DATA = {
    "swe": 96.4,
    "outputPrice": 1.5791,
    "flash": false,
-   "plans": 9
+   "scores": {
+    "coding": 51.9,
+    "reasoning": 42.0,
+    "math": 40.1,
+    "knowledge": 68.3,
+    "agentic": null,
+    "overall": 50.6
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "capable",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
+   "plans": 10
   },
   {
    "name": "Copilot Fusion",
@@ -1169,6 +1521,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": null,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
    "plans": 3
   },
   {
@@ -1179,6 +1547,22 @@ window.WIZARD_DATA = {
    "swe": 86.0,
    "outputPrice": 1.96,
    "flash": false,
+   "scores": {
+    "coding": 72.2,
+    "reasoning": 44.5,
+    "math": 52.1,
+    "knowledge": 49.5,
+    "agentic": 23.8,
+    "overall": 48.4
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "budget",
+    "overall": "budget"
+   },
    "plans": 12
   },
   {
@@ -1189,6 +1573,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 10.0,
    "flash": false,
+   "scores": {
+    "coding": 67.5,
+    "reasoning": 71.8,
+    "math": 90.7,
+    "knowledge": 77.5,
+    "agentic": 30.7,
+    "overall": 67.6
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "strong",
+    "math": "strong",
+    "knowledge": "strong",
+    "agentic": "budget",
+    "overall": "strong"
+   },
    "plans": 3
   },
   {
@@ -1199,6 +1599,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 30.0,
    "flash": false,
+   "scores": {
+    "coding": 66.9,
+    "reasoning": 70.5,
+    "math": 73.0,
+    "knowledge": 76.8,
+    "agentic": 45.7,
+    "overall": 66.6
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "strong",
+    "math": "capable",
+    "knowledge": "strong",
+    "agentic": "capable",
+    "overall": "strong"
+   },
    "plans": 3
   },
   {
@@ -1209,6 +1625,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 4.4,
    "flash": false,
+   "scores": {
+    "coding": 64.3,
+    "reasoning": 41.0,
+    "math": 68.7,
+    "knowledge": 63.8,
+    "agentic": 62.0,
+    "overall": 60.0
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "budget",
+    "math": "capable",
+    "knowledge": "budget",
+    "agentic": "frontier",
+    "overall": "strong"
+   },
    "plans": 10
   },
   {
@@ -1219,7 +1651,23 @@ window.WIZARD_DATA = {
    "swe": 85.6,
    "outputPrice": 6.0,
    "flash": false,
-   "plans": 6
+   "scores": {
+    "coding": 64.1,
+    "reasoning": 37.0,
+    "math": 66.6,
+    "knowledge": 69.8,
+    "agentic": null,
+    "overall": 59.4
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "budget",
+    "math": "capable",
+    "knowledge": "capable",
+    "agentic": "unranked",
+    "overall": "capable"
+   },
+   "plans": 7
   },
   {
    "name": "GLM-5.1",
@@ -1229,6 +1677,22 @@ window.WIZARD_DATA = {
    "swe": 76.4,
    "outputPrice": 2.9524,
    "flash": false,
+   "scores": {
+    "coding": 63.5,
+    "reasoning": 37.5,
+    "math": 50.8,
+    "knowledge": 62.0,
+    "agentic": 40.9,
+    "overall": 50.9
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "capable",
+    "overall": "budget"
+   },
    "plans": 2
   },
   {
@@ -1239,6 +1703,22 @@ window.WIZARD_DATA = {
    "swe": 76.2,
    "outputPrice": 3.41,
    "flash": false,
+   "scores": {
+    "coding": 63.4,
+    "reasoning": 41.5,
+    "math": 48.7,
+    "knowledge": 62.8,
+    "agentic": 3.9,
+    "overall": 44.1
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "budget",
+    "overall": "budget"
+   },
    "plans": 1
   },
   {
@@ -1249,6 +1729,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.6,
    "flash": true,
+   "scores": {
+    "coding": 63.0,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 63.0
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "strong"
+   },
    "plans": 1
   },
   {
@@ -1259,6 +1755,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.25,
    "flash": true,
+   "scores": {
+    "coding": 63.0,
+    "reasoning": 57.7,
+    "math": 71.5,
+    "knowledge": 67.8,
+    "agentic": 35.4,
+    "overall": 59.1
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "capable",
+    "math": "capable",
+    "knowledge": "budget",
+    "agentic": "budget",
+    "overall": "capable"
+   },
    "plans": 8
   },
   {
@@ -1269,7 +1781,23 @@ window.WIZARD_DATA = {
    "swe": 93.3,
    "outputPrice": 15.9,
    "flash": false,
-   "plans": 13
+   "scores": {
+    "coding": 58.2,
+    "reasoning": 54.5,
+    "math": 73.8,
+    "knowledge": 71.8,
+    "agentic": 38.6,
+    "overall": 59.4
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "capable",
+    "math": "capable",
+    "knowledge": "capable",
+    "agentic": "budget",
+    "overall": "capable"
+   },
+   "plans": 14
   },
   {
    "name": "GLM-5.3-Flash",
@@ -1279,7 +1807,23 @@ window.WIZARD_DATA = {
    "swe": 92.0,
    "outputPrice": 0.24,
    "flash": true,
-   "plans": 13
+   "scores": {
+    "coding": 54.0,
+    "reasoning": 31.6,
+    "math": 47.0,
+    "knowledge": 90.2,
+    "agentic": 52.8,
+    "overall": 55.1
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "frontier",
+    "agentic": "strong",
+    "overall": "capable"
+   },
+   "plans": 14
   },
   {
    "name": "GPT-5.6 Luna",
@@ -1289,6 +1833,22 @@ window.WIZARD_DATA = {
    "swe": 93.0,
    "outputPrice": 1.2,
    "flash": false,
+   "scores": {
+    "coding": 48.6,
+    "reasoning": 51.3,
+    "math": 75.3,
+    "knowledge": 66.3,
+    "agentic": 32.8,
+    "overall": 54.9
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "capable",
+    "math": "capable",
+    "knowledge": "budget",
+    "agentic": "budget",
+    "overall": "capable"
+   },
    "plans": 1
   },
   {
@@ -1299,6 +1859,22 @@ window.WIZARD_DATA = {
    "swe": 88.8,
    "outputPrice": 0.18,
    "flash": true,
+   "scores": {
+    "coding": 43.4,
+    "reasoning": 56.2,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 49.8
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "capable",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 2
   },
   {
@@ -1309,6 +1885,22 @@ window.WIZARD_DATA = {
    "swe": 88.8,
    "outputPrice": 0.28099999999999997,
    "flash": true,
+   "scores": {
+    "coding": 43.4,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 43.4
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 1
   },
   {
@@ -1319,6 +1911,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 15.0,
    "flash": false,
+   "scores": {
+    "coding": 61.9,
+    "reasoning": 61.1,
+    "math": 69.7,
+    "knowledge": 69.2,
+    "agentic": 39.8,
+    "overall": 60.3
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "strong",
+    "math": "capable",
+    "knowledge": "capable",
+    "agentic": "budget",
+    "overall": "strong"
+   },
    "plans": 3
   },
   {
@@ -1329,6 +1937,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 1.2505,
    "flash": false,
+   "scores": {
+    "coding": 60.7,
+    "reasoning": 43.0,
+    "math": 80.4,
+    "knowledge": 76.3,
+    "agentic": null,
+    "overall": 65.1
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "budget",
+    "math": "strong",
+    "knowledge": "strong",
+    "agentic": "unranked",
+    "overall": "strong"
+   },
    "plans": 2
   },
   {
@@ -1339,6 +1963,22 @@ window.WIZARD_DATA = {
    "swe": 82.8,
    "outputPrice": 5.800000000000001,
    "flash": false,
+   "scores": {
+    "coding": 59.7,
+    "reasoning": 43.0,
+    "math": 52.5,
+    "knowledge": 63.1,
+    "agentic": 45.2,
+    "overall": 52.7
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "capable",
+    "overall": "budget"
+   },
    "plans": 7
   },
   {
@@ -1349,6 +1989,22 @@ window.WIZARD_DATA = {
    "swe": 73.4,
    "outputPrice": 1.95,
    "flash": false,
+   "scores": {
+    "coding": 59.0,
+    "reasoning": 35.8,
+    "math": 65.8,
+    "knowledge": 66.2,
+    "agentic": null,
+    "overall": 56.7
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "budget",
+    "math": "capable",
+    "knowledge": "budget",
+    "agentic": "unranked",
+    "overall": "capable"
+   },
    "plans": 1
   },
   {
@@ -1359,6 +2015,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.8808,
    "flash": false,
+   "scores": {
+    "coding": 59.0,
+    "reasoning": 46.2,
+    "math": 63.8,
+    "knowledge": 87.9,
+    "agentic": null,
+    "overall": 64.2
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "capable",
+    "math": "capable",
+    "knowledge": "frontier",
+    "agentic": "unranked",
+    "overall": "strong"
+   },
    "plans": 2
   },
   {
@@ -1369,7 +2041,23 @@ window.WIZARD_DATA = {
    "swe": 78.2,
    "outputPrice": 3.5,
    "flash": false,
-   "plans": 1
+   "scores": {
+    "coding": 56.5,
+    "reasoning": 36.0,
+    "math": 53.9,
+    "knowledge": 62.2,
+    "agentic": 37.6,
+    "overall": 49.2
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "budget",
+    "overall": "budget"
+   },
+   "plans": 2
   },
   {
    "name": "MiMo-V2.6-Pro",
@@ -1379,7 +2067,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.87,
    "flash": false,
-   "plans": 2
+   "scores": {
+    "coding": 55.9,
+    "reasoning": null,
+    "math": 70.0,
+    "knowledge": null,
+    "agentic": 54.4,
+    "overall": 60.1
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "unranked",
+    "math": "capable",
+    "knowledge": "unranked",
+    "agentic": "frontier",
+    "overall": "strong"
+   },
+   "plans": 3
   },
   {
    "name": "Kimi K2.5",
@@ -1389,6 +2093,22 @@ window.WIZARD_DATA = {
    "swe": 70.0,
    "outputPrice": 2.5,
    "flash": false,
+   "scores": {
+    "coding": 55.5,
+    "reasoning": 29.3,
+    "math": null,
+    "knowledge": 34.3,
+    "agentic": null,
+    "overall": 39.7
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "budget",
+    "math": "unranked",
+    "knowledge": "budget",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 3
   },
   {
@@ -1399,7 +2119,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.5,
    "flash": false,
-   "plans": 2
+   "scores": {
+    "coding": 51.1,
+    "reasoning": 47.4,
+    "math": 74.5,
+    "knowledge": 66.0,
+    "agentic": 25.2,
+    "overall": 52.8
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "capable",
+    "math": "capable",
+    "knowledge": "budget",
+    "agentic": "budget",
+    "overall": "budget"
+   },
+   "plans": 3
   },
   {
    "name": "GPT-6.1 Luna",
@@ -1409,6 +2145,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 1.2,
    "flash": false,
+   "scores": {
+    "coding": 51.1,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 51.1
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 3
   },
   {
@@ -1419,6 +2171,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.6,
    "flash": false,
+   "scores": {
+    "coding": 50.9,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 50.9
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 6
   },
   {
@@ -1429,7 +2197,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.48,
    "flash": false,
-   "plans": 12
+   "scores": {
+    "coding": 50.3,
+    "reasoning": 61.2,
+    "math": 61.6,
+    "knowledge": 66.3,
+    "agentic": 39.5,
+    "overall": 55.8
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "strong",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "budget",
+    "overall": "capable"
+   },
+   "plans": 13
   },
   {
    "name": "MiniMax M3",
@@ -1439,7 +2223,23 @@ window.WIZARD_DATA = {
    "swe": 75.0,
    "outputPrice": 1.2,
    "flash": false,
-   "plans": 7
+   "scores": {
+    "coding": 29.3,
+    "reasoning": 36.5,
+    "math": 44.5,
+    "knowledge": 90.9,
+    "agentic": 37.7,
+    "overall": 47.8
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "frontier",
+    "agentic": "budget",
+    "overall": "budget"
+   },
+   "plans": 8
   },
   {
    "name": "MiMo-V2.6-Flash",
@@ -1449,6 +2249,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.28,
    "flash": false,
+   "scores": {
+    "coding": 46.6,
+    "reasoning": null,
+    "math": 63.0,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 54.8
+   },
+   "tiers": {
+    "coding": "budget",
+    "reasoning": "unranked",
+    "math": "capable",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "capable"
+   },
    "plans": 2
   },
   {
@@ -1459,6 +2275,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.4,
    "flash": false,
+   "scores": {
+    "coding": 45.0,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 45.0
+   },
+   "tiers": {
+    "coding": "budget",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 4
   },
   {
@@ -1469,6 +2301,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 4.5,
    "flash": false,
+   "scores": {
+    "coding": 32.1,
+    "reasoning": 32.7,
+    "math": 42.7,
+    "knowledge": 58.2,
+    "agentic": null,
+    "overall": 41.4
+   },
+   "tiers": {
+    "coding": "budget",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 3
   },
   {
@@ -1479,7 +2327,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.4,
    "flash": false,
-   "plans": 4
+   "scores": {
+    "coding": 21.9,
+    "reasoning": 61.0,
+    "math": 73.3,
+    "knowledge": 75.8,
+    "agentic": null,
+    "overall": 58.0
+   },
+   "tiers": {
+    "coding": "budget",
+    "reasoning": "strong",
+    "math": "capable",
+    "knowledge": "capable",
+    "agentic": "unranked",
+    "overall": "capable"
+   },
+   "plans": 6
   },
   {
    "name": "GLM-4.7-Flash",
@@ -1489,6 +2353,22 @@ window.WIZARD_DATA = {
    "swe": 59.2,
    "outputPrice": 0.39999999999999997,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": 25.0,
+    "knowledge": 45.1,
+    "agentic": null,
+    "overall": 35.0
+   },
+   "tiers": {
+    "coding": "budget",
+    "reasoning": "unranked",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 3
   },
   {
@@ -1499,7 +2379,23 @@ window.WIZARD_DATA = {
    "swe": 62.4,
    "outputPrice": 0.36,
    "flash": false,
-   "plans": 13
+   "scores": {
+    "coding": null,
+    "reasoning": 30.1,
+    "math": 88.9,
+    "knowledge": 75.8,
+    "agentic": 4.4,
+    "overall": 49.8
+   },
+   "tiers": {
+    "coding": "budget",
+    "reasoning": "budget",
+    "math": "strong",
+    "knowledge": "capable",
+    "agentic": "budget",
+    "overall": "budget"
+   },
+   "plans": 14
   },
   {
    "name": "Apertus 70B",
@@ -1509,6 +2405,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": null,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
    "plans": 4
   },
   {
@@ -1519,6 +2431,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": null,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
    "plans": 4
   },
   {
@@ -1529,7 +2457,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.5,
    "flash": false,
-   "plans": 1
+   "scores": {
+    "coding": null,
+    "reasoning": 58.6,
+    "math": 77.3,
+    "knowledge": 56.7,
+    "agentic": 30.0,
+    "overall": 55.6
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "capable",
+    "math": "strong",
+    "knowledge": "budget",
+    "agentic": "budget",
+    "overall": "capable"
+   },
+   "plans": 3
   },
   {
    "name": "GLM-5",
@@ -1539,6 +2483,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 3.1999999999999997,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 29.1,
+    "math": 80.0,
+    "knowledge": 87.8,
+    "agentic": null,
+    "overall": 65.6
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "budget",
+    "math": "strong",
+    "knowledge": "frontier",
+    "agentic": "unranked",
+    "overall": "strong"
+   },
    "plans": 1
   },
   {
@@ -1549,6 +2509,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.13,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 41.2,
+    "math": 50.8,
+    "knowledge": 46.0,
+    "agentic": null,
+    "overall": 46.0
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 4
   },
   {
@@ -1559,7 +2535,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 20.0,
    "flash": false,
-   "plans": 1
+   "scores": {
+    "coding": null,
+    "reasoning": 77.8,
+    "math": 90.8,
+    "knowledge": 86.2,
+    "agentic": 50.3,
+    "overall": 76.3
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "frontier",
+    "math": "strong",
+    "knowledge": "frontier",
+    "agentic": "strong",
+    "overall": "frontier"
+   },
+   "plans": 2
   },
   {
    "name": "Grok 4.7",
@@ -1569,7 +2561,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 6.0,
    "flash": false,
-   "plans": 1
+   "scores": {
+    "coding": null,
+    "reasoning": 55.4,
+    "math": 48.5,
+    "knowledge": 74.3,
+    "agentic": 34.5,
+    "overall": 53.2
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "capable",
+    "math": "budget",
+    "knowledge": "capable",
+    "agentic": "budget",
+    "overall": "capable"
+   },
+   "plans": 2
   },
   {
    "name": "Llama 3.1 70B",
@@ -1579,6 +2587,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.72,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 37.4,
+    "math": 3.6,
+    "knowledge": 44.2,
+    "agentic": null,
+    "overall": 28.4
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 5
   },
   {
@@ -1589,6 +2613,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.08,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 28.1,
+    "math": 1.7,
+    "knowledge": 27.0,
+    "agentic": null,
+    "overall": 18.9
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 5
   },
   {
@@ -1599,6 +2639,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 1.2,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
    "plans": 1
   },
   {
@@ -1609,6 +2665,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 1.2,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 4.9,
+    "math": 4.0,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 4.5
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 1
   },
   {
@@ -1619,6 +2691,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 3.1,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
    "plans": 5
   },
   {
@@ -1629,6 +2717,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": null,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 45.8,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 45.8
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "budget",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 4
   },
   {
@@ -1639,6 +2743,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.19999999999999998,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 61.1,
+    "math": 43.0,
+    "knowledge": 60.3,
+    "agentic": 22.7,
+    "overall": 46.8
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "strong",
+    "math": "budget",
+    "knowledge": "budget",
+    "agentic": "budget",
+    "overall": "budget"
+   },
    "plans": 1
   },
   {
@@ -1649,6 +2769,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.19999999999999998,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 58.8,
+    "math": 69.4,
+    "knowledge": null,
+    "agentic": 23.8,
+    "overall": 50.7
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "capable",
+    "math": "capable",
+    "knowledge": "unranked",
+    "agentic": "budget",
+    "overall": "budget"
+   },
    "plans": 1
   },
   {
@@ -1659,6 +2795,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 2.08,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 44.5,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 44.5
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "budget",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 4
   },
   {
@@ -1669,6 +2821,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.125,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 47.9,
+    "math": 42.8,
+    "knowledge": 79.0,
+    "agentic": null,
+    "overall": 56.6
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "capable",
+    "math": "budget",
+    "knowledge": "strong",
+    "agentic": "unranked",
+    "overall": "capable"
+   },
    "plans": 4
   },
   {
@@ -1679,6 +2847,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 1.56,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 35.5,
+    "math": 86.7,
+    "knowledge": 55.1,
+    "agentic": null,
+    "overall": 59.1
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "budget",
+    "math": "strong",
+    "knowledge": "budget",
+    "agentic": "unranked",
+    "overall": "capable"
+   },
    "plans": 1
   },
   {
@@ -1689,7 +2873,23 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 0.47,
    "flash": false,
-   "plans": 1
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
+   "plans": 2
   },
   {
    "name": "Qwen4 Max",
@@ -1699,6 +2899,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 4.2749999999999995,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": 36.0,
+    "math": 77.4,
+    "knowledge": 74.0,
+    "agentic": 67.4,
+    "overall": 63.7
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "budget",
+    "math": "strong",
+    "knowledge": "capable",
+    "agentic": "frontier",
+    "overall": "strong"
+   },
    "plans": 1
   },
   {
@@ -1709,6 +2925,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": null,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
    "plans": 2
   },
   {
@@ -1719,6 +2951,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 1.15,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
    "plans": 4
   },
   {
@@ -1729,6 +2977,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": 2.7,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
    "plans": 5
   },
   {
@@ -1739,6 +3003,22 @@ window.WIZARD_DATA = {
    "swe": null,
    "outputPrice": null,
    "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": 42.0,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 42.0
+   },
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "unranked",
+    "math": "budget",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
    "plans": 4
   }
  ],
@@ -1764,6 +3044,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.95,
      "costPerSolved": 1.19,
      "tier": "capable",
+     "scores": {
+      "coding": 59.0,
+      "reasoning": 35.8,
+      "math": 65.8,
+      "knowledge": 66.2,
+      "agentic": null,
+      "overall": 56.7
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 90000.0,
@@ -1779,6 +3075,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.8808,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 59.0,
+      "reasoning": 46.2,
+      "math": 63.8,
+      "knowledge": 87.9,
+      "agentic": null,
+      "overall": 64.2
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "frontier",
+      "agentic": "unranked",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "C",
      "capacity": 90000.0,
@@ -1794,6 +3106,22 @@ window.WIZARD_DATA = {
      "outputPrice": 2.5,
      "costPerSolved": 0.24,
      "tier": "capable",
+     "scores": {
+      "coding": 55.5,
+      "reasoning": 29.3,
+      "math": null,
+      "knowledge": 34.3,
+      "agentic": null,
+      "overall": 39.7
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 90000.0,
@@ -1809,6 +3137,22 @@ window.WIZARD_DATA = {
      "outputPrice": 3.1999999999999997,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 29.1,
+      "math": 80.0,
+      "knowledge": 87.8,
+      "agentic": null,
+      "overall": 65.6
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "frontier",
+      "agentic": "unranked",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 90000.0,
@@ -1824,6 +3168,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 4.9,
+      "math": 4.0,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 4.5
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 90000.0,
@@ -1839,6 +3199,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.56,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 35.5,
+      "math": 86.7,
+      "knowledge": 55.1,
+      "agentic": null,
+      "overall": 59.1
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 90000.0,
@@ -1890,6 +3266,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.72,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 37.4,
+      "math": 3.6,
+      "knowledge": 44.2,
+      "agentic": null,
+      "overall": 28.4
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 110000.0,
@@ -1905,6 +3297,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.08,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 28.1,
+      "math": 1.7,
+      "knowledge": 27.0,
+      "agentic": null,
+      "overall": 18.9
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 110000.0,
@@ -1953,6 +3361,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.72,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 37.4,
+      "math": 3.6,
+      "knowledge": 44.2,
+      "agentic": null,
+      "overall": 28.4
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 4400.0,
@@ -1968,6 +3392,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.08,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 28.1,
+      "math": 1.7,
+      "knowledge": 27.0,
+      "agentic": null,
+      "overall": 18.9
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 4400.0,
@@ -2016,6 +3456,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.72,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 37.4,
+      "math": 3.6,
+      "knowledge": 44.2,
+      "agentic": null,
+      "overall": 28.4
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": null,
@@ -2031,6 +3487,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.08,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 28.1,
+      "math": 1.7,
+      "knowledge": 27.0,
+      "agentic": null,
+      "overall": 18.9
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": null,
@@ -2079,6 +3551,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.72,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 37.4,
+      "math": 3.6,
+      "knowledge": 44.2,
+      "agentic": null,
+      "overall": 28.4
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 220000.0,
@@ -2094,6 +3582,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.08,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 28.1,
+      "math": 1.7,
+      "knowledge": 27.0,
+      "agentic": null,
+      "overall": 18.9
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 220000.0,
@@ -2142,6 +3646,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.72,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 37.4,
+      "math": 3.6,
+      "knowledge": 44.2,
+      "agentic": null,
+      "overall": 28.4
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 1760000.0,
@@ -2157,6 +3677,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.08,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 28.1,
+      "math": 1.7,
+      "knowledge": 27.0,
+      "agentic": null,
+      "overall": 18.9
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 1760000.0,
@@ -2265,6 +3801,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.5791,
      "costPerSolved": 0.1,
      "tier": "frontier",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 42.0,
+      "math": 40.1,
+      "knowledge": 68.3,
+      "agentic": null,
+      "overall": 50.6
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 24000.0,
@@ -2280,6 +3832,22 @@ window.WIZARD_DATA = {
      "outputPrice": 2.9524,
      "costPerSolved": 0.6,
      "tier": "strong",
+     "scores": {
+      "coding": 63.5,
+      "reasoning": 37.5,
+      "math": 50.8,
+      "knowledge": 62.0,
+      "agentic": 40.9,
+      "overall": 50.9
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 24000.0,
@@ -2295,6 +3863,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.18,
      "costPerSolved": 0.01,
      "tier": "strong",
+     "scores": {
+      "coding": 43.4,
+      "reasoning": 56.2,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 49.8
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 24000.0,
@@ -2310,6 +3894,22 @@ window.WIZARD_DATA = {
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
+     "scores": {
+      "coding": 59.7,
+      "reasoning": 43.0,
+      "math": 52.5,
+      "knowledge": 63.1,
+      "agentic": 45.2,
+      "overall": 52.7
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 24000.0,
@@ -2325,6 +3925,22 @@ window.WIZARD_DATA = {
      "outputPrice": 2.5,
      "costPerSolved": 0.24,
      "tier": "capable",
+     "scores": {
+      "coding": 55.5,
+      "reasoning": 29.3,
+      "math": null,
+      "knowledge": 34.3,
+      "agentic": null,
+      "overall": 39.7
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 24000.0,
@@ -2340,6 +3956,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 24000.0,
@@ -2391,6 +4023,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.5791,
      "costPerSolved": 0.1,
      "tier": "frontier",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 42.0,
+      "math": 40.1,
+      "knowledge": 68.3,
+      "agentic": null,
+      "overall": 50.6
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 120000.0,
@@ -2406,6 +4054,22 @@ window.WIZARD_DATA = {
      "outputPrice": 2.9524,
      "costPerSolved": 0.6,
      "tier": "strong",
+     "scores": {
+      "coding": 63.5,
+      "reasoning": 37.5,
+      "math": 50.8,
+      "knowledge": 62.0,
+      "agentic": 40.9,
+      "overall": 50.9
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 120000.0,
@@ -2421,6 +4085,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.18,
      "costPerSolved": 0.01,
      "tier": "strong",
+     "scores": {
+      "coding": 43.4,
+      "reasoning": 56.2,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 49.8
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 120000.0,
@@ -2436,6 +4116,22 @@ window.WIZARD_DATA = {
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
+     "scores": {
+      "coding": 59.7,
+      "reasoning": 43.0,
+      "math": 52.5,
+      "knowledge": 63.1,
+      "agentic": 45.2,
+      "overall": 52.7
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 120000.0,
@@ -2451,6 +4147,22 @@ window.WIZARD_DATA = {
      "outputPrice": 2.5,
      "costPerSolved": 0.24,
      "tier": "capable",
+     "scores": {
+      "coding": 55.5,
+      "reasoning": 29.3,
+      "math": null,
+      "knowledge": 34.3,
+      "agentic": null,
+      "overall": 39.7
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 120000.0,
@@ -2466,6 +4178,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 120000.0,
@@ -2517,6 +4245,22 @@ window.WIZARD_DATA = {
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 75.1,
+      "reasoning": 75.5,
+      "math": 91.0,
+      "knowledge": null,
+      "agentic": 33.8,
+      "overall": 68.8
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "strong",
+      "knowledge": "unranked",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6567.16,
@@ -2532,6 +4276,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6567.16,
@@ -2547,6 +4307,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.5791,
      "costPerSolved": 0.1,
      "tier": "frontier",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 42.0,
+      "math": 40.1,
+      "knowledge": 68.3,
+      "agentic": null,
+      "overall": 50.6
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6567.16,
@@ -2562,6 +4338,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 72.2,
+      "reasoning": 44.5,
+      "math": 52.1,
+      "knowledge": 49.5,
+      "agentic": 23.8,
+      "overall": 48.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6567.16,
@@ -2577,6 +4369,22 @@ window.WIZARD_DATA = {
      "outputPrice": 4.4,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.3,
+      "reasoning": 41.0,
+      "math": 68.7,
+      "knowledge": 63.8,
+      "agentic": 62.0,
+      "overall": 60.0
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6567.16,
@@ -2592,6 +4400,22 @@ window.WIZARD_DATA = {
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.1,
+      "reasoning": 37.0,
+      "math": 66.6,
+      "knowledge": 69.8,
+      "agentic": null,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6567.16,
@@ -2607,6 +4431,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.25,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 63.0,
+      "reasoning": 57.7,
+      "math": 71.5,
+      "knowledge": 67.8,
+      "agentic": 35.4,
+      "overall": 59.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 6567.16,
@@ -2622,6 +4462,22 @@ window.WIZARD_DATA = {
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 58.2,
+      "reasoning": 54.5,
+      "math": 73.8,
+      "knowledge": 71.8,
+      "agentic": 38.6,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6567.16,
@@ -2637,6 +4493,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 54.0,
+      "reasoning": 31.6,
+      "math": 47.0,
+      "knowledge": 90.2,
+      "agentic": 52.8,
+      "overall": 55.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 6567.16,
@@ -2652,6 +4524,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": 0.56,
      "tier": "capable",
+     "scores": {
+      "coding": 29.3,
+      "reasoning": 36.5,
+      "math": 44.5,
+      "knowledge": 90.9,
+      "agentic": 37.7,
+      "overall": 47.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6567.16,
@@ -2667,6 +4555,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 30.1,
+      "math": 88.9,
+      "knowledge": 75.8,
+      "agentic": 4.4,
+      "overall": 49.8
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 6567.16,
@@ -2720,6 +4624,22 @@ window.WIZARD_DATA = {
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 75.1,
+      "reasoning": 75.5,
+      "math": 91.0,
+      "knowledge": null,
+      "agentic": 33.8,
+      "overall": 68.8
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "strong",
+      "knowledge": "unranked",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1368.16,
@@ -2735,6 +4655,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1368.16,
@@ -2750,6 +4686,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.5791,
      "costPerSolved": 0.1,
      "tier": "frontier",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 42.0,
+      "math": 40.1,
+      "knowledge": 68.3,
+      "agentic": null,
+      "overall": 50.6
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1368.16,
@@ -2765,6 +4717,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 72.2,
+      "reasoning": 44.5,
+      "math": 52.1,
+      "knowledge": 49.5,
+      "agentic": 23.8,
+      "overall": 48.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1368.16,
@@ -2780,6 +4748,22 @@ window.WIZARD_DATA = {
      "outputPrice": 4.4,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.3,
+      "reasoning": 41.0,
+      "math": 68.7,
+      "knowledge": 63.8,
+      "agentic": 62.0,
+      "overall": 60.0
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1368.16,
@@ -2795,6 +4779,22 @@ window.WIZARD_DATA = {
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.1,
+      "reasoning": 37.0,
+      "math": 66.6,
+      "knowledge": 69.8,
+      "agentic": null,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1368.16,
@@ -2810,6 +4810,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.25,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 63.0,
+      "reasoning": 57.7,
+      "math": 71.5,
+      "knowledge": 67.8,
+      "agentic": 35.4,
+      "overall": 59.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 1368.16,
@@ -2825,6 +4841,22 @@ window.WIZARD_DATA = {
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 58.2,
+      "reasoning": 54.5,
+      "math": 73.8,
+      "knowledge": 71.8,
+      "agentic": 38.6,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1368.16,
@@ -2840,6 +4872,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 54.0,
+      "reasoning": 31.6,
+      "math": 47.0,
+      "knowledge": 90.2,
+      "agentic": 52.8,
+      "overall": 55.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 1368.16,
@@ -2855,6 +4903,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": 0.56,
      "tier": "capable",
+     "scores": {
+      "coding": 29.3,
+      "reasoning": 36.5,
+      "math": 44.5,
+      "knowledge": 90.9,
+      "agentic": 37.7,
+      "overall": 47.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1368.16,
@@ -2870,6 +4934,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 30.1,
+      "math": 88.9,
+      "knowledge": 75.8,
+      "agentic": 4.4,
+      "overall": 49.8
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 1368.16,
@@ -2923,6 +5003,22 @@ window.WIZARD_DATA = {
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 75.1,
+      "reasoning": 75.5,
+      "math": 91.0,
+      "knowledge": null,
+      "agentic": 33.8,
+      "overall": 68.8
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "strong",
+      "knowledge": "unranked",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 985.07,
@@ -2938,6 +5034,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 985.07,
@@ -2953,6 +5065,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.5791,
      "costPerSolved": 0.1,
      "tier": "frontier",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 42.0,
+      "math": 40.1,
+      "knowledge": 68.3,
+      "agentic": null,
+      "overall": 50.6
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 985.07,
@@ -2968,6 +5096,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 72.2,
+      "reasoning": 44.5,
+      "math": 52.1,
+      "knowledge": 49.5,
+      "agentic": 23.8,
+      "overall": 48.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 985.07,
@@ -2983,6 +5127,22 @@ window.WIZARD_DATA = {
      "outputPrice": 4.4,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.3,
+      "reasoning": 41.0,
+      "math": 68.7,
+      "knowledge": 63.8,
+      "agentic": 62.0,
+      "overall": 60.0
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 985.07,
@@ -2998,6 +5158,22 @@ window.WIZARD_DATA = {
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.1,
+      "reasoning": 37.0,
+      "math": 66.6,
+      "knowledge": 69.8,
+      "agentic": null,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 985.07,
@@ -3013,6 +5189,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.25,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 63.0,
+      "reasoning": 57.7,
+      "math": 71.5,
+      "knowledge": 67.8,
+      "agentic": 35.4,
+      "overall": 59.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 985.07,
@@ -3028,6 +5220,22 @@ window.WIZARD_DATA = {
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 58.2,
+      "reasoning": 54.5,
+      "math": 73.8,
+      "knowledge": 71.8,
+      "agentic": 38.6,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 985.07,
@@ -3043,6 +5251,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 54.0,
+      "reasoning": 31.6,
+      "math": 47.0,
+      "knowledge": 90.2,
+      "agentic": 52.8,
+      "overall": 55.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 985.07,
@@ -3058,6 +5282,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": 0.56,
      "tier": "capable",
+     "scores": {
+      "coding": 29.3,
+      "reasoning": 36.5,
+      "math": 44.5,
+      "knowledge": 90.9,
+      "agentic": 37.7,
+      "overall": 47.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 985.07,
@@ -3073,6 +5313,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 30.1,
+      "math": 88.9,
+      "knowledge": 75.8,
+      "agentic": 4.4,
+      "overall": 49.8
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 985.07,
@@ -3126,6 +5382,22 @@ window.WIZARD_DATA = {
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 75.1,
+      "reasoning": 75.5,
+      "math": 91.0,
+      "knowledge": null,
+      "agentic": 33.8,
+      "overall": 68.8
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "strong",
+      "knowledge": "unranked",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 2189.05,
@@ -3141,6 +5413,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 2189.05,
@@ -3156,6 +5444,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.5791,
      "costPerSolved": 0.1,
      "tier": "frontier",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 42.0,
+      "math": 40.1,
+      "knowledge": 68.3,
+      "agentic": null,
+      "overall": 50.6
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 2189.05,
@@ -3171,6 +5475,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 72.2,
+      "reasoning": 44.5,
+      "math": 52.1,
+      "knowledge": 49.5,
+      "agentic": 23.8,
+      "overall": 48.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 2189.05,
@@ -3186,6 +5506,22 @@ window.WIZARD_DATA = {
      "outputPrice": 4.4,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.3,
+      "reasoning": 41.0,
+      "math": 68.7,
+      "knowledge": 63.8,
+      "agentic": 62.0,
+      "overall": 60.0
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 2189.05,
@@ -3201,6 +5537,22 @@ window.WIZARD_DATA = {
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.1,
+      "reasoning": 37.0,
+      "math": 66.6,
+      "knowledge": 69.8,
+      "agentic": null,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 2189.05,
@@ -3216,6 +5568,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.25,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 63.0,
+      "reasoning": 57.7,
+      "math": 71.5,
+      "knowledge": 67.8,
+      "agentic": 35.4,
+      "overall": 59.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 2189.05,
@@ -3231,6 +5599,22 @@ window.WIZARD_DATA = {
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 58.2,
+      "reasoning": 54.5,
+      "math": 73.8,
+      "knowledge": 71.8,
+      "agentic": 38.6,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 2189.05,
@@ -3246,6 +5630,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 54.0,
+      "reasoning": 31.6,
+      "math": 47.0,
+      "knowledge": 90.2,
+      "agentic": 52.8,
+      "overall": 55.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 2189.05,
@@ -3261,6 +5661,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": 0.56,
      "tier": "capable",
+     "scores": {
+      "coding": 29.3,
+      "reasoning": 36.5,
+      "math": 44.5,
+      "knowledge": 90.9,
+      "agentic": 37.7,
+      "overall": 47.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 2189.05,
@@ -3276,6 +5692,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 30.1,
+      "math": 88.9,
+      "knowledge": 75.8,
+      "agentic": 4.4,
+      "overall": 49.8
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 2189.05,
@@ -3329,6 +5761,22 @@ window.WIZARD_DATA = {
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 75.1,
+      "reasoning": 75.5,
+      "math": 91.0,
+      "knowledge": null,
+      "agentic": 33.8,
+      "overall": 68.8
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "strong",
+      "knowledge": "unranked",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3776.12,
@@ -3344,6 +5792,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3776.12,
@@ -3359,6 +5823,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.5791,
      "costPerSolved": 0.1,
      "tier": "frontier",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 42.0,
+      "math": 40.1,
+      "knowledge": 68.3,
+      "agentic": null,
+      "overall": 50.6
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3776.12,
@@ -3374,6 +5854,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 72.2,
+      "reasoning": 44.5,
+      "math": 52.1,
+      "knowledge": 49.5,
+      "agentic": 23.8,
+      "overall": 48.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3776.12,
@@ -3389,6 +5885,22 @@ window.WIZARD_DATA = {
      "outputPrice": 4.4,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.3,
+      "reasoning": 41.0,
+      "math": 68.7,
+      "knowledge": 63.8,
+      "agentic": 62.0,
+      "overall": 60.0
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3776.12,
@@ -3404,6 +5916,22 @@ window.WIZARD_DATA = {
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.1,
+      "reasoning": 37.0,
+      "math": 66.6,
+      "knowledge": 69.8,
+      "agentic": null,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3776.12,
@@ -3419,6 +5947,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.25,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 63.0,
+      "reasoning": 57.7,
+      "math": 71.5,
+      "knowledge": 67.8,
+      "agentic": 35.4,
+      "overall": 59.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 3776.12,
@@ -3434,6 +5978,22 @@ window.WIZARD_DATA = {
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 58.2,
+      "reasoning": 54.5,
+      "math": 73.8,
+      "knowledge": 71.8,
+      "agentic": 38.6,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3776.12,
@@ -3449,6 +6009,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 54.0,
+      "reasoning": 31.6,
+      "math": 47.0,
+      "knowledge": 90.2,
+      "agentic": 52.8,
+      "overall": 55.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 3776.12,
@@ -3464,6 +6040,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": 0.56,
      "tier": "capable",
+     "scores": {
+      "coding": 29.3,
+      "reasoning": 36.5,
+      "math": 44.5,
+      "knowledge": 90.9,
+      "agentic": 37.7,
+      "overall": 47.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3776.12,
@@ -3479,6 +6071,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 30.1,
+      "math": 88.9,
+      "knowledge": 75.8,
+      "agentic": 4.4,
+      "overall": 49.8
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 3776.12,
@@ -3532,6 +6140,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.5,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 51.1,
+      "reasoning": 47.4,
+      "math": 74.5,
+      "knowledge": 66.0,
+      "agentic": 25.2,
+      "overall": 52.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3580,6 +6204,22 @@ window.WIZARD_DATA = {
      "outputPrice": 50.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 81.0,
+      "reasoning": 83.5,
+      "math": 97.6,
+      "knowledge": 85.7,
+      "agentic": 44.5,
+      "overall": 78.5
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "capable",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 176.0,
@@ -3595,6 +6235,22 @@ window.WIZARD_DATA = {
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 76.6,
+      "reasoning": 80.7,
+      "math": 98.2,
+      "knowledge": 84.7,
+      "agentic": 37.4,
+      "overall": 75.5
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "budget",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 528.0,
@@ -3610,6 +6266,22 @@ window.WIZARD_DATA = {
      "outputPrice": 5.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 74.3,
+      "reasoning": 70.7,
+      "math": 94.5,
+      "knowledge": 75.8,
+      "agentic": 39.5,
+      "overall": 71.0
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1232.0,
@@ -3625,6 +6297,22 @@ window.WIZARD_DATA = {
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 67.5,
+      "reasoning": 71.8,
+      "math": 90.7,
+      "knowledge": 77.5,
+      "agentic": 30.7,
+      "overall": 67.6
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "strong",
+      "math": "strong",
+      "knowledge": "strong",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 528.0,
@@ -3640,6 +6328,22 @@ window.WIZARD_DATA = {
      "outputPrice": 30.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 66.9,
+      "reasoning": 70.5,
+      "math": 73.0,
+      "knowledge": 76.8,
+      "agentic": 45.7,
+      "overall": 66.6
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "strong",
+      "agentic": "capable",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 12320.0,
@@ -3655,6 +6359,22 @@ window.WIZARD_DATA = {
      "outputPrice": 15.0,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 61.9,
+      "reasoning": 61.1,
+      "math": 69.7,
+      "knowledge": 69.2,
+      "agentic": 39.8,
+      "overall": 60.3
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 12320.0,
@@ -3670,6 +6390,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 51.1,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 51.1
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "C",
      "capacity": 12320.0,
@@ -3685,6 +6421,22 @@ window.WIZARD_DATA = {
      "outputPrice": 4.5,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 32.1,
+      "reasoning": 32.7,
+      "math": 42.7,
+      "knowledge": 58.2,
+      "agentic": null,
+      "overall": 41.4
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 12320.0,
@@ -3733,6 +6485,22 @@ window.WIZARD_DATA = {
      "outputPrice": 50.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 81.0,
+      "reasoning": 83.5,
+      "math": 97.6,
+      "knowledge": 85.7,
+      "agentic": 44.5,
+      "overall": 78.5
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "capable",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3748,6 +6516,22 @@ window.WIZARD_DATA = {
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 76.6,
+      "reasoning": 80.7,
+      "math": 98.2,
+      "knowledge": 84.7,
+      "agentic": 37.4,
+      "overall": 75.5
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "budget",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3763,6 +6547,22 @@ window.WIZARD_DATA = {
      "outputPrice": 5.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 74.3,
+      "reasoning": 70.7,
+      "math": 94.5,
+      "knowledge": 75.8,
+      "agentic": 39.5,
+      "overall": 71.0
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3778,6 +6578,22 @@ window.WIZARD_DATA = {
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 67.5,
+      "reasoning": 71.8,
+      "math": 90.7,
+      "knowledge": 77.5,
+      "agentic": 30.7,
+      "overall": 67.6
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "strong",
+      "math": "strong",
+      "knowledge": "strong",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3793,6 +6609,22 @@ window.WIZARD_DATA = {
      "outputPrice": 30.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 66.9,
+      "reasoning": 70.5,
+      "math": 73.0,
+      "knowledge": 76.8,
+      "agentic": 45.7,
+      "overall": 66.6
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "strong",
+      "agentic": "capable",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3808,6 +6640,22 @@ window.WIZARD_DATA = {
      "outputPrice": 15.0,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 61.9,
+      "reasoning": 61.1,
+      "math": 69.7,
+      "knowledge": 69.2,
+      "agentic": 39.8,
+      "overall": 60.3
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3823,6 +6671,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 51.1,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 51.1
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "C",
      "capacity": null,
@@ -3838,6 +6702,22 @@ window.WIZARD_DATA = {
      "outputPrice": 4.5,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 32.1,
+      "reasoning": 32.7,
+      "math": 42.7,
+      "knowledge": 58.2,
+      "agentic": null,
+      "overall": 41.4
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3886,6 +6766,22 @@ window.WIZARD_DATA = {
      "outputPrice": 50.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 81.0,
+      "reasoning": 83.5,
+      "math": 97.6,
+      "knowledge": 85.7,
+      "agentic": 44.5,
+      "overall": 78.5
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "capable",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3901,6 +6797,22 @@ window.WIZARD_DATA = {
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 76.6,
+      "reasoning": 80.7,
+      "math": 98.2,
+      "knowledge": 84.7,
+      "agentic": 37.4,
+      "overall": 75.5
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "budget",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3916,6 +6828,22 @@ window.WIZARD_DATA = {
      "outputPrice": 5.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 74.3,
+      "reasoning": 70.7,
+      "math": 94.5,
+      "knowledge": 75.8,
+      "agentic": 39.5,
+      "overall": 71.0
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3931,6 +6859,22 @@ window.WIZARD_DATA = {
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 67.5,
+      "reasoning": 71.8,
+      "math": 90.7,
+      "knowledge": 77.5,
+      "agentic": 30.7,
+      "overall": 67.6
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "strong",
+      "math": "strong",
+      "knowledge": "strong",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3946,6 +6890,22 @@ window.WIZARD_DATA = {
      "outputPrice": 30.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 66.9,
+      "reasoning": 70.5,
+      "math": 73.0,
+      "knowledge": 76.8,
+      "agentic": 45.7,
+      "overall": 66.6
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "strong",
+      "agentic": "capable",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3961,6 +6921,22 @@ window.WIZARD_DATA = {
      "outputPrice": 15.0,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 61.9,
+      "reasoning": 61.1,
+      "math": 69.7,
+      "knowledge": 69.2,
+      "agentic": 39.8,
+      "overall": 60.3
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -3976,6 +6952,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 51.1,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 51.1
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "C",
      "capacity": null,
@@ -3991,6 +6983,22 @@ window.WIZARD_DATA = {
      "outputPrice": 4.5,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 32.1,
+      "reasoning": 32.7,
+      "math": 42.7,
+      "knowledge": 58.2,
+      "agentic": null,
+      "overall": 41.4
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4029,7 +7037,70 @@ window.WIZARD_DATA = {
    "source": "https://claude.com/pricing",
    "concurrency": null,
    "usageValue": null,
-   "models": [],
+   "models": [
+    {
+     "name": "Claude Sonnet 5.5",
+     "family": "claude",
+     "index": 81.6,
+     "swe": null,
+     "terminal": 64.1,
+     "outputPrice": 10.0,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 81.6,
+      "reasoning": 74.9,
+      "math": 92.3,
+      "knowledge": 71.0,
+      "agentic": 39.6,
+      "overall": 71.9
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "Claude Haiku 5.5",
+     "family": "claude",
+     "index": null,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.5,
+     "costPerSolved": null,
+     "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 58.6,
+      "math": 77.3,
+      "knowledge": 56.7,
+      "agentic": 30.0,
+      "overall": 55.6
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "D",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": false
+    }
+   ],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -4037,16 +7108,18 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": true,
-   "strength": null,
-   "strengthModel": null,
-   "tier": "unranked",
-   "tierModel": null,
+   "strength": 81.6,
+   "strengthModel": "Claude Sonnet 5.5",
+   "tier": "frontier",
+   "tierModel": "Claude Sonnet 5.5",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
-   "families": [],
-   "scoredModels": 0,
-   "hasLineup": false
+   "families": [
+    "claude"
+   ],
+   "scoredModels": 1,
+   "hasLineup": true
   },
   {
    "name": "Claude Max 5x",
@@ -4069,6 +7142,22 @@ window.WIZARD_DATA = {
      "outputPrice": 20.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 84.6,
+      "reasoning": 80.9,
+      "math": 96.5,
+      "knowledge": 81.4,
+      "agentic": 44.6,
+      "overall": 77.6
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "capable",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4084,6 +7173,22 @@ window.WIZARD_DATA = {
      "outputPrice": 40.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 84.4,
+      "reasoning": 87.6,
+      "math": 98.7,
+      "knowledge": 94.0,
+      "agentic": 52.9,
+      "overall": 83.5
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4099,6 +7204,22 @@ window.WIZARD_DATA = {
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 81.6,
+      "reasoning": 74.9,
+      "math": 92.3,
+      "knowledge": 71.0,
+      "agentic": 39.6,
+      "overall": 71.9
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4147,6 +7268,22 @@ window.WIZARD_DATA = {
      "outputPrice": 20.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 84.6,
+      "reasoning": 80.9,
+      "math": 96.5,
+      "knowledge": 81.4,
+      "agentic": 44.6,
+      "overall": 77.6
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "capable",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4162,6 +7299,22 @@ window.WIZARD_DATA = {
      "outputPrice": 40.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 84.4,
+      "reasoning": 87.6,
+      "math": 98.7,
+      "knowledge": 94.0,
+      "agentic": 52.9,
+      "overall": 83.5
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4177,6 +7330,22 @@ window.WIZARD_DATA = {
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 81.6,
+      "reasoning": 74.9,
+      "math": 92.3,
+      "knowledge": 71.0,
+      "agentic": 39.6,
+      "overall": 71.9
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4225,6 +7394,22 @@ window.WIZARD_DATA = {
      "outputPrice": 20.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 84.6,
+      "reasoning": 80.9,
+      "math": 96.5,
+      "knowledge": 81.4,
+      "agentic": 44.6,
+      "overall": 77.6
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "capable",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4240,6 +7425,22 @@ window.WIZARD_DATA = {
      "outputPrice": 40.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 84.4,
+      "reasoning": 87.6,
+      "math": 98.7,
+      "knowledge": 94.0,
+      "agentic": 52.9,
+      "overall": 83.5
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4255,6 +7456,22 @@ window.WIZARD_DATA = {
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 81.6,
+      "reasoning": 74.9,
+      "math": 92.3,
+      "knowledge": 71.0,
+      "agentic": 39.6,
+      "overall": 71.9
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4453,6 +7670,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 4975.12,
@@ -4501,6 +7734,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 373.13,
@@ -4549,6 +7798,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 1741.29,
@@ -4597,6 +7862,22 @@ window.WIZARD_DATA = {
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 75.1,
+      "reasoning": 75.5,
+      "math": 91.0,
+      "knowledge": null,
+      "agentic": 33.8,
+      "overall": 68.8
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "strong",
+      "knowledge": "unranked",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 17600.0,
@@ -4645,6 +7926,22 @@ window.WIZARD_DATA = {
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 75.1,
+      "reasoning": 75.5,
+      "math": 91.0,
+      "knowledge": null,
+      "agentic": 33.8,
+      "overall": 68.8
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "strong",
+      "knowledge": "unranked",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 28160.0,
@@ -4660,6 +7957,22 @@ window.WIZARD_DATA = {
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 58.2,
+      "reasoning": 54.5,
+      "math": 73.8,
+      "knowledge": 71.8,
+      "agentic": 38.6,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 28160.0,
@@ -4708,6 +8021,22 @@ window.WIZARD_DATA = {
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 75.1,
+      "reasoning": 75.5,
+      "math": 91.0,
+      "knowledge": null,
+      "agentic": 33.8,
+      "overall": 68.8
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "strong",
+      "knowledge": "unranked",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 10560.0,
@@ -4723,6 +8052,22 @@ window.WIZARD_DATA = {
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 58.2,
+      "reasoning": 54.5,
+      "math": 73.8,
+      "knowledge": 71.8,
+      "agentic": 38.6,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 10560.0,
@@ -4771,6 +8116,22 @@ window.WIZARD_DATA = {
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 75.1,
+      "reasoning": 75.5,
+      "math": 91.0,
+      "knowledge": null,
+      "agentic": 33.8,
+      "overall": 68.8
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "strong",
+      "knowledge": "unranked",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 42240.0,
@@ -4786,6 +8147,22 @@ window.WIZARD_DATA = {
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 58.2,
+      "reasoning": 54.5,
+      "math": 73.8,
+      "knowledge": 71.8,
+      "agentic": 38.6,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 42240.0,
@@ -4834,6 +8211,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.6,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.9,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 50.9
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4849,6 +8242,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 61.2,
+      "math": 61.6,
+      "knowledge": 66.3,
+      "agentic": 39.5,
+      "overall": 55.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4864,6 +8273,22 @@ window.WIZARD_DATA = {
      "outputPrice": 3.1,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": null,
@@ -4913,6 +8338,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.6,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.9,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 50.9
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4928,6 +8369,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 61.2,
+      "math": 61.6,
+      "knowledge": 66.3,
+      "agentic": 39.5,
+      "overall": 55.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -4943,6 +8400,22 @@ window.WIZARD_DATA = {
      "outputPrice": 3.1,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": null,
@@ -4992,6 +8465,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.6,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.9,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 50.9
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5007,6 +8496,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 61.2,
+      "math": 61.6,
+      "knowledge": 66.3,
+      "agentic": 39.5,
+      "overall": 55.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5022,6 +8527,22 @@ window.WIZARD_DATA = {
      "outputPrice": 3.1,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": null,
@@ -5071,6 +8592,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.6,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.9,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 50.9
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5086,6 +8623,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 61.2,
+      "math": 61.6,
+      "knowledge": 66.3,
+      "agentic": 39.5,
+      "overall": 55.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5101,6 +8654,22 @@ window.WIZARD_DATA = {
      "outputPrice": 3.1,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": null,
@@ -5270,6 +8839,22 @@ window.WIZARD_DATA = {
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 75.1,
+      "reasoning": 75.5,
+      "math": 91.0,
+      "knowledge": null,
+      "agentic": 33.8,
+      "overall": 68.8
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "strong",
+      "knowledge": "unranked",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5285,6 +8870,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5300,6 +8901,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.5791,
      "costPerSolved": 0.1,
      "tier": "frontier",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 42.0,
+      "math": 40.1,
+      "knowledge": 68.3,
+      "agentic": null,
+      "overall": 50.6
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5315,6 +8932,22 @@ window.WIZARD_DATA = {
      "outputPrice": 4.4,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.3,
+      "reasoning": 41.0,
+      "math": 68.7,
+      "knowledge": 63.8,
+      "agentic": 62.0,
+      "overall": 60.0
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5330,6 +8963,22 @@ window.WIZARD_DATA = {
      "outputPrice": 3.41,
      "costPerSolved": 0.35,
      "tier": "strong",
+     "scores": {
+      "coding": 63.4,
+      "reasoning": 41.5,
+      "math": 48.7,
+      "knowledge": 62.8,
+      "agentic": 3.9,
+      "overall": 44.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5345,6 +8994,22 @@ window.WIZARD_DATA = {
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 58.2,
+      "reasoning": 54.5,
+      "math": 73.8,
+      "knowledge": 71.8,
+      "agentic": 38.6,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5360,6 +9025,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 54.0,
+      "reasoning": 31.6,
+      "math": 47.0,
+      "knowledge": 90.2,
+      "agentic": 52.8,
+      "overall": 55.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": null,
@@ -5375,6 +9056,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2505,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 60.7,
+      "reasoning": 43.0,
+      "math": 80.4,
+      "knowledge": 76.3,
+      "agentic": null,
+      "overall": 65.1
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "strong",
+      "agentic": "unranked",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5390,6 +9087,22 @@ window.WIZARD_DATA = {
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
+     "scores": {
+      "coding": 59.7,
+      "reasoning": 43.0,
+      "math": 52.5,
+      "knowledge": 63.1,
+      "agentic": 45.2,
+      "overall": 52.7
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5405,6 +9118,22 @@ window.WIZARD_DATA = {
      "outputPrice": 3.5,
      "costPerSolved": 0.35,
      "tier": "capable",
+     "scores": {
+      "coding": 56.5,
+      "reasoning": 36.0,
+      "math": 53.9,
+      "knowledge": 62.2,
+      "agentic": 37.6,
+      "overall": 49.2
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5420,6 +9149,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.87,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 55.9,
+      "reasoning": null,
+      "math": 70.0,
+      "knowledge": null,
+      "agentic": 54.4,
+      "overall": 60.1
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "unranked",
+      "math": "capable",
+      "knowledge": "unranked",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5435,6 +9180,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.6,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.9,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 50.9
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5450,6 +9211,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 61.2,
+      "math": 61.6,
+      "knowledge": 66.3,
+      "agentic": 39.5,
+      "overall": 55.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5465,6 +9242,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": 0.56,
      "tier": "capable",
+     "scores": {
+      "coding": 29.3,
+      "reasoning": 36.5,
+      "math": 44.5,
+      "knowledge": 90.9,
+      "agentic": 37.7,
+      "overall": 47.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5480,6 +9273,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.28,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 46.6,
+      "reasoning": null,
+      "math": 63.0,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 54.8
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "capable",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": null,
@@ -5495,6 +9304,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.4,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 45.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 45.0
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "C",
      "capacity": null,
@@ -5510,6 +9335,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 30.1,
+      "math": 88.9,
+      "knowledge": 75.8,
+      "agentic": 4.4,
+      "overall": 49.8
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": null,
@@ -5565,6 +9406,22 @@ window.WIZARD_DATA = {
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
+     "scores": {
+      "coding": 75.1,
+      "reasoning": 75.5,
+      "math": 91.0,
+      "knowledge": null,
+      "agentic": 33.8,
+      "overall": 68.8
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "strong",
+      "knowledge": "unranked",
+      "agentic": "budget",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1570.68,
@@ -5580,6 +9437,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6609.39,
@@ -5595,6 +9468,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.5791,
      "costPerSolved": 0.1,
      "tier": "frontier",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 42.0,
+      "math": 40.1,
+      "knowledge": 68.3,
+      "agentic": null,
+      "overall": 50.6
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1658.93,
@@ -5610,6 +9499,22 @@ window.WIZARD_DATA = {
      "outputPrice": 4.4,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.3,
+      "reasoning": 41.0,
+      "math": 68.7,
+      "knowledge": 63.8,
+      "agentic": 62.0,
+      "overall": 60.0
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 495.7,
@@ -5625,6 +9530,22 @@ window.WIZARD_DATA = {
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.1,
+      "reasoning": 37.0,
+      "math": 66.6,
+      "knowledge": 69.8,
+      "agentic": null,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 408.16,
@@ -5640,6 +9561,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.6,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 63.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 63.0
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "strong"
+     },
      "flash": true,
      "evidence": "C",
      "capacity": 47551.12,
@@ -5655,6 +9592,22 @@ window.WIZARD_DATA = {
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 58.2,
+      "reasoning": 54.5,
+      "math": 73.8,
+      "knowledge": 71.8,
+      "agentic": 38.6,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 261.78,
@@ -5670,6 +9623,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 54.0,
+      "reasoning": 31.6,
+      "math": 47.0,
+      "knowledge": 90.2,
+      "agentic": 52.8,
+      "overall": 55.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 17751.48,
@@ -5685,6 +9654,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": 0.04,
      "tier": "strong",
+     "scores": {
+      "coding": 48.6,
+      "reasoning": 51.3,
+      "math": 75.3,
+      "knowledge": 66.3,
+      "agentic": 32.8,
+      "overall": 54.9
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3731.34,
@@ -5700,6 +9685,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.28099999999999997,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 43.4,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 43.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": true,
      "evidence": "C",
      "capacity": 93984.96,
@@ -5715,6 +9716,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2505,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 60.7,
+      "reasoning": 43.0,
+      "math": 80.4,
+      "knowledge": 76.3,
+      "agentic": null,
+      "overall": 65.1
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "strong",
+      "agentic": "unranked",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 4938.68,
@@ -5730,6 +9747,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.8808,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 59.0,
+      "reasoning": 46.2,
+      "math": 63.8,
+      "knowledge": 87.9,
+      "agentic": null,
+      "overall": 64.2
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "frontier",
+      "agentic": "unranked",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "C",
      "capacity": 8287.29,
@@ -5745,6 +9778,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.87,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 55.9,
+      "reasoning": null,
+      "math": 70.0,
+      "knowledge": null,
+      "agentic": 54.4,
+      "overall": 60.1
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "unranked",
+      "math": "capable",
+      "knowledge": "unranked",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3018.96,
@@ -5760,6 +9809,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.5,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 51.1,
+      "reasoning": 47.4,
+      "math": 74.5,
+      "knowledge": 66.0,
+      "agentic": 25.2,
+      "overall": 52.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 7853.4,
@@ -5775,6 +9840,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.6,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.9,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 50.9
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 7366.48,
@@ -5790,6 +9871,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": 0.56,
      "tier": "capable",
+     "scores": {
+      "coding": 29.3,
+      "reasoning": 36.5,
+      "math": 44.5,
+      "knowledge": 90.9,
+      "agentic": 37.7,
+      "overall": 47.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 8620.69,
@@ -5805,6 +9902,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.28,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 46.6,
+      "reasoning": null,
+      "math": 63.0,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 54.8
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "capable",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 35654.86,
@@ -5820,6 +9933,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.5,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 58.6,
+      "math": 77.3,
+      "knowledge": 56.7,
+      "agentic": 30.0,
+      "overall": 55.6
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 7853.4,
@@ -5835,6 +9964,22 @@ window.WIZARD_DATA = {
      "outputPrice": 20.0,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 77.8,
+      "math": 90.8,
+      "knowledge": 86.2,
+      "agentic": 50.3,
+      "overall": 76.3
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "frontier",
+      "math": "strong",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "frontier"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 226.59,
@@ -5850,6 +9995,22 @@ window.WIZARD_DATA = {
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 55.4,
+      "math": 48.5,
+      "knowledge": 74.3,
+      "agentic": 34.5,
+      "overall": 53.2
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 303.03,
@@ -5865,6 +10026,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.2,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 14265.34,
@@ -5880,6 +10057,22 @@ window.WIZARD_DATA = {
      "outputPrice": 3.1,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 1167.32,
@@ -5895,6 +10088,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.19999999999999998,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 61.1,
+      "math": 43.0,
+      "knowledge": 60.3,
+      "agentic": 22.7,
+      "overall": 46.8
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "strong",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 49916.81,
@@ -5910,6 +10119,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.19999999999999998,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 58.8,
+      "math": 69.4,
+      "knowledge": null,
+      "agentic": 23.8,
+      "overall": 50.7
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "unranked",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 49916.81,
@@ -5925,6 +10150,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.47,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 11380.88,
@@ -5940,6 +10181,22 @@ window.WIZARD_DATA = {
      "outputPrice": 4.2749999999999995,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 36.0,
+      "math": 77.4,
+      "knowledge": 74.0,
+      "agentic": 67.4,
+      "overall": 63.7
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 687.29,
@@ -5955,6 +10212,22 @@ window.WIZARD_DATA = {
      "outputPrice": 2.7,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 3571.43,
@@ -6006,24 +10279,90 @@ window.WIZARD_DATA = {
    "source": "https://openrouter.ai/docs/limits",
    "concurrency": null,
    "usageValue": null,
-   "models": [],
+   "models": [
+    {
+     "name": "GLM-5.3",
+     "family": "glm",
+     "index": 65.7,
+     "swe": 95.4,
+     "terminal": null,
+     "outputPrice": 1.4,
+     "costPerSolved": 0.36,
+     "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 1100.0,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "Gemma 4 31B",
+     "family": "google",
+     "index": 21.9,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.4,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 21.9,
+      "reasoning": 61.0,
+      "math": 73.3,
+      "knowledge": 75.8,
+      "agentic": null,
+      "overall": 58.0
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 1100.0,
+     "sharedCapacity": true,
+     "scored": true
+    }
+   ],
    "planCapacity": 1100.0,
    "capacityBasis": "published quota",
    "lineupPartial": true,
    "capacity": 1100.0,
-   "capacityModel": null,
+   "capacityModel": "GLM-5.3",
    "requestsPerDollar": null,
    "free": true,
-   "strength": null,
-   "strengthModel": null,
-   "tier": "unranked",
-   "tierModel": null,
+   "strength": 65.7,
+   "strengthModel": "GLM-5.3",
+   "tier": "frontier",
+   "tierModel": "GLM-5.3",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
-   "families": [],
-   "scoredModels": 0,
-   "hasLineup": false
+   "families": [
+    "glm",
+    "google"
+   ],
+   "scoredModels": 2,
+   "hasLineup": true
   },
   {
    "name": "OpenRouter Free ($10+ credits)",
@@ -6036,24 +10375,90 @@ window.WIZARD_DATA = {
    "source": "https://openrouter.ai/docs/limits",
    "concurrency": null,
    "usageValue": null,
-   "models": [],
+   "models": [
+    {
+     "name": "GLM-5.3",
+     "family": "glm",
+     "index": 65.7,
+     "swe": 95.4,
+     "terminal": null,
+     "outputPrice": 1.4,
+     "costPerSolved": 0.36,
+     "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 22000.0,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "Gemma 4 31B",
+     "family": "google",
+     "index": 21.9,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.4,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 21.9,
+      "reasoning": 61.0,
+      "math": 73.3,
+      "knowledge": 75.8,
+      "agentic": null,
+      "overall": 58.0
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 22000.0,
+     "sharedCapacity": true,
+     "scored": true
+    }
+   ],
    "planCapacity": 22000.0,
    "capacityBasis": "published quota",
    "lineupPartial": true,
    "capacity": 22000.0,
-   "capacityModel": null,
+   "capacityModel": "GLM-5.3",
    "requestsPerDollar": null,
    "free": true,
-   "strength": null,
-   "strengthModel": null,
-   "tier": "unranked",
-   "tierModel": null,
+   "strength": 65.7,
+   "strengthModel": "GLM-5.3",
+   "tier": "frontier",
+   "tierModel": "GLM-5.3",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
-   "families": [],
-   "scoredModels": 0,
-   "hasLineup": false
+   "families": [
+    "glm",
+    "google"
+   ],
+   "scoredModels": 2,
+   "hasLineup": true
   },
   {
    "name": "Regolo Boost",
@@ -6076,6 +10481,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3606.56,
@@ -6091,6 +10512,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 72.2,
+      "reasoning": 44.5,
+      "math": 52.1,
+      "knowledge": 49.5,
+      "agentic": 23.8,
+      "overall": 48.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 9016.39,
@@ -6106,6 +10543,22 @@ window.WIZARD_DATA = {
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
+     "scores": {
+      "coding": 59.7,
+      "reasoning": 43.0,
+      "math": 52.5,
+      "knowledge": 63.1,
+      "agentic": 45.2,
+      "overall": 52.7
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3606.56,
@@ -6121,6 +10574,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 61.2,
+      "math": 61.6,
+      "knowledge": 66.3,
+      "agentic": 39.5,
+      "overall": 55.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6010.93,
@@ -6136,6 +10605,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.4,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 21.9,
+      "reasoning": 61.0,
+      "math": 73.3,
+      "knowledge": 75.8,
+      "agentic": null,
+      "overall": 58.0
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 18032.79,
@@ -6151,6 +10636,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 30.1,
+      "math": 88.9,
+      "knowledge": 75.8,
+      "agentic": 4.4,
+      "overall": 49.8
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 18032.79,
@@ -6166,6 +10667,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 9016.39,
@@ -6181,6 +10698,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 36065.57,
@@ -6196,6 +10729,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.13,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 41.2,
+      "math": 50.8,
+      "knowledge": 46.0,
+      "agentic": null,
+      "overall": 46.0
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 36065.57,
@@ -6211,6 +10760,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 45.8,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 45.8
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 18032.79,
@@ -6226,6 +10791,22 @@ window.WIZARD_DATA = {
      "outputPrice": 2.08,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 44.5,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 44.5
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 6010.93,
@@ -6241,6 +10822,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.125,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 47.9,
+      "math": 42.8,
+      "knowledge": 79.0,
+      "agentic": null,
+      "overall": 56.6
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "strong",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 36065.57,
@@ -6296,6 +10893,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1442.62,
@@ -6311,6 +10924,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 72.2,
+      "reasoning": 44.5,
+      "math": 52.1,
+      "knowledge": 49.5,
+      "agentic": 23.8,
+      "overall": 48.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3606.56,
@@ -6326,6 +10955,22 @@ window.WIZARD_DATA = {
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
+     "scores": {
+      "coding": 59.7,
+      "reasoning": 43.0,
+      "math": 52.5,
+      "knowledge": 63.1,
+      "agentic": 45.2,
+      "overall": 52.7
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1442.62,
@@ -6341,6 +10986,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 61.2,
+      "math": 61.6,
+      "knowledge": 66.3,
+      "agentic": 39.5,
+      "overall": 55.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 2404.37,
@@ -6356,6 +11017,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.4,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 21.9,
+      "reasoning": 61.0,
+      "math": 73.3,
+      "knowledge": 75.8,
+      "agentic": null,
+      "overall": 58.0
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 7213.11,
@@ -6371,6 +11048,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 30.1,
+      "math": 88.9,
+      "knowledge": 75.8,
+      "agentic": 4.4,
+      "overall": 49.8
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 7213.11,
@@ -6386,6 +11079,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 3606.56,
@@ -6401,6 +11110,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 14426.23,
@@ -6416,6 +11141,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.13,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 41.2,
+      "math": 50.8,
+      "knowledge": 46.0,
+      "agentic": null,
+      "overall": 46.0
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 14426.23,
@@ -6431,6 +11172,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 45.8,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 45.8
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 7213.11,
@@ -6446,6 +11203,22 @@ window.WIZARD_DATA = {
      "outputPrice": 2.08,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 44.5,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 44.5
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 2404.37,
@@ -6461,6 +11234,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.125,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 47.9,
+      "math": 42.8,
+      "knowledge": 79.0,
+      "agentic": null,
+      "overall": 56.6
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "strong",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 14426.23,
@@ -6516,6 +11305,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 7213.11,
@@ -6531,6 +11336,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 72.2,
+      "reasoning": 44.5,
+      "math": 52.1,
+      "knowledge": 49.5,
+      "agentic": 23.8,
+      "overall": 48.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 18032.79,
@@ -6546,6 +11367,22 @@ window.WIZARD_DATA = {
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
+     "scores": {
+      "coding": 59.7,
+      "reasoning": 43.0,
+      "math": 52.5,
+      "knowledge": 63.1,
+      "agentic": 45.2,
+      "overall": 52.7
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 7213.11,
@@ -6561,6 +11398,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 61.2,
+      "math": 61.6,
+      "knowledge": 66.3,
+      "agentic": 39.5,
+      "overall": 55.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 12021.86,
@@ -6576,6 +11429,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.4,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 21.9,
+      "reasoning": 61.0,
+      "math": 73.3,
+      "knowledge": 75.8,
+      "agentic": null,
+      "overall": 58.0
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 36065.57,
@@ -6591,6 +11460,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 30.1,
+      "math": 88.9,
+      "knowledge": 75.8,
+      "agentic": 4.4,
+      "overall": 49.8
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 36065.57,
@@ -6606,6 +11491,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 18032.79,
@@ -6621,6 +11522,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 72131.15,
@@ -6636,6 +11553,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.13,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 41.2,
+      "math": 50.8,
+      "knowledge": 46.0,
+      "agentic": null,
+      "overall": 46.0
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 72131.15,
@@ -6651,6 +11584,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 45.8,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 45.8
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 36065.57,
@@ -6666,6 +11615,22 @@ window.WIZARD_DATA = {
      "outputPrice": 2.08,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 44.5,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 44.5
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 12021.86,
@@ -6681,6 +11646,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.125,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 47.9,
+      "math": 42.8,
+      "knowledge": 79.0,
+      "agentic": null,
+      "overall": 56.6
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "strong",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 72131.15,
@@ -6736,6 +11717,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 14426.23,
@@ -6751,6 +11748,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 72.2,
+      "reasoning": 44.5,
+      "math": 52.1,
+      "knowledge": 49.5,
+      "agentic": 23.8,
+      "overall": 48.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 36065.57,
@@ -6766,6 +11779,22 @@ window.WIZARD_DATA = {
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
+     "scores": {
+      "coding": 59.7,
+      "reasoning": 43.0,
+      "math": 52.5,
+      "knowledge": 63.1,
+      "agentic": 45.2,
+      "overall": 52.7
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "capable",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 14426.23,
@@ -6781,6 +11810,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 61.2,
+      "math": 61.6,
+      "knowledge": 66.3,
+      "agentic": 39.5,
+      "overall": 55.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 24043.72,
@@ -6796,6 +11841,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.4,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 21.9,
+      "reasoning": 61.0,
+      "math": 73.3,
+      "knowledge": 75.8,
+      "agentic": null,
+      "overall": 58.0
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 72131.15,
@@ -6811,6 +11872,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 30.1,
+      "math": 88.9,
+      "knowledge": 75.8,
+      "agentic": 4.4,
+      "overall": 49.8
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 72131.15,
@@ -6826,6 +11903,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 36065.57,
@@ -6841,6 +11934,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 144262.3,
@@ -6856,6 +11965,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.13,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 41.2,
+      "math": 50.8,
+      "knowledge": 46.0,
+      "agentic": null,
+      "overall": 46.0
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 144262.3,
@@ -6871,6 +11996,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 45.8,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 45.8
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 72131.15,
@@ -6886,6 +12027,22 @@ window.WIZARD_DATA = {
      "outputPrice": 2.08,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 44.5,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 44.5
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "budget",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 24043.72,
@@ -6901,6 +12058,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.125,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 47.9,
+      "math": 42.8,
+      "knowledge": 79.0,
+      "agentic": null,
+      "overall": 56.6
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "strong",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 144262.3,
@@ -6946,7 +12119,690 @@ window.WIZARD_DATA = {
    "source": "https://routing.run/pricing",
    "concurrency": null,
    "usageValue": null,
-   "models": [],
+   "models": [
+    {
+     "name": "Claude Opus 5.5",
+     "family": "claude",
+     "index": 84.6,
+     "swe": null,
+     "terminal": 65.2,
+     "outputPrice": 20.0,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 84.6,
+      "reasoning": 80.9,
+      "math": 96.5,
+      "knowledge": 81.4,
+      "agentic": 44.6,
+      "overall": 77.6
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "capable",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "Claude Fable 5.2",
+     "family": "claude",
+     "index": 84.4,
+     "swe": null,
+     "terminal": 65.2,
+     "outputPrice": 40.0,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 84.4,
+      "reasoning": 87.6,
+      "math": 98.7,
+      "knowledge": 94.0,
+      "agentic": 52.9,
+      "overall": 83.5
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "Claude Sonnet 5.5",
+     "family": "claude",
+     "index": 81.6,
+     "swe": null,
+     "terminal": 64.1,
+     "outputPrice": 10.0,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 81.6,
+      "reasoning": 74.9,
+      "math": 92.3,
+      "knowledge": 71.0,
+      "agentic": 39.6,
+      "overall": 71.9
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "GPT-6 Astra",
+     "family": "openai",
+     "index": 81.0,
+     "swe": null,
+     "terminal": 59.6,
+     "outputPrice": 50.0,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 81.0,
+      "reasoning": 83.5,
+      "math": 97.6,
+      "knowledge": 85.7,
+      "agentic": 44.5,
+      "overall": 78.5
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "capable",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "GPT-6.1 Sol",
+     "family": "openai",
+     "index": 76.6,
+     "swe": null,
+     "terminal": 55.0,
+     "outputPrice": 10.0,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 76.6,
+      "reasoning": 80.7,
+      "math": 98.2,
+      "knowledge": 84.7,
+      "agentic": 37.4,
+      "overall": 75.5
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "budget",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "Kimi K3.1 Pro",
+     "family": "kimi",
+     "index": 75.1,
+     "swe": null,
+     "terminal": 63.6,
+     "outputPrice": 8.1,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 75.1,
+      "reasoning": 75.5,
+      "math": 91.0,
+      "knowledge": null,
+      "agentic": 33.8,
+      "overall": 68.8
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "strong",
+      "knowledge": "unranked",
+      "agentic": "budget",
+      "overall": "strong"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "GPT-6.1 Terra",
+     "family": "openai",
+     "index": 74.3,
+     "swe": null,
+     "terminal": 49.5,
+     "outputPrice": 5.0,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 74.3,
+      "reasoning": 70.7,
+      "math": 94.5,
+      "knowledge": 75.8,
+      "agentic": 39.5,
+      "overall": 71.0
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.3",
+     "family": "glm",
+     "index": 65.7,
+     "swe": 95.4,
+     "terminal": null,
+     "outputPrice": 1.4,
+     "costPerSolved": 0.36,
+     "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4 Pro",
+     "family": "deepseek",
+     "index": 51.9,
+     "swe": 96.4,
+     "terminal": 14.1,
+     "outputPrice": 1.5791,
+     "costPerSolved": 0.1,
+     "tier": "frontier",
+     "scores": {
+      "coding": 51.9,
+      "reasoning": 42.0,
+      "math": 40.1,
+      "knowledge": 68.3,
+      "agentic": null,
+      "overall": 50.6
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "Qwen3.8 Max",
+     "family": "qwen",
+     "index": 64.1,
+     "swe": 85.6,
+     "terminal": null,
+     "outputPrice": 6.0,
+     "costPerSolved": null,
+     "tier": "strong",
+     "scores": {
+      "coding": 64.1,
+      "reasoning": 37.0,
+      "math": 66.6,
+      "knowledge": 69.8,
+      "agentic": null,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "Kimi K3",
+     "family": "kimi",
+     "index": 58.2,
+     "swe": 93.3,
+     "terminal": 17.2,
+     "outputPrice": 15.9,
+     "costPerSolved": 0.81,
+     "tier": "strong",
+     "scores": {
+      "coding": 58.2,
+      "reasoning": 54.5,
+      "math": 73.8,
+      "knowledge": 71.8,
+      "agentic": 38.6,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.3-Flash",
+     "family": "glm",
+     "index": 54.0,
+     "swe": 92.0,
+     "terminal": 37.4,
+     "outputPrice": 0.24,
+     "costPerSolved": 0.02,
+     "tier": "strong",
+     "scores": {
+      "coding": 54.0,
+      "reasoning": 31.6,
+      "math": 47.0,
+      "knowledge": 90.2,
+      "agentic": 52.8,
+      "overall": 55.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": true,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "Kimi K2.7 Code",
+     "family": "kimi",
+     "index": 56.5,
+     "swe": 78.2,
+     "terminal": null,
+     "outputPrice": 3.5,
+     "costPerSolved": 0.35,
+     "tier": "capable",
+     "scores": {
+      "coding": 56.5,
+      "reasoning": 36.0,
+      "math": 53.9,
+      "knowledge": 62.2,
+      "agentic": 37.6,
+      "overall": 49.2
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "MiMo-V2.6-Pro",
+     "family": "mimo",
+     "index": 55.9,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.87,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 55.9,
+      "reasoning": null,
+      "math": 70.0,
+      "knowledge": null,
+      "agentic": 54.4,
+      "overall": 60.1
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "unranked",
+      "math": "capable",
+      "knowledge": "unranked",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "GPT-6 Luna",
+     "family": "openai",
+     "index": 51.1,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.5,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 51.1,
+      "reasoning": 47.4,
+      "math": 74.5,
+      "knowledge": 66.0,
+      "agentic": 25.2,
+      "overall": 52.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash",
+     "family": "deepseek",
+     "index": 50.3,
+     "swe": null,
+     "terminal": 19.7,
+     "outputPrice": 0.48,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 61.2,
+      "math": 61.6,
+      "knowledge": 66.3,
+      "agentic": 39.5,
+      "overall": 55.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "MiniMax M3",
+     "family": "minimax",
+     "index": 29.3,
+     "swe": 75.0,
+     "terminal": null,
+     "outputPrice": 1.2,
+     "costPerSolved": 0.56,
+     "tier": "capable",
+     "scores": {
+      "coding": 29.3,
+      "reasoning": 36.5,
+      "math": 44.5,
+      "knowledge": 90.9,
+      "agentic": 37.7,
+      "overall": 47.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "budget",
+      "overall": "budget"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "gpt-oss-120b",
+     "family": "openai",
+     "index": null,
+     "swe": 62.4,
+     "terminal": null,
+     "outputPrice": 0.36,
+     "costPerSolved": 0.55,
+     "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 30.1,
+      "math": 88.9,
+      "knowledge": 75.8,
+      "agentic": 4.4,
+      "overall": 49.8
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
+     "flash": false,
+     "evidence": "B",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "Claude Haiku 5.5",
+     "family": "claude",
+     "index": null,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.5,
+     "costPerSolved": null,
+     "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 58.6,
+      "math": 77.3,
+      "knowledge": 56.7,
+      "agentic": 30.0,
+      "overall": 55.6
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "D",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": false
+    },
+    {
+     "name": "Gemini 4 Argon",
+     "family": "google",
+     "index": null,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 20.0,
+     "costPerSolved": null,
+     "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 77.8,
+      "math": 90.8,
+      "knowledge": 86.2,
+      "agentic": 50.3,
+      "overall": 76.3
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "frontier",
+      "math": "strong",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "D",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": false
+    },
+    {
+     "name": "Grok 4.7",
+     "family": "xai",
+     "index": null,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 6.0,
+     "costPerSolved": null,
+     "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": 55.4,
+      "math": 48.5,
+      "knowledge": 74.3,
+      "agentic": 34.5,
+      "overall": 53.2
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "D",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": false
+    },
+    {
+     "name": "Qwen3.8 Flash",
+     "family": "qwen",
+     "index": null,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.47,
+     "costPerSolved": null,
+     "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
+     "flash": false,
+     "evidence": "B",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": false
+    }
+   ],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -6954,16 +12810,27 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": true,
-   "strength": null,
-   "strengthModel": null,
-   "tier": "unranked",
-   "tierModel": null,
-   "hasFlash": false,
-   "flashModel": null,
-   "flashIndex": null,
-   "families": [],
-   "scoredModels": 0,
-   "hasLineup": false
+   "strength": 84.6,
+   "strengthModel": "Claude Opus 5.5",
+   "tier": "frontier",
+   "tierModel": "Claude Opus 5.5",
+   "hasFlash": true,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 54.0,
+   "families": [
+    "claude",
+    "deepseek",
+    "glm",
+    "google",
+    "kimi",
+    "mimo",
+    "minimax",
+    "openai",
+    "qwen",
+    "xai"
+   ],
+   "scoredModels": 18,
+   "hasLineup": true
   },
   {
    "name": "Standard Compute Economy",
@@ -7076,6 +12943,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.15,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 71073.21,
@@ -7091,6 +12974,22 @@ window.WIZARD_DATA = {
      "outputPrice": 2.7,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 71073.21,
@@ -7106,6 +13005,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": 42.0,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 42.0
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "budget",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 71073.21,
@@ -7154,6 +13069,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.15,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 1421.46,
@@ -7169,6 +13100,22 @@ window.WIZARD_DATA = {
      "outputPrice": 2.7,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 1421.46,
@@ -7184,6 +13131,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": 42.0,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 42.0
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "budget",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 1421.46,
@@ -7232,6 +13195,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.15,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 5685.86,
@@ -7247,6 +13226,22 @@ window.WIZARD_DATA = {
      "outputPrice": 2.7,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 5685.86,
@@ -7262,6 +13257,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": 42.0,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 42.0
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "budget",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 5685.86,
@@ -7310,6 +13321,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.15,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 28429.28,
@@ -7325,6 +13352,22 @@ window.WIZARD_DATA = {
      "outputPrice": 2.7,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 28429.28,
@@ -7340,6 +13383,22 @@ window.WIZARD_DATA = {
      "outputPrice": null,
      "costPerSolved": null,
      "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": 42.0,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 42.0
+     },
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "budget",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "D",
      "capacity": 28429.28,
@@ -7388,6 +13447,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 12193.47,
@@ -7403,6 +13478,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 72.2,
+      "reasoning": 44.5,
+      "math": 52.1,
+      "knowledge": 49.5,
+      "agentic": 23.8,
+      "overall": 48.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 19236.11,
@@ -7418,6 +13509,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.25,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 63.0,
+      "reasoning": 57.7,
+      "math": 71.5,
+      "knowledge": 67.8,
+      "agentic": 35.4,
+      "overall": 59.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 132919.81,
@@ -7433,6 +13540,22 @@ window.WIZARD_DATA = {
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 58.2,
+      "reasoning": 54.5,
+      "math": 73.8,
+      "knowledge": 71.8,
+      "agentic": 38.6,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 3538.15,
@@ -7448,6 +13571,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 54.0,
+      "reasoning": 31.6,
+      "math": 47.0,
+      "knowledge": 90.2,
+      "agentic": 52.8,
+      "overall": 55.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 50013.89,
@@ -7463,6 +13602,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 61.2,
+      "math": 61.6,
+      "knowledge": 66.3,
+      "agentic": 39.5,
+      "overall": 55.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 132919.81,
@@ -7478,6 +13633,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.4,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 45.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 45.0
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "C",
      "capacity": 47593.87,
@@ -7493,6 +13664,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.39999999999999997,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": 25.0,
+      "knowledge": 45.1,
+      "agentic": null,
+      "overall": 35.0
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 359856.06,
@@ -7508,6 +13695,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 30.1,
+      "math": 88.9,
+      "knowledge": 75.8,
+      "agentic": 4.4,
+      "overall": 49.8
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 359856.06,
@@ -7561,6 +13764,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1219.35,
@@ -7576,6 +13795,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 72.2,
+      "reasoning": 44.5,
+      "math": 52.1,
+      "knowledge": 49.5,
+      "agentic": 23.8,
+      "overall": 48.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1923.61,
@@ -7591,6 +13826,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.25,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 63.0,
+      "reasoning": 57.7,
+      "math": 71.5,
+      "knowledge": 67.8,
+      "agentic": 35.4,
+      "overall": 59.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 13291.98,
@@ -7606,6 +13857,22 @@ window.WIZARD_DATA = {
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 58.2,
+      "reasoning": 54.5,
+      "math": 73.8,
+      "knowledge": 71.8,
+      "agentic": 38.6,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 353.82,
@@ -7621,6 +13888,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 54.0,
+      "reasoning": 31.6,
+      "math": 47.0,
+      "knowledge": 90.2,
+      "agentic": 52.8,
+      "overall": 55.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 5001.39,
@@ -7636,6 +13919,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 61.2,
+      "math": 61.6,
+      "knowledge": 66.3,
+      "agentic": 39.5,
+      "overall": 55.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 13291.98,
@@ -7651,6 +13950,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.4,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 45.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 45.0
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "C",
      "capacity": 4759.39,
@@ -7666,6 +13981,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.39999999999999997,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": 25.0,
+      "knowledge": 45.1,
+      "agentic": null,
+      "overall": 35.0
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 35985.61,
@@ -7681,6 +14012,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 30.1,
+      "math": 88.9,
+      "knowledge": 75.8,
+      "agentic": 4.4,
+      "overall": 49.8
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 35985.61,
@@ -7734,6 +14081,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 4064.49,
@@ -7749,6 +14112,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
+     "scores": {
+      "coding": 72.2,
+      "reasoning": 44.5,
+      "math": 52.1,
+      "knowledge": 49.5,
+      "agentic": 23.8,
+      "overall": 48.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 6412.04,
@@ -7764,6 +14143,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.25,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 63.0,
+      "reasoning": 57.7,
+      "math": 71.5,
+      "knowledge": 67.8,
+      "agentic": 35.4,
+      "overall": 59.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 44306.6,
@@ -7779,6 +14174,22 @@ window.WIZARD_DATA = {
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
+     "scores": {
+      "coding": 58.2,
+      "reasoning": 54.5,
+      "math": 73.8,
+      "knowledge": 71.8,
+      "agentic": 38.6,
+      "overall": 59.4
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 1179.38,
@@ -7794,6 +14205,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 54.0,
+      "reasoning": 31.6,
+      "math": 47.0,
+      "knowledge": 90.2,
+      "agentic": 52.8,
+      "overall": 55.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 16671.3,
@@ -7809,6 +14236,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.48,
      "costPerSolved": null,
      "tier": "capable",
+     "scores": {
+      "coding": 50.3,
+      "reasoning": 61.2,
+      "math": 61.6,
+      "knowledge": 66.3,
+      "agentic": 39.5,
+      "overall": 55.8
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 44306.6,
@@ -7824,6 +14267,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.4,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": 45.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 45.0
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "C",
      "capacity": 15864.62,
@@ -7839,6 +14298,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.39999999999999997,
      "costPerSolved": null,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": 25.0,
+      "knowledge": 45.1,
+      "agentic": null,
+      "overall": 35.0
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "unranked",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 119952.02,
@@ -7854,6 +14329,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.36,
      "costPerSolved": 0.55,
      "tier": "budget",
+     "scores": {
+      "coding": null,
+      "reasoning": 30.1,
+      "math": 88.9,
+      "knowledge": 75.8,
+      "agentic": 4.4,
+      "overall": 49.8
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "budget",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "budget"
+     },
      "flash": false,
      "evidence": "B",
      "capacity": 119952.02,
@@ -7907,6 +14398,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 4074.07,
@@ -7922,6 +14429,22 @@ window.WIZARD_DATA = {
      "outputPrice": 4.4,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.3,
+      "reasoning": 41.0,
+      "math": 68.7,
+      "knowledge": 63.8,
+      "agentic": 62.0,
+      "overall": 60.0
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 4074.07,
@@ -7937,6 +14460,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 54.0,
+      "reasoning": 31.6,
+      "math": 47.0,
+      "knowledge": 90.2,
+      "agentic": 52.8,
+      "overall": 55.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 4074.07,
@@ -7985,6 +14524,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 57037.04,
@@ -8000,6 +14555,22 @@ window.WIZARD_DATA = {
      "outputPrice": 4.4,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.3,
+      "reasoning": 41.0,
+      "math": 68.7,
+      "knowledge": 63.8,
+      "agentic": 62.0,
+      "overall": 60.0
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 57037.04,
@@ -8015,6 +14586,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 54.0,
+      "reasoning": 31.6,
+      "math": 47.0,
+      "knowledge": 90.2,
+      "agentic": 52.8,
+      "overall": 55.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 57037.04,
@@ -8063,6 +14650,22 @@ window.WIZARD_DATA = {
      "outputPrice": 1.4,
      "costPerSolved": 0.36,
      "tier": "frontier",
+     "scores": {
+      "coding": 65.7,
+      "reasoning": 55.9,
+      "math": 59.5,
+      "knowledge": 66.0,
+      "agentic": 56.6,
+      "overall": 60.7
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 24444.44,
@@ -8078,6 +14681,22 @@ window.WIZARD_DATA = {
      "outputPrice": 4.4,
      "costPerSolved": null,
      "tier": "strong",
+     "scores": {
+      "coding": 64.3,
+      "reasoning": 41.0,
+      "math": 68.7,
+      "knowledge": 63.8,
+      "agentic": 62.0,
+      "overall": 60.0
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "budget",
+      "agentic": "frontier",
+      "overall": "strong"
+     },
      "flash": false,
      "evidence": "A",
      "capacity": 24444.44,
@@ -8093,6 +14712,22 @@ window.WIZARD_DATA = {
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
+     "scores": {
+      "coding": 54.0,
+      "reasoning": 31.6,
+      "math": 47.0,
+      "knowledge": 90.2,
+      "agentic": 52.8,
+      "overall": 55.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "budget",
+      "math": "budget",
+      "knowledge": "frontier",
+      "agentic": "strong",
+      "overall": "capable"
+     },
      "flash": true,
      "evidence": "A",
      "capacity": 24444.44,

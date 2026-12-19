@@ -45,7 +45,7 @@ Source: [Alibaba Cloud](https://www.alibabacloud.com/help/en/model-studio/coding
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
-| Claude Free | $0 | not published | not published | No fixed message count; usage depends on model, task, and context. |
+| Claude Free | $0 | not published | 2 models listed | No fixed message count; usage depends on model, task, and context. |
 | Claude Pro | $20 | not published | 3 models | $17/month effective annual price is documented separately. |
 | Claude Max 5x | $100 | not published | 3 models | 5x Pro usage every 5 hours and weekly; $100/month in API credits. |
 | Claude Ultra | $200 | not published | 3 models | 20x Pro usage every week; no 5-hour limit for verified accounts; $200/month in API credits. |
@@ -187,8 +187,8 @@ Source: [OpenCode](https://opencode.ai/console/go).
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
-| OpenRouter Free | $0 | 50/day | not published | Free model variants; under $10 lifetime credits. |
-| OpenRouter Free ($10+ credits) | $0 | 1,000/day | not published | Free model variants; requires at least $10 lifetime credits. |
+| OpenRouter Free | $0 | 50/day | 2 models listed | Free model variants; under $10 lifetime credits. |
+| OpenRouter Free ($10+ credits) | $0 | 1,000/day | 2 models listed | Free model variants; requires at least $10 lifetime credits. |
 
 Source: [OpenRouter](https://openrouter.ai/docs/limits).
 
@@ -248,7 +248,7 @@ Source: [Z.ai](https://docs.z.ai/devpack/overview).
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
-| routing.run Basic | $0 | not published | not published | Prepaid credits, pay-as-you-go from $5 minimum top-up; every model priced under list (30-80% below on the 2026-12-15 page); credits do not expire. |
+| routing.run Basic | $0 | not published | 22 models listed | Prepaid credits, pay-as-you-go from $5 minimum top-up; every model priced under list (30-80% below on the 2026-12-15 page); credits do not expire. |
 
 Source: [routing.run](https://routing.run/pricing).
 <!-- END GENERATED: subscription-plans -->

@@ -10,7 +10,7 @@
       "notes": "Limited chat and agent usage (no published request count); 2,000 inline suggestions per month",
       "quota_basis": "variable_usage",
       "lineup": [],
-      "lineup_basis": "Free tier: 50 chat/agent requests plus 2,000 completions per month",
+      "lineup_basis": "Free tier: 50 chat/agent requests plus 2,000 completions per month; GitHub docs (retrieved 2026-12-19): Copilot Free has auto model selection only, no fixed model lineup (auto picks across families subject to plan restrictions)",
       "lineup_complete": true,
       "rows": [
         {
@@ -402,9 +402,12 @@
       "source": "https://claude.com/pricing",
       "notes": "No fixed message count; usage depends on model, task, and context",
       "quota_basis": "variable_usage",
-      "lineup": [],
-      "lineup_basis": "Free tier: variable usage of older Claude models; no published quota; no Claude Code",
-      "lineup_complete": true,
+      "lineup": [
+        "claude-sonnet-5-5",
+        "claude-haiku-5-5"
+      ],
+      "lineup_basis": "Claude pricing and help pages (retrieved 2026-12-19): Free includes Sonnet and Haiku (5.5 current; 4.5 still offered), no Opus, no Fable, no Claude Code. The 5.5 models are the ones tracked here; the older 4.5 models are not in models.json",
+      "lineup_complete": false,
       "rows": [
         {
           "solution": "Claude Free",
@@ -504,9 +507,12 @@
       "source": "https://openrouter.ai/docs/limits",
       "notes": "Free model variants; under $10 lifetime credits",
       "quota_basis": "published_request",
-      "lineup": [],
-      "lineup_basis": "Free tier: 50 free-model requests/day (1,000/day with $10 lifetime credits); free-model variants only",
-      "lineup_complete": true,
+      "lineup": [
+        "glm-5-3",
+        "gemma-4-31b"
+      ],
+      "lineup_basis": "OpenRouter free-model list (models?max_price=0, retrieved 2026-12-19): 30 free models; only the two this repo tracks are listed (z-ai/glm-5.3:free, google/gemma-4-31b-it:free). Free tier: 50 free-model requests/day (1,000/day with $10 lifetime credits)",
+      "lineup_complete": false,
       "rows": [
         {
           "solution": "OpenRouter Free",
@@ -525,8 +531,11 @@
       "source": "https://openrouter.ai/docs/limits",
       "notes": "Free model variants; requires at least $10 lifetime credits",
       "quota_basis": "published_request",
-      "lineup": [],
-      "lineup_basis": "",
+      "lineup": [
+        "glm-5-3",
+        "gemma-4-31b"
+      ],
+      "lineup_basis": "Same free-model list as OpenRouter Free (models?max_price=0, retrieved 2026-12-19): 30 free models, the two tracked ones listed",
       "lineup_complete": false,
       "rows": [
         {
@@ -1447,8 +1456,31 @@
       "notes": "Prepaid credits, pay-as-you-go from $5 minimum top-up; every model priced under list (30-80% below on the 2026-12-15 page); credits do not expire",
       "quota_basis": "variable_usage",
       "estimate": true,
-      "lineup": [],
-      "lineup_basis": "routing.run pricing page (retrieved 2026-12-15): 29 models from 12 labs at 30-80% under list; the exact catalog is at api.routing.run/v1/pricing",
+      "lineup": [
+        "claude-fable-5-2",
+        "claude-opus-5-5",
+        "claude-sonnet-5-5",
+        "claude-haiku-5-5",
+        "gpt-6-astra",
+        "gpt-6-1-sol",
+        "gpt-6-1-terra",
+        "gpt-6-luna",
+        "gpt-oss-120b",
+        "gemini-4-argon",
+        "deepseek-v4-pro",
+        "deepseek-v4-1-flash",
+        "kimi-k3",
+        "kimi-k3-1-pro",
+        "kimi-k2-7-code",
+        "glm-5-3",
+        "glm-5-3-flash",
+        "qwen3-8-max",
+        "qwen3-8-flash",
+        "minimax-m3",
+        "grok-4-7",
+        "mimo-v2-6-pro"
+      ],
+      "lineup_basis": "routing.run pricing page (retrieved 2026-12-19): 29 models from 12 labs at 30-80% under list, 22 of them tracked here. Not tracked, so left out: Claude Opus 5, Claude Sonnet 5, Gemini 4 Carbon, Gemini 4 Hydrogen, Gemini 3.8 Flash, Mistral Large 4, Nemotron 3 Ultra. Exact catalog at api.routing.run/v1/pricing",
       "lineup_complete": false,
       "rows": [
         {
