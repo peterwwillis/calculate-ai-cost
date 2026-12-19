@@ -20,8 +20,9 @@ test:
 	cd scripts && python -m unittest -v
 
 # The picker tested in a real browser, against wizard/DESIGN.md. Needs
-# agent-browser (Chrome) on PATH; runs separately so a missing browser does
-# not block the data checks.
+# agent-browser (Chrome) and Xvfb on PATH; the suite starts its own hidden
+# Xvfb display so no window ever opens on the user's desktop. Runs separately
+# so a missing browser does not block the data checks.
 test-browser:
 	cd scripts && python -m unittest test_wizard_browser -v
 

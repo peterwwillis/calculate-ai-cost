@@ -107,7 +107,10 @@ change breaks one of these, the test fails with the DESIGN.md section named.
 cd scripts && python -m unittest test_wizard_browser -v
 ```
 
-Requires `agent-browser` (Chrome) on PATH. The suite launches one browser
+Requires `agent-browser` (Chrome) and `Xvfb` on PATH. The suite launches one browser
 session, opens `file://…/wizard/index.html`, and drives it through the same
-interactions a user would. Without a browser the suite fails loudly — it is
-never silently skipped.
+interactions a user would. It starts its **own hidden Xvfb display** (picked free
+from `:9` up) and passes that `DISPLAY` to every `agent-browser` call, so no browser
+window ever opens on the user's desktop — inheriting the caller's `DISPLAY` (`:0`)
+was a real defect. Without a browser or Xvfb the suite fails loudly — it is never
+silently skipped.

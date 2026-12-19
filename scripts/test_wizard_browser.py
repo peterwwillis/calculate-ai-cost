@@ -5,23 +5,88 @@ DESIGN.md contract says the page must do. These tests exist because the
 token-display regression shipped twice despite unit tests passing: only the
 rendered page tells the truth about what a user sees.
 
+The browser runs on a hidden Xvfb display that this suite starts itself, and
+every agent-browser call carries that DISPLAY. Inheriting the caller's DISPLAY
+is a bug: from a normal shell that is :0, the user's desktop, so a headed
+Chrome window would open in front of them. Xvfb is required (start it here,
+never on the desktop).
+
 Run:  cd scripts && python -m unittest test_wizard_browser -v
-Requires agent-browser on PATH; the suite fails loudly without a browser.
+Requires agent-browser on PATH and Xvfb; the suite fails loudly without either.
 """
 
 import json
 import os
+import shutil
 import subprocess
+import time
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WIZARD_URL = f"file://{ROOT}/wizard/index.html"
+DISPLAY = None  # the hidden Xvfb display this suite starts
+
+
+class HiddenDisplay:
+    """An Xvfb display, picked free from :9 up, so no window is ever on the
+    user's desktop. See global-web-fetch-instructions section 0."""
+
+    SCREEN = "1920x1080x24"
+
+    def __init__(self):
+        self.name = None
+        self.proc = None
+
+    def start(self):
+        if not shutil.which("Xvfb"):
+            raise RuntimeError("Xvfb is not installed: the browser suite "
+                               "refuses to run on the desktop display")
+        self.name = self._free_display()
+        self.proc = subprocess.Popen(
+            ["Xvfb", self.name, "-screen", "0", self.SCREEN],
+            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        self._wait_ready()
+        return self.name
+
+    def _free_display(self):
+        for number in range(9, 40):
+            name = f":{number}"
+            if subprocess.run(["xdpyinfo", "-display", name],
+                              capture_output=True).returncode != 0:
+                return name
+        raise RuntimeError("no free display number from :9 to :39")
+
+    def _wait_ready(self):
+        for _ in range(50):
+            if subprocess.run(["xdpyinfo", "-display", self.name],
+                              capture_output=True).returncode == 0:
+                return
+            time.sleep(0.1)
+        self.stop()
+        raise RuntimeError(f"Xvfb {self.name} did not start")
+
+    def stop(self):
+        if self.proc and self.proc.poll() is None:
+            self.proc.terminate()
+            try:
+                self.proc.wait(timeout=5)
+            except subprocess.TimeoutExpired:
+                self.proc.kill()
+        self.proc = None
+
+
+def browser_env():
+    """Environment for agent-browser: the hidden display, never the caller's."""
+    env = dict(os.environ)
+    env["DISPLAY"] = DISPLAY
+    return env
 
 
 def ab(*args, stdin=None):
     """One agent-browser command; stdin carries eval scripts."""
     result = subprocess.run(["agent-browser", *args], input=stdin,
-                            capture_output=True, text=True, timeout=120)
+                            capture_output=True, text=True, timeout=120,
+                            env=browser_env())
     if result.returncode != 0:
         raise RuntimeError(f"agent-browser {' '.join(args)} failed: "
                            f"{result.stdout}\n{result.stderr}")
@@ -57,16 +122,23 @@ class WizardBrowserTests(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        ab("close", "--all")
+        global DISPLAY
+        cls.display = HiddenDisplay()
         try:
+            DISPLAY = cls.display.start()
+            ab("close", "--all")
             ab("open", WIZARD_URL, "--args", "--no-sandbox")
-        except RuntimeError as error:
+            ab("wait", "#plan-list li", "--timeout", "10000")
+        except (RuntimeError, OSError) as error:
+            cls.display.stop()
             raise unittest.SkipTest(f"browser unavailable: {error}")
-        ab("wait", "#plan-list li", "--timeout", "10000")
 
     @classmethod
     def tearDownClass(cls):
-        ab("close", "--all")
+        try:
+            ab("close", "--all")
+        finally:
+            cls.display.stop()
 
     def reset(self):
         """Restore the default state between tests."""
