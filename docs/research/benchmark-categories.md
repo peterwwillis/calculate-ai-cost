@@ -8,8 +8,13 @@ Retrieved **2026-12-19**. Scores go stale fast; re-verify before relying on them
 
 ## 1. The categories and what feeds them
 
-A model's score in a category is the **mean of its scores on that category's
-benchmarks** (`data/models.json` → `benchmark.scores`). A benchmark the model was
+A model's score in a category comes from `scripts/catalog.py`. Each benchmark
+is **standardised** against the models this repo tracks (z = (score − mean) ÷ sd)
+so an easy benchmark and a hard one count the same. A model's category score is
+the mean of its z-scores on that category's benchmarks, discounted when few
+benchmarks back it (factor √(n ÷ (n+1))), mapped to 0–100 as `50 + 15 × z`.
+Without this, a model measured on only GPQA Diamond (easy, high) outranked one
+measured on GPQA Diamond and SimpleQA Verified both. A benchmark the model was
 never run on is skipped, never counted as zero. The generic score (used when no
 category is picked) is the mean of the model's category scores.
 
@@ -27,9 +32,10 @@ Per benchmark (models scored of 78): OTIS Mock AIME 49, GPQA Diamond 48, DTBench
 ProofBench 38, FrontierMath Tiers 1-3 37, APEX-Agents 35, FrontierMath Tier 4 34,
 SimpleBench 31, ARC-AGI-2 27, Blueprint-Bench 2 20, MazeBench v1.1 18.
 
-Tier floors (`frontier / strong / capable`) in `data/assumptions.json` sit near
-the 15th / 30th / 55th percentile of the models scored in each category, rounded.
-Coding keeps the three-measure rule in `coding_tiers`.
+The tier floors (`frontier / strong / capable` = 62 / 53 / 46, shared by every
+standardised category and the generic score) sit near the 15th / 30th / 55th
+percentile of the tracked models, so a floor means the same thing in every
+category. Coding keeps the three-measure rule in `coding_tiers`.
 
 ## 2. Sources and their terms
 

@@ -165,12 +165,53 @@ def benchmark_categories():
     return assumptions()["benchmark_categories"]
 
 
+def benchmark_statistics():
+    """benchmark id -> (mean, sd) over the tracked models scored on it.
+
+    Every benchmark is standardised against this population so a hard
+    benchmark and an easy one count the same in a category score.
+    """
+    if "_benchmark_stats" not in _cache:
+        values = {}
+        for model in models():
+            scores = (model.get("benchmark") or {}).get("scores") or {}
+            for benchmark_id, value in scores.items():
+                if value is not None:
+                    values.setdefault(benchmark_id, []).append(value)
+        stats = {}
+        for benchmark_id, xs in values.items():
+            mean = sum(xs) / len(xs)
+            variance = (sum((x - mean) ** 2 for x in xs) / (len(xs) - 1)
+                        if len(xs) > 1 else 0.0)
+            stats[benchmark_id] = (mean, variance ** 0.5)
+        _cache["_benchmark_stats"] = stats
+    return _cache["_benchmark_stats"]
+
+
+def category_score_from_z(z, count):
+    """Map a mean standard score onto the 0-100 category scale.
+
+    A score built on one benchmark is discounted (factor sqrt(n / (n +
+    evidence))), so a model measured once cannot lead a category on one easy
+    benchmark.
+    """
+    scale = benchmark_categories()["scale"]
+    weight = (count / (count + scale["evidence"])) ** 0.5 if count else 0.0
+    value = scale["mean"] + scale["step"] * z * weight
+    return round(max(0.0, min(100.0, value)), 1)
+
+
 def category_scores(model_entry):
     """category id -> score for one model record; None when unscored.
 
-    A category score is the mean of the model's scores on that category's
-    benchmarks (missing benchmarks are skipped, never counted as zero).
-    'coding' is the model's coding_index - the three-measure coding rule in
+    Each benchmark is standardised against the tracked models (z = (score -
+    mean) / sd), so an easy benchmark and a hard benchmark count equally, and
+    a score built on few benchmarks is discounted. A category score is the
+    mean of the model's standard scores on that category's benchmarks, mapped
+    to 0-100. Without this, a model scored on only the easy half of a
+    category (GPQA Diamond but not SimpleQA Verified) outranked a model scored
+    on both. A benchmark the model was not run on is skipped, never counted as
+    zero. 'coding' is the model's coding_index - the three-measure rule in
     coding_tiers stays the tier test for it. The generic score is the mean of
     the model's category scores.
     """
@@ -179,20 +220,23 @@ def category_scores(model_entry):
     by_benchmark = benchmark.get("scores") or {}
     bench_category = {bid: meta["category"]
                       for bid, meta in cats["benchmarks"].items()}
+    stats = benchmark_statistics()
     buckets = {}
     for benchmark_id, value in by_benchmark.items():
         category = bench_category.get(benchmark_id)
-        if category and value is not None:
-            buckets.setdefault(category, []).append(value)
+        mean, sd = stats.get(benchmark_id, (0.0, 0.0))
+        if category and value is not None and sd:
+            buckets.setdefault(category, []).append((value - mean) / sd)
 
     scores = {}
     for category in cats["categories"]:
         if category.get("rule") == "coding_tiers":
             scores[category["id"]] = benchmark.get("coding_index")
             continue
-        values = buckets.get(category["id"], [])
-        scores[category["id"]] = (round(sum(values) / len(values), 1)
-                                   if values else None)
+        zs = buckets.get(category["id"], [])
+        scores[category["id"]] = (category_score_from_z(sum(zs) / len(zs),
+                                                         len(zs))
+                                   if zs else None)
     present = [value for value in scores.values() if value is not None]
     scores[cats["generic"]["id"]] = (round(sum(present) / len(present), 1)
                                       if present else None)

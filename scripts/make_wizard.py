@@ -54,18 +54,17 @@ def category_tiers(scores, bench):
     """category id -> tier for one model, from its category scores.
 
     'coding' keeps the three-measure rule (coding index, SWE-bench Verified or
-    Terminal-Bench); every other category compares its score with that
-    category's floors; the generic score compares with the generic floors.
+    Terminal-Bench); every other category, and the generic score, compares the
+    score with the shared floors (the scores are standardised, so one floor
+    set means the same in every category).
     """
-    cats = catalog.benchmark_categories()
-    floors = {c["id"]: c.get("floors") for c in cats["categories"]}
-    floors[cats["generic"]["id"]] = cats["generic"]["floors"]
+    floors = catalog.benchmark_categories()["floors"]
     tiers = {}
     for category_id, score in scores.items():
         if category_id == "coding":
             tiers[category_id] = (model_tier(bench) if bench else "unranked")
             continue
-        tiers[category_id] = tier_for_score(score, floors.get(category_id))
+        tiers[category_id] = tier_for_score(score, floors)
     return tiers
 
 
@@ -102,6 +101,7 @@ def _coding_legend():
 def category_payload():
     """Categories for the picker: labels, floors and the tier rule in words."""
     cats = catalog.benchmark_categories()
+    shared_floors = cats["floors"]
     out = []
     for category in cats["categories"]:
         if category.get("rule") == "coding_tiers":
@@ -110,7 +110,7 @@ def category_payload():
                       "capable": catalog.assumptions()["coding_tiers"]["capable"]["coding_index"]}
             legend = _coding_legend()
         else:
-            floors = category["floors"]
+            floors = shared_floors
             legend = f"{category['label'].lower()} score \u2265 {_floors_text(floors)}"
         out.append({
             "id": category["id"],
@@ -124,8 +124,8 @@ def category_payload():
         "id": generic["id"],
         "label": generic["label"],
         "description": generic.get("description", ""),
-        "floors": generic["floors"],
-        "legend": (f"generic score \u2265 {_floors_text(generic['floors'])} "
+        "floors": shared_floors,
+        "legend": (f"generic score \u2265 {_floors_text(shared_floors)} "
                    "(the mean of the model's category scores)"),
     }
 

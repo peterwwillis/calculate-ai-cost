@@ -85,8 +85,10 @@ class CatalogTests(unittest.TestCase):
             for benchmark_id in (model.get("benchmark") or {}).get("scores") or {}:
                 self.assertIn(benchmark_id, cats["benchmarks"], model["name"])
 
-    def test_category_score_is_the_mean_of_its_benchmarks(self):
+    def test_category_score_is_the_mean_of_standardised_benchmarks(self):
         cats = catalog.benchmark_categories()
+        stats = catalog.benchmark_statistics()
+        scale = cats["scale"]
         by_benchmark = {bid: meta["category"]
                         for bid, meta in cats["benchmarks"].items()}
         for model in catalog.models():
@@ -95,15 +97,43 @@ class CatalogTests(unittest.TestCase):
             for category in cats["categories"]:
                 if category["id"] == "coding":
                     continue
-                values = [v for bid, v in raw.items()
-                          if by_benchmark.get(bid) == category["id"]]
-                if not values:
+                zs = []
+                for bid, value in raw.items():
+                    if by_benchmark.get(bid) != category["id"] or value is None:
+                        continue
+                    mean, sd = stats[bid]
+                    if sd:
+                        zs.append((value - mean) / sd)
+                if not zs:
                     self.assertIsNone(scores[category["id"]], model["name"])
                 else:
-                    self.assertAlmostEqual(
-                        scores[category["id"]],
-                        round(sum(values) / len(values), 1), places=1,
-                        msg=model["name"])
+                    weight = (len(zs) / (len(zs) + scale["evidence"])) ** 0.5
+                    expected = scale["mean"] + scale["step"] * \
+                        (sum(zs) / len(zs)) * weight
+                    expected = round(max(0.0, min(100.0, expected)), 1)
+                    self.assertAlmostEqual(scores[category["id"]], expected,
+                                           places=1, msg=model["name"])
+
+    def test_one_easy_benchmark_does_not_lead_a_category(self):
+        """Regression: with a plain mean of raw scores, a model scored on
+        GPQA Diamond only (the easy, high-scoring test) outranked models
+        scored on GPQA Diamond and SimpleQA Verified both."""
+        cats = catalog.benchmark_categories()
+        for category_id in ("reasoning", "math", "knowledge", "agentic"):
+            benchmarks = {bid for bid, meta in cats["benchmarks"].items()
+                          if meta["category"] == category_id}
+            scored = [(catalog.category_scores(m)[category_id], m)
+                      for m in catalog.models()]
+            scored = [pair for pair in scored if pair[0] is not None]
+            if not scored:
+                continue
+            self.assertTrue(benchmarks, category_id)
+            _score, top = max(scored, key=lambda pair: pair[0])
+            have = {bid for bid in (top.get("benchmark") or {}).get("scores") or {}
+                    if bid in benchmarks}
+            self.assertGreaterEqual(len(have), 2,
+                                    f"{category_id} leader {top['name']} has "
+                                    f"only {sorted(have)}")
 
     def test_coding_category_keeps_the_coding_index(self):
         for model in catalog.models():
