@@ -49,13 +49,13 @@
     "min_tier": "strong"
   },
   "benchmark_categories": {
-    "_comment": "The benchmark selector in the picker wizard (/wizard). Each benchmark is standardised against the models this repo tracks (mean 0, sd 1, so an easy benchmark and a hard one count equally); a model's category score is the mean of its standardised scores on that category's benchmarks, discounted when only a few benchmarks back it, mapped to 0-100 as scale.mean + scale.step * z. A benchmark the model was not run on is skipped, never counted as zero. Standardising and the discount stop a model scored on one easy benchmark from outranking a model scored across the category. 'coding' keeps the coding index and the three-measure rule from coding_tiers. With no category selected the wizard uses the generic score: the mean of the model's category scores. The shared floors sit near the 15th / 30th / 55th percentile of the tracked models. Scores come from the Epoch AI benchmarking hub, CC BY 4.0, retrieved 2026-12-19; external benchmarks in the hub keep their own licence, so credit the leaderboard too (see docs/research/benchmark-categories.md).",
+    "_comment": "The benchmark selector in the picker wizard (/wizard). Each benchmark is standardised against the models this repo tracks (mean 0, sd 1, so an easy benchmark and a hard one count equally); a model's category score is the mean of its standardised scores on that category's benchmarks, discounted when only a few benchmarks back it, mapped to 0-100 as scale.mean + scale.step * z. A benchmark the model was not run on is skipped, never counted as zero. Standardising and the discount stop a model scored on one easy benchmark from outranking a model scored across the category. 'coding' keeps the coding index and the three-measure rule from coding_tiers. With no category selected the wizard uses the generic score: the mean of the model's standardised category scores (the coding index standardised the same way), discounted by how many categories back it. The shared floors sit near the 15th / 30th / 55th percentile of the tracked models. Scores come from the Epoch AI benchmarking hub, CC BY 4.0, retrieved 2026-12-19; external benchmarks in the hub keep their own licence, so credit the leaderboard too (see docs/research/benchmark-categories.md).",
     "source": "Epoch AI, 'Capabilities & benchmarking'. Published online at epoch.ai. Retrieved from https://epoch.ai/benchmarks (CC BY 4.0)",
     "retrieved": "2026-12-19",
     "generic": {
       "id": "overall",
       "label": "Generic",
-      "description": "mean of the model's category scores"
+      "description": "mean of the model's standardised category scores"
     },
     "categories": [
       {

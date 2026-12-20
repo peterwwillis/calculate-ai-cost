@@ -169,7 +169,9 @@ def benchmark_statistics():
     """benchmark id -> (mean, sd) over the tracked models scored on it.
 
     Every benchmark is standardised against this population so a hard
-    benchmark and an easy one count the same in a category score.
+    benchmark and an easy one count the same in a category score. The
+    synthetic key 'coding_index' holds the same statistics for the coding
+    index, so the generic score can compare coding on that scale too.
     """
     if "_benchmark_stats" not in _cache:
         values = {}
@@ -178,6 +180,9 @@ def benchmark_statistics():
             for benchmark_id, value in scores.items():
                 if value is not None:
                     values.setdefault(benchmark_id, []).append(value)
+            index = (model.get("benchmark") or {}).get("coding_index")
+            if index is not None:
+                values.setdefault("coding_index", []).append(index)
         stats = {}
         for benchmark_id, xs in values.items():
             mean = sum(xs) / len(xs)
@@ -188,15 +193,18 @@ def benchmark_statistics():
     return _cache["_benchmark_stats"]
 
 
-def category_score_from_z(z, count):
-    """Map a mean standard score onto the 0-100 category scale.
+def category_score_from_z(z, count=None):
+    """Map a standard score onto the 0-100 category scale.
 
-    A score built on one benchmark is discounted (factor sqrt(n / (n +
-    evidence))), so a model measured once cannot lead a category on one easy
-    benchmark.
+    A mean standard score z built on `count` benchmarks is discounted by
+    sqrt(count / (count + evidence)), so a model measured once cannot lead a
+    category on one easy benchmark. Callers that already discounted pass no
+    count.
     """
     scale = benchmark_categories()["scale"]
-    weight = (count / (count + scale["evidence"])) ** 0.5 if count else 0.0
+    weight = 1.0
+    if count:
+        weight = (count / (count + scale["evidence"])) ** 0.5
     value = scale["mean"] + scale["step"] * z * weight
     return round(max(0.0, min(100.0, value)), 1)
 
@@ -229,18 +237,42 @@ def category_scores(model_entry):
             buckets.setdefault(category, []).append((value - mean) / sd)
 
     scores = {}
+    z_scores = {}
     for category in cats["categories"]:
         if category.get("rule") == "coding_tiers":
-            scores[category["id"]] = benchmark.get("coding_index")
+            index = benchmark.get("coding_index")
+            scores[category["id"]] = index
+            mean, sd = stats.get("coding_index", (0.0, 0.0))
+            if index is not None and sd:
+                z_scores[category["id"]] = (index - mean) / sd
             continue
         zs = buckets.get(category["id"], [])
-        scores[category["id"]] = (category_score_from_z(sum(zs) / len(zs),
-                                                         len(zs))
-                                   if zs else None)
-    present = [value for value in scores.values() if value is not None]
-    scores[cats["generic"]["id"]] = (round(sum(present) / len(present), 1)
-                                      if present else None)
+        if zs:
+            weight = (len(zs) / (len(zs) + scale_evidence())) ** 0.5
+            z_eff = sum(zs) / len(zs) * weight
+            z_scores[category["id"]] = z_eff
+            scores[category["id"]] = category_score_from_z(z_eff)
+        else:
+            scores[category["id"]] = None
+
+    # The generic score is the mean of the model's standardised category
+    # scores, discounted by how many categories back it: without the discount
+    # a model with only a coding score (DeepSeek V4.1 Flash 1214) outranked
+    # models measured in all five categories.
+    generic = cats["generic"]["id"]
+    if z_scores:
+        count = len(z_scores)
+        weight = (count / (count + scale_evidence())) ** 0.5
+        generic_z = sum(z_scores.values()) / count * weight
+        scores[generic] = category_score_from_z(generic_z)
+    else:
+        scores[generic] = None
     return scores
+
+
+def scale_evidence():
+    """The evidence-discount constant from data/assumptions.json."""
+    return benchmark_categories()["scale"]["evidence"]
 
 
 def plans():

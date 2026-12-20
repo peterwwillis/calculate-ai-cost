@@ -141,20 +141,49 @@ class CatalogTests(unittest.TestCase):
             self.assertEqual(catalog.category_scores(model)["coding"], index,
                              model["name"])
 
-    def test_generic_score_is_the_mean_of_the_categories(self):
-        generic = catalog.benchmark_categories()["generic"]["id"]
-        category_ids = [c["id"] for c in
-                        catalog.benchmark_categories()["categories"]]
+    def test_generic_score_is_the_discounted_mean_of_standardised_categories(self):
+        cats = catalog.benchmark_categories()
+        generic = cats["generic"]["id"]
+        category_ids = [c["id"] for c in cats["categories"]]
+        scale = cats["scale"]
+        mean, sd = catalog.benchmark_statistics()["coding_index"]
         for model in catalog.models():
             scores = catalog.category_scores(model)
-            present = [scores[cid] for cid in category_ids
-                       if scores[cid] is not None]
-            if not present:
+            zs = {}
+            for cid in category_ids:
+                value = scores[cid]
+                if value is None:
+                    continue
+                if cid == "coding":
+                    zs[cid] = (value - mean) / sd
+                else:
+                    zs[cid] = (value - scale["mean"]) / scale["step"]
+            if not zs:
                 self.assertIsNone(scores[generic], model["name"])
-            else:
-                self.assertAlmostEqual(scores[generic],
-                                       round(sum(present) / len(present), 1),
-                                       places=1, msg=model["name"])
+                continue
+            weight = (len(zs) / (len(zs) + scale["evidence"])) ** 0.5
+            expected = scale["mean"] + scale["step"] * \
+                (sum(zs.values()) / len(zs)) * weight
+            expected = round(max(0.0, min(100.0, expected)), 1)
+            # z is rebuilt from the rounded category score, so allow the
+            # rounding step of one category score to carry through
+            self.assertAlmostEqual(scores[generic], expected, delta=0.15,
+                                   msg=model["name"])
+
+    def test_a_single_category_model_does_not_lead_the_generic_ranking(self):
+        """Regression: OpenCode Go listed before ChatGPT under Generic +
+        strongest model because DeepSeek V4.1 Flash 1214 (coding score only)
+        was the plain mean of its one category."""
+        scored = [(catalog.category_scores(m)["overall"], m)
+                  for m in catalog.models()]
+        scored = [pair for pair in scored if pair[0] is not None]
+        scored.sort(key=lambda pair: -pair[0])
+        leader = scored[0][1]
+        categories = [c["id"] for c in catalog.benchmark_categories()["categories"]]
+        have = [c for c in categories
+                if catalog.category_scores(leader)[c] is not None]
+        self.assertGreaterEqual(len(have), 3,
+                                f"generic leader {leader['name']} has only {have}")
 
 
 if __name__ == "__main__":

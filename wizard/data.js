@@ -1071,7 +1071,7 @@ window.WIZARD_DATA = {
  "generic": {
   "id": "overall",
   "label": "Generic",
-  "description": "mean of the model's category scores",
+  "description": "mean of the model's standardised category scores",
   "floors": {
    "frontier": 62,
    "strong": 53,
@@ -1216,7 +1216,7 @@ window.WIZARD_DATA = {
     "math": 66.0,
     "knowledge": 68.0,
     "agentic": 69.8,
-    "overall": 71.7
+    "overall": 68.4
    },
    "tiers": {
     "coding": "frontier",
@@ -1242,7 +1242,7 @@ window.WIZARD_DATA = {
     "math": 64.8,
     "knowledge": 59.2,
     "agentic": 59.1,
-    "overall": 66.5
+    "overall": 63.6
    },
    "tiers": {
     "coding": "frontier",
@@ -1268,7 +1268,7 @@ window.WIZARD_DATA = {
     "math": 62.8,
     "knowledge": 52.6,
     "agentic": 53.4,
-    "overall": 62.2
+    "overall": 59.7
    },
    "tiers": {
     "coding": "frontier",
@@ -1276,7 +1276,7 @@ window.WIZARD_DATA = {
     "math": "frontier",
     "knowledge": "capable",
     "agentic": "strong",
-    "overall": "frontier"
+    "overall": "strong"
    },
    "plans": 5
   },
@@ -1294,7 +1294,7 @@ window.WIZARD_DATA = {
     "math": 65.4,
     "knowledge": 62.5,
     "agentic": 61.9,
-    "overall": 67.3
+    "overall": 64.3
    },
    "tiers": {
     "coding": "frontier",
@@ -1320,7 +1320,7 @@ window.WIZARD_DATA = {
     "math": 65.7,
     "knowledge": 61.8,
     "agentic": 53.1,
-    "overall": 64.3
+    "overall": 61.5
    },
    "tiers": {
     "coding": "frontier",
@@ -1328,7 +1328,7 @@ window.WIZARD_DATA = {
     "math": "frontier",
     "knowledge": "strong",
     "agentic": "strong",
-    "overall": "frontier"
+    "overall": "strong"
    },
    "plans": 4
   },
@@ -1346,7 +1346,7 @@ window.WIZARD_DATA = {
     "math": 61.9,
     "knowledge": 62.9,
     "agentic": 65.3,
-    "overall": 65.8
+    "overall": 62.9
    },
    "tiers": {
     "coding": "frontier",
@@ -1372,7 +1372,7 @@ window.WIZARD_DATA = {
     "math": 63.1,
     "knowledge": null,
     "agentic": 49.6,
-    "overall": 60.6
+    "overall": 57.6
    },
    "tiers": {
     "coding": "frontier",
@@ -1398,7 +1398,7 @@ window.WIZARD_DATA = {
     "math": 47.0,
     "knowledge": 48.8,
     "agentic": 50.1,
-    "overall": 52.4
+    "overall": 50.6
    },
    "tiers": {
     "coding": "frontier",
@@ -1424,7 +1424,7 @@ window.WIZARD_DATA = {
     "math": 37.1,
     "knowledge": 50.3,
     "agentic": null,
-    "overall": 45.8
+    "overall": 44.1
    },
    "tiers": {
     "coding": "frontier",
@@ -1476,7 +1476,7 @@ window.WIZARD_DATA = {
     "math": 43.7,
     "knowledge": 37.4,
     "agentic": 41.0,
-    "overall": 47.7
+    "overall": 46.3
    },
    "tiers": {
     "coding": "strong",
@@ -1502,7 +1502,7 @@ window.WIZARD_DATA = {
     "math": 62.1,
     "knowledge": 55.7,
     "agentic": 54.5,
-    "overall": 61.1
+    "overall": 58.6
    },
    "tiers": {
     "coding": "strong",
@@ -1528,7 +1528,7 @@ window.WIZARD_DATA = {
     "math": null,
     "knowledge": null,
     "agentic": null,
-    "overall": 71.0
+    "overall": 58.7
    },
    "tiers": {
     "coding": "strong",
@@ -1536,7 +1536,7 @@ window.WIZARD_DATA = {
     "math": "unranked",
     "knowledge": "unranked",
     "agentic": "unranked",
-    "overall": "frontier"
+    "overall": "strong"
    },
    "plans": 1
   },
@@ -1554,7 +1554,7 @@ window.WIZARD_DATA = {
     "math": 62.2,
     "knowledge": 56.9,
     "agentic": 45.2,
-    "overall": 58.3
+    "overall": 56.0
    },
    "tiers": {
     "coding": "strong",
@@ -1580,7 +1580,7 @@ window.WIZARD_DATA = {
     "math": null,
     "knowledge": null,
     "agentic": null,
-    "overall": 67.0
+    "overall": 55.8
    },
    "tiers": {
     "coding": "strong",
@@ -1588,7 +1588,7 @@ window.WIZARD_DATA = {
     "math": "unranked",
     "knowledge": "unranked",
     "agentic": "unranked",
-    "overall": "frontier"
+    "overall": "strong"
    },
    "plans": 5
   },
@@ -1606,7 +1606,7 @@ window.WIZARD_DATA = {
     "math": 53.9,
     "knowledge": 56.2,
     "agentic": 48.0,
-    "overall": 56.7
+    "overall": 54.5
    },
    "tiers": {
     "coding": "strong",
@@ -1632,7 +1632,7 @@ window.WIZARD_DATA = {
     "math": 53.8,
     "knowledge": 54.5,
     "agentic": 57.4,
-    "overall": 55.7
+    "overall": 53.5
    },
    "tiers": {
     "coding": "strong",
@@ -1658,7 +1658,7 @@ window.WIZARD_DATA = {
     "math": 47.9,
     "knowledge": 51.5,
     "agentic": null,
-    "overall": 52.9
+    "overall": 50.6
    },
    "tiers": {
     "coding": "strong",
@@ -1684,7 +1684,7 @@ window.WIZARD_DATA = {
     "math": 55.3,
     "knowledge": 42.4,
     "agentic": 44.6,
-    "overall": 51.5
+    "overall": 49.7
    },
    "tiers": {
     "coding": "strong",
@@ -1710,7 +1710,7 @@ window.WIZARD_DATA = {
     "math": 38.8,
     "knowledge": 46.0,
     "agentic": 39.5,
-    "overall": 45.4
+    "overall": 44.2
    },
    "tiers": {
     "coding": "strong",
@@ -1736,7 +1736,7 @@ window.WIZARD_DATA = {
     "math": 41.8,
     "knowledge": 46.6,
     "agentic": 24.3,
-    "overall": 43.9
+    "overall": 42.8
    },
    "tiers": {
     "coding": "strong",
@@ -1762,7 +1762,7 @@ window.WIZARD_DATA = {
     "math": 53.5,
     "knowledge": 52.9,
     "agentic": 42.4,
-    "overall": 51.4
+    "overall": 49.6
    },
    "tiers": {
     "coding": "strong",
@@ -1788,7 +1788,7 @@ window.WIZARD_DATA = {
     "math": 40.8,
     "knowledge": 52.7,
     "agentic": 47.5,
-    "overall": 47.0
+    "overall": 45.5
    },
    "tiers": {
     "coding": "strong",
@@ -1796,7 +1796,7 @@ window.WIZARD_DATA = {
     "math": "budget",
     "knowledge": "capable",
     "agentic": "capable",
-    "overall": "capable"
+    "overall": "budget"
    },
    "plans": 14
   },
@@ -1814,7 +1814,7 @@ window.WIZARD_DATA = {
     "math": 55.1,
     "knowledge": 49.0,
     "agentic": 37.6,
-    "overall": 47.3
+    "overall": 45.7
    },
    "tiers": {
     "coding": "strong",
@@ -1822,7 +1822,7 @@ window.WIZARD_DATA = {
     "math": "strong",
     "knowledge": "capable",
     "agentic": "budget",
-    "overall": "capable"
+    "overall": "budget"
    },
    "plans": 1
   },
@@ -1840,7 +1840,7 @@ window.WIZARD_DATA = {
     "math": null,
     "knowledge": null,
     "agentic": null,
-    "overall": 42.6
+    "overall": 39.8
    },
    "tiers": {
     "coding": "strong",
@@ -1866,7 +1866,7 @@ window.WIZARD_DATA = {
     "math": null,
     "knowledge": null,
     "agentic": null,
-    "overall": 41.3
+    "overall": 36.5
    },
    "tiers": {
     "coding": "strong",
@@ -1892,7 +1892,7 @@ window.WIZARD_DATA = {
     "math": 52.3,
     "knowledge": 51.1,
     "agentic": 43.2,
-    "overall": 52.6
+    "overall": 50.7
    },
    "tiers": {
     "coding": "capable",
@@ -1918,7 +1918,7 @@ window.WIZARD_DATA = {
     "math": 48.9,
     "knowledge": 47.2,
     "agentic": 53.7,
-    "overall": 52.1
+    "overall": 50.3
    },
    "tiers": {
     "coding": "capable",
@@ -1944,7 +1944,7 @@ window.WIZARD_DATA = {
     "math": 57.3,
     "knowledge": 55.8,
     "agentic": null,
-    "overall": 56.3
+    "overall": 53.6
    },
    "tiers": {
     "coding": "capable",
@@ -1970,7 +1970,7 @@ window.WIZARD_DATA = {
     "math": 43.1,
     "knowledge": 46.9,
     "agentic": 42.4,
-    "overall": 47.0
+    "overall": 45.6
    },
    "tiers": {
     "coding": "capable",
@@ -1978,7 +1978,7 @@ window.WIZARD_DATA = {
     "math": "budget",
     "knowledge": "capable",
     "agentic": "budget",
-    "overall": "capable"
+    "overall": "budget"
    },
    "plans": 7
   },
@@ -1996,7 +1996,7 @@ window.WIZARD_DATA = {
     "math": 50.5,
     "knowledge": 50.2,
     "agentic": 50.5,
-    "overall": 53.0
+    "overall": 51.0
    },
    "tiers": {
     "coding": "capable",
@@ -2004,7 +2004,7 @@ window.WIZARD_DATA = {
     "math": "capable",
     "knowledge": "capable",
     "agentic": "capable",
-    "overall": "strong"
+    "overall": "capable"
    },
    "plans": 8
   },
@@ -2022,7 +2022,7 @@ window.WIZARD_DATA = {
     "math": 40.0,
     "knowledge": 48.8,
     "agentic": null,
-    "overall": 46.5
+    "overall": 44.8
    },
    "tiers": {
     "coding": "capable",
@@ -2030,7 +2030,7 @@ window.WIZARD_DATA = {
     "math": "budget",
     "knowledge": "capable",
     "agentic": "unranked",
-    "overall": "capable"
+    "overall": "budget"
    },
    "plans": 1
   },
@@ -2048,7 +2048,7 @@ window.WIZARD_DATA = {
     "math": 38.7,
     "knowledge": 51.1,
     "agentic": null,
-    "overall": 48.0
+    "overall": 46.1
    },
    "tiers": {
     "coding": "capable",
@@ -2074,7 +2074,7 @@ window.WIZARD_DATA = {
     "math": 41.4,
     "knowledge": 54.6,
     "agentic": 48.2,
-    "overall": 50.5
+    "overall": 48.7
    },
    "tiers": {
     "coding": "capable",
@@ -2100,7 +2100,7 @@ window.WIZARD_DATA = {
     "math": 41.3,
     "knowledge": 46.0,
     "agentic": 37.3,
-    "overall": 44.0
+    "overall": 42.8
    },
    "tiers": {
     "coding": "capable",
@@ -2126,7 +2126,7 @@ window.WIZARD_DATA = {
     "math": 46.6,
     "knowledge": 51.0,
     "agentic": null,
-    "overall": 46.6
+    "overall": 44.9
    },
    "tiers": {
     "coding": "capable",
@@ -2134,7 +2134,7 @@ window.WIZARD_DATA = {
     "math": "capable",
     "knowledge": "capable",
     "agentic": "unranked",
-    "overall": "capable"
+    "overall": "budget"
    },
    "plans": 1
   },
@@ -2152,7 +2152,7 @@ window.WIZARD_DATA = {
     "math": null,
     "knowledge": 40.7,
     "agentic": null,
-    "overall": 42.6
+    "overall": 40.9
    },
    "tiers": {
     "coding": "capable",
@@ -2178,7 +2178,7 @@ window.WIZARD_DATA = {
     "math": 34.7,
     "knowledge": null,
     "agentic": null,
-    "overall": 39.4
+    "overall": 38.1
    },
    "tiers": {
     "coding": "capable",
@@ -2204,7 +2204,7 @@ window.WIZARD_DATA = {
     "math": null,
     "knowledge": null,
     "agentic": null,
-    "overall": 51.1
+    "overall": 43.9
    },
    "tiers": {
     "coding": "capable",
@@ -2212,7 +2212,7 @@ window.WIZARD_DATA = {
     "math": "unranked",
     "knowledge": "unranked",
     "agentic": "unranked",
-    "overall": "capable"
+    "overall": "budget"
    },
    "plans": 3
   },
@@ -2230,7 +2230,7 @@ window.WIZARD_DATA = {
     "math": 56.3,
     "knowledge": null,
     "agentic": 48.6,
-    "overall": 52.0
+    "overall": 48.9
    },
    "tiers": {
     "coding": "capable",
@@ -2256,7 +2256,7 @@ window.WIZARD_DATA = {
     "math": 48.0,
     "knowledge": 49.0,
     "agentic": 38.5,
-    "overall": 47.6
+    "overall": 46.1
    },
    "tiers": {
     "coding": "capable",
@@ -2282,7 +2282,7 @@ window.WIZARD_DATA = {
     "math": 39.5,
     "knowledge": 53.2,
     "agentic": 37.3,
-    "overall": 39.1
+    "overall": 38.0
    },
    "tiers": {
     "coding": "capable",
@@ -2308,7 +2308,7 @@ window.WIZARD_DATA = {
     "math": 47.1,
     "knowledge": null,
     "agentic": null,
-    "overall": 48.4
+    "overall": 44.7
    },
    "tiers": {
     "coding": "budget",
@@ -2316,7 +2316,7 @@ window.WIZARD_DATA = {
     "math": "capable",
     "knowledge": "unranked",
     "agentic": "unranked",
-    "overall": "capable"
+    "overall": "budget"
    },
    "plans": 4
   },
@@ -2334,7 +2334,7 @@ window.WIZARD_DATA = {
     "math": 54.5,
     "knowledge": 48.7,
     "agentic": 40.2,
-    "overall": 47.7
+    "overall": 46.1
    },
    "tiers": {
     "coding": "budget",
@@ -2360,7 +2360,7 @@ window.WIZARD_DATA = {
     "math": null,
     "knowledge": null,
     "agentic": null,
-    "overall": 47.7
+    "overall": 41.3
    },
    "tiers": {
     "coding": "budget",
@@ -2368,7 +2368,7 @@ window.WIZARD_DATA = {
     "math": "unranked",
     "knowledge": "unranked",
     "agentic": "unranked",
-    "overall": "capable"
+    "overall": "budget"
    },
    "plans": 6
   },
@@ -2386,7 +2386,7 @@ window.WIZARD_DATA = {
     "math": 54.0,
     "knowledge": null,
     "agentic": null,
-    "overall": 50.3
+    "overall": 46.1
    },
    "tiers": {
     "coding": "budget",
@@ -2412,7 +2412,7 @@ window.WIZARD_DATA = {
     "math": null,
     "knowledge": null,
     "agentic": null,
-    "overall": 45.0
+    "overall": 39.3
    },
    "tiers": {
     "coding": "budget",
@@ -2438,7 +2438,7 @@ window.WIZARD_DATA = {
     "math": 38.4,
     "knowledge": 43.2,
     "agentic": null,
-    "overall": 37.6
+    "overall": 36.5
    },
    "tiers": {
     "coding": "budget",
@@ -2464,7 +2464,7 @@ window.WIZARD_DATA = {
     "math": 43.6,
     "knowledge": 42.5,
     "agentic": null,
-    "overall": 38.3
+    "overall": 36.9
    },
    "tiers": {
     "coding": "budget",
@@ -2490,7 +2490,7 @@ window.WIZARD_DATA = {
     "math": 21.6,
     "knowledge": 20.6,
     "agentic": null,
-    "overall": 21.1
+    "overall": 26.4
    },
    "tiers": {
     "coding": "budget",
@@ -2516,7 +2516,7 @@ window.WIZARD_DATA = {
     "math": 50.7,
     "knowledge": 42.5,
     "agentic": 14.9,
-    "overall": 34.0
+    "overall": 35.7
    },
    "tiers": {
     "coding": "budget",
@@ -2594,7 +2594,7 @@ window.WIZARD_DATA = {
     "math": 33.3,
     "knowledge": 21.2,
     "agentic": null,
-    "overall": 27.3
+    "overall": 30.3
    },
    "tiers": {
     "coding": "unranked",
@@ -2620,7 +2620,7 @@ window.WIZARD_DATA = {
     "math": 11.9,
     "knowledge": 19.9,
     "agentic": null,
-    "overall": 18.2
+    "overall": 22.5
    },
    "tiers": {
     "coding": "unranked",
@@ -2646,7 +2646,7 @@ window.WIZARD_DATA = {
     "math": 11.0,
     "knowledge": 7.7,
     "agentic": null,
-    "overall": 10.9
+    "overall": 16.2
    },
    "tiers": {
     "coding": "unranked",
@@ -2698,7 +2698,7 @@ window.WIZARD_DATA = {
     "math": null,
     "knowledge": null,
     "agentic": null,
-    "overall": 31.3
+    "overall": 36.8
    },
    "tiers": {
     "coding": "unranked",
@@ -2724,7 +2724,7 @@ window.WIZARD_DATA = {
     "math": 47.5,
     "knowledge": 56.0,
     "agentic": 40.2,
-    "overall": 49.0
+    "overall": 49.1
    },
    "tiers": {
     "coding": "unranked",
@@ -2750,7 +2750,7 @@ window.WIZARD_DATA = {
     "math": 51.9,
     "knowledge": null,
     "agentic": 41.0,
-    "overall": 49.1
+    "overall": 49.2
    },
    "tiers": {
     "coding": "unranked",
@@ -2776,7 +2776,7 @@ window.WIZARD_DATA = {
     "math": null,
     "knowledge": null,
     "agentic": null,
-    "overall": 41.8
+    "overall": 44.2
    },
    "tiers": {
     "coding": "unranked",
@@ -2802,7 +2802,7 @@ window.WIZARD_DATA = {
     "math": 29.7,
     "knowledge": 44.7,
     "agentic": null,
-    "overall": 35.8
+    "overall": 37.7
    },
    "tiers": {
     "coding": "unranked",
@@ -2828,7 +2828,7 @@ window.WIZARD_DATA = {
     "math": 49.7,
     "knowledge": 41.0,
     "agentic": null,
-    "overall": 42.9
+    "overall": 43.8
    },
    "tiers": {
     "coding": "unranked",
@@ -2973,7 +2973,7 @@ window.WIZARD_DATA = {
       "math": 40.0,
       "knowledge": 48.8,
       "agentic": null,
-      "overall": 46.5
+      "overall": 44.8
      },
      "tiers": {
       "coding": "capable",
@@ -2981,7 +2981,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "unranked",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -3004,7 +3004,7 @@ window.WIZARD_DATA = {
       "math": 38.7,
       "knowledge": 51.1,
       "agentic": null,
-      "overall": 48.0
+      "overall": 46.1
      },
      "tiers": {
       "coding": "capable",
@@ -3035,7 +3035,7 @@ window.WIZARD_DATA = {
       "math": 46.6,
       "knowledge": 51.0,
       "agentic": null,
-      "overall": 46.6
+      "overall": 44.9
      },
      "tiers": {
       "coding": "capable",
@@ -3043,7 +3043,7 @@ window.WIZARD_DATA = {
       "math": "capable",
       "knowledge": "capable",
       "agentic": "unranked",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "B",
@@ -3066,7 +3066,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": 40.7,
       "agentic": null,
-      "overall": 42.6
+      "overall": 40.9
      },
      "tiers": {
       "coding": "capable",
@@ -3097,7 +3097,7 @@ window.WIZARD_DATA = {
       "math": 34.7,
       "knowledge": null,
       "agentic": null,
-      "overall": 39.4
+      "overall": 38.1
      },
      "tiers": {
       "coding": "capable",
@@ -3128,7 +3128,7 @@ window.WIZARD_DATA = {
       "math": 49.7,
       "knowledge": 41.0,
       "agentic": null,
-      "overall": 42.9
+      "overall": 43.8
      },
      "tiers": {
       "coding": "unranked",
@@ -3195,7 +3195,7 @@ window.WIZARD_DATA = {
       "math": 11.9,
       "knowledge": 19.9,
       "agentic": null,
-      "overall": 18.2
+      "overall": 22.5
      },
      "tiers": {
       "coding": "unranked",
@@ -3226,7 +3226,7 @@ window.WIZARD_DATA = {
       "math": 11.0,
       "knowledge": 7.7,
       "agentic": null,
-      "overall": 10.9
+      "overall": 16.2
      },
      "tiers": {
       "coding": "unranked",
@@ -3290,7 +3290,7 @@ window.WIZARD_DATA = {
       "math": 11.9,
       "knowledge": 19.9,
       "agentic": null,
-      "overall": 18.2
+      "overall": 22.5
      },
      "tiers": {
       "coding": "unranked",
@@ -3321,7 +3321,7 @@ window.WIZARD_DATA = {
       "math": 11.0,
       "knowledge": 7.7,
       "agentic": null,
-      "overall": 10.9
+      "overall": 16.2
      },
      "tiers": {
       "coding": "unranked",
@@ -3385,7 +3385,7 @@ window.WIZARD_DATA = {
       "math": 11.9,
       "knowledge": 19.9,
       "agentic": null,
-      "overall": 18.2
+      "overall": 22.5
      },
      "tiers": {
       "coding": "unranked",
@@ -3416,7 +3416,7 @@ window.WIZARD_DATA = {
       "math": 11.0,
       "knowledge": 7.7,
       "agentic": null,
-      "overall": 10.9
+      "overall": 16.2
      },
      "tiers": {
       "coding": "unranked",
@@ -3480,7 +3480,7 @@ window.WIZARD_DATA = {
       "math": 11.9,
       "knowledge": 19.9,
       "agentic": null,
-      "overall": 18.2
+      "overall": 22.5
      },
      "tiers": {
       "coding": "unranked",
@@ -3511,7 +3511,7 @@ window.WIZARD_DATA = {
       "math": 11.0,
       "knowledge": 7.7,
       "agentic": null,
-      "overall": 10.9
+      "overall": 16.2
      },
      "tiers": {
       "coding": "unranked",
@@ -3575,7 +3575,7 @@ window.WIZARD_DATA = {
       "math": 11.9,
       "knowledge": 19.9,
       "agentic": null,
-      "overall": 18.2
+      "overall": 22.5
      },
      "tiers": {
       "coding": "unranked",
@@ -3606,7 +3606,7 @@ window.WIZARD_DATA = {
       "math": 11.0,
       "knowledge": 7.7,
       "agentic": null,
-      "overall": 10.9
+      "overall": 16.2
      },
      "tiers": {
       "coding": "unranked",
@@ -3730,7 +3730,7 @@ window.WIZARD_DATA = {
       "math": 37.1,
       "knowledge": 50.3,
       "agentic": null,
-      "overall": 45.8
+      "overall": 44.1
      },
      "tiers": {
       "coding": "frontier",
@@ -3761,7 +3761,7 @@ window.WIZARD_DATA = {
       "math": 38.8,
       "knowledge": 46.0,
       "agentic": 39.5,
-      "overall": 45.4
+      "overall": 44.2
      },
      "tiers": {
       "coding": "strong",
@@ -3792,7 +3792,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 42.6
+      "overall": 39.8
      },
      "tiers": {
       "coding": "strong",
@@ -3823,7 +3823,7 @@ window.WIZARD_DATA = {
       "math": 43.1,
       "knowledge": 46.9,
       "agentic": 42.4,
-      "overall": 47.0
+      "overall": 45.6
      },
      "tiers": {
       "coding": "capable",
@@ -3831,7 +3831,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "budget",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -3854,7 +3854,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": 40.7,
       "agentic": null,
-      "overall": 42.6
+      "overall": 40.9
      },
      "tiers": {
       "coding": "capable",
@@ -3952,7 +3952,7 @@ window.WIZARD_DATA = {
       "math": 37.1,
       "knowledge": 50.3,
       "agentic": null,
-      "overall": 45.8
+      "overall": 44.1
      },
      "tiers": {
       "coding": "frontier",
@@ -3983,7 +3983,7 @@ window.WIZARD_DATA = {
       "math": 38.8,
       "knowledge": 46.0,
       "agentic": 39.5,
-      "overall": 45.4
+      "overall": 44.2
      },
      "tiers": {
       "coding": "strong",
@@ -4014,7 +4014,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 42.6
+      "overall": 39.8
      },
      "tiers": {
       "coding": "strong",
@@ -4045,7 +4045,7 @@ window.WIZARD_DATA = {
       "math": 43.1,
       "knowledge": 46.9,
       "agentic": 42.4,
-      "overall": 47.0
+      "overall": 45.6
      },
      "tiers": {
       "coding": "capable",
@@ -4053,7 +4053,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "budget",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -4076,7 +4076,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": 40.7,
       "agentic": null,
-      "overall": 42.6
+      "overall": 40.9
      },
      "tiers": {
       "coding": "capable",
@@ -4174,7 +4174,7 @@ window.WIZARD_DATA = {
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 60.6
+      "overall": 57.6
      },
      "tiers": {
       "coding": "frontier",
@@ -4205,7 +4205,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -4236,7 +4236,7 @@ window.WIZARD_DATA = {
       "math": 37.1,
       "knowledge": 50.3,
       "agentic": null,
-      "overall": 45.8
+      "overall": 44.1
      },
      "tiers": {
       "coding": "frontier",
@@ -4267,7 +4267,7 @@ window.WIZARD_DATA = {
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.7
+      "overall": 46.3
      },
      "tiers": {
       "coding": "strong",
@@ -4298,7 +4298,7 @@ window.WIZARD_DATA = {
       "math": 47.9,
       "knowledge": 51.5,
       "agentic": null,
-      "overall": 52.9
+      "overall": 50.6
      },
      "tiers": {
       "coding": "strong",
@@ -4329,7 +4329,7 @@ window.WIZARD_DATA = {
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.4
+      "overall": 49.6
      },
      "tiers": {
       "coding": "strong",
@@ -4360,7 +4360,7 @@ window.WIZARD_DATA = {
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.0
+      "overall": 45.5
      },
      "tiers": {
       "coding": "strong",
@@ -4368,7 +4368,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": true,
      "evidence": "A",
@@ -4391,7 +4391,7 @@ window.WIZARD_DATA = {
       "math": 48.9,
       "knowledge": 47.2,
       "agentic": 53.7,
-      "overall": 52.1
+      "overall": 50.3
      },
      "tiers": {
       "coding": "capable",
@@ -4422,7 +4422,7 @@ window.WIZARD_DATA = {
       "math": 50.5,
       "knowledge": 50.2,
       "agentic": 50.5,
-      "overall": 53.0
+      "overall": 51.0
      },
      "tiers": {
       "coding": "capable",
@@ -4430,7 +4430,7 @@ window.WIZARD_DATA = {
       "math": "capable",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "strong"
+      "overall": "capable"
      },
      "flash": false,
      "evidence": "A",
@@ -4453,7 +4453,7 @@ window.WIZARD_DATA = {
       "math": 39.5,
       "knowledge": 53.2,
       "agentic": 37.3,
-      "overall": 39.1
+      "overall": 38.0
      },
      "tiers": {
       "coding": "capable",
@@ -4484,7 +4484,7 @@ window.WIZARD_DATA = {
       "math": 50.7,
       "knowledge": 42.5,
       "agentic": 14.9,
-      "overall": 34.0
+      "overall": 35.7
      },
      "tiers": {
       "coding": "budget",
@@ -4553,7 +4553,7 @@ window.WIZARD_DATA = {
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 60.6
+      "overall": 57.6
      },
      "tiers": {
       "coding": "frontier",
@@ -4584,7 +4584,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -4615,7 +4615,7 @@ window.WIZARD_DATA = {
       "math": 37.1,
       "knowledge": 50.3,
       "agentic": null,
-      "overall": 45.8
+      "overall": 44.1
      },
      "tiers": {
       "coding": "frontier",
@@ -4646,7 +4646,7 @@ window.WIZARD_DATA = {
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.7
+      "overall": 46.3
      },
      "tiers": {
       "coding": "strong",
@@ -4677,7 +4677,7 @@ window.WIZARD_DATA = {
       "math": 47.9,
       "knowledge": 51.5,
       "agentic": null,
-      "overall": 52.9
+      "overall": 50.6
      },
      "tiers": {
       "coding": "strong",
@@ -4708,7 +4708,7 @@ window.WIZARD_DATA = {
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.4
+      "overall": 49.6
      },
      "tiers": {
       "coding": "strong",
@@ -4739,7 +4739,7 @@ window.WIZARD_DATA = {
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.0
+      "overall": 45.5
      },
      "tiers": {
       "coding": "strong",
@@ -4747,7 +4747,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": true,
      "evidence": "A",
@@ -4770,7 +4770,7 @@ window.WIZARD_DATA = {
       "math": 48.9,
       "knowledge": 47.2,
       "agentic": 53.7,
-      "overall": 52.1
+      "overall": 50.3
      },
      "tiers": {
       "coding": "capable",
@@ -4801,7 +4801,7 @@ window.WIZARD_DATA = {
       "math": 50.5,
       "knowledge": 50.2,
       "agentic": 50.5,
-      "overall": 53.0
+      "overall": 51.0
      },
      "tiers": {
       "coding": "capable",
@@ -4809,7 +4809,7 @@ window.WIZARD_DATA = {
       "math": "capable",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "strong"
+      "overall": "capable"
      },
      "flash": false,
      "evidence": "A",
@@ -4832,7 +4832,7 @@ window.WIZARD_DATA = {
       "math": 39.5,
       "knowledge": 53.2,
       "agentic": 37.3,
-      "overall": 39.1
+      "overall": 38.0
      },
      "tiers": {
       "coding": "capable",
@@ -4863,7 +4863,7 @@ window.WIZARD_DATA = {
       "math": 50.7,
       "knowledge": 42.5,
       "agentic": 14.9,
-      "overall": 34.0
+      "overall": 35.7
      },
      "tiers": {
       "coding": "budget",
@@ -4932,7 +4932,7 @@ window.WIZARD_DATA = {
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 60.6
+      "overall": 57.6
      },
      "tiers": {
       "coding": "frontier",
@@ -4963,7 +4963,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -4994,7 +4994,7 @@ window.WIZARD_DATA = {
       "math": 37.1,
       "knowledge": 50.3,
       "agentic": null,
-      "overall": 45.8
+      "overall": 44.1
      },
      "tiers": {
       "coding": "frontier",
@@ -5025,7 +5025,7 @@ window.WIZARD_DATA = {
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.7
+      "overall": 46.3
      },
      "tiers": {
       "coding": "strong",
@@ -5056,7 +5056,7 @@ window.WIZARD_DATA = {
       "math": 47.9,
       "knowledge": 51.5,
       "agentic": null,
-      "overall": 52.9
+      "overall": 50.6
      },
      "tiers": {
       "coding": "strong",
@@ -5087,7 +5087,7 @@ window.WIZARD_DATA = {
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.4
+      "overall": 49.6
      },
      "tiers": {
       "coding": "strong",
@@ -5118,7 +5118,7 @@ window.WIZARD_DATA = {
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.0
+      "overall": 45.5
      },
      "tiers": {
       "coding": "strong",
@@ -5126,7 +5126,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": true,
      "evidence": "A",
@@ -5149,7 +5149,7 @@ window.WIZARD_DATA = {
       "math": 48.9,
       "knowledge": 47.2,
       "agentic": 53.7,
-      "overall": 52.1
+      "overall": 50.3
      },
      "tiers": {
       "coding": "capable",
@@ -5180,7 +5180,7 @@ window.WIZARD_DATA = {
       "math": 50.5,
       "knowledge": 50.2,
       "agentic": 50.5,
-      "overall": 53.0
+      "overall": 51.0
      },
      "tiers": {
       "coding": "capable",
@@ -5188,7 +5188,7 @@ window.WIZARD_DATA = {
       "math": "capable",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "strong"
+      "overall": "capable"
      },
      "flash": false,
      "evidence": "A",
@@ -5211,7 +5211,7 @@ window.WIZARD_DATA = {
       "math": 39.5,
       "knowledge": 53.2,
       "agentic": 37.3,
-      "overall": 39.1
+      "overall": 38.0
      },
      "tiers": {
       "coding": "capable",
@@ -5242,7 +5242,7 @@ window.WIZARD_DATA = {
       "math": 50.7,
       "knowledge": 42.5,
       "agentic": 14.9,
-      "overall": 34.0
+      "overall": 35.7
      },
      "tiers": {
       "coding": "budget",
@@ -5311,7 +5311,7 @@ window.WIZARD_DATA = {
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 60.6
+      "overall": 57.6
      },
      "tiers": {
       "coding": "frontier",
@@ -5342,7 +5342,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -5373,7 +5373,7 @@ window.WIZARD_DATA = {
       "math": 37.1,
       "knowledge": 50.3,
       "agentic": null,
-      "overall": 45.8
+      "overall": 44.1
      },
      "tiers": {
       "coding": "frontier",
@@ -5404,7 +5404,7 @@ window.WIZARD_DATA = {
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.7
+      "overall": 46.3
      },
      "tiers": {
       "coding": "strong",
@@ -5435,7 +5435,7 @@ window.WIZARD_DATA = {
       "math": 47.9,
       "knowledge": 51.5,
       "agentic": null,
-      "overall": 52.9
+      "overall": 50.6
      },
      "tiers": {
       "coding": "strong",
@@ -5466,7 +5466,7 @@ window.WIZARD_DATA = {
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.4
+      "overall": 49.6
      },
      "tiers": {
       "coding": "strong",
@@ -5497,7 +5497,7 @@ window.WIZARD_DATA = {
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.0
+      "overall": 45.5
      },
      "tiers": {
       "coding": "strong",
@@ -5505,7 +5505,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": true,
      "evidence": "A",
@@ -5528,7 +5528,7 @@ window.WIZARD_DATA = {
       "math": 48.9,
       "knowledge": 47.2,
       "agentic": 53.7,
-      "overall": 52.1
+      "overall": 50.3
      },
      "tiers": {
       "coding": "capable",
@@ -5559,7 +5559,7 @@ window.WIZARD_DATA = {
       "math": 50.5,
       "knowledge": 50.2,
       "agentic": 50.5,
-      "overall": 53.0
+      "overall": 51.0
      },
      "tiers": {
       "coding": "capable",
@@ -5567,7 +5567,7 @@ window.WIZARD_DATA = {
       "math": "capable",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "strong"
+      "overall": "capable"
      },
      "flash": false,
      "evidence": "A",
@@ -5590,7 +5590,7 @@ window.WIZARD_DATA = {
       "math": 39.5,
       "knowledge": 53.2,
       "agentic": 37.3,
-      "overall": 39.1
+      "overall": 38.0
      },
      "tiers": {
       "coding": "capable",
@@ -5621,7 +5621,7 @@ window.WIZARD_DATA = {
       "math": 50.7,
       "knowledge": 42.5,
       "agentic": 14.9,
-      "overall": 34.0
+      "overall": 35.7
      },
      "tiers": {
       "coding": "budget",
@@ -5690,7 +5690,7 @@ window.WIZARD_DATA = {
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 60.6
+      "overall": 57.6
      },
      "tiers": {
       "coding": "frontier",
@@ -5721,7 +5721,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -5752,7 +5752,7 @@ window.WIZARD_DATA = {
       "math": 37.1,
       "knowledge": 50.3,
       "agentic": null,
-      "overall": 45.8
+      "overall": 44.1
      },
      "tiers": {
       "coding": "frontier",
@@ -5783,7 +5783,7 @@ window.WIZARD_DATA = {
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.7
+      "overall": 46.3
      },
      "tiers": {
       "coding": "strong",
@@ -5814,7 +5814,7 @@ window.WIZARD_DATA = {
       "math": 47.9,
       "knowledge": 51.5,
       "agentic": null,
-      "overall": 52.9
+      "overall": 50.6
      },
      "tiers": {
       "coding": "strong",
@@ -5845,7 +5845,7 @@ window.WIZARD_DATA = {
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.4
+      "overall": 49.6
      },
      "tiers": {
       "coding": "strong",
@@ -5876,7 +5876,7 @@ window.WIZARD_DATA = {
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.0
+      "overall": 45.5
      },
      "tiers": {
       "coding": "strong",
@@ -5884,7 +5884,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": true,
      "evidence": "A",
@@ -5907,7 +5907,7 @@ window.WIZARD_DATA = {
       "math": 48.9,
       "knowledge": 47.2,
       "agentic": 53.7,
-      "overall": 52.1
+      "overall": 50.3
      },
      "tiers": {
       "coding": "capable",
@@ -5938,7 +5938,7 @@ window.WIZARD_DATA = {
       "math": 50.5,
       "knowledge": 50.2,
       "agentic": 50.5,
-      "overall": 53.0
+      "overall": 51.0
      },
      "tiers": {
       "coding": "capable",
@@ -5946,7 +5946,7 @@ window.WIZARD_DATA = {
       "math": "capable",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "strong"
+      "overall": "capable"
      },
      "flash": false,
      "evidence": "A",
@@ -5969,7 +5969,7 @@ window.WIZARD_DATA = {
       "math": 39.5,
       "knowledge": 53.2,
       "agentic": 37.3,
-      "overall": 39.1
+      "overall": 38.0
      },
      "tiers": {
       "coding": "capable",
@@ -6000,7 +6000,7 @@ window.WIZARD_DATA = {
       "math": 50.7,
       "knowledge": 42.5,
       "agentic": 14.9,
-      "overall": 34.0
+      "overall": 35.7
      },
      "tiers": {
       "coding": "budget",
@@ -6069,7 +6069,7 @@ window.WIZARD_DATA = {
       "math": 54.5,
       "knowledge": 48.7,
       "agentic": 40.2,
-      "overall": 47.7
+      "overall": 46.1
      },
      "tiers": {
       "coding": "budget",
@@ -6133,7 +6133,7 @@ window.WIZARD_DATA = {
       "math": 65.4,
       "knowledge": 62.5,
       "agentic": 61.9,
-      "overall": 67.3
+      "overall": 64.3
      },
      "tiers": {
       "coding": "frontier",
@@ -6164,7 +6164,7 @@ window.WIZARD_DATA = {
       "math": 65.7,
       "knowledge": 61.8,
       "agentic": 53.1,
-      "overall": 64.3
+      "overall": 61.5
      },
      "tiers": {
       "coding": "frontier",
@@ -6172,7 +6172,7 @@ window.WIZARD_DATA = {
       "math": "frontier",
       "knowledge": "strong",
       "agentic": "strong",
-      "overall": "frontier"
+      "overall": "strong"
      },
      "flash": false,
      "evidence": "A",
@@ -6195,7 +6195,7 @@ window.WIZARD_DATA = {
       "math": 62.1,
       "knowledge": 55.7,
       "agentic": 54.5,
-      "overall": 61.1
+      "overall": 58.6
      },
      "tiers": {
       "coding": "strong",
@@ -6226,7 +6226,7 @@ window.WIZARD_DATA = {
       "math": 62.2,
       "knowledge": 56.9,
       "agentic": 45.2,
-      "overall": 58.3
+      "overall": 56.0
      },
      "tiers": {
       "coding": "strong",
@@ -6257,7 +6257,7 @@ window.WIZARD_DATA = {
       "math": 53.9,
       "knowledge": 56.2,
       "agentic": 48.0,
-      "overall": 56.7
+      "overall": 54.5
      },
      "tiers": {
       "coding": "strong",
@@ -6288,7 +6288,7 @@ window.WIZARD_DATA = {
       "math": 52.3,
       "knowledge": 51.1,
       "agentic": 43.2,
-      "overall": 52.6
+      "overall": 50.7
      },
      "tiers": {
       "coding": "capable",
@@ -6319,7 +6319,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 51.1
+      "overall": 43.9
      },
      "tiers": {
       "coding": "capable",
@@ -6327,7 +6327,7 @@ window.WIZARD_DATA = {
       "math": "unranked",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "C",
@@ -6350,7 +6350,7 @@ window.WIZARD_DATA = {
       "math": 38.4,
       "knowledge": 43.2,
       "agentic": null,
-      "overall": 37.6
+      "overall": 36.5
      },
      "tiers": {
       "coding": "budget",
@@ -6414,7 +6414,7 @@ window.WIZARD_DATA = {
       "math": 65.4,
       "knowledge": 62.5,
       "agentic": 61.9,
-      "overall": 67.3
+      "overall": 64.3
      },
      "tiers": {
       "coding": "frontier",
@@ -6445,7 +6445,7 @@ window.WIZARD_DATA = {
       "math": 65.7,
       "knowledge": 61.8,
       "agentic": 53.1,
-      "overall": 64.3
+      "overall": 61.5
      },
      "tiers": {
       "coding": "frontier",
@@ -6453,7 +6453,7 @@ window.WIZARD_DATA = {
       "math": "frontier",
       "knowledge": "strong",
       "agentic": "strong",
-      "overall": "frontier"
+      "overall": "strong"
      },
      "flash": false,
      "evidence": "A",
@@ -6476,7 +6476,7 @@ window.WIZARD_DATA = {
       "math": 62.1,
       "knowledge": 55.7,
       "agentic": 54.5,
-      "overall": 61.1
+      "overall": 58.6
      },
      "tiers": {
       "coding": "strong",
@@ -6507,7 +6507,7 @@ window.WIZARD_DATA = {
       "math": 62.2,
       "knowledge": 56.9,
       "agentic": 45.2,
-      "overall": 58.3
+      "overall": 56.0
      },
      "tiers": {
       "coding": "strong",
@@ -6538,7 +6538,7 @@ window.WIZARD_DATA = {
       "math": 53.9,
       "knowledge": 56.2,
       "agentic": 48.0,
-      "overall": 56.7
+      "overall": 54.5
      },
      "tiers": {
       "coding": "strong",
@@ -6569,7 +6569,7 @@ window.WIZARD_DATA = {
       "math": 52.3,
       "knowledge": 51.1,
       "agentic": 43.2,
-      "overall": 52.6
+      "overall": 50.7
      },
      "tiers": {
       "coding": "capable",
@@ -6600,7 +6600,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 51.1
+      "overall": 43.9
      },
      "tiers": {
       "coding": "capable",
@@ -6608,7 +6608,7 @@ window.WIZARD_DATA = {
       "math": "unranked",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "C",
@@ -6631,7 +6631,7 @@ window.WIZARD_DATA = {
       "math": 38.4,
       "knowledge": 43.2,
       "agentic": null,
-      "overall": 37.6
+      "overall": 36.5
      },
      "tiers": {
       "coding": "budget",
@@ -6695,7 +6695,7 @@ window.WIZARD_DATA = {
       "math": 65.4,
       "knowledge": 62.5,
       "agentic": 61.9,
-      "overall": 67.3
+      "overall": 64.3
      },
      "tiers": {
       "coding": "frontier",
@@ -6726,7 +6726,7 @@ window.WIZARD_DATA = {
       "math": 65.7,
       "knowledge": 61.8,
       "agentic": 53.1,
-      "overall": 64.3
+      "overall": 61.5
      },
      "tiers": {
       "coding": "frontier",
@@ -6734,7 +6734,7 @@ window.WIZARD_DATA = {
       "math": "frontier",
       "knowledge": "strong",
       "agentic": "strong",
-      "overall": "frontier"
+      "overall": "strong"
      },
      "flash": false,
      "evidence": "A",
@@ -6757,7 +6757,7 @@ window.WIZARD_DATA = {
       "math": 62.1,
       "knowledge": 55.7,
       "agentic": 54.5,
-      "overall": 61.1
+      "overall": 58.6
      },
      "tiers": {
       "coding": "strong",
@@ -6788,7 +6788,7 @@ window.WIZARD_DATA = {
       "math": 62.2,
       "knowledge": 56.9,
       "agentic": 45.2,
-      "overall": 58.3
+      "overall": 56.0
      },
      "tiers": {
       "coding": "strong",
@@ -6819,7 +6819,7 @@ window.WIZARD_DATA = {
       "math": 53.9,
       "knowledge": 56.2,
       "agentic": 48.0,
-      "overall": 56.7
+      "overall": 54.5
      },
      "tiers": {
       "coding": "strong",
@@ -6850,7 +6850,7 @@ window.WIZARD_DATA = {
       "math": 52.3,
       "knowledge": 51.1,
       "agentic": 43.2,
-      "overall": 52.6
+      "overall": 50.7
      },
      "tiers": {
       "coding": "capable",
@@ -6881,7 +6881,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 51.1
+      "overall": 43.9
      },
      "tiers": {
       "coding": "capable",
@@ -6889,7 +6889,7 @@ window.WIZARD_DATA = {
       "math": "unranked",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "C",
@@ -6912,7 +6912,7 @@ window.WIZARD_DATA = {
       "math": 38.4,
       "knowledge": 43.2,
       "agentic": null,
-      "overall": 37.6
+      "overall": 36.5
      },
      "tiers": {
       "coding": "budget",
@@ -6976,7 +6976,7 @@ window.WIZARD_DATA = {
       "math": 62.8,
       "knowledge": 52.6,
       "agentic": 53.4,
-      "overall": 62.2
+      "overall": 59.7
      },
      "tiers": {
       "coding": "frontier",
@@ -6984,7 +6984,7 @@ window.WIZARD_DATA = {
       "math": "frontier",
       "knowledge": "capable",
       "agentic": "strong",
-      "overall": "frontier"
+      "overall": "strong"
      },
      "flash": false,
      "evidence": "A",
@@ -7007,7 +7007,7 @@ window.WIZARD_DATA = {
       "math": 55.3,
       "knowledge": 42.4,
       "agentic": 44.6,
-      "overall": 51.5
+      "overall": 49.7
      },
      "tiers": {
       "coding": "strong",
@@ -7071,7 +7071,7 @@ window.WIZARD_DATA = {
       "math": 66.0,
       "knowledge": 68.0,
       "agentic": 69.8,
-      "overall": 71.7
+      "overall": 68.4
      },
      "tiers": {
       "coding": "frontier",
@@ -7102,7 +7102,7 @@ window.WIZARD_DATA = {
       "math": 64.8,
       "knowledge": 59.2,
       "agentic": 59.1,
-      "overall": 66.5
+      "overall": 63.6
      },
      "tiers": {
       "coding": "frontier",
@@ -7133,7 +7133,7 @@ window.WIZARD_DATA = {
       "math": 62.8,
       "knowledge": 52.6,
       "agentic": 53.4,
-      "overall": 62.2
+      "overall": 59.7
      },
      "tiers": {
       "coding": "frontier",
@@ -7141,7 +7141,7 @@ window.WIZARD_DATA = {
       "math": "frontier",
       "knowledge": "capable",
       "agentic": "strong",
-      "overall": "frontier"
+      "overall": "strong"
      },
      "flash": false,
      "evidence": "A",
@@ -7197,7 +7197,7 @@ window.WIZARD_DATA = {
       "math": 66.0,
       "knowledge": 68.0,
       "agentic": 69.8,
-      "overall": 71.7
+      "overall": 68.4
      },
      "tiers": {
       "coding": "frontier",
@@ -7228,7 +7228,7 @@ window.WIZARD_DATA = {
       "math": 64.8,
       "knowledge": 59.2,
       "agentic": 59.1,
-      "overall": 66.5
+      "overall": 63.6
      },
      "tiers": {
       "coding": "frontier",
@@ -7259,7 +7259,7 @@ window.WIZARD_DATA = {
       "math": 62.8,
       "knowledge": 52.6,
       "agentic": 53.4,
-      "overall": 62.2
+      "overall": 59.7
      },
      "tiers": {
       "coding": "frontier",
@@ -7267,7 +7267,7 @@ window.WIZARD_DATA = {
       "math": "frontier",
       "knowledge": "capable",
       "agentic": "strong",
-      "overall": "frontier"
+      "overall": "strong"
      },
      "flash": false,
      "evidence": "A",
@@ -7323,7 +7323,7 @@ window.WIZARD_DATA = {
       "math": 66.0,
       "knowledge": 68.0,
       "agentic": 69.8,
-      "overall": 71.7
+      "overall": 68.4
      },
      "tiers": {
       "coding": "frontier",
@@ -7354,7 +7354,7 @@ window.WIZARD_DATA = {
       "math": 64.8,
       "knowledge": 59.2,
       "agentic": 59.1,
-      "overall": 66.5
+      "overall": 63.6
      },
      "tiers": {
       "coding": "frontier",
@@ -7385,7 +7385,7 @@ window.WIZARD_DATA = {
       "math": 62.8,
       "knowledge": 52.6,
       "agentic": 53.4,
-      "overall": 62.2
+      "overall": 59.7
      },
      "tiers": {
       "coding": "frontier",
@@ -7393,7 +7393,7 @@ window.WIZARD_DATA = {
       "math": "frontier",
       "knowledge": "capable",
       "agentic": "strong",
-      "overall": "frontier"
+      "overall": "strong"
      },
      "flash": false,
      "evidence": "A",
@@ -7791,7 +7791,7 @@ window.WIZARD_DATA = {
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 60.6
+      "overall": 57.6
      },
      "tiers": {
       "coding": "frontier",
@@ -7855,7 +7855,7 @@ window.WIZARD_DATA = {
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 60.6
+      "overall": 57.6
      },
      "tiers": {
       "coding": "frontier",
@@ -7886,7 +7886,7 @@ window.WIZARD_DATA = {
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.4
+      "overall": 49.6
      },
      "tiers": {
       "coding": "strong",
@@ -7950,7 +7950,7 @@ window.WIZARD_DATA = {
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 60.6
+      "overall": 57.6
      },
      "tiers": {
       "coding": "frontier",
@@ -7981,7 +7981,7 @@ window.WIZARD_DATA = {
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.4
+      "overall": 49.6
      },
      "tiers": {
       "coding": "strong",
@@ -8045,7 +8045,7 @@ window.WIZARD_DATA = {
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 60.6
+      "overall": 57.6
      },
      "tiers": {
       "coding": "frontier",
@@ -8076,7 +8076,7 @@ window.WIZARD_DATA = {
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.4
+      "overall": 49.6
      },
      "tiers": {
       "coding": "strong",
@@ -8140,7 +8140,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 67.0
+      "overall": 55.8
      },
      "tiers": {
       "coding": "strong",
@@ -8148,7 +8148,7 @@ window.WIZARD_DATA = {
       "math": "unranked",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "frontier"
+      "overall": "strong"
      },
      "flash": false,
      "evidence": "A",
@@ -8171,7 +8171,7 @@ window.WIZARD_DATA = {
       "math": 48.0,
       "knowledge": 49.0,
       "agentic": 38.5,
-      "overall": 47.6
+      "overall": 46.1
      },
      "tiers": {
       "coding": "capable",
@@ -8202,7 +8202,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 47.7
+      "overall": 41.3
      },
      "tiers": {
       "coding": "budget",
@@ -8210,7 +8210,7 @@ window.WIZARD_DATA = {
       "math": "unranked",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -8267,7 +8267,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 67.0
+      "overall": 55.8
      },
      "tiers": {
       "coding": "strong",
@@ -8275,7 +8275,7 @@ window.WIZARD_DATA = {
       "math": "unranked",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "frontier"
+      "overall": "strong"
      },
      "flash": false,
      "evidence": "A",
@@ -8298,7 +8298,7 @@ window.WIZARD_DATA = {
       "math": 48.0,
       "knowledge": 49.0,
       "agentic": 38.5,
-      "overall": 47.6
+      "overall": 46.1
      },
      "tiers": {
       "coding": "capable",
@@ -8329,7 +8329,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 47.7
+      "overall": 41.3
      },
      "tiers": {
       "coding": "budget",
@@ -8337,7 +8337,7 @@ window.WIZARD_DATA = {
       "math": "unranked",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -8394,7 +8394,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 67.0
+      "overall": 55.8
      },
      "tiers": {
       "coding": "strong",
@@ -8402,7 +8402,7 @@ window.WIZARD_DATA = {
       "math": "unranked",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "frontier"
+      "overall": "strong"
      },
      "flash": false,
      "evidence": "A",
@@ -8425,7 +8425,7 @@ window.WIZARD_DATA = {
       "math": 48.0,
       "knowledge": 49.0,
       "agentic": 38.5,
-      "overall": 47.6
+      "overall": 46.1
      },
      "tiers": {
       "coding": "capable",
@@ -8456,7 +8456,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 47.7
+      "overall": 41.3
      },
      "tiers": {
       "coding": "budget",
@@ -8464,7 +8464,7 @@ window.WIZARD_DATA = {
       "math": "unranked",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -8521,7 +8521,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 67.0
+      "overall": 55.8
      },
      "tiers": {
       "coding": "strong",
@@ -8529,7 +8529,7 @@ window.WIZARD_DATA = {
       "math": "unranked",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "frontier"
+      "overall": "strong"
      },
      "flash": false,
      "evidence": "A",
@@ -8552,7 +8552,7 @@ window.WIZARD_DATA = {
       "math": 48.0,
       "knowledge": 49.0,
       "agentic": 38.5,
-      "overall": 47.6
+      "overall": 46.1
      },
      "tiers": {
       "coding": "capable",
@@ -8583,7 +8583,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 47.7
+      "overall": 41.3
      },
      "tiers": {
       "coding": "budget",
@@ -8591,7 +8591,7 @@ window.WIZARD_DATA = {
       "math": "unranked",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -8768,7 +8768,7 @@ window.WIZARD_DATA = {
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 60.6
+      "overall": 57.6
      },
      "tiers": {
       "coding": "frontier",
@@ -8799,7 +8799,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -8830,7 +8830,7 @@ window.WIZARD_DATA = {
       "math": 37.1,
       "knowledge": 50.3,
       "agentic": null,
-      "overall": 45.8
+      "overall": 44.1
      },
      "tiers": {
       "coding": "frontier",
@@ -8861,7 +8861,7 @@ window.WIZARD_DATA = {
       "math": 41.8,
       "knowledge": 46.6,
       "agentic": 24.3,
-      "overall": 43.9
+      "overall": 42.8
      },
      "tiers": {
       "coding": "strong",
@@ -8892,7 +8892,7 @@ window.WIZARD_DATA = {
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.4
+      "overall": 49.6
      },
      "tiers": {
       "coding": "strong",
@@ -8923,7 +8923,7 @@ window.WIZARD_DATA = {
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.0
+      "overall": 45.5
      },
      "tiers": {
       "coding": "strong",
@@ -8931,7 +8931,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": true,
      "evidence": "A",
@@ -8954,7 +8954,7 @@ window.WIZARD_DATA = {
       "math": 48.9,
       "knowledge": 47.2,
       "agentic": 53.7,
-      "overall": 52.1
+      "overall": 50.3
      },
      "tiers": {
       "coding": "capable",
@@ -8985,7 +8985,7 @@ window.WIZARD_DATA = {
       "math": 57.3,
       "knowledge": 55.8,
       "agentic": null,
-      "overall": 56.3
+      "overall": 53.6
      },
      "tiers": {
       "coding": "capable",
@@ -9016,7 +9016,7 @@ window.WIZARD_DATA = {
       "math": 43.1,
       "knowledge": 46.9,
       "agentic": 42.4,
-      "overall": 47.0
+      "overall": 45.6
      },
      "tiers": {
       "coding": "capable",
@@ -9024,7 +9024,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "budget",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -9047,7 +9047,7 @@ window.WIZARD_DATA = {
       "math": 41.3,
       "knowledge": 46.0,
       "agentic": 37.3,
-      "overall": 44.0
+      "overall": 42.8
      },
      "tiers": {
       "coding": "capable",
@@ -9078,7 +9078,7 @@ window.WIZARD_DATA = {
       "math": 56.3,
       "knowledge": null,
       "agentic": 48.6,
-      "overall": 52.0
+      "overall": 48.9
      },
      "tiers": {
       "coding": "capable",
@@ -9109,7 +9109,7 @@ window.WIZARD_DATA = {
       "math": 48.0,
       "knowledge": 49.0,
       "agentic": 38.5,
-      "overall": 47.6
+      "overall": 46.1
      },
      "tiers": {
       "coding": "capable",
@@ -9140,7 +9140,7 @@ window.WIZARD_DATA = {
       "math": 39.5,
       "knowledge": 53.2,
       "agentic": 37.3,
-      "overall": 39.1
+      "overall": 38.0
      },
      "tiers": {
       "coding": "capable",
@@ -9171,7 +9171,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 47.7
+      "overall": 41.3
      },
      "tiers": {
       "coding": "budget",
@@ -9179,7 +9179,7 @@ window.WIZARD_DATA = {
       "math": "unranked",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -9202,7 +9202,7 @@ window.WIZARD_DATA = {
       "math": 54.0,
       "knowledge": null,
       "agentic": null,
-      "overall": 50.3
+      "overall": 46.1
      },
      "tiers": {
       "coding": "budget",
@@ -9233,7 +9233,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 45.0
+      "overall": 39.3
      },
      "tiers": {
       "coding": "budget",
@@ -9264,7 +9264,7 @@ window.WIZARD_DATA = {
       "math": 50.7,
       "knowledge": 42.5,
       "agentic": 14.9,
-      "overall": 34.0
+      "overall": 35.7
      },
      "tiers": {
       "coding": "budget",
@@ -9335,7 +9335,7 @@ window.WIZARD_DATA = {
       "math": 61.9,
       "knowledge": 62.9,
       "agentic": 65.3,
-      "overall": 65.8
+      "overall": 62.9
      },
      "tiers": {
       "coding": "frontier",
@@ -9366,7 +9366,7 @@ window.WIZARD_DATA = {
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 60.6
+      "overall": 57.6
      },
      "tiers": {
       "coding": "frontier",
@@ -9397,7 +9397,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -9428,7 +9428,7 @@ window.WIZARD_DATA = {
       "math": 37.1,
       "knowledge": 50.3,
       "agentic": null,
-      "overall": 45.8
+      "overall": 44.1
      },
      "tiers": {
       "coding": "frontier",
@@ -9459,7 +9459,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 71.0
+      "overall": 58.7
      },
      "tiers": {
       "coding": "strong",
@@ -9467,7 +9467,7 @@ window.WIZARD_DATA = {
       "math": "unranked",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "frontier"
+      "overall": "strong"
      },
      "flash": true,
      "evidence": "A",
@@ -9490,7 +9490,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 67.0
+      "overall": 55.8
      },
      "tiers": {
       "coding": "strong",
@@ -9498,7 +9498,7 @@ window.WIZARD_DATA = {
       "math": "unranked",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "frontier"
+      "overall": "strong"
      },
      "flash": false,
      "evidence": "A",
@@ -9521,7 +9521,7 @@ window.WIZARD_DATA = {
       "math": 53.8,
       "knowledge": 54.5,
       "agentic": 57.4,
-      "overall": 55.7
+      "overall": 53.5
      },
      "tiers": {
       "coding": "strong",
@@ -9552,7 +9552,7 @@ window.WIZARD_DATA = {
       "math": 47.9,
       "knowledge": 51.5,
       "agentic": null,
-      "overall": 52.9
+      "overall": 50.6
      },
      "tiers": {
       "coding": "strong",
@@ -9583,7 +9583,7 @@ window.WIZARD_DATA = {
       "math": 55.3,
       "knowledge": 42.4,
       "agentic": 44.6,
-      "overall": 51.5
+      "overall": 49.7
      },
      "tiers": {
       "coding": "strong",
@@ -9614,7 +9614,7 @@ window.WIZARD_DATA = {
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.4
+      "overall": 49.6
      },
      "tiers": {
       "coding": "strong",
@@ -9645,7 +9645,7 @@ window.WIZARD_DATA = {
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.0
+      "overall": 45.5
      },
      "tiers": {
       "coding": "strong",
@@ -9653,7 +9653,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": true,
      "evidence": "A",
@@ -9676,7 +9676,7 @@ window.WIZARD_DATA = {
       "math": 55.1,
       "knowledge": 49.0,
       "agentic": 37.6,
-      "overall": 47.3
+      "overall": 45.7
      },
      "tiers": {
       "coding": "strong",
@@ -9684,7 +9684,7 @@ window.WIZARD_DATA = {
       "math": "strong",
       "knowledge": "capable",
       "agentic": "budget",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -9707,7 +9707,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 41.3
+      "overall": 36.5
      },
      "tiers": {
       "coding": "strong",
@@ -9738,7 +9738,7 @@ window.WIZARD_DATA = {
       "math": 48.9,
       "knowledge": 47.2,
       "agentic": 53.7,
-      "overall": 52.1
+      "overall": 50.3
      },
      "tiers": {
       "coding": "capable",
@@ -9769,7 +9769,7 @@ window.WIZARD_DATA = {
       "math": 57.3,
       "knowledge": 55.8,
       "agentic": null,
-      "overall": 56.3
+      "overall": 53.6
      },
      "tiers": {
       "coding": "capable",
@@ -9800,7 +9800,7 @@ window.WIZARD_DATA = {
       "math": 38.7,
       "knowledge": 51.1,
       "agentic": null,
-      "overall": 48.0
+      "overall": 46.1
      },
      "tiers": {
       "coding": "capable",
@@ -9831,7 +9831,7 @@ window.WIZARD_DATA = {
       "math": 41.4,
       "knowledge": 54.6,
       "agentic": 48.2,
-      "overall": 50.5
+      "overall": 48.7
      },
      "tiers": {
       "coding": "capable",
@@ -9862,7 +9862,7 @@ window.WIZARD_DATA = {
       "math": 56.3,
       "knowledge": null,
       "agentic": 48.6,
-      "overall": 52.0
+      "overall": 48.9
      },
      "tiers": {
       "coding": "capable",
@@ -9893,7 +9893,7 @@ window.WIZARD_DATA = {
       "math": 39.5,
       "knowledge": 53.2,
       "agentic": 37.3,
-      "overall": 39.1
+      "overall": 38.0
      },
      "tiers": {
       "coding": "capable",
@@ -9924,7 +9924,7 @@ window.WIZARD_DATA = {
       "math": 54.5,
       "knowledge": 48.7,
       "agentic": 40.2,
-      "overall": 47.7
+      "overall": 46.1
      },
      "tiers": {
       "coding": "budget",
@@ -9955,7 +9955,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 47.7
+      "overall": 41.3
      },
      "tiers": {
       "coding": "budget",
@@ -9963,7 +9963,7 @@ window.WIZARD_DATA = {
       "math": "unranked",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -9986,7 +9986,7 @@ window.WIZARD_DATA = {
       "math": 54.0,
       "knowledge": null,
       "agentic": null,
-      "overall": 50.3
+      "overall": 46.1
      },
      "tiers": {
       "coding": "budget",
@@ -10048,7 +10048,7 @@ window.WIZARD_DATA = {
       "math": 47.5,
       "knowledge": 56.0,
       "agentic": 40.2,
-      "overall": 49.0
+      "overall": 49.1
      },
      "tiers": {
       "coding": "unranked",
@@ -10079,7 +10079,7 @@ window.WIZARD_DATA = {
       "math": 51.9,
       "knowledge": null,
       "agentic": 41.0,
-      "overall": 49.1
+      "overall": 49.2
      },
      "tiers": {
       "coding": "unranked",
@@ -10218,7 +10218,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -10249,7 +10249,7 @@ window.WIZARD_DATA = {
       "math": 43.6,
       "knowledge": 42.5,
       "agentic": null,
-      "overall": 38.3
+      "overall": 36.9
      },
      "tiers": {
       "coding": "budget",
@@ -10314,7 +10314,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -10345,7 +10345,7 @@ window.WIZARD_DATA = {
       "math": 43.6,
       "knowledge": 42.5,
       "agentic": null,
-      "overall": 38.3
+      "overall": 36.9
      },
      "tiers": {
       "coding": "budget",
@@ -10410,7 +10410,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -10441,7 +10441,7 @@ window.WIZARD_DATA = {
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.7
+      "overall": 46.3
      },
      "tiers": {
       "coding": "strong",
@@ -10472,7 +10472,7 @@ window.WIZARD_DATA = {
       "math": 43.1,
       "knowledge": 46.9,
       "agentic": 42.4,
-      "overall": 47.0
+      "overall": 45.6
      },
      "tiers": {
       "coding": "capable",
@@ -10480,7 +10480,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "budget",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -10503,7 +10503,7 @@ window.WIZARD_DATA = {
       "math": 48.0,
       "knowledge": 49.0,
       "agentic": 38.5,
-      "overall": 47.6
+      "overall": 46.1
      },
      "tiers": {
       "coding": "capable",
@@ -10534,7 +10534,7 @@ window.WIZARD_DATA = {
       "math": 43.6,
       "knowledge": 42.5,
       "agentic": null,
-      "overall": 38.3
+      "overall": 36.9
      },
      "tiers": {
       "coding": "budget",
@@ -10565,7 +10565,7 @@ window.WIZARD_DATA = {
       "math": 50.7,
       "knowledge": 42.5,
       "agentic": 14.9,
-      "overall": 34.0
+      "overall": 35.7
      },
      "tiers": {
       "coding": "budget",
@@ -10658,7 +10658,7 @@ window.WIZARD_DATA = {
       "math": 33.3,
       "knowledge": 21.2,
       "agentic": null,
-      "overall": 27.3
+      "overall": 30.3
      },
      "tiers": {
       "coding": "unranked",
@@ -10689,7 +10689,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 31.3
+      "overall": 36.8
      },
      "tiers": {
       "coding": "unranked",
@@ -10720,7 +10720,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 41.8
+      "overall": 44.2
      },
      "tiers": {
       "coding": "unranked",
@@ -10751,7 +10751,7 @@ window.WIZARD_DATA = {
       "math": 29.7,
       "knowledge": 44.7,
       "agentic": null,
-      "overall": 35.8
+      "overall": 37.7
      },
      "tiers": {
       "coding": "unranked",
@@ -10822,7 +10822,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -10853,7 +10853,7 @@ window.WIZARD_DATA = {
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.7
+      "overall": 46.3
      },
      "tiers": {
       "coding": "strong",
@@ -10884,7 +10884,7 @@ window.WIZARD_DATA = {
       "math": 43.1,
       "knowledge": 46.9,
       "agentic": 42.4,
-      "overall": 47.0
+      "overall": 45.6
      },
      "tiers": {
       "coding": "capable",
@@ -10892,7 +10892,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "budget",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -10915,7 +10915,7 @@ window.WIZARD_DATA = {
       "math": 48.0,
       "knowledge": 49.0,
       "agentic": 38.5,
-      "overall": 47.6
+      "overall": 46.1
      },
      "tiers": {
       "coding": "capable",
@@ -10946,7 +10946,7 @@ window.WIZARD_DATA = {
       "math": 43.6,
       "knowledge": 42.5,
       "agentic": null,
-      "overall": 38.3
+      "overall": 36.9
      },
      "tiers": {
       "coding": "budget",
@@ -10977,7 +10977,7 @@ window.WIZARD_DATA = {
       "math": 50.7,
       "knowledge": 42.5,
       "agentic": 14.9,
-      "overall": 34.0
+      "overall": 35.7
      },
      "tiers": {
       "coding": "budget",
@@ -11070,7 +11070,7 @@ window.WIZARD_DATA = {
       "math": 33.3,
       "knowledge": 21.2,
       "agentic": null,
-      "overall": 27.3
+      "overall": 30.3
      },
      "tiers": {
       "coding": "unranked",
@@ -11101,7 +11101,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 31.3
+      "overall": 36.8
      },
      "tiers": {
       "coding": "unranked",
@@ -11132,7 +11132,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 41.8
+      "overall": 44.2
      },
      "tiers": {
       "coding": "unranked",
@@ -11163,7 +11163,7 @@ window.WIZARD_DATA = {
       "math": 29.7,
       "knowledge": 44.7,
       "agentic": null,
-      "overall": 35.8
+      "overall": 37.7
      },
      "tiers": {
       "coding": "unranked",
@@ -11234,7 +11234,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -11265,7 +11265,7 @@ window.WIZARD_DATA = {
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.7
+      "overall": 46.3
      },
      "tiers": {
       "coding": "strong",
@@ -11296,7 +11296,7 @@ window.WIZARD_DATA = {
       "math": 43.1,
       "knowledge": 46.9,
       "agentic": 42.4,
-      "overall": 47.0
+      "overall": 45.6
      },
      "tiers": {
       "coding": "capable",
@@ -11304,7 +11304,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "budget",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -11327,7 +11327,7 @@ window.WIZARD_DATA = {
       "math": 48.0,
       "knowledge": 49.0,
       "agentic": 38.5,
-      "overall": 47.6
+      "overall": 46.1
      },
      "tiers": {
       "coding": "capable",
@@ -11358,7 +11358,7 @@ window.WIZARD_DATA = {
       "math": 43.6,
       "knowledge": 42.5,
       "agentic": null,
-      "overall": 38.3
+      "overall": 36.9
      },
      "tiers": {
       "coding": "budget",
@@ -11389,7 +11389,7 @@ window.WIZARD_DATA = {
       "math": 50.7,
       "knowledge": 42.5,
       "agentic": 14.9,
-      "overall": 34.0
+      "overall": 35.7
      },
      "tiers": {
       "coding": "budget",
@@ -11482,7 +11482,7 @@ window.WIZARD_DATA = {
       "math": 33.3,
       "knowledge": 21.2,
       "agentic": null,
-      "overall": 27.3
+      "overall": 30.3
      },
      "tiers": {
       "coding": "unranked",
@@ -11513,7 +11513,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 31.3
+      "overall": 36.8
      },
      "tiers": {
       "coding": "unranked",
@@ -11544,7 +11544,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 41.8
+      "overall": 44.2
      },
      "tiers": {
       "coding": "unranked",
@@ -11575,7 +11575,7 @@ window.WIZARD_DATA = {
       "math": 29.7,
       "knowledge": 44.7,
       "agentic": null,
-      "overall": 35.8
+      "overall": 37.7
      },
      "tiers": {
       "coding": "unranked",
@@ -11646,7 +11646,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -11677,7 +11677,7 @@ window.WIZARD_DATA = {
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.7
+      "overall": 46.3
      },
      "tiers": {
       "coding": "strong",
@@ -11708,7 +11708,7 @@ window.WIZARD_DATA = {
       "math": 43.1,
       "knowledge": 46.9,
       "agentic": 42.4,
-      "overall": 47.0
+      "overall": 45.6
      },
      "tiers": {
       "coding": "capable",
@@ -11716,7 +11716,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "budget",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -11739,7 +11739,7 @@ window.WIZARD_DATA = {
       "math": 48.0,
       "knowledge": 49.0,
       "agentic": 38.5,
-      "overall": 47.6
+      "overall": 46.1
      },
      "tiers": {
       "coding": "capable",
@@ -11770,7 +11770,7 @@ window.WIZARD_DATA = {
       "math": 43.6,
       "knowledge": 42.5,
       "agentic": null,
-      "overall": 38.3
+      "overall": 36.9
      },
      "tiers": {
       "coding": "budget",
@@ -11801,7 +11801,7 @@ window.WIZARD_DATA = {
       "math": 50.7,
       "knowledge": 42.5,
       "agentic": 14.9,
-      "overall": 34.0
+      "overall": 35.7
      },
      "tiers": {
       "coding": "budget",
@@ -11894,7 +11894,7 @@ window.WIZARD_DATA = {
       "math": 33.3,
       "knowledge": 21.2,
       "agentic": null,
-      "overall": 27.3
+      "overall": 30.3
      },
      "tiers": {
       "coding": "unranked",
@@ -11925,7 +11925,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 31.3
+      "overall": 36.8
      },
      "tiers": {
       "coding": "unranked",
@@ -11956,7 +11956,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 41.8
+      "overall": 44.2
      },
      "tiers": {
       "coding": "unranked",
@@ -11987,7 +11987,7 @@ window.WIZARD_DATA = {
       "math": 29.7,
       "knowledge": 44.7,
       "agentic": null,
-      "overall": 35.8
+      "overall": 37.7
      },
      "tiers": {
       "coding": "unranked",
@@ -12058,7 +12058,7 @@ window.WIZARD_DATA = {
       "math": 66.0,
       "knowledge": 68.0,
       "agentic": 69.8,
-      "overall": 71.7
+      "overall": 68.4
      },
      "tiers": {
       "coding": "frontier",
@@ -12089,7 +12089,7 @@ window.WIZARD_DATA = {
       "math": 64.8,
       "knowledge": 59.2,
       "agentic": 59.1,
-      "overall": 66.5
+      "overall": 63.6
      },
      "tiers": {
       "coding": "frontier",
@@ -12120,7 +12120,7 @@ window.WIZARD_DATA = {
       "math": 62.8,
       "knowledge": 52.6,
       "agentic": 53.4,
-      "overall": 62.2
+      "overall": 59.7
      },
      "tiers": {
       "coding": "frontier",
@@ -12128,7 +12128,7 @@ window.WIZARD_DATA = {
       "math": "frontier",
       "knowledge": "capable",
       "agentic": "strong",
-      "overall": "frontier"
+      "overall": "strong"
      },
      "flash": false,
      "evidence": "A",
@@ -12151,7 +12151,7 @@ window.WIZARD_DATA = {
       "math": 65.4,
       "knowledge": 62.5,
       "agentic": 61.9,
-      "overall": 67.3
+      "overall": 64.3
      },
      "tiers": {
       "coding": "frontier",
@@ -12182,7 +12182,7 @@ window.WIZARD_DATA = {
       "math": 65.7,
       "knowledge": 61.8,
       "agentic": 53.1,
-      "overall": 64.3
+      "overall": 61.5
      },
      "tiers": {
       "coding": "frontier",
@@ -12190,7 +12190,7 @@ window.WIZARD_DATA = {
       "math": "frontier",
       "knowledge": "strong",
       "agentic": "strong",
-      "overall": "frontier"
+      "overall": "strong"
      },
      "flash": false,
      "evidence": "A",
@@ -12213,7 +12213,7 @@ window.WIZARD_DATA = {
       "math": 61.9,
       "knowledge": 62.9,
       "agentic": 65.3,
-      "overall": 65.8
+      "overall": 62.9
      },
      "tiers": {
       "coding": "frontier",
@@ -12244,7 +12244,7 @@ window.WIZARD_DATA = {
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 60.6
+      "overall": 57.6
      },
      "tiers": {
       "coding": "frontier",
@@ -12275,7 +12275,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -12306,7 +12306,7 @@ window.WIZARD_DATA = {
       "math": 37.1,
       "knowledge": 50.3,
       "agentic": null,
-      "overall": 45.8
+      "overall": 44.1
      },
      "tiers": {
       "coding": "frontier",
@@ -12337,7 +12337,7 @@ window.WIZARD_DATA = {
       "math": 62.1,
       "knowledge": 55.7,
       "agentic": 54.5,
-      "overall": 61.1
+      "overall": 58.6
      },
      "tiers": {
       "coding": "strong",
@@ -12368,7 +12368,7 @@ window.WIZARD_DATA = {
       "math": 47.9,
       "knowledge": 51.5,
       "agentic": null,
-      "overall": 52.9
+      "overall": 50.6
      },
      "tiers": {
       "coding": "strong",
@@ -12399,7 +12399,7 @@ window.WIZARD_DATA = {
       "math": 55.3,
       "knowledge": 42.4,
       "agentic": 44.6,
-      "overall": 51.5
+      "overall": 49.7
      },
      "tiers": {
       "coding": "strong",
@@ -12430,7 +12430,7 @@ window.WIZARD_DATA = {
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.4
+      "overall": 49.6
      },
      "tiers": {
       "coding": "strong",
@@ -12461,7 +12461,7 @@ window.WIZARD_DATA = {
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.0
+      "overall": 45.5
      },
      "tiers": {
       "coding": "strong",
@@ -12469,7 +12469,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": true,
      "evidence": "A",
@@ -12492,7 +12492,7 @@ window.WIZARD_DATA = {
       "math": 41.4,
       "knowledge": 54.6,
       "agentic": 48.2,
-      "overall": 50.5
+      "overall": 48.7
      },
      "tiers": {
       "coding": "capable",
@@ -12523,7 +12523,7 @@ window.WIZARD_DATA = {
       "math": 41.3,
       "knowledge": 46.0,
       "agentic": 37.3,
-      "overall": 44.0
+      "overall": 42.8
      },
      "tiers": {
       "coding": "capable",
@@ -12554,7 +12554,7 @@ window.WIZARD_DATA = {
       "math": 56.3,
       "knowledge": null,
       "agentic": 48.6,
-      "overall": 52.0
+      "overall": 48.9
      },
      "tiers": {
       "coding": "capable",
@@ -12585,7 +12585,7 @@ window.WIZARD_DATA = {
       "math": 48.0,
       "knowledge": 49.0,
       "agentic": 38.5,
-      "overall": 47.6
+      "overall": 46.1
      },
      "tiers": {
       "coding": "capable",
@@ -12616,7 +12616,7 @@ window.WIZARD_DATA = {
       "math": 39.5,
       "knowledge": 53.2,
       "agentic": 37.3,
-      "overall": 39.1
+      "overall": 38.0
      },
      "tiers": {
       "coding": "capable",
@@ -12647,7 +12647,7 @@ window.WIZARD_DATA = {
       "math": 54.5,
       "knowledge": 48.7,
       "agentic": 40.2,
-      "overall": 47.7
+      "overall": 46.1
      },
      "tiers": {
       "coding": "budget",
@@ -12678,7 +12678,7 @@ window.WIZARD_DATA = {
       "math": 50.7,
       "knowledge": 42.5,
       "agentic": 14.9,
-      "overall": 34.0
+      "overall": 35.7
      },
      "tiers": {
       "coding": "budget",
@@ -12872,7 +12872,7 @@ window.WIZARD_DATA = {
       "math": 47.1,
       "knowledge": null,
       "agentic": null,
-      "overall": 48.4
+      "overall": 44.7
      },
      "tiers": {
       "coding": "budget",
@@ -12880,7 +12880,7 @@ window.WIZARD_DATA = {
       "math": "capable",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -12998,7 +12998,7 @@ window.WIZARD_DATA = {
       "math": 47.1,
       "knowledge": null,
       "agentic": null,
-      "overall": 48.4
+      "overall": 44.7
      },
      "tiers": {
       "coding": "budget",
@@ -13006,7 +13006,7 @@ window.WIZARD_DATA = {
       "math": "capable",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -13124,7 +13124,7 @@ window.WIZARD_DATA = {
       "math": 47.1,
       "knowledge": null,
       "agentic": null,
-      "overall": 48.4
+      "overall": 44.7
      },
      "tiers": {
       "coding": "budget",
@@ -13132,7 +13132,7 @@ window.WIZARD_DATA = {
       "math": "capable",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -13250,7 +13250,7 @@ window.WIZARD_DATA = {
       "math": 47.1,
       "knowledge": null,
       "agentic": null,
-      "overall": 48.4
+      "overall": 44.7
      },
      "tiers": {
       "coding": "budget",
@@ -13258,7 +13258,7 @@ window.WIZARD_DATA = {
       "math": "capable",
       "knowledge": "unranked",
       "agentic": "unranked",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": false,
      "evidence": "A",
@@ -13376,7 +13376,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -13407,7 +13407,7 @@ window.WIZARD_DATA = {
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.7
+      "overall": 46.3
      },
      "tiers": {
       "coding": "strong",
@@ -13438,7 +13438,7 @@ window.WIZARD_DATA = {
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.4
+      "overall": 49.6
      },
      "tiers": {
       "coding": "strong",
@@ -13469,7 +13469,7 @@ window.WIZARD_DATA = {
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.0
+      "overall": 45.5
      },
      "tiers": {
       "coding": "strong",
@@ -13477,7 +13477,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": true,
      "evidence": "A",
@@ -13500,7 +13500,7 @@ window.WIZARD_DATA = {
       "math": 50.5,
       "knowledge": 50.2,
       "agentic": 50.5,
-      "overall": 53.0
+      "overall": 51.0
      },
      "tiers": {
       "coding": "capable",
@@ -13508,7 +13508,7 @@ window.WIZARD_DATA = {
       "math": "capable",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "strong"
+      "overall": "capable"
      },
      "flash": false,
      "evidence": "A",
@@ -13531,7 +13531,7 @@ window.WIZARD_DATA = {
       "math": 48.0,
       "knowledge": 49.0,
       "agentic": 38.5,
-      "overall": 47.6
+      "overall": 46.1
      },
      "tiers": {
       "coding": "capable",
@@ -13562,7 +13562,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 45.0
+      "overall": 39.3
      },
      "tiers": {
       "coding": "budget",
@@ -13593,7 +13593,7 @@ window.WIZARD_DATA = {
       "math": 21.6,
       "knowledge": 20.6,
       "agentic": null,
-      "overall": 21.1
+      "overall": 26.4
      },
      "tiers": {
       "coding": "budget",
@@ -13624,7 +13624,7 @@ window.WIZARD_DATA = {
       "math": 50.7,
       "knowledge": 42.5,
       "agentic": 14.9,
-      "overall": 34.0
+      "overall": 35.7
      },
      "tiers": {
       "coding": "budget",
@@ -13693,7 +13693,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -13724,7 +13724,7 @@ window.WIZARD_DATA = {
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.7
+      "overall": 46.3
      },
      "tiers": {
       "coding": "strong",
@@ -13755,7 +13755,7 @@ window.WIZARD_DATA = {
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.4
+      "overall": 49.6
      },
      "tiers": {
       "coding": "strong",
@@ -13786,7 +13786,7 @@ window.WIZARD_DATA = {
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.0
+      "overall": 45.5
      },
      "tiers": {
       "coding": "strong",
@@ -13794,7 +13794,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": true,
      "evidence": "A",
@@ -13817,7 +13817,7 @@ window.WIZARD_DATA = {
       "math": 50.5,
       "knowledge": 50.2,
       "agentic": 50.5,
-      "overall": 53.0
+      "overall": 51.0
      },
      "tiers": {
       "coding": "capable",
@@ -13825,7 +13825,7 @@ window.WIZARD_DATA = {
       "math": "capable",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "strong"
+      "overall": "capable"
      },
      "flash": false,
      "evidence": "A",
@@ -13848,7 +13848,7 @@ window.WIZARD_DATA = {
       "math": 48.0,
       "knowledge": 49.0,
       "agentic": 38.5,
-      "overall": 47.6
+      "overall": 46.1
      },
      "tiers": {
       "coding": "capable",
@@ -13879,7 +13879,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 45.0
+      "overall": 39.3
      },
      "tiers": {
       "coding": "budget",
@@ -13910,7 +13910,7 @@ window.WIZARD_DATA = {
       "math": 21.6,
       "knowledge": 20.6,
       "agentic": null,
-      "overall": 21.1
+      "overall": 26.4
      },
      "tiers": {
       "coding": "budget",
@@ -13941,7 +13941,7 @@ window.WIZARD_DATA = {
       "math": 50.7,
       "knowledge": 42.5,
       "agentic": 14.9,
-      "overall": 34.0
+      "overall": 35.7
      },
      "tiers": {
       "coding": "budget",
@@ -14010,7 +14010,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -14041,7 +14041,7 @@ window.WIZARD_DATA = {
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.7
+      "overall": 46.3
      },
      "tiers": {
       "coding": "strong",
@@ -14072,7 +14072,7 @@ window.WIZARD_DATA = {
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.4
+      "overall": 49.6
      },
      "tiers": {
       "coding": "strong",
@@ -14103,7 +14103,7 @@ window.WIZARD_DATA = {
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.0
+      "overall": 45.5
      },
      "tiers": {
       "coding": "strong",
@@ -14111,7 +14111,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": true,
      "evidence": "A",
@@ -14134,7 +14134,7 @@ window.WIZARD_DATA = {
       "math": 50.5,
       "knowledge": 50.2,
       "agentic": 50.5,
-      "overall": 53.0
+      "overall": 51.0
      },
      "tiers": {
       "coding": "capable",
@@ -14142,7 +14142,7 @@ window.WIZARD_DATA = {
       "math": "capable",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "strong"
+      "overall": "capable"
      },
      "flash": false,
      "evidence": "A",
@@ -14165,7 +14165,7 @@ window.WIZARD_DATA = {
       "math": 48.0,
       "knowledge": 49.0,
       "agentic": 38.5,
-      "overall": 47.6
+      "overall": 46.1
      },
      "tiers": {
       "coding": "capable",
@@ -14196,7 +14196,7 @@ window.WIZARD_DATA = {
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 45.0
+      "overall": 39.3
      },
      "tiers": {
       "coding": "budget",
@@ -14227,7 +14227,7 @@ window.WIZARD_DATA = {
       "math": 21.6,
       "knowledge": 20.6,
       "agentic": null,
-      "overall": 21.1
+      "overall": 26.4
      },
      "tiers": {
       "coding": "budget",
@@ -14258,7 +14258,7 @@ window.WIZARD_DATA = {
       "math": 50.7,
       "knowledge": 42.5,
       "agentic": 14.9,
-      "overall": 34.0
+      "overall": 35.7
      },
      "tiers": {
       "coding": "budget",
@@ -14327,7 +14327,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -14358,7 +14358,7 @@ window.WIZARD_DATA = {
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.0
+      "overall": 45.5
      },
      "tiers": {
       "coding": "strong",
@@ -14366,7 +14366,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": true,
      "evidence": "A",
@@ -14389,7 +14389,7 @@ window.WIZARD_DATA = {
       "math": 48.9,
       "knowledge": 47.2,
       "agentic": 53.7,
-      "overall": 52.1
+      "overall": 50.3
      },
      "tiers": {
       "coding": "capable",
@@ -14453,7 +14453,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -14484,7 +14484,7 @@ window.WIZARD_DATA = {
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.0
+      "overall": 45.5
      },
      "tiers": {
       "coding": "strong",
@@ -14492,7 +14492,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": true,
      "evidence": "A",
@@ -14515,7 +14515,7 @@ window.WIZARD_DATA = {
       "math": 48.9,
       "knowledge": 47.2,
       "agentic": 53.7,
-      "overall": 52.1
+      "overall": 50.3
      },
      "tiers": {
       "coding": "capable",
@@ -14579,7 +14579,7 @@ window.WIZARD_DATA = {
       "math": 47.0,
       "knowledge": 48.8,
       "agentic": 50.1,
-      "overall": 52.4
+      "overall": 50.6
      },
      "tiers": {
       "coding": "frontier",
@@ -14610,7 +14610,7 @@ window.WIZARD_DATA = {
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.0
+      "overall": 45.5
      },
      "tiers": {
       "coding": "strong",
@@ -14618,7 +14618,7 @@ window.WIZARD_DATA = {
       "math": "budget",
       "knowledge": "capable",
       "agentic": "capable",
-      "overall": "capable"
+      "overall": "budget"
      },
      "flash": true,
      "evidence": "A",
@@ -14641,7 +14641,7 @@ window.WIZARD_DATA = {
       "math": 48.9,
       "knowledge": 47.2,
       "agentic": 53.7,
-      "overall": 52.1
+      "overall": 50.3
      },
      "tiers": {
       "coding": "capable",

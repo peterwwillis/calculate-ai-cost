@@ -15,8 +15,12 @@ the mean of its z-scores on that category's benchmarks, discounted when few
 benchmarks back it (factor √(n ÷ (n+1))), mapped to 0–100 as `50 + 15 × z`.
 Without this, a model measured on only GPQA Diamond (easy, high) outranked one
 measured on GPQA Diamond and SimpleQA Verified both. A benchmark the model was
-never run on is skipped, never counted as zero. The generic score (used when no
-category is picked) is the mean of the model's category scores.
+never run on is skipped, never counted as zero. The **generic score** (used
+when no category is picked) is the mean of the model's standardised category
+scores - the coding index standardised the same way - discounted by how many
+categories back it (√(n ÷ (n+1))). Without that discount a model with only a
+coding score (DeepSeek V4.1 Flash 1214) outranked models measured in all five
+categories and put OpenCode Go above ChatGPT under the strongest-model sort.
 
 | Category | Benchmarks (all in `data/assumptions.json` → `benchmark_categories.benchmarks`) | Models scored |
 | :--- | :--- | ---: |

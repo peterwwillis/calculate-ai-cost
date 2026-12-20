@@ -28,12 +28,13 @@ change breaks one of these, the test fails with the DESIGN.md section named.
   plus every category in the payload (Coding, Reasoning, Math, Knowledge,
   Agentic & tool use). Any number can be picked; clicking `Generic` clears the
   selection. **With none picked the wizard uses the generic score** (the mean
-  of a model's category scores). A model's score in a selection is the mean of
-  its category scores; a category it has no score for is skipped, never
-  counted as zero. Each category score is computed in `scripts/catalog.py`
-  from standardised benchmark scores (so an easy and a hard benchmark count
-  equally, and one benchmark alone cannot lead a category). A model reaches a
-  tier when it reaches it in **any** selected category.
+  of a model's standardised category scores, discounted when few categories
+  back it). A model's score in a selection is the mean of its category scores;
+  a category it has no score for is skipped, never counted as zero. Each
+  category score is computed in `scripts/catalog.py` from standardised
+  benchmark scores (so an easy and a hard benchmark count equally, and one
+  benchmark alone cannot lead a category). A model reaches a tier when it
+  reaches it in **any** selected category.
   [tests: category_selector, category_changes_ranking]
 - **Budget**: a plan whose `cost` exceeds the budget is hidden. Free plans
   (cost 0) always pass any budget. [test: budget_filter]
