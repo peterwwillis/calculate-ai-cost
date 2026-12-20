@@ -1,0 +1,35 @@
+title: AI Pricing Comparison Calculator
+description: Compare AI subscription plans with direct API pricing, and pick a plan with the interactive wizard.
+theme: jekyll-theme-primer
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-readme-index
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-default-layout
+  - jekyll-titles-from-headings
+
+relative_links:
+  enabled: true
+  collections: false
+
+# Only the docs, data, reports, CSVs and the static wizard are published.
+exclude:
+  - .agents
+  - .claude
+  - .codex
+  - .dingles
+  - .github
+  - .pi
+  - .termic
+  - AGENTS.md
+  - Makefile
+  - openrouter_cache.json
+  - poetry.lock
+  - pyproject.toml
+  - scripts
