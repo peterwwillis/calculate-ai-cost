@@ -277,6 +277,8 @@ waste = cheaper_cost * (1 - cheaper_value / better_value)
 
 Below $0.50 the two plans count as the same deal and the cheaper one is listed first. That is why a provider selling one rate at several tiers - Synthetic Go/Standard/Big, DevPass Lite/Pro/Max, BytePlus Lite/Pro - is represented by its entry tier instead of its most expensive one, and why `Best Deal for Provider` lands on the low tier. The threshold is `VALUE_TIE_WASTE_USD` in `scripts/make_reports.py`. Measuring it in monthly dollars keeps it self-scaling: it absorbs rounding artifacts such as Synthetic Go returning 99.998% of Standard's rate, without merging rates that genuinely differ.
 
+Every ranking report lists its rows cheapest first. `subscription_value_ranking.csv`, `subscription_worst_case_ranking.csv`, `coding_plan_value.csv`, `subscription_vs_api_break_even.csv`, and `rate_limit_bottlenecks.csv` sort by monthly cost; `budget_tiers.csv` sorts by monthly cost inside each budget; `best_case_ranking.csv` and `model_value_ranking.csv` sort by cost per request, with rows that have no per-request price last by monthly cost. The `Rank` and `Rank in Model` columns still hold the value-based ranks, so they do not run in row order.
+
 ### Decision Reports
 
 `scripts/make_reports.py` derives the small CSVs in [reports/](./reports) from the master CSV. Every file below can be downloaded from the published site:
@@ -313,7 +315,7 @@ plan's model lineup. Grounding, sources, and the refresh procedure are in
 plan costing exactly $50 counts (the reports cover sub-$51).
 
 `coding_plan_value.csv` answers the tier question directly. Plans of the same
-provider are grouped, benchmark requests per dollar are computed for each, and
+provider are compared as a group, benchmark requests per dollar are computed for each, and
 the best-rate tier is marked. A bigger tier that buys only capacity at a worse
 rate is flagged in words (for example Charm Hyper Shred Energy at $50 pays
 2.25x the price per request of Shred Diet at $10 for the same catalog), so the

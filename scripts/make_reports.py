@@ -326,6 +326,9 @@ def subscription_ranking(rows, fields, label, allow_published_fallback, outfile,
     for row in unranked:
         out.append(base_row(row, " [not rankable]"))
 
+    # Rows are listed cheapest first; Rank stays the value-per-dollar rank.
+    out.sort(key=lambda r: float(r["Monthly Cost ($)"]))
+
     header = [
         "Rank", "Solution", "Monthly Cost ($)", "Value Metric",
         "Value per $", "Value vs Best (x)", "Best Deal for Provider",
@@ -438,26 +441,34 @@ def model_value_ranking(rows, outfile):
 
         offerings.sort(key=lambda o: (o["CPR"] is None, o["CPR"] or 0,
                                       o["Offering"]))
-        best_cpr = offerings[0]["CPR"] if offerings else None
-        groups.append((best_cpr is None, best_cpr or 0, model_name.lower(),
-                       model_name, offerings))
+        groups.append((model_name, offerings))
 
-    # models ordered by their cheapest offering, lowest price first
-    groups.sort(key=lambda g: g[:4])
-    out = []
-    for _no_price, _best, _key, model_name, offerings in groups:
+    ranked_rows = []
+    for model_name, offerings in groups:
         for i, offering in enumerate(offerings, 1):
-            out.append({
-                "Model": model_name,
-                "Rank in Model": i,
-                "Type": offering["Type"],
-                "Offering": offering["Offering"],
-                "Monthly Cost ($)": (f"{offering['Monthly']:.2f}"
-                                     if offering["Monthly"] is not None else ""),
-                "Cost per Request ($)": (f"{offering['CPR']:.6f}"
-                                         if offering["CPR"] else ""),
-                "Best for Model": "yes" if i == 1 else "",
-            })
+            cpr = offering["CPR"]
+            monthly = offering["Monthly"]
+            price = cpr if cpr is not None else (
+                monthly if monthly is not None else float("inf"))
+            ranked_rows.append((
+                (cpr is None, price, model_name.lower(), offering["Offering"]),
+                {
+                    "Model": model_name,
+                    "Rank in Model": i,
+                    "Type": offering["Type"],
+                    "Offering": offering["Offering"],
+                    "Monthly Cost ($)": (f"{monthly:.2f}"
+                                         if monthly is not None else ""),
+                    "Cost per Request ($)": (f"{cpr:.6f}"
+                                             if cpr is not None else ""),
+                    "Best for Model": "yes" if i == 1 else "",
+                }))
+
+    # Every row is listed cheapest first by cost per request; rows without a
+    # per-request price follow, ordered by monthly cost. Rank in Model still
+    # says where the offering sits inside its own model.
+    ranked_rows.sort(key=lambda pair: pair[0])
+    out = [row for _key, row in ranked_rows]
 
     header = [
         "Model", "Rank in Model", "Type", "Offering",
@@ -529,6 +540,8 @@ def break_even_report(rows, model_groups, outfile):
             "Break-even Requests vs Same-model API": f"{break_even:,.0f}" if break_even else "",
             "Beats Same-model API at Full Capacity": row["Beats Same-model API at Full Capacity"],
         })
+    # Rows are listed cheapest first; same-price rows keep break-even order.
+    out_rows.sort(key=lambda r: float(r["Monthly Cost ($)"]))
 
     path = write_report(outfile, header, out_rows)
     return path, len(out_rows)
@@ -567,11 +580,12 @@ def budget_tiers_report(rows, outfile, tiers=None, top_n=3):
         tier_subs = sorted((s for s in subs if s["cost"] <= tier),
                            key=lambda s: -s["value"])[:top_n]
         tier_apis = sorted(apis, key=lambda a: a["cpr"])[:top_n]
+        tier_rows = []
         for s in tier_subs:
             r = s["row"]
             value = (s["tokens"] / s["cost"]) if s["tokens"] else (
                 (s["reqs"] / s["cost"]) if s["reqs"] else None)
-            out.append({
+            tier_rows.append({
                 "Budget ($)": tier,
                 "Kind": "Subscription",
                 "Solution": r[COL["solution"]],
@@ -579,19 +593,21 @@ def budget_tiers_report(rows, outfile, tiers=None, top_n=3):
                 "Benchmark Monthly Tokens": f"{s['tokens']:,.0f}" if s["tokens"] is not None else "",
                 "Value per $": f"{value:,.0f}" if value else "",
             })
-        if tier == 0:
-            continue
-        for a in tier_apis:
-            r = a["row"]
-            capacity = tier / a["cpr"]
-            out.append({
-                "Budget ($)": tier,
-                "Kind": "API (pay-per-use)",
-                "Solution": r[COL["solution"]],
-                "Monthly Cost ($)": f"{tier:.2f}",
-                "Benchmark Monthly Tokens": f"{capacity * BENCH_TOKENS_PER_REQUEST:,.0f}",
-                "Value per $": f"{BENCH_TOKENS_PER_REQUEST / a['cpr']:,.0f}",
-            })
+        if tier != 0:
+            for a in tier_apis:
+                r = a["row"]
+                capacity = tier / a["cpr"]
+                tier_rows.append({
+                    "Budget ($)": tier,
+                    "Kind": "API (pay-per-use)",
+                    "Solution": r[COL["solution"]],
+                    "Monthly Cost ($)": f"{tier:.2f}",
+                    "Benchmark Monthly Tokens": f"{capacity * BENCH_TOKENS_PER_REQUEST:,.0f}",
+                    "Value per $": f"{BENCH_TOKENS_PER_REQUEST / a['cpr']:,.0f}",
+                })
+        # Within a budget tier, list the cheapest rows first.
+        tier_rows.sort(key=lambda r: float(r["Monthly Cost ($)"]))
+        out.extend(tier_rows)
 
     header = ["Budget ($)", "Kind", "Solution", "Monthly Cost ($)",
               "Benchmark Monthly Tokens", "Value per $"]
@@ -717,7 +733,9 @@ def rate_limit_bottlenecks_report(rows, outfile):
             "Sustained Requests per Workday": f"{sustained:,.1f}" if sustained else "",
         })
 
-    out.sort(key=lambda r: -float(r["Sustained Requests per Workday"].replace(",", "") or 0))
+    # Cheapest first; same-price rows keep the sustained-pace order.
+    out.sort(key=lambda r: (float(r["Monthly Cost ($)"]),
+                            -float(r["Sustained Requests per Workday"].replace(",", "") or 0)))
     header = ["Solution", "Monthly Cost ($)",
               "Binding Limit (monthly capacity)", "Binding Monthly Capacity",
               "Sustained Requests per Workday"]
@@ -1254,8 +1272,9 @@ def coding_plan_value_report(rows, by_plan, outfile):
                 "Tier Verdict": verdict,
             })
 
-    # provider groups with the cheapest tier first, best rate first inside
-    out.sort(key=lambda r: (r["Provider"].lower(), float(r["Monthly Cost ($)"])))
+    # Rows are listed cheapest first; same-price rows keep the provider order,
+    # with the best rate first inside each provider group.
+    out.sort(key=lambda r: float(r["Monthly Cost ($)"]))
     header = ["Provider", "Plan", "Monthly Cost ($)", "Benchmark Requests/mo",
               "Requests per $", "Value vs Best Tier (x)", "Tier Verdict"]
     path = write_report(outfile, header, out)

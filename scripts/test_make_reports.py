@@ -47,5 +47,59 @@ class ModelValueRankingTests(unittest.TestCase):
                                        min(costs), places=9)
 
 
+class RankingReportPriceOrderTests(unittest.TestCase):
+    def read(self, name):
+        path = os.path.join(make_reports.REPORTS_DIR, name)
+        with open(path, newline="", encoding="utf-8") as handle:
+            return list(csv.DictReader(handle))
+
+    def assert_price_ascending(self, report, column):
+        rows = self.read(report)
+        prices = [float(r[column]) for r in rows if r[column]]
+        self.assertEqual(prices, sorted(prices), f"{report} is not cheapest first")
+
+    def test_monthly_cost_reports_are_cheapest_first(self):
+        for report in ("subscription_value_ranking.csv",
+                       "subscription_worst_case_ranking.csv",
+                       "coding_plan_value.csv",
+                       "subscription_vs_api_break_even.csv",
+                       "rate_limit_bottlenecks.csv"):
+            with self.subTest(report=report):
+                self.assert_price_ascending(report, "Monthly Cost ($)")
+
+    def test_best_case_ranking_is_cheapest_first(self):
+        self.assert_price_ascending("best_case_ranking.csv",
+                                    "Best-case Cost per Request ($)")
+
+    def test_budget_tiers_keep_budget_order_and_sort_by_price_inside(self):
+        rows = self.read("budget_tiers.csv")
+        budgets = [int(r["Budget ($)"]) for r in rows]
+        self.assertEqual(budgets, sorted(budgets))
+        by_budget = {}
+        for row in rows:
+            by_budget.setdefault(row["Budget ($)"], []).append(
+                float(row["Monthly Cost ($)"]))
+        for budget, prices in by_budget.items():
+            self.assertEqual(prices, sorted(prices),
+                             f"budget ${budget} is not cheapest first")
+
+    def test_model_value_ranking_rows_are_cheapest_first(self):
+        rows = self.read("model_value_ranking.csv")
+        prices = [float(r["Cost per Request ($)"]) for r in rows
+                  if r["Cost per Request ($)"]]
+        self.assertEqual(prices, sorted(prices))
+        seen_blank = False
+        for row in rows:
+            if row["Cost per Request ($)"]:
+                self.assertFalse(seen_blank, "priced rows must come before blank prices")
+            else:
+                seen_blank = True
+        by_model = {}
+        for row in rows:
+            by_model.setdefault(row["Model"], []).append(int(row["Rank in Model"]))
+        for model, ranks in by_model.items():
+            self.assertEqual(sorted(ranks), list(range(1, len(ranks) + 1)), model)
+
+
 if __name__ == "__main__":
     unittest.main()
