@@ -734,10 +734,10 @@
       "benchmark": {
         "coding_index": 65.7,
         "swe_verified": 95.4,
-        "terminal_bench": null,
+        "terminal_bench": 41.2,
         "cost_per_solved_usd": 0.36,
         "evidence": "A",
-        "basis": "Vibe Coding Index #29; SWE-bench Vals 95.4",
+        "basis": "Vibe Coding Index #29; SWE-bench Vals 95.4; Terminal-Bench 4.1 (tbench.ai) 41.2%",
         "notes": "",
         "retrieved": "2026-12-13",
         "scores": {
@@ -818,10 +818,10 @@
       "benchmark": {
         "coding_index": 64.3,
         "swe_verified": null,
-        "terminal_bench": null,
+        "terminal_bench": 44.2,
         "cost_per_solved_usd": null,
         "evidence": "A",
-        "basis": "Vibe Coding Index #31 (Dec 2026)",
+        "basis": "Vibe Coding Index #31 (Dec 2026); Terminal-Bench 4.1 (tbench.ai) 44.2%",
         "notes": "On Charm Hyper Shred tiers (live /v1/models probe 2026-12-13)",
         "retrieved": "2026-12-13",
         "scores": {
@@ -1582,10 +1582,10 @@
       "benchmark": {
         "coding_index": 60.7,
         "swe_verified": null,
-        "terminal_bench": null,
+        "terminal_bench": 37.9,
         "cost_per_solved_usd": null,
         "evidence": "A",
-        "basis": "Vibe Coding Index #42",
+        "basis": "Vibe Coding Index #42; Terminal-Bench 4.1 (tbench.ai) 37.9%",
         "notes": "Tencent Hunyuan successor to Hy3; on Ollama Cloud (pricing page 2026-12-13)",
         "retrieved": "2026-12-13",
         "scores": {
@@ -1618,10 +1618,10 @@
       "benchmark": {
         "coding_index": 43.4,
         "swe_verified": 88.8,
-        "terminal_bench": null,
+        "terminal_bench": 11.8,
         "cost_per_solved_usd": null,
         "evidence": "C",
-        "basis": "Lineage estimate: equivalent to DeepSeek V4 Flash (index 43.4, SWE-bench Vals 88.8)",
+        "basis": "Lineage estimate: equivalent to DeepSeek V4 Flash (index 43.4, SWE-bench Vals 88.8); Terminal-Bench 4.1 (tbench.ai) 11.8%",
         "notes": "Tencent's own Hy4-flash card places the base model next to DeepSeek-V4-flash in its pretraining comparisons, at nearly level MBPP-plus (73.7 vs 76.8); no coding board has measured the flash build. Carries DeepSeek V4 Flash's index as an always-marked lineage estimate; treat as comparable to DS V4 Flash, not as a measurement. Dataconomy's composite 'Coding 64.0' is not a tracked board.; carries DeepSeek V4 Flash's index 43.4 and SWE-bench Vals 88.8 as an always-marked lineage estimate - both scores are DeepSeek measurements, not Tencent ones",
         "retrieved": "2026-12-15"
       },
@@ -1997,10 +1997,10 @@
       "benchmark": {
         "coding_index": 55.9,
         "swe_verified": null,
-        "terminal_bench": null,
+        "terminal_bench": 27.0,
         "cost_per_solved_usd": null,
         "evidence": "A",
-        "basis": "Vibe Coding Index #57",
+        "basis": "Vibe Coding Index #57; Terminal-Bench 4.1 (tbench.ai) 27.0%",
         "notes": "Current Xiaomi MiMo generation (V2.5 retired 2026-11-24)",
         "retrieved": "2026-12-13",
         "scores": {

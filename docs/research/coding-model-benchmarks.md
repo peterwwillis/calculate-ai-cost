@@ -177,6 +177,17 @@ self-reported, already in notes). Qwen3.5 Plus has one index board only
 Seed-Code, Dola Seed 2.0 and the Muse Spark Contributor builds are not in the
 board's catalog at all.
 
+A second source pass checked the other coding boards the same day. Terminal-Bench
+4.1 (tbench.ai, official board, Apache-2.0 code, usable; attribute
+Terminal-Bench) confirmed the new models' harness numbers and filled the
+`terminal_bench` gap for five already-scored models: GLM-5.3 41.2%, GLM-5.4
+44.2%, Hy4 37.9%, Hy4 flash 11.8%, MiMo-V2.6-Pro 27.0%. The official SWE-bench
+board is unchanged since Dec 13. LLM Stats is usable with attribution but every
+row it holds is maker self-reported, so it stays in notes only.
+**Artificial Analysis was rejected on its terms**: its ToS (15 Sep 2026, 2.1 /
+2.2(d) / 3.3(b)(vi)) forbids automated requests, scraping and redistribution
+even though robots.txt allows crawling - nothing was taken from it.
+
 **Values that moved since Dec 13** (still from the same board, not yet applied
 to `data/models.json`): DeepSeek V4.1 Flash 1214 is now measured at **71.0**
 (was a lineage copy of 1017 at 63.0), Hy4 flash is now measured at **41.3**
