@@ -12,6 +12,7 @@ import re
 from datetime import date
 
 import audit
+import calculate
 import catalog
 
 # Inputs and outputs live at the repo root regardless of the caller's cwd.
@@ -19,6 +20,7 @@ ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT_DIR, "data")
 PARENT_CSV = os.path.join(ROOT_DIR, "subscription_vs_api_comparison.csv")
 CACHE_FILE = os.path.join(ROOT_DIR, "openrouter_cache.json")
+ENDPOINTS_CACHE_FILE = os.path.join(ROOT_DIR, "openrouter_endpoints_cache.json")
 REPORTS_DIR = os.path.join(ROOT_DIR, "reports")
 
 # Benchmark request profile and working month come from data/assumptions.json.
@@ -164,30 +166,32 @@ def api_model_key(row):
     return catalog.norm(model) if model else None
 
 
-def model_display_name(group):
-    """Pick a readable group label: the canonical model name when known."""
-    for row in group:
-        model_id = row.get(COL["model_id"], "").strip()
-        if model_id:
-            try:
-                return catalog.model(model_id)["name"]
-            except KeyError:
-                pass
-    sub_names = [r[COL["model"]].strip() for r in group
-                 if r[COL["type"]] == "Subscription" and r[COL["model"]].strip()]
-    if not sub_names:
-        # subscriptions that carry the model only in the plan name, e.g.
-        # "ChatGPT Pro $200 (GPT-5.6 Terra, 20x)"
-        for r in group:
-            if r[COL["type"]] != "Subscription":
-                continue
-            m = re.search(r"\(([^)]*)\)", r[COL["solution"]])
-            if m:
-                sub_names.append(m.group(1).split(",")[0].strip())
-    if sub_names:
-        return min(sub_names, key=len)
-    api_names = [r[COL["model"]].strip() for r in group if r[COL["type"]] == "API"]
-    return min(api_names, key=len) if api_names else "?"
+def load_openrouter_endpoints():
+    """Per-provider OpenRouter prices by model id; {} when the cache is absent."""
+    if not os.path.exists(ENDPOINTS_CACHE_FILE):
+        return {}
+    with open(ENDPOINTS_CACHE_FILE, encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+def endpoint_cost_per_request(endpoint):
+    """One benchmark request at an endpoint's published rates."""
+    pricing = {"prompt": endpoint.get("prompt"),
+               "completion": endpoint.get("completion")}
+    if endpoint.get("input_cache_read") is not None:
+        pricing["prompt_cached"] = endpoint["input_cache_read"]
+    return calculate.calculate_api_cost_per_request(pricing)
+
+
+def endpoint_offering_name(model_name, endpoint, duplicate_provider):
+    """'ModelRun: DeepSeek V4.1 Flash 1214 (fp4)', the tag when the provider repeats."""
+    quant = (endpoint.get("quantization") or "").lower()
+    if duplicate_provider:
+        suffix = endpoint.get("tag") or quant
+    else:
+        suffix = quant if quant and quant != "unknown" else ""
+    label = endpoint.get("provider") or "OpenRouter"
+    return f"{label}: {model_name}" + (f" ({suffix})" if suffix else "")
 
 
 def subscription_ranking(rows, fields, label, allow_published_fallback, outfile,
@@ -331,83 +335,120 @@ def subscription_ranking(rows, fields, label, allow_published_fallback, outfile,
 
 
 def model_value_ranking(rows, outfile):
-    """Report: for each model, which provider/plan offers the best value?
+    """Report: every offering for every model a subscription carries.
 
-    Groups subscriptions and API rows by normalized model name and ranks the
-    offerings inside each model by tokens-per-$ (API: 61k-token benchmark
-    request price; subscriptions: their benchmark monthly tokens / cost).
-    Only models with two or more offerings are included.
+    One row per (model, subscription plan) and per (model, API endpoint), so
+    the cheapest way to run a model is visible at a glance. Models with a
+    single offering stay in: a lone subscription is still the cheapest way to
+    run that model. OpenRouter API rows expand into every endpoint that sells
+    the model (data from openrouter_endpoints_cache.json).
     """
-    api_keys = {api_model_key(r) for r in rows if r[COL["type"]] == "API"}
-    api_keys.discard(None)
-    known_keys = set(api_keys)
-    for r in rows:
-        if r[COL["type"]] == "Subscription":
-            key = sub_model_key(r, api_keys)
-            if key:
-                known_keys.add(key)
+    plans = catalog.plan_catalog()
+    endpoints_by_openrouter_id = load_openrouter_endpoints()
 
-    groups = {}
+    names = {}
+    for plan in plans:
+        for model_id, name in zip(plan["model_ids"], plan["models"]):
+            names.setdefault(model_id, name)
+    for model in catalog.models():
+        names.setdefault(model["id"], model["name"])
+
+    rows_by_plan_model = {}
+    rows_by_plan = {}
     for r in rows:
-        if r[COL["type"]] == "Subscription":
-            key = sub_model_key(r, known_keys)
-        else:
-            key = api_model_key(r)
-        if not key:
+        if r[COL["type"]] != "Subscription":
             continue
-        groups.setdefault(key, []).append(r)
+        plan_id = r.get("Plan ID", "")
+        model_id = r.get(COL["model_id"], "").strip()
+        if not plan_id:
+            continue
+        if model_id:
+            rows_by_plan_model[(plan_id, model_id)] = r
+            names.setdefault(model_id, r[COL["model"]] or model_id)
+        else:
+            rows_by_plan.setdefault(plan_id, r)
+
+    plans_by_model = {}
+    for plan in plans:
+        model_ids = set(plan["model_ids"]) | {
+            mid for (plan_id, mid) in rows_by_plan_model if plan_id == plan["id"]}
+        for model_id in model_ids:
+            plans_by_model.setdefault(model_id, []).append(plan)
+
+    openrouter_rows = {}
+    other_api_rows = []
+    for r in rows:
+        if r[COL["type"]] != "API":
+            continue
+        if r[COL["provider_id"]] == "openrouter":
+            # not every tracked model carries its OpenRouter id, so fall back
+            # to the normalized name for the model <-> endpoint match
+            key = catalog.norm(r[COL["model_id"]].strip() or r[COL["model"]])
+            openrouter_rows.setdefault(key, []).append(r)
+        else:
+            other_api_rows.append(r)
 
     out = []
-    # groups ordered by their cheapest offering, offerings by cost per request
-    def group_best_cpr(group):
-        vals = [fnum(r[COL["pub_cpr"]]) for r in group
-                if fnum(r[COL["pub_cpr"]]) and fnum(r[COL["pub_cpr"]]) > 0]
-        return min(vals) if vals else float("inf")
+    for model_id in sorted(plans_by_model,
+                           key=lambda m: (names.get(m, m).lower(), m)):
+        model_name = names.get(model_id, model_id)
+        offerings = []
 
-    for key in sorted(groups, key=lambda k: (group_best_cpr(groups[k]), k)):
-        group = groups[key]
-        # decision-useful groups only: at least one subscription offering
-        if not any(r[COL["type"]] == "Subscription" for r in group) or len(group) < 2:
-            continue
-        display = model_display_name(group)
-        ranked_rows = []
-        for r in group:
-            if r[COL["type"]] == "Subscription":
-                cost = fnum(r[COL["cost"]])
-                cpr = fnum(r[COL["b_cpr"]]) or fnum(r[COL["pub_cpr"]])
-                tokens = fnum(r[COL["b_tok"]])
-                tps = (tokens / cost) if (cost and tokens) else (
-                    (BENCH_TOKENS_PER_REQUEST / cpr) if cpr else None)
-                ranked_rows.append({
-                    "Provider": provider_label_of_row(r),
-                    "Type": "Subscription",
-                    "Offering": r[COL["solution"]],
-                    "Monthly Cost ($)": cost,
-                    "Cost per Request ($)": cpr,
-                    "Tokens per $": tps,
-                })
-            else:
+        for plan in plans_by_model[model_id]:
+            row = (rows_by_plan_model.get((plan["id"], model_id))
+                   or rows_by_plan.get(plan["id"]))
+            cpr = None
+            if row:
+                cpr = fnum(row[COL["b_cpr"]]) or fnum(row[COL["pub_cpr"]])
+            offerings.append({
+                "Type": "Subscription",
+                "Offering": row[COL["solution"]] if row else plan["name"],
+                "Monthly": plan["cost"],
+                "CPR": cpr,
+            })
+
+        for r in openrouter_rows.get(catalog.norm(model_id), []):
+            endpoints = endpoints_by_openrouter_id.get(r[COL["model"]]) or []
+            if not endpoints:
                 cpr = fnum(r[COL["pub_cpr"]])
+                if cpr:
+                    offerings.append({"Type": "API", "Offering": r[COL["solution"]],
+                                      "Monthly": None, "CPR": cpr})
+                continue
+            providers = [e.get("provider") for e in endpoints]
+            for endpoint in endpoints:
+                cpr = endpoint_cost_per_request(endpoint)
                 if not cpr or cpr <= 0:
                     continue
-                ranked_rows.append({
-                    "Provider": r[COL["model"]].split("/")[0] if "/" in r[COL["model"]] else "Direct",
+                offerings.append({
                     "Type": "API",
-                    "Offering": r[COL["solution"]],
-                    "Monthly Cost ($)": None,
-                    "Cost per Request ($)": cpr,
-                    "Tokens per $": BENCH_TOKENS_PER_REQUEST / cpr,
+                    "Offering": endpoint_offering_name(
+                        model_name, endpoint,
+                        providers.count(endpoint.get("provider")) > 1),
+                    "Monthly": None,
+                    "CPR": cpr,
                 })
 
-        ranked_rows.sort(key=lambda x: x["Cost per Request ($)"] or 0)
-        for i, rr in enumerate(ranked_rows, 1):
+        for r in other_api_rows:
+            if catalog.norm(r[COL["model_id"]].strip()) != catalog.norm(model_id):
+                continue
+            cpr = fnum(r[COL["pub_cpr"]])
+            if cpr:
+                offerings.append({"Type": "API", "Offering": r[COL["solution"]],
+                                  "Monthly": None, "CPR": cpr})
+
+        offerings.sort(key=lambda o: (o["CPR"] is None, o["CPR"] or 0,
+                                      o["Offering"]))
+        for i, offering in enumerate(offerings, 1):
             out.append({
-                "Model": display,
+                "Model": model_name,
                 "Rank in Model": i,
-                "Type": rr["Type"],
-                "Offering": rr["Offering"],
-                "Monthly Cost ($)": f"{rr['Monthly Cost ($)']:.2f}" if rr["Monthly Cost ($)"] is not None else "",
-                "Cost per Request ($)": f"{rr['Cost per Request ($)']:.6f}" if rr["Cost per Request ($)"] else "",
+                "Type": offering["Type"],
+                "Offering": offering["Offering"],
+                "Monthly Cost ($)": (f"{offering['Monthly']:.2f}"
+                                     if offering["Monthly"] is not None else ""),
+                "Cost per Request ($)": (f"{offering['CPR']:.6f}"
+                                         if offering["CPR"] else ""),
                 "Best for Model": "yes" if i == 1 else "",
             })
 

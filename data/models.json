@@ -370,7 +370,9 @@
       "family": "deepseek",
       "family_label": "DeepSeek",
       "aliases": [],
-      "openrouter_ids": [],
+      "openrouter_ids": [
+        "deepseek/deepseek-v4.1-flash-1214"
+      ],
       "prices_per_million": {
         "input": 0.15,
         "cached_input": 0.003,
