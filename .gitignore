@@ -1,4 +1,8 @@
 __pycache__/
+
+# Jekyll / GitHub Pages build output
+_site/
+.jekyll-cache/
 # dingles issue storage cache
 .dingles/issues
 .dingles/state.json

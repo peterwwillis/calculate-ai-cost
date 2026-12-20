@@ -28,4 +28,4 @@ test-browser:
 
 clean:
 	rm -f subscription_vs_api_comparison.csv
-	rm -rf reports
+	rm -f reports/*.csv
