@@ -1,101 +1,101 @@
 Solution,Monthly Cost ($),Plan Capacity (Benchmark Requests/mo),Break-even Requests vs Same-model API,Beats Same-model API at Full Capacity
-ChatGPT Plus (GPT-6 Astra),20.00,176,105,yes
 ChatGPT Plus (GPT-6.3 Astra),20.00,633,151,yes
 OpenCode Go (Gemini 4 Argon),10.00,227,151,yes
 ChatGPT Plus (GPT-6.2 Astra),20.00,211,151,yes
 OpenCode Go (Grok 4.7),10.00,303,202,yes
+ChatGPT Plus (GPT-6 Astra),20.00,176,209,no
 OpenCode Go (Qwen3.8 Max),10.00,408,272,yes
-OpenCode Go (GLM-5.4),10.00,496,330,yes
-Synthetic Go (Kimi-K3),9.00,354,334,yes
-OpenCode Go (Kimi K3),10.00,262,372,no
+OpenCode Go (GLM-5.4),10.00,496,384,yes
+Synthetic Go (Kimi-K3),9.00,354,481,no
 OpenCode Go (Qwen4 Max),10.00,687,482,yes
-ChatGPT Plus (GPT-6 Sol),20.00,528,524,yes
+OpenCode Go (Kimi K3),10.00,262,534,no
 OpenCode Go (Kimi K3.1 Pro),10.00,"1,571",560,yes
 OpenCode Go (Step 5),10.00,"3,571",595,yes
 ChatGPT Plus (GPT-6.2 Sol),20.00,598,604,no
-ChatGPT Plus (GPT-6.1 Sol),20.00,528,604,no
 OpenCode Go (MiniMax M4),10.00,"1,167",778,yes
+ChatGPT Plus (GPT-6 Sol),20.00,528,"1,047",no
 OpenCode Go (DeepSeek V4 Pro),10.00,"1,659","1,106",yes
-Synthetic Standard (Kimi-K3),30.00,"1,179","1,115",yes
-ChatGPT Plus (GPT-6.1 Terra),20.00,"1,232","1,208",yes
+ChatGPT Plus (GPT-6.1 Sol),20.00,528,"1,208",no
 OpenCode Go (Qwen3.7 Plus),10.00,"8,287","1,347",yes
-OpenCode Go (MiniMax M3),10.00,"8,621","1,437",yes
-Synthetic Go (GLM-5.3),9.00,"1,219","1,624",no
-Synthetic Go (Qwen3.8-27B),9.00,"1,924","1,634",yes
+Synthetic Standard (Kimi-K3),30.00,"1,179","1,603",no
+Synthetic Go (GLM-5.3),9.00,"1,219","1,626",no
 OpenCode Go (Hy4),10.00,"4,939","1,646",yes
-OpenCode Go (GLM-5.3),10.00,"6,609","1,805",yes
-OpenCode Go (MiMo-V2.6-Pro),10.00,"3,019","2,012",yes
-OpenCode Go (GPT-5.6 Luna),10.00,"3,731","2,488",yes
-Regolo Core (GLM-5.2),43.00,"1,443","2,840",no
-Synthetic Go (Nemotron-3-Super-120B),9.00,"4,759","3,013",yes
-Z.ai Lite (GLM-5.3 benchmark),18.00,"4,074","3,249",yes
-Synthetic Big (Kimi-K3),90.00,"3,538","3,344",yes
-Synthetic Go (GLM-5.3-Flash),9.00,"5,001","3,392",yes
+OpenCode Go (GLM-5.3),10.00,"6,609","1,807",yes
+OpenCode Go (MiniMax M3),10.00,"8,621","1,930",yes
+OpenCode Go (MiMo-V2.6-Pro),10.00,"3,019","2,257",yes
+ChatGPT Plus (GPT-6.1 Terra),20.00,"1,232","2,417",no
+Z.ai Lite (GLM-5.3 benchmark),18.00,"4,074","3,253",yes
+Synthetic Go (Qwen3.8-27B),9.00,"1,924","3,425",no
 Synthetic Go (GLM-4.7-Flash),9.00,"35,986","3,619",yes
-OpenCode Go (MiniMax M3.1 Flash),10.00,"7,366","3,683",yes
-OpenCode Go (GLM-5.3-Flash),10.00,"17,751","3,769",yes
+Synthetic Go (Nemotron-3-Super-120B),9.00,"4,759","3,766",yes
 OpenCode Go (Qwen3.8 Flash),10.00,"11,381","3,794",yes
 Regolo Core (Qwen3.5 122B),43.00,"2,404","3,891",no
-Synthetic Go (DeepSeek-V4.1-Flash),9.00,"13,292","4,870",yes
+Synthetic Big (Kimi-K3),90.00,"3,538","4,809",no
+OpenCode Go (GPT-5.6 Luna),10.00,"3,731","4,975",no
 OpenCode Go (Claude Haiku 5.5),10.00,"7,853","5,236",yes
-OpenCode Go (GPT-6 Luna),10.00,"7,853","5,236",yes
-Synthetic Standard (GLM-5.3),30.00,"4,064","5,414",no
-Synthetic Standard (Qwen3.8-27B),30.00,"6,412","5,446",yes
-OpenCode Go (DeepSeek V4.1 Flash 1214),10.00,"47,551","5,724",yes
-Regolo Core (Gemma 4 31B),43.00,"7,213","5,890",yes
+Synthetic Standard (GLM-5.3),30.00,"4,064","5,421",no
+Synthetic Go (DeepSeek-V4.1-Flash),9.00,"13,292","5,941",yes
 OpenCode Go (MiMo-V2.6-Flash),10.00,"35,655","5,942",yes
-Synthetic Go (gpt-oss-120b),9.00,"35,986","6,220",yes
-Regolo Boost (GLM-5.2),98.00,"3,607","6,473",no
-Synthetic Go (DeepSeek-V4.1-Flash-1017),9.00,"13,292","6,787",yes
-Regolo Core (GLM-5.3),43.00,"1,443","7,760",no
-Regolo Core (Qwen3.8-27B),43.00,"3,607","7,805",no
+OpenCode Go (MiniMax M3.1 Flash),10.00,"7,366","6,086",yes
+Regolo Core (GLM-5.2),43.00,"1,443","6,970",no
+Synthetic Go (gpt-oss-120b),9.00,"35,986","7,595",yes
+Regolo Core (GLM-5.3),43.00,"1,443","7,770",no
 Regolo Boost (Qwen3.5 122B),98.00,"6,011","8,869",no
-Regolo Core (Qwen3.5 9B),43.00,"14,426","8,973",yes
-OpenCode Go (Hy4 flash),10.00,"93,985","9,398",yes
-Synthetic Standard (Nemotron-3-Super-120B),30.00,"15,865","10,044",yes
-Synthetic Standard (GLM-5.3-Flash),30.00,"16,671","11,308",yes
+Regolo Core (Gemma 4 31B),43.00,"7,213","8,940",no
+OpenCode Go (GPT-6 Luna),10.00,"7,853","10,471",no
+Synthetic Go (GLM-5.3-Flash),9.00,"5,001","10,651",no
+Synthetic Standard (Qwen3.8-27B),30.00,"6,412","11,416",no
+Synthetic Go (DeepSeek-V4.1-Flash-1017),9.00,"13,292","11,494",yes
+OpenCode Go (GLM-5.3-Flash),10.00,"17,751","11,834",yes
 Synthetic Standard (GLM-4.7-Flash),30.00,"119,952","12,063",yes
-Regolo Pro (GLM-5.2),186.00,"7,213","12,285",no
-Z.ai Pro (GLM-5.3 benchmark),72.00,"24,444","12,994",yes
-Regolo Boost (Gemma 4 31B),98.00,"18,033","13,425",yes
-Synthetic Standard (DeepSeek-V4.1-Flash),30.00,"44,307","16,234",yes
-Synthetic Big (GLM-5.3),90.00,"12,193","16,243",no
-Synthetic Big (Qwen3.8-27B),90.00,"19,236","16,337",yes
+Synthetic Standard (Nemotron-3-Super-120B),30.00,"15,865","12,552",yes
+Z.ai Pro (GLM-5.3 benchmark),72.00,"24,444","13,010",yes
+Regolo Boost (GLM-5.2),98.00,"3,607","15,886",no
+Synthetic Big (GLM-5.3),90.00,"12,193","16,263",no
+Regolo Core (Qwen3.8-27B),43.00,"3,607","16,362",no
 Regolo Pro (Qwen3.5 122B),186.00,"12,022","16,833",no
-Regolo Boost (GLM-5.3),98.00,"3,607","17,686",no
-Regolo Boost (Qwen3.8-27B),98.00,"9,016","17,789",no
-Regolo Boost (Qwen3.5 9B),98.00,"36,066","20,451",yes
-Synthetic Standard (gpt-oss-120b),30.00,"119,952","20,733",yes
-Regolo Core (GPT-OSS 20B),43.00,"14,426","22,280",no
-Synthetic Standard (DeepSeek-V4.1-Flash-1017),30.00,"44,307","22,624",yes
-Regolo Scale (GLM-5.2),352.00,"14,426","23,250",no
-Regolo Core (DeepSeek V4.1 Flash),43.00,"2,404","23,268",no
-Regolo Pro (Gemma 4 31B),186.00,"36,066","25,479",yes
-Z.ai Max (GLM-5.3 benchmark),160.00,"57,037","28,876",yes
-Regolo Core (gpt-oss-120b),43.00,"7,213","29,717",no
-Synthetic Big (Nemotron-3-Super-120B),90.00,"47,594","30,131",yes
+OpenCode Go (DeepSeek V4.1 Flash 1214),10.00,"47,551","17,065",yes
+Regolo Boost (GLM-5.3),98.00,"3,607","17,709",no
+Regolo Core (Qwen3.5 9B),43.00,"14,426","17,947",no
+OpenCode Go (Hy4 flash),10.00,"93,985","18,797",yes
+Synthetic Standard (DeepSeek-V4.1-Flash),30.00,"44,307","19,802",yes
+Regolo Boost (Gemma 4 31B),98.00,"18,033","20,374",no
+Synthetic Standard (gpt-oss-120b),30.00,"119,952","25,316",yes
+Regolo Core (DeepSeek V4.1 Flash),43.00,"2,404","28,383",no
+Z.ai Max (GLM-5.3 benchmark),160.00,"57,037","28,912",yes
+Regolo Pro (GLM-5.2),186.00,"7,213","30,151",no
 Regolo Scale (Qwen3.5 122B),352.00,"24,044","31,855",no
-Regolo Pro (GLM-5.3),186.00,"7,213","33,568",no
-Regolo Pro (Qwen3.8-27B),186.00,"18,033","33,763",no
-Synthetic Big (GLM-5.3-Flash),90.00,"50,014","33,924",yes
+Regolo Pro (GLM-5.3),186.00,"7,213","33,610",no
+Synthetic Big (Qwen3.8-27B),90.00,"19,236","34,247",no
+Synthetic Standard (GLM-5.3-Flash),30.00,"16,671","35,503",no
 Synthetic Big (GLM-4.7-Flash),90.00,"359,856","36,188",yes
-Regolo Pro (Qwen3.5 9B),186.00,"72,131","38,815",yes
-Regolo Scale (Gemma 4 31B),352.00,"72,131","48,219",yes
-Synthetic Big (DeepSeek-V4.1-Flash),90.00,"132,920","48,701",yes
-Regolo Boost (GPT-OSS 20B),98.00,"36,066","50,777",no
-Regolo Boost (DeepSeek V4.1 Flash),98.00,"6,011","53,030",no
-Synthetic Big (gpt-oss-120b),90.00,"359,856","62,198",yes
-Regolo Scale (GLM-5.3),352.00,"14,426","63,526",no
-Regolo Scale (Qwen3.8-27B),352.00,"36,066","63,895",no
-Regolo Boost (gpt-oss-120b),98.00,"18,033","67,726",no
-Synthetic Big (DeepSeek-V4.1-Flash-1017),90.00,"132,920","67,873",yes
-Regolo Scale (Qwen3.5 9B),352.00,"144,262","73,456",yes
-Regolo Pro (GPT-OSS 20B),186.00,"72,131","96,373",no
-Regolo Pro (DeepSeek V4.1 Flash),186.00,"12,022","100,649",no
-Regolo Pro (gpt-oss-120b),186.00,"36,066","128,542",no
-Regolo Scale (GPT-OSS 20B),352.00,"144,262","182,383",no
-Regolo Scale (DeepSeek V4.1 Flash),352.00,"24,044","190,476",no
-Regolo Scale (gpt-oss-120b),352.00,"72,131","243,262",no
+Regolo Core (gpt-oss-120b),43.00,"7,213","36,287",no
+Regolo Boost (Qwen3.8-27B),98.00,"9,016","37,291",no
+Synthetic Big (Nemotron-3-Super-120B),90.00,"47,594","37,657",yes
+Synthetic Standard (DeepSeek-V4.1-Flash-1017),30.00,"44,307","38,314",yes
+Regolo Pro (Gemma 4 31B),186.00,"36,066","38,669",no
+Regolo Boost (Qwen3.5 9B),98.00,"36,066","40,902",no
+Regolo Scale (GLM-5.2),352.00,"14,426","57,059",no
+Synthetic Big (DeepSeek-V4.1-Flash),90.00,"132,920","59,406",yes
+Regolo Scale (GLM-5.3),352.00,"14,426","63,607",no
+Regolo Core (GPT-OSS 20B),43.00,"14,426","63,988",no
+Regolo Boost (DeepSeek V4.1 Flash),98.00,"6,011","64,686",no
+Regolo Pro (Qwen3.8-27B),186.00,"18,033","70,776",no
+Regolo Scale (Gemma 4 31B),352.00,"72,131","73,181",no
+Synthetic Big (gpt-oss-120b),90.00,"359,856","75,949",yes
+Regolo Pro (Qwen3.5 9B),186.00,"72,131","77,629",no
+Regolo Boost (gpt-oss-120b),98.00,"18,033","82,700",no
+Synthetic Big (GLM-5.3-Flash),90.00,"50,014","106,509",no
+Synthetic Big (DeepSeek-V4.1-Flash-1017),90.00,"132,920","114,943",yes
+Regolo Pro (DeepSeek V4.1 Flash),186.00,"12,022","122,772",no
+Regolo Scale (Qwen3.8-27B),352.00,"36,066","133,942",no
+Regolo Boost (GPT-OSS 20B),98.00,"36,066","145,833",no
+Regolo Scale (Qwen3.5 9B),352.00,"144,262","146,912",no
+Regolo Pro (gpt-oss-120b),186.00,"36,066","156,962",no
+Regolo Scale (DeepSeek V4.1 Flash),352.00,"24,044","232,343",no
+Regolo Pro (GPT-OSS 20B),186.00,"72,131","276,786",no
+Regolo Scale (gpt-oss-120b),352.00,"72,131","297,046",no
+Regolo Scale (GPT-OSS 20B),352.00,"144,262","523,810",no
 Regolo Scale (Brick v1 Beta),352.00,"144,262",,
 Regolo Pro (Brick v1 Beta),186.00,"72,131",,
 Regolo Scale (Mistral Small 4 119B),352.00,"72,131",,

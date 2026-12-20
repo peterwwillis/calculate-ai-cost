@@ -6,6 +6,7 @@ import csv
 import re
 import time
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 import audit
 import catalog
@@ -14,8 +15,10 @@ import normalize
 # Outputs live at the repo root regardless of the caller's working directory.
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE_FILE = os.path.join(ROOT_DIR, "openrouter_cache.json")
+ENDPOINTS_CACHE_FILE = os.path.join(ROOT_DIR, "openrouter_endpoints_cache.json")
 CSV_OUTPUT_FILE = os.path.join(ROOT_DIR, "subscription_vs_api_comparison.csv")
 CACHE_MAX_AGE_DAYS = 7
+OPENROUTER_ENDPOINTS_URL = "https://openrouter.ai/api/v1/models/{}/endpoints"
 
 # Shared assumptions come from data/assumptions.json, never from a copy here.
 _PROFILE = catalog.request_profile()
@@ -92,6 +95,95 @@ def get_openrouter_pricing():
         json.dump(models_data, f, indent=4)
 
     return models_data
+
+
+def _get_json(url, timeout=30):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=timeout) as response:
+        return json.loads(response.read().decode())
+
+
+def _trim_endpoint(endpoint):
+    """Only the fields a price comparison needs from one endpoint."""
+    pricing = endpoint.get("pricing", {})
+    return {
+        "provider": endpoint.get("provider_name", ""),
+        "tag": endpoint.get("tag", ""),
+        "quantization": endpoint.get("quantization", ""),
+        "prompt": pricing.get("prompt"),
+        "completion": pricing.get("completion"),
+        "input_cache_read": pricing.get("input_cache_read"),
+    }
+
+
+def _fetch_model_endpoints(model_id):
+    """Every provider's price for one model; [] when the call fails."""
+    try:
+        data = _get_json(OPENROUTER_ENDPOINTS_URL.format(model_id))
+    except (OSError, ValueError):
+        return model_id, []
+    rows = data.get("data", {}).get("endpoints", [])
+    return model_id, [_trim_endpoint(endpoint) for endpoint in rows]
+
+
+def get_openrouter_endpoints(api_models):
+    """Per-provider OpenRouter prices, cached for CACHE_MAX_AGE_DAYS.
+
+    /api/v1/models gives one price per model - whichever endpoint OpenRouter
+    marks as the default - so the cheapest provider never shows up in a
+    ranking. /endpoints lists every provider, which is what a cheapest-API
+    comparison needs.
+    """
+    if os.path.exists(ENDPOINTS_CACHE_FILE):
+        age = time.time() - os.path.getmtime(ENDPOINTS_CACHE_FILE)
+        if age <= CACHE_MAX_AGE_DAYS * 24 * 60 * 60:
+            with open(ENDPOINTS_CACHE_FILE, encoding="utf-8") as handle:
+                return json.load(handle)
+    model_ids = [model.get("id", "") for model in api_models
+                 if model.get("id") and not is_batch_api(model.get("id", ""))]
+    endpoints = {}
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for model_id, rows in pool.map(_fetch_model_endpoints, model_ids):
+            endpoints[model_id] = rows
+    with open(ENDPOINTS_CACHE_FILE, "w", encoding="utf-8") as handle:
+        json.dump(endpoints, handle, indent=2, sort_keys=True)
+    return endpoints
+
+
+def cheapest_openrouter_endpoint(endpoints):
+    """(cost_per_request, endpoint) for the cheapest provider, else None.
+
+    Ranked by the cost of one benchmark request, so the cache-hit mix counts:
+    a cheap cached price beats a cheap output price.
+    """
+    best = None
+    for endpoint in endpoints or []:
+        pricing = {"prompt": endpoint.get("prompt"),
+                   "completion": endpoint.get("completion")}
+        if endpoint.get("input_cache_read") is not None:
+            pricing["prompt_cached"] = endpoint["input_cache_read"]
+        try:
+            cost = calculate_api_cost_per_request(pricing)
+        except (TypeError, ValueError):
+            continue
+        if cost <= 0:
+            continue
+        if best is None or cost < best[0]:
+            best = (cost, endpoint)
+    return best
+
+
+def endpoint_solution_name(model_name, endpoint):
+    """'ModelRun: DeepSeek V4.1 Flash 1214 (fp4)' - provider first."""
+    title = model_name.split(": ", 1)[-1]
+    quant = (endpoint.get("quantization") or "").lower()
+    suffix = f" ({quant})" if quant and quant != "unknown" else ""
+    return f"{endpoint.get('provider') or 'OpenRouter'}: {title}{suffix}"
+
+
+def endpoint_notes(endpoint, count):
+    return (f"Cheapest of {count} OpenRouter endpoints "
+            f"(tag {endpoint.get('tag') or '?'})")
 
 
 def is_batch_api(model_id):
@@ -412,6 +504,8 @@ def main():
     for sub in subscriptions:
         results.append(_subscription_result(sub))
 
+    endpoints_by_model = get_openrouter_endpoints(api_models)
+
     for api in api_models:
         if is_batch_api(api.get("id", "")):
             continue
@@ -426,14 +520,26 @@ def main():
         if prompt_price <= 0 or completion_price <= 0:
             continue
 
-        cost_per_req = calculate_api_cost_per_request(pricing)
+        model_name = api.get("name", api.get("id", ""))
+        endpoints = endpoints_by_model.get(api.get("id", ""), [])
+        cheapest = cheapest_openrouter_endpoint(endpoints)
+        if cheapest:
+            cost_per_req, endpoint = cheapest
+            name = endpoint_solution_name(model_name, endpoint)
+            notes = endpoint_notes(endpoint, len(endpoints))
+            source = OPENROUTER_ENDPOINTS_URL.format(api.get("id", ""))
+        else:
+            cost_per_req = calculate_api_cost_per_request(pricing)
+            name = model_name
+            notes = "OpenRouter cached model pricing"
+            source = "https://openrouter.ai/api/v1/models"
 
         results.append(_api_result(
-            name=api.get("name", api.get("id", "")),
+            name=name,
             model=api.get("id", ""),
             cost_per_req=cost_per_req,
-            source="https://openrouter.ai/api/v1/models",
-            notes="OpenRouter cached model pricing",
+            source=source,
+            notes=notes,
             provider_id="openrouter",
             model_id=catalog.model_id_for_openrouter(api.get("id", "")),
         ))

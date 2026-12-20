@@ -1,13 +1,18 @@
 import csv
+import json
 import os
 import unittest
 
 import catalog
 from calculate import (CSV_OUTPUT_FILE, _subscription_result,
-                       calculate_api_cost_per_request, get_subscriptions,
+                       calculate_api_cost_per_request,
+                       cheapest_openrouter_endpoint,
+                       endpoint_solution_name, get_subscriptions,
                        is_batch_api)
 
 CSV_FILE = CSV_OUTPUT_FILE
+ENDPOINTS_CACHE = CSV_FILE.replace("subscription_vs_api_comparison.csv",
+                                   "openrouter_endpoints_cache.json")
 
 
 class SubscriptionDataTests(unittest.TestCase):
@@ -134,6 +139,35 @@ class SubscriptionDataTests(unittest.TestCase):
             batch = [row["Model"] for row in csv.DictReader(handle)
                      if is_batch_api(row["Model"])]
         self.assertEqual(batch, [], "batch pricing is in the comparison - run: make")
+
+    def test_cheapest_openrouter_endpoint_ranks_by_request_cost(self):
+        endpoints = [
+            {"provider": "Relace", "tag": "relace/prime",
+             "quantization": "unknown", "prompt": "0.00000002",
+             "completion": "0.0000001", "input_cache_read": "0.000000014"},
+            {"provider": "ModelRun", "tag": "modelrun/fp4",
+             "quantization": "fp4", "prompt": "0.000000035",
+             "completion": "0.00000022", "input_cache_read": "0.000000001"},
+        ]
+        cost, endpoint = cheapest_openrouter_endpoint(endpoints)
+        self.assertEqual(endpoint["provider"], "ModelRun")
+        self.assertAlmostEqual(cost, 0.000586, places=6)
+        self.assertEqual(
+            endpoint_solution_name("DeepSeek: DeepSeek V4.1 Flash 1214", endpoint),
+            "ModelRun: DeepSeek V4.1 Flash 1214 (fp4)")
+
+    def test_openrouter_row_uses_the_cheapest_endpoint_price(self):
+        with open(ENDPOINTS_CACHE, encoding="utf-8") as handle:
+            endpoints = json.load(handle)
+        with open(CSV_OUTPUT_FILE, newline="", encoding="utf-8") as handle:
+            rows = {row["Model"]: row for row in csv.DictReader(handle)
+                    if row["Type"] == "API"}
+        model_id = "deepseek/deepseek-v4.1-flash-1214"
+        cost, endpoint = cheapest_openrouter_endpoint(endpoints[model_id])
+        row = rows[model_id]
+        self.assertTrue(row["Solution"].startswith(endpoint["provider"] + ":"))
+        self.assertAlmostEqual(float(row["Cost per Request ($) - exact/comparable"]),
+                               cost, places=6)
 
     def test_openrouter_cached_input_field_is_used(self):
         explicit = calculate_api_cost_per_request({
