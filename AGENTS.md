@@ -30,6 +30,14 @@
   answer, and leave the rest visible with the reason no public source has it.
   Do not invent numbers to silence a warning.
 
+- **Keep `CHANGELOG.md` up to date.** Any user-visible change gets an entry
+  in `CHANGELOG.md`, in the same commit as the change: a new or removed
+  provider, plan, model, price or quota; a new or changed report, script or
+  wizard behaviour; a refreshed data source; and every correction of a wrong
+  number, typo, stale price or bug. Keep one short heading per release or
+  date, newest first, and write each line as what changed and why — for the
+  reader who wants to know whether the numbers they are looking at moved.
+
 - **Commit your work when you finish it.** Do not leave finished work uncommitted.
   After a change is complete and its checks pass, make one or more commits
   yourself, without being asked. Rules:
