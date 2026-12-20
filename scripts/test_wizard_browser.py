@@ -486,8 +486,33 @@ class WizardBrowserTests(unittest.TestCase):
         page = eval_js("document.body.textContent")
         for name in free_plans:
             self.assertIn(name, page)
-        for cost in self.card_costs():
-            self.assertEqual(cost.strip(), "Free", f"paid plan under Free: {cost}")
+        by_name = {p["name"]: p for p in data["plans"]}
+        cards = eval_js('''[...document.querySelectorAll("#plan-list li.plan")].map(
+          c => ({name: c.querySelector("h3").textContent,
+                 cost: c.querySelector(".cost").textContent}))''')
+        for card in cards:
+            if card["cost"].strip() == "Free":
+                continue
+            self.assertTrue(by_name[card["name"]].get("freeModels"),
+                            f"paid plan under Free without free models: {card}")
+
+    def test_free_budget_lists_plans_with_free_models(self):
+        """DESIGN.md 2: the Free budget also shows paid providers that include
+        free models, and the card names those free models."""
+        self.click_budget("Free")
+        data = self.payload()
+        providers = [p for p in data["plans"] if p.get("freeModels")]
+        self.assertTrue(providers, "no plan carries free models")
+        titles = eval_js(
+            "[...document.querySelectorAll('#plan-list li.plan h3')]"
+            ".map(h => h.textContent)")
+        page = eval_js("document.body.textContent")
+        for plan in providers:
+            self.assertIn(plan["name"], titles,
+                          f"provider with free models missing under Free: {plan['name']}")
+            for model in plan["freeModels"]:
+                self.assertIn(model, page,
+                              f"free model not shown for {plan['name']}: {model}")
 
     # ---- 4. explanations ---------------------------------------------
 

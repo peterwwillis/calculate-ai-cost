@@ -40,7 +40,11 @@ change breaks one of these, the test fails with the DESIGN.md section named.
   category. [tests: category_selector, category_changes_ranking,
   several_categories_discount_missing_scores]
 - **Budget**: a plan whose `cost` exceeds the budget is hidden. Free plans
-  (cost 0) always pass any budget. [test: budget_filter]
+  (cost 0) always pass any budget. Under the **Free** budget, a plan that
+  includes free models (`freeModels`, from `lineup_uncounted` in
+  `data/plans.json`) also passes, and its card names those free models
+  (for example OpenCode Go's four free models). [tests: budget_filter,
+  free_budget_lists_plans_with_free_models]
 - **Model families / picks**: selecting a family puts all its models in use;
   a plan with **no** model meeting the picks is excluded from ranking and
   listed under "Not ranked". [test: family_filter]
@@ -83,9 +87,10 @@ change breaks one of these, the test fails with the DESIGN.md section named.
   main list instead — cheapest first, each card stating why it has no rank. A
   filter that matches plans never shows an empty list (the Free budget used to
   show nothing at all). [test: empty_ranked_shows_plans]
-- When **every matching plan is free** (the Free budget), all of them are shown
-  as cards — the ranked ones first, then the rest with their reason — instead
-  of hiding half of them in a collapsed "Not ranked" block.
+- When **every matching plan is free or includes free models** (the Free
+  budget), all of them are shown as cards — the ranked ones first, then the
+  rest with their reason — instead of hiding half of them in a collapsed
+  "Not ranked" block.
   [test: free_budget_lists_every_free_plan_as_a_card]
 
 ## 4. Explanations

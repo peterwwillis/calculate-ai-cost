@@ -357,6 +357,7 @@ h2 { font-size: 15px; margin: 0; text-transform: uppercase;
 .badge.est { color: var(--warn); border-color: #4a3c18; background: #241f10; }
 .badge.pub { color: var(--good); border-color: #1e4230; background: #10241a; }
 .badge.warn { color: var(--warn); border-color: #4a3c18; }
+.badge.free { color: var(--good); border-color: #1e4230; background: #10241a; }
 
 .models { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 10px; }
 
@@ -379,6 +380,24 @@ h2 { font-size: 15px; margin: 0; text-transform: uppercase;
 .model.supply {
   border-color: var(--accent);
   box-shadow: 0 0 0 1px #2f5568 inset;
+}
+
+.free-model {
+  font-size: 12px;
+  border: 1px solid #1e4230;
+  border-radius: 6px;
+  padding: 2px 7px;
+  color: var(--good);
+  background: #10241a;
+  white-space: nowrap;
+}
+
+.free-models { align-items: center; }
+
+.free-label {
+  font-size: 11px;
+  color: var(--muted);
+  margin-right: 2px;
 }
 
 .chip.partial {

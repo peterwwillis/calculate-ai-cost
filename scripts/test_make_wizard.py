@@ -68,6 +68,19 @@ class WizardPayloadTests(unittest.TestCase):
             self.assertEqual(entry["plans"], expected, entry["name"])
             self.assertGreater(entry["plans"], 0, entry["name"])
 
+    def test_plans_carry_their_free_models(self):
+        """The wizard payload must not drop plans.json lineup_uncounted:
+        OpenCode Go includes four free models that the free filter needs."""
+        opencode = next(p for p in self.plans if p["name"] == "OpenCode Go")
+        self.assertEqual(opencode["freeModels"], [
+            "Beam Contributor", "Iceman Contributor Free",
+            "Muse Ember 1.1 Free", "SubQ Savant 1.4 Free"])
+        self.assertTrue(opencode["hasFreeModels"])
+        for plan in self.plans:
+            if plan["name"] != "OpenCode Go":
+                self.assertEqual(plan["freeModels"], [], plan["name"])
+                self.assertFalse(plan["hasFreeModels"], plan["name"])
+
     def test_family_of_covers_the_known_prefixes(self):
         self.assertEqual(family_of("Claude Opus 5.5")["id"], "claude")
         self.assertEqual(family_of("zai-org/GLM-4.7-Flash")["id"], "glm")

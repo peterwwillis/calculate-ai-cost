@@ -3531,6 +3531,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 90000.0,
    "capacityBasis": "published quota",
    "lineupPartial": false,
@@ -3538,6 +3539,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Qwen3.7 Plus",
    "requestsPerDollar": 1800.0,
    "free": false,
+   "hasFreeModels": false,
    "strength": 59.0,
    "strengthModel": "Qwen3.7 Plus",
    "tier": "capable",
@@ -3639,6 +3641,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 110000.0,
    "capacityBasis": "published quota",
    "lineupPartial": false,
@@ -3646,6 +3649,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Llama 3.1 8B",
    "requestsPerDollar": 22000.0,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -3744,6 +3748,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 4400.0,
    "capacityBasis": "published quota",
    "lineupPartial": false,
@@ -3751,6 +3756,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Llama 3.1 8B",
    "requestsPerDollar": null,
    "free": true,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -3849,6 +3855,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -3856,6 +3863,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -3954,6 +3962,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 220000.0,
    "capacityBasis": "published quota",
    "lineupPartial": false,
@@ -3961,6 +3970,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Llama 3.1 8B",
    "requestsPerDollar": 22000.0,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -4059,6 +4069,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 1760000.0,
    "capacityBasis": "published quota",
    "lineupPartial": false,
@@ -4066,6 +4077,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Llama 3.1 8B",
    "requestsPerDollar": 88000.0,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -4091,6 +4103,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -4098,6 +4111,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -4121,6 +4135,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -4128,6 +4143,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -4368,6 +4384,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 24000.0,
    "capacityBasis": "published quota",
    "lineupPartial": false,
@@ -4375,6 +4392,7 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Flash",
    "requestsPerDollar": 2400.0,
    "free": false,
+   "hasFreeModels": false,
    "strength": 51.9,
    "strengthModel": "DeepSeek V4 Pro",
    "tier": "frontier",
@@ -4620,6 +4638,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 120000.0,
    "capacityBasis": "published quota",
    "lineupPartial": false,
@@ -4627,6 +4646,7 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Flash",
    "requestsPerDollar": 2400.0,
    "free": false,
+   "hasFreeModels": false,
    "strength": 51.9,
    "strengthModel": "DeepSeek V4 Pro",
    "tier": "frontier",
@@ -5070,6 +5090,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 6567.16,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -5077,6 +5098,7 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Pro",
    "requestsPerDollar": 32.8358,
    "free": false,
+   "hasFreeModels": false,
    "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
@@ -5522,6 +5544,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 1368.16,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -5529,6 +5552,7 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Pro",
    "requestsPerDollar": 68.408,
    "free": false,
+   "hasFreeModels": false,
    "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
@@ -5974,6 +5998,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 985.07,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -5981,6 +6006,7 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Pro",
    "requestsPerDollar": 98.507,
    "free": false,
+   "hasFreeModels": false,
    "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
@@ -6426,6 +6452,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 2189.05,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -6433,6 +6460,7 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Pro",
    "requestsPerDollar": 43.781000000000006,
    "free": false,
+   "hasFreeModels": false,
    "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
@@ -6878,6 +6906,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 3776.12,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -6885,6 +6914,7 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Pro",
    "requestsPerDollar": 37.7612,
    "free": false,
+   "hasFreeModels": false,
    "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
@@ -6954,6 +6984,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -6961,6 +6992,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": 48.9,
    "strengthModel": "GPT-6 Luna",
    "tier": "budget",
@@ -7286,6 +7318,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 12320.0,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -7293,6 +7326,7 @@ window.WIZARD_DATA = {
    "capacityModel": "GPT-6.1 Luna",
    "requestsPerDollar": 616.0,
    "free": false,
+   "hasFreeModels": false,
    "strength": 79.6,
    "strengthModel": "GPT-6 Astra",
    "tier": "frontier",
@@ -7618,6 +7652,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -7625,6 +7660,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": 79.6,
    "strengthModel": "GPT-6 Astra",
    "tier": "frontier",
@@ -7950,6 +7986,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -7957,6 +7994,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": 79.6,
    "strengthModel": "GPT-6 Astra",
    "tier": "frontier",
@@ -8059,6 +8097,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -8066,6 +8105,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": true,
+   "hasFreeModels": false,
    "strength": 80.0,
    "strengthModel": "Claude Sonnet 5.5",
    "tier": "frontier",
@@ -8206,6 +8246,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -8213,6 +8254,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": 84.5,
    "strengthModel": "Claude Fable 5.2",
    "tier": "frontier",
@@ -8353,6 +8395,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -8360,6 +8403,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": 84.5,
    "strengthModel": "Claude Fable 5.2",
    "tier": "frontier",
@@ -8500,6 +8544,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -8507,6 +8552,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": 84.5,
    "strengthModel": "Claude Fable 5.2",
    "tier": "frontier",
@@ -8532,6 +8578,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": 58.0,
    "models": [],
+   "freeModels": [],
    "planCapacity": 1442.79,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": true,
@@ -8539,6 +8586,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": 49.751379310344824,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -8562,6 +8610,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": 358.0,
    "models": [],
+   "freeModels": [],
    "planCapacity": 8905.47,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": true,
@@ -8569,6 +8618,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": 49.75122905027933,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -8592,6 +8642,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": 158.0,
    "models": [],
+   "freeModels": [],
    "planCapacity": 3930.35,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": true,
@@ -8599,6 +8650,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": 49.75126582278481,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -8622,6 +8674,7 @@ window.WIZARD_DATA = {
    "concurrency": 4.0,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -8629,6 +8682,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -8652,6 +8706,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -8659,6 +8714,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": true,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -8715,6 +8771,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 4975.12,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -8722,6 +8779,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Copilot Fusion",
    "requestsPerDollar": 49.7512,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "frontier",
@@ -8780,6 +8838,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 373.13,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -8787,6 +8846,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Copilot Fusion",
    "requestsPerDollar": 37.313,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "frontier",
@@ -8845,6 +8905,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 1741.29,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": true,
@@ -8852,6 +8913,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Copilot Fusion",
    "requestsPerDollar": 44.64846153846154,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "frontier",
@@ -8915,6 +8977,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 17600.0,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -8922,6 +8985,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Kimi K3.1 Pro",
    "requestsPerDollar": 451.28205128205127,
    "free": false,
+   "hasFreeModels": false,
    "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
@@ -9023,6 +9087,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 28160.0,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -9030,6 +9095,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Kimi K3.1 Pro",
    "requestsPerDollar": 284.44444444444446,
    "free": false,
+   "hasFreeModels": false,
    "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
@@ -9131,6 +9197,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 10560.0,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -9138,6 +9205,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Kimi K3.1 Pro",
    "requestsPerDollar": 555.7894736842105,
    "free": false,
+   "hasFreeModels": false,
    "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
@@ -9239,6 +9307,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 42240.0,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -9246,6 +9315,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Kimi K3.1 Pro",
    "requestsPerDollar": 212.26130653266333,
    "free": false,
+   "hasFreeModels": false,
    "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
@@ -9378,6 +9448,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -9385,6 +9456,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": 67.0,
    "strengthModel": "MiniMax M4",
    "tier": "strong",
@@ -9518,6 +9590,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -9525,6 +9598,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": 67.0,
    "strengthModel": "MiniMax M4",
    "tier": "strong",
@@ -9658,6 +9732,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -9665,6 +9740,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": 67.0,
    "strengthModel": "MiniMax M4",
    "tier": "strong",
@@ -9798,6 +9874,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": false,
@@ -9805,6 +9882,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": 67.0,
    "strengthModel": "MiniMax M4",
    "tier": "strong",
@@ -9831,6 +9909,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -9838,6 +9917,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -9861,6 +9941,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -9868,6 +9949,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -9891,6 +9973,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -9898,6 +9981,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -9921,6 +10005,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -9928,6 +10013,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -10581,6 +10667,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -10588,6 +10675,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
@@ -11600,6 +11688,12 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [
+    "Beam Contributor",
+    "Iceman Contributor Free",
+    "Muse Ember 1.1 Free",
+    "SubQ Savant 1.4 Free"
+   ],
    "planCapacity": 93984.96,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -11607,6 +11701,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Hy4 flash",
    "requestsPerDollar": 9398.496000000001,
    "free": false,
+   "hasFreeModels": true,
    "strength": 74.5,
    "strengthModel": "Gemini 4 Argon",
    "tier": "frontier",
@@ -11721,6 +11816,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 1100.0,
    "capacityBasis": "published quota",
    "lineupPartial": true,
@@ -11728,6 +11824,7 @@ window.WIZARD_DATA = {
    "capacityModel": "GLM-5.3",
    "requestsPerDollar": null,
    "free": true,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
@@ -11830,6 +11927,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 22000.0,
    "capacityBasis": "published quota",
    "lineupPartial": true,
@@ -11837,6 +11935,7 @@ window.WIZARD_DATA = {
    "capacityModel": "GLM-5.3",
    "requestsPerDollar": null,
    "free": true,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
@@ -12294,6 +12393,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 36065.57,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -12301,6 +12401,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Brick v1 Beta",
    "requestsPerDollar": 368.0160204081633,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
@@ -12764,6 +12865,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 14426.23,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -12771,6 +12873,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Brick v1 Beta",
    "requestsPerDollar": 335.49372093023254,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
@@ -13234,6 +13337,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 72131.15,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -13241,6 +13345,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Brick v1 Beta",
    "requestsPerDollar": 387.80188172043006,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
@@ -13704,6 +13809,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 144262.3,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -13711,6 +13817,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Brick v1 Beta",
    "requestsPerDollar": 409.83607954545454,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
@@ -14568,6 +14675,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -14575,6 +14683,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": true,
+   "hasFreeModels": false,
    "strength": 84.5,
    "strengthModel": "Claude Fable 5.2",
    "tier": "frontier",
@@ -14609,6 +14718,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -14616,6 +14726,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -14639,6 +14750,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -14646,6 +14758,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -14669,6 +14782,7 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [],
+   "freeModels": [],
    "planCapacity": null,
    "capacityBasis": "none",
    "lineupPartial": true,
@@ -14676,6 +14790,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
+   "hasFreeModels": false,
    "strength": null,
    "strengthModel": null,
    "tier": "unranked",
@@ -14799,6 +14914,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 71073.21,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -14806,6 +14922,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Step 5",
    "requestsPerDollar": 1204.6306779661018,
    "free": false,
+   "hasFreeModels": false,
    "strength": 49.7,
    "strengthModel": "Step 5 Preview",
    "tier": "budget",
@@ -14931,6 +15048,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 1421.46,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -14938,6 +15056,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Step 5",
    "requestsPerDollar": 203.35622317596565,
    "free": false,
+   "hasFreeModels": false,
    "strength": 49.7,
    "strengthModel": "Step 5 Preview",
    "tier": "budget",
@@ -15063,6 +15182,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 5685.86,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -15070,6 +15190,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Step 5",
    "requestsPerDollar": 569.1551551551551,
    "free": false,
+   "hasFreeModels": false,
    "strength": 49.7,
    "strengthModel": "Step 5 Preview",
    "tier": "budget",
@@ -15195,6 +15316,7 @@ window.WIZARD_DATA = {
      "scored": false
     }
    ],
+   "freeModels": [],
    "planCapacity": 28429.28,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -15202,6 +15324,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Step 5",
    "requestsPerDollar": 980.3199999999999,
    "free": false,
+   "hasFreeModels": false,
    "strength": 49.7,
    "strengthModel": "Step 5 Preview",
    "tier": "budget",
@@ -15562,6 +15685,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 359856.06,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -15569,6 +15693,7 @@ window.WIZARD_DATA = {
    "capacityModel": "gpt-oss-120b",
    "requestsPerDollar": 3998.4006666666664,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
@@ -15934,6 +16059,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 35985.61,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -15941,6 +16067,7 @@ window.WIZARD_DATA = {
    "capacityModel": "gpt-oss-120b",
    "requestsPerDollar": 3998.4011111111113,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
@@ -16306,6 +16433,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 119952.02,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -16313,6 +16441,7 @@ window.WIZARD_DATA = {
    "capacityModel": "gpt-oss-120b",
    "requestsPerDollar": 3998.400666666667,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
@@ -16458,6 +16587,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 4074.07,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -16465,6 +16595,7 @@ window.WIZARD_DATA = {
    "capacityModel": "GLM-5.4",
    "requestsPerDollar": 226.33722222222224,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
@@ -16605,6 +16736,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 57037.04,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -16612,6 +16744,7 @@ window.WIZARD_DATA = {
    "capacityModel": "GLM-5.4",
    "requestsPerDollar": 356.4815,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",
@@ -16752,6 +16885,7 @@ window.WIZARD_DATA = {
      "scored": true
     }
    ],
+   "freeModels": [],
    "planCapacity": 24444.44,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
@@ -16759,6 +16893,7 @@ window.WIZARD_DATA = {
    "capacityModel": "GLM-5.4",
    "requestsPerDollar": 339.50611111111107,
    "free": false,
+   "hasFreeModels": false,
    "strength": 65.7,
    "strengthModel": "GLM-5.3",
    "tier": "frontier",

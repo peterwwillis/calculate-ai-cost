@@ -620,6 +620,17 @@
     return best;
   }
 
+  /* Free models a plan includes on top of its paid lineup (data/plans.json
+     lineup_uncounted -> payload freeModels). */
+  function planFreeModels(plan) {
+    return plan.freeModels || [];
+  }
+
+  /* Plans that cost nothing themselves or include free models. */
+  function planOffersFree(plan) {
+    return plan.cost === 0 || planFreeModels(plan).length > 0;
+  }
+
   function evaluate(plan) {
     var row = {
       plan: plan, matching: [], capacity: null, value: null,
@@ -627,7 +638,8 @@
       shared: false, supply: null
     };
 
-    if (state.budget !== null && plan.cost > state.budget) {
+    if (state.budget !== null && plan.cost > state.budget &&
+        !(state.budget === 0 && planFreeModels(plan).length)) {
       row.reason = 'overBudget';
       return row;
     }
@@ -787,6 +799,17 @@
   }
 
   /* ---------------- rendering ---------------- */
+
+  /* Free models are shown by name so a Free-budget card says what is
+     actually free on a paid plan. */
+  function freeModelsHtml(row) {
+    var names = planFreeModels(row.plan);
+    if (!names.length) return '';
+    return '<div class="models free-models"><span class="free-label">Free models:</span>' +
+      names.map(function (name) {
+        return '<span class="free-model">' + esc(name) + '</span>';
+      }).join('') + '</div>';
+  }
 
   function modelChipsHtml(row) {
     var prof = profile();
@@ -1030,6 +1053,11 @@
     if (plan.lineupPartial) {
       badges.push('<span class="badge warn">lineup may be incomplete</span>');
     }
+    if (planFreeModels(plan).length) {
+      var count = planFreeModels(plan).length;
+      badges.push('<span class="badge free">' + count +
+        ' free model' + (count === 1 ? '' : 's') + '</span>');
+    }
     return '<div class="badges">' + badges.join('') + '</div>';
   }
 
@@ -1096,6 +1124,7 @@
         '<div class="metrics">' + metricsHtml(row) + '</div>' +
         planBadgesHtml(row) +
         (row.matching.length ? '<div class="models">' + modelChipsHtml(row) + '</div>' : '') +
+        freeModelsHtml(row) +
         provenanceHtml(row) +
         unscoredSupplyWarning(row) +
         splitModelNoteHtml(row) +
@@ -1117,6 +1146,7 @@
       '</p>' +
       (row.matching.length
         ? '<div class="models">' + modelChipsHtml(row) + '</div>' : '') +
+      freeModelsHtml(row) +
       '</div>';
   }
 
@@ -1159,7 +1189,8 @@
       ? 'benchmarks: ' + profile().map(function (cat) { return cat.label; }).join(' + ')
       : 'any benchmark (generic)');
     parts.push(state.budget === null ? 'Any budget'
-      : state.budget === 0 ? 'Free plans' : 'Up to ' + fmtMoney(state.budget) + ' a month');
+      : state.budget === 0 ? 'Free plans and free models'
+      : 'Up to ' + fmtMoney(state.budget) + ' a month');
     if (state.families.length) {
       parts.push('using ' + state.families.map(familyLabel).join(' or '));
     }
@@ -1253,9 +1284,10 @@
     var noRank = !ranked.length && unranked.length > 0;
     /* Free plans are mostly without a published quota, so under the Free
      * budget the "Not ranked" block would hide half of them. When every
-     * matching plan is free, list all of them as cards instead. */
+     * matching plan is free or includes free models, list all of them as
+     * cards instead. */
     var allFree = included.length > 0 && included.every(function (row) {
-      return row.plan.cost === 0;
+      return planOffersFree(row.plan);
     });
     var extraCards = (noRank || allFree) && unranked.length
       ? fallbackCardsHtml(unranked, metric) : '';
