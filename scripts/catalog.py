@@ -314,11 +314,13 @@ def plan_by_name(name):
 
 
 def plan_cost(item):
-    """Monthly cost in USD, converting a published CNY price when needed."""
+    """Monthly cost in USD, converting a published CNY or EUR price when needed."""
     if item.get("cost") is not None:
         return item["cost"]
     if item.get("cost_cny") is not None and item.get("cny_per_usd"):
         return item["cost_cny"] / item["cny_per_usd"]
+    if item.get("cost_eur") is not None and item.get("usd_per_eur"):
+        return item["cost_eur"] * item["usd_per_eur"]
     return None
 
 

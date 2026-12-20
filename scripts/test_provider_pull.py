@@ -11,12 +11,16 @@ import refresh_providers
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
-def load_awan_module():
-    path = os.path.join(ROOT, "providers", "awan", "pull.py")
-    spec = importlib.util.spec_from_file_location("awan_pull", path)
+def load_pull_module(provider_id):
+    path = os.path.join(ROOT, "providers", provider_id, "pull.py")
+    spec = importlib.util.spec_from_file_location(f"{provider_id}_pull", path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
+
+
+def load_awan_module():
+    return load_pull_module("awan")
 
 
 class LibraryTests(unittest.TestCase):
@@ -77,6 +81,40 @@ class AwanPullTests(unittest.TestCase):
             ["plans.awan-llm-core.rows[small models].limit_daily"])
         self.assertEqual(diffs[0]["current"], 5000)
         self.assertEqual(diffs[0]["observed"], 6000)
+
+
+class ProviderFixtureTests(unittest.TestCase):
+    """Every pull script must confirm the current data from its own fixture."""
+
+    FIXTURES = {
+        "charm": "pricing.md",
+        "devpass": "pricing.html",
+        "ollama": "pricing.html",
+        "regolo": "pricing.html",
+        "standard-compute": "pricing.html",
+        "synthetic": "pricing.html",
+    }
+
+    def test_fixture_parses_to_the_current_data(self):
+        for provider_id, fixture_name in self.FIXTURES.items():
+            module = load_pull_module(provider_id)
+            path = os.path.join(ROOT, "providers", provider_id, "fixtures",
+                                fixture_name)
+            with open(path, encoding="utf-8") as handle:
+                observed = module.parse(handle.read())
+            self.assertEqual(provider_pull.compare_plans(provider_id, observed),
+                             [], provider_id)
+
+    def test_changed_price_fixture_is_reported_as_a_diff(self):
+        module = load_pull_module("devpass")
+        path = os.path.join(ROOT, "providers", "devpass", "fixtures",
+                            "pricing.html")
+        with open(path, encoding="utf-8") as handle:
+            fixture = handle.read()
+        observed = module.parse(fixture.replace("$ 58", "$ 68"))
+        diffs = provider_pull.compare_plans("devpass", observed)
+        self.assertEqual([diff["path"] for diff in diffs],
+                         ["plans.devpass-lite.rows"])
 
 
 class RunnerTests(unittest.TestCase):

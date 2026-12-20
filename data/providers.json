@@ -59,7 +59,7 @@
       "id": "regolo",
       "label": "Regolo",
       "source": "https://regolo.ai/pricing/",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-20"
     },
     {
       "id": "stepfun",
@@ -83,7 +83,7 @@
       "id": "standard-compute",
       "label": "Standard Compute",
       "source": "https://standardcompute.com/",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-20"
     },
     {
       "id": "featherless",
@@ -95,7 +95,7 @@
       "id": "devpass",
       "label": "DevPass",
       "source": "https://devpass.llmgateway.io/pricing",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-20"
     },
     {
       "id": "ollama",
@@ -104,7 +104,7 @@
         "Ollama Cloud"
       ],
       "source": "https://ollama.com/pricing",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-20"
     },
     {
       "id": "neuralwatt",
@@ -116,19 +116,19 @@
       "id": "awan",
       "label": "Awan LLM",
       "source": "https://awanllm.com/pricing",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-20"
     },
     {
       "id": "synthetic",
       "label": "Synthetic",
       "source": "https://synthetic.new/pricing",
-      "retrieved": "2026-12-15"
+      "retrieved": "2026-12-20"
     },
     {
       "id": "charm",
       "label": "Charm Hyper",
-      "source": "https://hyper.charm.land/docs/plans-billing.md",
-      "retrieved": "2026-12-13"
+      "source": "https://hyper.charm.land/",
+      "retrieved": "2026-12-20"
     },
     {
       "id": "opencode",

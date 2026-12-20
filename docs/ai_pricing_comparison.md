@@ -55,7 +55,7 @@ Source: [Alibaba Cloud](https://www.alibabacloud.com/help/en/model-studio/coding
 
 Source: [Anthropic](https://claude.com/pricing).
 
-### Awan LLM (retrieved 2026-12-13)
+### Awan LLM (retrieved 2026-12-20)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
@@ -85,7 +85,7 @@ Source: [Baidu Comate](https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a).
 
 Source: [BytePlus](https://docs.byteplus.com/en/docs/ModelArk/1925114).
 
-### Charm Hyper (retrieved 2026-12-13)
+### Charm Hyper (retrieved 2026-12-20)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
@@ -95,9 +95,9 @@ Source: [BytePlus](https://docs.byteplus.com/en/docs/ModelArk/1925114).
 | Charm Hyper Shred Nitro | $100 | 400/5h; 690/week credits; 8 concurrent requests | 11 models | $100/month; 690 Hypercredits/week (≈$34.50 inference/week); 400 credits per 5-hour window; 8 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available. |
 | Charm Hyper Shred Animal | $200 | 700/5h; 1,200/week credits; 12 concurrent requests | 11 models | $200/month; 1,200 Hypercredits/week (≈$60.00 inference/week); 700 credits per 5-hour window; 12 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available. |
 
-Source: [Charm Hyper](https://hyper.charm.land/docs/plans-billing.md).
+Source: [Charm Hyper](https://hyper.charm.land/).
 
-### DevPass (retrieved 2026-12-13)
+### DevPass (retrieved 2026-12-20)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
@@ -159,7 +159,7 @@ Source: [MiniMax](https://platform.minimax.io/docs/guides/pricing-token-plan).
 
 Source: [Neuralwatt](https://portal.neuralwatt.com/pricing).
 
-### Ollama (retrieved 2026-12-13)
+### Ollama (retrieved 2026-12-20)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
@@ -195,24 +195,25 @@ Source: [OpenCode](https://opencode.ai/console/go).
 
 Source: [OpenRouter](https://openrouter.ai/docs/limits).
 
-### Regolo (retrieved 2026-12-13)
+### Regolo (retrieved 2026-12-20)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
-| Regolo Core | $43 | 20M/day | 12 models | EUR 39/month; 20M tokens/day and up to 600M tokens/month, before VAT. |
-| Regolo Boost | $98 | 50M/day | 12 models | EUR 89/month; 50M tokens/day and up to 1.5B tokens/month, before VAT. |
-| Regolo Pro | $186 | 100M/day | 12 models | EUR 169/month; 100M tokens/day and up to 3B tokens/month, before VAT. |
-| Regolo Scale | $352 | 200M/day | 12 models | EUR 319/month; 200M tokens/day and up to 6B tokens/month, before VAT. |
+| Regolo Core | $42.90 | 20M/day | 12 models | EUR 39/month; 20M tokens/day and up to 600M tokens/month, before VAT. |
+| Regolo Boost | $97.90 | 50M/day | 12 models | EUR 89/month; 50M tokens/day and up to 1.5B tokens/month, before VAT. |
+| Regolo Pro | $185.90 | 100M/day | 12 models | EUR 169/month; 100M tokens/day and up to 3B tokens/month, before VAT. |
+| Regolo Scale | $350.90 | 200M/day | 12 models | EUR 319/month; 200M tokens/day and up to 6B tokens/month, before VAT. |
 
 Source: [Regolo](https://regolo.ai/pricing/).
 
-### Standard Compute (retrieved 2026-12-13)
+### Standard Compute (retrieved 2026-12-20)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
+| Standard Compute Starter | $19 | not published | not published | Flat-rate smart routing with a private monthly compute budget; no public numeric request quota. |
 | Standard Compute Economy | $39 | not published | not published | Flat-rate smart routing with a private monthly compute budget; no public numeric request quota. |
 | Standard Compute Standard | $89 | not published | not published | Flat-rate smart routing with a private monthly compute budget; no public numeric request quota. |
-| Standard Compute Max | $249 | not published | not published | Flat-rate smart routing with a private monthly compute budget; no public numeric request quota. |
+| Standard Compute Pro | $249 | not published | not published | Flat-rate smart routing with a private monthly compute budget; no public numeric request quota. |
 
 Source: [Standard Compute](https://standardcompute.com/).
 
@@ -227,13 +228,13 @@ Source: [Standard Compute](https://standardcompute.com/).
 
 Source: [StepFun](https://platform.stepfun.ai/docs/en/step-plan/overview).
 
-### Synthetic (retrieved 2026-12-15)
+### Synthetic (retrieved 2026-12-20)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
 | :--- | ---: | :--- | :--- | :--- |
-| Synthetic Go | $9 | 21.6M-2.2B/month | 9 models | Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast and Infinite modes need the Big plan or higher. |
-| Synthetic Standard | $30 | 71.9M-7.32B/month | 9 models | Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast and Infinite modes need the Big plan or higher. |
-| Synthetic Big | $90 | 216M-22B/month | 9 models | Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast mode (2x credits and speed) and Infinite mode (uncounted, slower, DeepSeek V4.1 Flash only) are included with Big and Bigger ($300/month, untracked). |
+| Synthetic Go | $9 | 47.2M-2.2B/month | 9 models | Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast and Infinite modes need the Big plan or higher. |
+| Synthetic Standard | $30 | 157M-7.32B/month | 9 models | Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast and Infinite modes need the Big plan or higher. |
+| Synthetic Big | $90 | 472M-22B/month | 9 models | Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. Token allowance is per model and is the published monthly equivalent; discounted subscription rates apply. Fast mode (2x credits and speed) and Infinite mode (uncounted, slower, DeepSeek V4.1 Flash only) are included with Big and Bigger ($300/month, untracked). |
 
 Source: [Synthetic](https://synthetic.new/pricing).
 

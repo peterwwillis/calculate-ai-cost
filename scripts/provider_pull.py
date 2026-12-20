@@ -242,7 +242,8 @@ def fetch_page(url, provider_id, chain=("http",), **kwargs):
 
 _ROW_FIELDS = (
     "model_id", "variant", "limit_per_5h", "limit_weekly", "limit_monthly",
-    "limit_daily", "cost", "cost_cny", "cny_per_usd", "credits_monthly",
+    "limit_daily", "cost", "cost_cny", "cny_per_usd", "cost_eur",
+    "usd_per_eur", "credits_monthly",
     "credits_weekly", "credits_cny", "credits_per_usd", "credit_value_usd",
     "tokens_daily", "tokens_weekly", "tokens_monthly", "energy_kwh",
     "concurrent_units", "benchmark_value_usd", "usage_budget_usd",
@@ -259,7 +260,7 @@ def _plan_view(item):
     """Normalized current facts for one plan, as pull scripts observe them."""
     rows = item.get("rows", [])
     first = rows[0] if rows else {}
-    return {
+    view = {
         "name": item["name"],
         "cost": catalog.plan_cost(item),
         "quota_basis": (item.get("quota_basis")
@@ -270,6 +271,11 @@ def _plan_view(item):
         "lineup_uncounted": list(item.get("lineup_uncounted", [])),
         "rows": [_row_view(row) for row in rows],
     }
+    # a price published in another currency is compared as published
+    for key in ("cost_cny", "cny_per_usd", "cost_eur", "usd_per_eur"):
+        if item.get(key) is not None:
+            view[key] = item[key]
+    return view
 
 
 def current_provider_facts(provider_id):

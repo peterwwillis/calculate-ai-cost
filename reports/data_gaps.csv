@@ -1,9 +1,11 @@
 Severity,Kind,Provider,Plan,Model,Detail
+CRITICAL,no-benchmark,,,Amazon Ergo,"evidence D, no measured or estimated coding score; used by: Synthetic Big, Synthetic Big, Synthetic Go, Synthetic Go, Synthetic Standard, Synthetic Standard"
 CRITICAL,no-benchmark,,,Apertus 70B,"evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
 CRITICAL,no-benchmark,,,Brick v1 Beta,"evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
 CRITICAL,no-benchmark,,,Dola Seed 2.0,"evidence D, no measured or estimated coding score; unused"
 CRITICAL,no-benchmark,,,GPT-OSS 20B,"evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
 CRITICAL,no-benchmark,,,Hy3,"evidence C, no measured or estimated coding score; unused"
+CRITICAL,no-benchmark,,,Inkling 2 Mini,"evidence D, no measured or estimated coding score; used by: Synthetic Big, Synthetic Big, Synthetic Go, Synthetic Go, Synthetic Standard, Synthetic Standard"
 CRITICAL,no-benchmark,,,Llama 3.1 70B,"evidence D, no measured or estimated coding score; used by: Awan LLM Core, Awan LLM Lite, Awan LLM Max, Awan LLM Plus, Awan LLM Pro"
 CRITICAL,no-benchmark,,,Llama 3.1 8B,"evidence D, no measured or estimated coding score; used by: Awan LLM Core, Awan LLM Lite, Awan LLM Max, Awan LLM Plus, Awan LLM Pro"
 CRITICAL,no-benchmark,,,LongCat 2.5,"evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
@@ -29,8 +31,9 @@ CRITICAL,no-lineup,neuralwatt,Neuralwatt Max,,lineup not published (Energy-bille
 CRITICAL,no-lineup,neuralwatt,Neuralwatt Pro,,lineup not published (Energy-billed inference: billing is per kWh of GPU work and never above the listed token price; no fixed model allowance applies); model comparison impossible for this plan
 CRITICAL,no-lineup,neuralwatt,Neuralwatt Standard,,lineup not published (Energy-billed inference: billing is per kWh of GPU work and never above the listed token price; no fixed model allowance applies); model comparison impossible for this plan
 CRITICAL,no-lineup,standard-compute,Standard Compute Economy,,"lineup not published (User finding 2026-12-13: Standard Compute effectively charges API list prices - the monthly budget is metered at provider rates with no subscription discount, so it is a pay-as-you-go wallet rather than a discounted coding plan. Unscored for that reason, not for missing model data); model comparison impossible for this plan"
-CRITICAL,no-lineup,standard-compute,Standard Compute Max,,lineup not published (no basis); model comparison impossible for this plan
+CRITICAL,no-lineup,standard-compute,Standard Compute Pro,,lineup not published (no basis); model comparison impossible for this plan
 CRITICAL,no-lineup,standard-compute,Standard Compute Standard,,lineup not published (no basis); model comparison impossible for this plan
+CRITICAL,no-lineup,standard-compute,Standard Compute Starter,,lineup not published (no basis); model comparison impossible for this plan
 CRITICAL,no-model-rate-limit,anthropic,Claude Free,Claude Haiku 5.5,in the lineup but the plan publishes no limit for it
 CRITICAL,no-model-rate-limit,anthropic,Claude Free,Claude Sonnet 5.5,in the lineup but the plan publishes no limit for it
 CRITICAL,no-model-rate-limit,anthropic,Claude Max 5x,Claude Fable 5.2,in the lineup but the plan publishes no limit for it
@@ -112,7 +115,8 @@ CRITICAL,no-rate-limit,openai,ChatGPT Plus,,quota basis 'published_range_lower_b
 CRITICAL,no-rate-limit,openai,ChatGPT Pro $100,,quota basis 'None' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,openai,ChatGPT Pro $200,,quota basis 'None' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,standard-compute,Standard Compute Economy,,quota basis 'variable_compute' publishes no numeric allowance; not comparable on capacity
-CRITICAL,no-rate-limit,standard-compute,Standard Compute Max,,quota basis 'variable_compute' publishes no numeric allowance; not comparable on capacity
+CRITICAL,no-rate-limit,standard-compute,Standard Compute Pro,,quota basis 'variable_compute' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,standard-compute,Standard Compute Standard,,quota basis 'variable_compute' publishes no numeric allowance; not comparable on capacity
+CRITICAL,no-rate-limit,standard-compute,Standard Compute Starter,,quota basis 'variable_compute' publishes no numeric allowance; not comparable on capacity
 CRITICAL,partial-price,,,Hy3,"missing input, cached_input; unused"
 CRITICAL,partial-price,,,MiMo-V2.5,"missing input, cached_input; unused"

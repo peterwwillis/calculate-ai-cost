@@ -780,7 +780,8 @@
       "id": "regolo-core",
       "name": "Regolo Core",
       "provider": "regolo",
-      "cost": 43.0,
+      "cost_eur": 39.0,
+      "usd_per_eur": 1.1,
       "source": "https://regolo.ai/pricing/",
       "notes": "EUR 39/month; 20M tokens/day and up to 600M tokens/month, before VAT",
       "quota_basis": "benchmark_tokens",
@@ -892,7 +893,8 @@
       "id": "regolo-boost",
       "name": "Regolo Boost",
       "provider": "regolo",
-      "cost": 98.0,
+      "cost_eur": 89.0,
+      "usd_per_eur": 1.1,
       "source": "https://regolo.ai/pricing/",
       "notes": "EUR 89/month; 50M tokens/day and up to 1.5B tokens/month, before VAT",
       "quota_basis": "benchmark_tokens",
@@ -1004,7 +1006,8 @@
       "id": "regolo-pro",
       "name": "Regolo Pro",
       "provider": "regolo",
-      "cost": 186.0,
+      "cost_eur": 169.0,
+      "usd_per_eur": 1.1,
       "source": "https://regolo.ai/pricing/",
       "notes": "EUR 169/month; 100M tokens/day and up to 3B tokens/month, before VAT",
       "quota_basis": "benchmark_tokens",
@@ -1116,7 +1119,8 @@
       "id": "regolo-scale",
       "name": "Regolo Scale",
       "provider": "regolo",
-      "cost": 352.0,
+      "cost_eur": 319.0,
+      "usd_per_eur": 1.1,
       "source": "https://regolo.ai/pricing/",
       "notes": "EUR 319/month; 200M tokens/day and up to 6B tokens/month, before VAT",
       "quota_basis": "benchmark_tokens",
@@ -1448,6 +1452,26 @@
       ]
     },
     {
+      "id": "standard-compute-starter",
+      "name": "Standard Compute Starter",
+      "provider": "standard-compute",
+      "cost": 19.0,
+      "source": "https://standardcompute.com/",
+      "notes": "Flat-rate smart routing with a private monthly compute budget; no public numeric request quota",
+      "quota_basis": "variable_compute",
+      "lineup": [],
+      "lineup_basis": "",
+      "lineup_complete": false,
+      "rows": [
+        {
+          "solution": "Standard Compute Starter",
+          "plan_id": "standard-compute-starter",
+          "provider": "standard-compute",
+          "model": ""
+        }
+      ]
+    },
+    {
       "id": "standard-compute-economy",
       "name": "Standard Compute Economy",
       "provider": "standard-compute",
@@ -1488,8 +1512,8 @@
       ]
     },
     {
-      "id": "standard-compute-max",
-      "name": "Standard Compute Max",
+      "id": "standard-compute-pro",
+      "name": "Standard Compute Pro",
       "provider": "standard-compute",
       "cost": 249.0,
       "source": "https://standardcompute.com/",
@@ -1500,8 +1524,8 @@
       "lineup_complete": false,
       "rows": [
         {
-          "solution": "Standard Compute Max",
-          "plan_id": "standard-compute-max",
+          "solution": "Standard Compute Pro",
+          "plan_id": "standard-compute-pro",
           "provider": "standard-compute",
           "model": ""
         }
@@ -2347,14 +2371,14 @@
       "estimate": true,
       "lineup": [
         "gpt-oss-120b",
-        "glm-5-3-flash",
-        "glm-4-7-flash",
-        "deepseek-v4-1-flash",
-        "deepseek-v4-1-flash-1017",
+        "amazon-ergo",
         "glm-5-3",
-        "nemotron-3-super",
+        "glm-5-3-flash",
+        "deepseek-v4-1-flash-1214",
+        "kimi-k3-1-pro",
         "qwen3-8-27b",
-        "kimi-k3"
+        "inkling-2-mini",
+        "glm-4-7-flash"
       ],
       "lineup_basis": "Per-model rows: the provider publishes an allowance for each of these models",
       "lineup_complete": true,
@@ -2368,6 +2392,26 @@
           "provider": "synthetic"
         },
         {
+          "solution": "Synthetic Go (Amazon Ergo)",
+          "model": "Amazon Ergo",
+          "tokens_monthly": 118421053,
+          "model_id": "amazon-ergo",
+          "plan_id": "synthetic-go",
+          "provider": "synthetic",
+          "_notes_extra": "Model is in Beta.",
+          "notes_extra": "Model is in Beta."
+        },
+        {
+          "solution": "Synthetic Go (GLM-5.3)",
+          "model": "GLM-5.3",
+          "tokens_monthly": 74380165,
+          "model_id": "glm-5-3",
+          "plan_id": "synthetic-go",
+          "provider": "synthetic",
+          "_notes_extra": "Model is in Beta.",
+          "notes_extra": "Model is in Beta."
+        },
+        {
           "solution": "Synthetic Go (GLM-5.3-Flash)",
           "model": "GLM-5.3-Flash",
           "tokens_monthly": 305084746,
@@ -2376,46 +2420,18 @@
           "provider": "synthetic"
         },
         {
-          "solution": "Synthetic Go (GLM-4.7-Flash)",
-          "model": "GLM-4.7-Flash",
-          "tokens_monthly": 2195121951,
-          "model_id": "glm-4-7-flash",
-          "plan_id": "synthetic-go",
-          "provider": "synthetic"
-        },
-        {
-          "solution": "Synthetic Go (DeepSeek-V4.1-Flash)",
-          "model": "DeepSeek V4.1 Flash",
+          "solution": "Synthetic Go (DeepSeek V4.1 Flash 1214)",
+          "model": "DeepSeek V4.1 Flash 1214",
           "tokens_monthly": 810810811,
-          "model_id": "deepseek-v4-1-flash",
+          "model_id": "deepseek-v4-1-flash-1214",
           "plan_id": "synthetic-go",
           "provider": "synthetic"
         },
         {
-          "solution": "Synthetic Go (DeepSeek-V4.1-Flash-1017)",
-          "model": "DeepSeek V4.1 Flash-1017",
-          "tokens_monthly": 810810811,
-          "_notes_extra": "Model is in Beta.",
-          "model_id": "deepseek-v4-1-flash-1017",
-          "notes_extra": "Model is in Beta.",
-          "plan_id": "synthetic-go",
-          "provider": "synthetic"
-        },
-        {
-          "solution": "Synthetic Go (GLM-5.3)",
-          "model": "GLM-5.3",
-          "tokens_monthly": 74380165,
-          "_notes_extra": "Model is in Beta.",
-          "model_id": "glm-5-3",
-          "notes_extra": "Model is in Beta.",
-          "plan_id": "synthetic-go",
-          "provider": "synthetic"
-        },
-        {
-          "solution": "Synthetic Go (Nemotron-3-Super-120B)",
-          "model": "NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
-          "tokens_monthly": 290322581,
-          "model_id": "nemotron-3-super",
+          "solution": "Synthetic Go (Kimi K3.1 Pro)",
+          "model": "Kimi K3.1 Pro",
+          "tokens_monthly": 47244094,
+          "model_id": "kimi-k3-1-pro",
           "plan_id": "synthetic-go",
           "provider": "synthetic"
         },
@@ -2428,10 +2444,20 @@
           "provider": "synthetic"
         },
         {
-          "solution": "Synthetic Go (Kimi-K3)",
-          "model": "Kimi K3",
-          "tokens_monthly": 21582734,
-          "model_id": "kimi-k3",
+          "solution": "Synthetic Go (Inkling 2 Mini)",
+          "model": "Inkling 2 Mini",
+          "tokens_monthly": 1034482759,
+          "model_id": "inkling-2-mini",
+          "plan_id": "synthetic-go",
+          "provider": "synthetic",
+          "_notes_extra": "Model is in Beta.",
+          "notes_extra": "Model is in Beta."
+        },
+        {
+          "solution": "Synthetic Go (GLM-4.7-Flash)",
+          "model": "GLM-4.7-Flash",
+          "tokens_monthly": 2195121951,
+          "model_id": "glm-4-7-flash",
           "plan_id": "synthetic-go",
           "provider": "synthetic"
         }
@@ -2448,14 +2474,14 @@
       "estimate": true,
       "lineup": [
         "gpt-oss-120b",
-        "glm-5-3-flash",
-        "glm-4-7-flash",
-        "deepseek-v4-1-flash",
-        "deepseek-v4-1-flash-1017",
+        "amazon-ergo",
         "glm-5-3",
-        "nemotron-3-super",
+        "glm-5-3-flash",
+        "deepseek-v4-1-flash-1214",
+        "kimi-k3-1-pro",
         "qwen3-8-27b",
-        "kimi-k3"
+        "inkling-2-mini",
+        "glm-4-7-flash"
       ],
       "lineup_basis": "Per-model rows: the provider publishes an allowance for each of these models",
       "lineup_complete": true,
@@ -2469,6 +2495,26 @@
           "provider": "synthetic"
         },
         {
+          "solution": "Synthetic Standard (Amazon Ergo)",
+          "model": "Amazon Ergo",
+          "tokens_monthly": 394736842,
+          "model_id": "amazon-ergo",
+          "plan_id": "synthetic-standard",
+          "provider": "synthetic",
+          "_notes_extra": "Model is in Beta.",
+          "notes_extra": "Model is in Beta."
+        },
+        {
+          "solution": "Synthetic Standard (GLM-5.3)",
+          "model": "GLM-5.3",
+          "tokens_monthly": 247933884,
+          "model_id": "glm-5-3",
+          "plan_id": "synthetic-standard",
+          "provider": "synthetic",
+          "_notes_extra": "Model is in Beta.",
+          "notes_extra": "Model is in Beta."
+        },
+        {
           "solution": "Synthetic Standard (GLM-5.3-Flash)",
           "model": "GLM-5.3-Flash",
           "tokens_monthly": 1016949153,
@@ -2477,46 +2523,18 @@
           "provider": "synthetic"
         },
         {
-          "solution": "Synthetic Standard (GLM-4.7-Flash)",
-          "model": "GLM-4.7-Flash",
-          "tokens_monthly": 7317073171,
-          "model_id": "glm-4-7-flash",
-          "plan_id": "synthetic-standard",
-          "provider": "synthetic"
-        },
-        {
-          "solution": "Synthetic Standard (DeepSeek-V4.1-Flash)",
-          "model": "DeepSeek V4.1 Flash",
+          "solution": "Synthetic Standard (DeepSeek V4.1 Flash 1214)",
+          "model": "DeepSeek V4.1 Flash 1214",
           "tokens_monthly": 2702702703,
-          "model_id": "deepseek-v4-1-flash",
+          "model_id": "deepseek-v4-1-flash-1214",
           "plan_id": "synthetic-standard",
           "provider": "synthetic"
         },
         {
-          "solution": "Synthetic Standard (DeepSeek-V4.1-Flash-1017)",
-          "model": "DeepSeek V4.1 Flash-1017",
-          "tokens_monthly": 2702702703,
-          "_notes_extra": "Model is in Beta.",
-          "model_id": "deepseek-v4-1-flash-1017",
-          "notes_extra": "Model is in Beta.",
-          "plan_id": "synthetic-standard",
-          "provider": "synthetic"
-        },
-        {
-          "solution": "Synthetic Standard (GLM-5.3)",
-          "model": "GLM-5.3",
-          "tokens_monthly": 247933884,
-          "_notes_extra": "Model is in Beta.",
-          "model_id": "glm-5-3",
-          "notes_extra": "Model is in Beta.",
-          "plan_id": "synthetic-standard",
-          "provider": "synthetic"
-        },
-        {
-          "solution": "Synthetic Standard (Nemotron-3-Super-120B)",
-          "model": "NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
-          "tokens_monthly": 967741935,
-          "model_id": "nemotron-3-super",
+          "solution": "Synthetic Standard (Kimi K3.1 Pro)",
+          "model": "Kimi K3.1 Pro",
+          "tokens_monthly": 157480315,
+          "model_id": "kimi-k3-1-pro",
           "plan_id": "synthetic-standard",
           "provider": "synthetic"
         },
@@ -2529,10 +2547,20 @@
           "provider": "synthetic"
         },
         {
-          "solution": "Synthetic Standard (Kimi-K3)",
-          "model": "Kimi K3",
-          "tokens_monthly": 71942446,
-          "model_id": "kimi-k3",
+          "solution": "Synthetic Standard (Inkling 2 Mini)",
+          "model": "Inkling 2 Mini",
+          "tokens_monthly": 3448275862,
+          "model_id": "inkling-2-mini",
+          "plan_id": "synthetic-standard",
+          "provider": "synthetic",
+          "_notes_extra": "Model is in Beta.",
+          "notes_extra": "Model is in Beta."
+        },
+        {
+          "solution": "Synthetic Standard (GLM-4.7-Flash)",
+          "model": "GLM-4.7-Flash",
+          "tokens_monthly": 7317073171,
+          "model_id": "glm-4-7-flash",
           "plan_id": "synthetic-standard",
           "provider": "synthetic"
         }
@@ -2549,14 +2577,14 @@
       "estimate": true,
       "lineup": [
         "gpt-oss-120b",
-        "glm-5-3-flash",
-        "glm-4-7-flash",
-        "deepseek-v4-1-flash",
-        "deepseek-v4-1-flash-1017",
+        "amazon-ergo",
         "glm-5-3",
-        "nemotron-3-super",
+        "glm-5-3-flash",
+        "deepseek-v4-1-flash-1214",
+        "kimi-k3-1-pro",
         "qwen3-8-27b",
-        "kimi-k3"
+        "inkling-2-mini",
+        "glm-4-7-flash"
       ],
       "lineup_basis": "Per-model rows: the provider publishes an allowance for each of these models",
       "lineup_complete": true,
@@ -2570,6 +2598,26 @@
           "provider": "synthetic"
         },
         {
+          "solution": "Synthetic Big (Amazon Ergo)",
+          "model": "Amazon Ergo",
+          "tokens_monthly": 1184210526,
+          "model_id": "amazon-ergo",
+          "plan_id": "synthetic-big",
+          "provider": "synthetic",
+          "_notes_extra": "Model is in Beta.",
+          "notes_extra": "Model is in Beta."
+        },
+        {
+          "solution": "Synthetic Big (GLM-5.3)",
+          "model": "GLM-5.3",
+          "tokens_monthly": 743801653,
+          "model_id": "glm-5-3",
+          "plan_id": "synthetic-big",
+          "provider": "synthetic",
+          "_notes_extra": "Model is in Beta.",
+          "notes_extra": "Model is in Beta."
+        },
+        {
           "solution": "Synthetic Big (GLM-5.3-Flash)",
           "model": "GLM-5.3-Flash",
           "tokens_monthly": 3050847458,
@@ -2578,46 +2626,18 @@
           "provider": "synthetic"
         },
         {
-          "solution": "Synthetic Big (GLM-4.7-Flash)",
-          "model": "GLM-4.7-Flash",
-          "tokens_monthly": 21951219512,
-          "model_id": "glm-4-7-flash",
-          "plan_id": "synthetic-big",
-          "provider": "synthetic"
-        },
-        {
-          "solution": "Synthetic Big (DeepSeek-V4.1-Flash)",
-          "model": "DeepSeek V4.1 Flash",
+          "solution": "Synthetic Big (DeepSeek V4.1 Flash 1214)",
+          "model": "DeepSeek V4.1 Flash 1214",
           "tokens_monthly": 8108108108,
-          "model_id": "deepseek-v4-1-flash",
+          "model_id": "deepseek-v4-1-flash-1214",
           "plan_id": "synthetic-big",
           "provider": "synthetic"
         },
         {
-          "solution": "Synthetic Big (DeepSeek-V4.1-Flash-1017)",
-          "model": "DeepSeek V4.1 Flash-1017",
-          "tokens_monthly": 8108108108,
-          "_notes_extra": "Model is in Beta.",
-          "model_id": "deepseek-v4-1-flash-1017",
-          "notes_extra": "Model is in Beta.",
-          "plan_id": "synthetic-big",
-          "provider": "synthetic"
-        },
-        {
-          "solution": "Synthetic Big (GLM-5.3)",
-          "model": "GLM-5.3",
-          "tokens_monthly": 743801653,
-          "_notes_extra": "Model is in Beta.",
-          "model_id": "glm-5-3",
-          "notes_extra": "Model is in Beta.",
-          "plan_id": "synthetic-big",
-          "provider": "synthetic"
-        },
-        {
-          "solution": "Synthetic Big (Nemotron-3-Super-120B)",
-          "model": "NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
-          "tokens_monthly": 2903225806,
-          "model_id": "nemotron-3-super",
+          "solution": "Synthetic Big (Kimi K3.1 Pro)",
+          "model": "Kimi K3.1 Pro",
+          "tokens_monthly": 472440945,
+          "model_id": "kimi-k3-1-pro",
           "plan_id": "synthetic-big",
           "provider": "synthetic"
         },
@@ -2630,10 +2650,20 @@
           "provider": "synthetic"
         },
         {
-          "solution": "Synthetic Big (Kimi-K3)",
-          "model": "Kimi K3",
-          "tokens_monthly": 215827338,
-          "model_id": "kimi-k3",
+          "solution": "Synthetic Big (Inkling 2 Mini)",
+          "model": "Inkling 2 Mini",
+          "tokens_monthly": 10344827586,
+          "model_id": "inkling-2-mini",
+          "plan_id": "synthetic-big",
+          "provider": "synthetic",
+          "_notes_extra": "Model is in Beta.",
+          "notes_extra": "Model is in Beta."
+        },
+        {
+          "solution": "Synthetic Big (GLM-4.7-Flash)",
+          "model": "GLM-4.7-Flash",
+          "tokens_monthly": 21951219512,
+          "model_id": "glm-4-7-flash",
           "plan_id": "synthetic-big",
           "provider": "synthetic"
         }
@@ -2645,7 +2675,7 @@
       "provider": "charm",
       "cost": 10.0,
       "source": "https://hyper.charm.land/docs/plans-billing.html",
-      "notes": "$10/month; 180 Hypercredits/week (\u2248$9.00 inference/week); 100 credits per 5-hour window; 2 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available.",
+      "notes": "$10/month; 180 Hypercredits/week (≈$9.00 inference/week); 100 credits per 5-hour window; 2 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available.",
       "quota_basis": "credit_allowance",
       "estimate": true,
       "lineup": [
@@ -2682,7 +2712,7 @@
       "provider": "charm",
       "cost": 20.0,
       "source": "https://hyper.charm.land/docs/plans-billing.html",
-      "notes": "$20/month; 250 Hypercredits/week (\u2248$12.50 inference/week); 150 credits per 5-hour window; 3 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available.",
+      "notes": "$20/month; 250 Hypercredits/week (≈$12.50 inference/week); 150 credits per 5-hour window; 3 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available.",
       "quota_basis": "credit_allowance",
       "estimate": true,
       "lineup": [
@@ -2719,7 +2749,7 @@
       "provider": "charm",
       "cost": 50.0,
       "source": "https://hyper.charm.land/docs/plans-billing.html",
-      "notes": "$50/month; 400 Hypercredits/week (\u2248$20.00 inference/week); 250 credits per 5-hour window; 4 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available.",
+      "notes": "$50/month; 400 Hypercredits/week (≈$20.00 inference/week); 250 credits per 5-hour window; 4 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available.",
       "quota_basis": "credit_allowance",
       "estimate": true,
       "lineup": [
@@ -2756,7 +2786,7 @@
       "provider": "charm",
       "cost": 100.0,
       "source": "https://hyper.charm.land/docs/plans-billing.html",
-      "notes": "$100/month; 690 Hypercredits/week (\u2248$34.50 inference/week); 400 credits per 5-hour window; 8 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available.",
+      "notes": "$100/month; 690 Hypercredits/week (≈$34.50 inference/week); 400 credits per 5-hour window; 8 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available.",
       "quota_basis": "credit_allowance",
       "estimate": true,
       "lineup": [
@@ -2806,7 +2836,7 @@
       "provider": "charm",
       "cost": 200.0,
       "source": "https://hyper.charm.land/docs/plans-billing.html",
-      "notes": "$200/month; 1,200 Hypercredits/week (\u2248$60.00 inference/week); 700 credits per 5-hour window; 12 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available.",
+      "notes": "$200/month; 1,200 Hypercredits/week (≈$60.00 inference/week); 700 credits per 5-hour window; 12 concurrent requests. Credits refresh weekly (Sunday 00:00 UTC) with a 5-hour rolling window; 1 Hypercredit = $0.05 of inference. Team plans (per-user, ZDR) and Pay As You Go prepaid bundles (from $5) also available.",
       "quota_basis": "credit_allowance",
       "estimate": true,
       "lineup": [

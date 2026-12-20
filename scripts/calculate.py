@@ -206,6 +206,8 @@ def _apply_published_conversions(sub):
     """
     if sub.get("cost_cny") is not None and sub.get("cny_per_usd"):
         sub["cost"] = sub["cost_cny"] / sub["cny_per_usd"]
+    if sub.get("cost_eur") is not None and sub.get("usd_per_eur"):
+        sub["cost"] = sub["cost_eur"] * sub["usd_per_eur"]
     if sub.get("credits_cny") is not None and sub.get("cny_per_usd"):
         sub["benchmark_value_usd"] = sub["credits_cny"] / sub["cny_per_usd"]
     if sub.get("credits_per_usd"):

@@ -2,6 +2,35 @@
   "_comment": "Every model this repo knows about. A plan lists model ids; the reports and the wizard join on them. 'aliases' are other names the same model appears under in provider sources, and 'openrouter_ids' are the OpenRouter catalogue ids used to join API pricing.",
   "models": [
     {
+      "id": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "family": "amazon",
+      "family_label": "Amazon",
+      "aliases": [
+        "ergo",
+        "amazon-fmr/ergo"
+      ],
+      "openrouter_ids": [
+        "amazon/ergo-1.0"
+      ],
+      "prices_per_million": {
+        "input": 0.78,
+        "cached_input": 0.02574,
+        "output": 2.34
+      },
+      "benchmark": {
+        "coding_index": null,
+        "swe_verified": null,
+        "terminal_bench": null,
+        "cost_per_solved_usd": null,
+        "evidence": "D",
+        "basis": "No coding benchmark found",
+        "notes": "In Synthetic's lineup from 2026-12-20; no measured coding score found",
+        "retrieved": "2026-12-20"
+      },
+      "prices_source": "openrouter_cache.json (amazon/ergo-1.0, cached 2026-12-20)"
+    },
+    {
       "id": "apertus-70b",
       "name": "Apertus 70B",
       "family": "apertus",
@@ -1630,6 +1659,32 @@
       "prices_source": "openrouter_cache.json (tencent/hy4-flash, cached 2026-12-11)",
       "notes": "Dataconomy lists a composite 'Coding 64.0' (#55 of 219, 2026-12-09) that is not one of the tracked boards; qualitatively below Hy4 (index 60.7)",
       "retrieved": "2026-12-15"
+    },
+    {
+      "id": "inkling-2-mini",
+      "name": "Inkling 2 Mini",
+      "family": "thinkingmachines",
+      "family_label": "Thinking Machines",
+      "aliases": [],
+      "openrouter_ids": [
+        "thinkingmachines/inkling-2-mini"
+      ],
+      "prices_per_million": {
+        "input": 0.02475,
+        "cached_input": 0.01176,
+        "output": 0.099
+      },
+      "benchmark": {
+        "coding_index": null,
+        "swe_verified": null,
+        "terminal_bench": null,
+        "cost_per_solved_usd": null,
+        "evidence": "D",
+        "basis": "No coding benchmark found",
+        "notes": "In Synthetic's lineup from 2026-12-20; no measured coding score found",
+        "retrieved": "2026-12-20"
+      },
+      "prices_source": "openrouter_cache.json (thinkingmachines/inkling-2-mini, cached 2026-12-20)"
     },
     {
       "id": "kimi-k2-5",

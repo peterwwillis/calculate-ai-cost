@@ -13,6 +13,13 @@ window.WIZARD_DATA = {
    "kind": "no-benchmark",
    "provider": "",
    "plan": "",
+   "model": "Amazon Ergo",
+   "detail": "evidence D, no measured or estimated coding score; used by: Synthetic Big, Synthetic Big, Synthetic Go, Synthetic Go, Synthetic Standard, Synthetic Standard"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
    "model": "Apertus 70B",
    "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
   },
@@ -43,6 +50,13 @@ window.WIZARD_DATA = {
    "plan": "",
    "model": "Hy3",
    "detail": "evidence C, no measured or estimated coding score; unused"
+  },
+  {
+   "kind": "no-benchmark",
+   "provider": "",
+   "plan": "",
+   "model": "Inkling 2 Mini",
+   "detail": "evidence D, no measured or estimated coding score; used by: Synthetic Big, Synthetic Big, Synthetic Go, Synthetic Go, Synthetic Standard, Synthetic Standard"
   },
   {
    "kind": "no-benchmark",
@@ -222,7 +236,7 @@ window.WIZARD_DATA = {
   {
    "kind": "no-lineup",
    "provider": "standard-compute",
-   "plan": "Standard Compute Max",
+   "plan": "Standard Compute Pro",
    "model": "",
    "detail": "lineup not published (no basis); model comparison impossible for this plan"
   },
@@ -230,6 +244,13 @@ window.WIZARD_DATA = {
    "kind": "no-lineup",
    "provider": "standard-compute",
    "plan": "Standard Compute Standard",
+   "model": "",
+   "detail": "lineup not published (no basis); model comparison impossible for this plan"
+  },
+  {
+   "kind": "no-lineup",
+   "provider": "standard-compute",
+   "plan": "Standard Compute Starter",
    "model": "",
    "detail": "lineup not published (no basis); model comparison impossible for this plan"
   },
@@ -803,7 +824,7 @@ window.WIZARD_DATA = {
   {
    "kind": "no-rate-limit",
    "provider": "standard-compute",
-   "plan": "Standard Compute Max",
+   "plan": "Standard Compute Pro",
    "model": "",
    "detail": "quota basis 'variable_compute' publishes no numeric allowance; not comparable on capacity"
   },
@@ -811,6 +832,13 @@ window.WIZARD_DATA = {
    "kind": "no-rate-limit",
    "provider": "standard-compute",
    "plan": "Standard Compute Standard",
+   "model": "",
+   "detail": "quota basis 'variable_compute' publishes no numeric allowance; not comparable on capacity"
+  },
+  {
+   "kind": "no-rate-limit",
+   "provider": "standard-compute",
+   "plan": "Standard Compute Starter",
    "model": "",
    "detail": "quota basis 'variable_compute' publishes no numeric allowance; not comparable on capacity"
   },
@@ -943,16 +971,16 @@ window.WIZARD_DATA = {
    "plans": 14
   },
   {
-   "id": "deepseek",
-   "label": "DeepSeek",
-   "models": 32,
-   "plans": 20
-  },
-  {
    "id": "kimi",
    "label": "Kimi",
    "models": 29,
    "plans": 17
+  },
+  {
+   "id": "deepseek",
+   "label": "DeepSeek",
+   "models": 29,
+   "plans": 20
   },
   {
    "id": "minimax",
@@ -1009,16 +1037,22 @@ window.WIZARD_DATA = {
    "plans": 2
   },
   {
-   "id": "nvidia",
-   "label": "NVIDIA Nemotron",
-   "models": 4,
-   "plans": 4
-  },
-  {
    "id": "hunyuan",
    "label": "Tencent Hunyuan",
    "models": 3,
    "plans": 2
+  },
+  {
+   "id": "amazon",
+   "label": "Amazon",
+   "models": 3,
+   "plans": 3
+  },
+  {
+   "id": "thinkingmachines",
+   "label": "Thinking Machines",
+   "models": 3,
+   "plans": 3
   },
   {
    "id": "bytedance",
@@ -1030,6 +1064,12 @@ window.WIZARD_DATA = {
    "id": "meta",
    "label": "Meta Muse",
    "models": 2,
+   "plans": 1
+  },
+  {
+   "id": "nvidia",
+   "label": "NVIDIA Nemotron",
+   "models": 1,
    "plans": 1
   },
   {
@@ -1274,7 +1314,7 @@ window.WIZARD_DATA = {
     "agentic": "capable",
     "overall": "strong"
    },
-   "plans": 11
+   "plans": 14
   },
   {
    "name": "GLM-5.3",
@@ -1461,7 +1501,7 @@ window.WIZARD_DATA = {
     "agentic": "unranked",
     "overall": "strong"
    },
-   "plans": 1
+   "plans": 4
   },
   {
    "name": "GPT-6 Sol",
@@ -1753,7 +1793,7 @@ window.WIZARD_DATA = {
     "agentic": "budget",
     "overall": "capable"
    },
-   "plans": 13
+   "plans": 10
   },
   {
    "name": "GLM-5.3-Flash",
@@ -2042,7 +2082,7 @@ window.WIZARD_DATA = {
     "agentic": "capable",
     "overall": "capable"
    },
-   "plans": 8
+   "plans": 5
   },
   {
    "name": "Qwen3.6 Plus",
@@ -2359,7 +2399,7 @@ window.WIZARD_DATA = {
     "agentic": "budget",
     "overall": "capable"
    },
-   "plans": 12
+   "plans": 9
   },
   {
    "name": "MiniMax M3",
@@ -2543,7 +2583,7 @@ window.WIZARD_DATA = {
     "agentic": "unranked",
     "overall": "budget"
    },
-   "plans": 4
+   "plans": 1
   },
   {
    "name": "GPT-5.4-mini",
@@ -2672,6 +2712,33 @@ window.WIZARD_DATA = {
    "plans": 13
   },
   {
+   "name": "Amazon Ergo",
+   "family": "amazon",
+   "tier": "unranked",
+   "index": null,
+   "swe": null,
+   "outputPrice": 2.34,
+   "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "z": {},
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
+   "plans": 3
+  },
+  {
    "name": "Apertus 70B",
    "family": "apertus",
    "tier": "unranked",
@@ -2755,6 +2822,33 @@ window.WIZARD_DATA = {
     "overall": "budget"
    },
    "plans": 4
+  },
+  {
+   "name": "Inkling 2 Mini",
+   "family": "thinkingmachines",
+   "tier": "unranked",
+   "index": null,
+   "swe": null,
+   "outputPrice": 0.099,
+   "flash": false,
+   "scores": {
+    "coding": null,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": null
+   },
+   "z": {},
+   "tiers": {
+    "coding": "unranked",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "unranked"
+   },
+   "plans": 3
   },
   {
    "name": "Llama 3.1 70B",
@@ -3397,7 +3491,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Awan LLM Core",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "Awan LLM",
    "cost": 5.0,
    "estimate": false,
@@ -3504,7 +3598,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Awan LLM Lite",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "Awan LLM",
    "cost": 0.0,
    "estimate": false,
@@ -3611,7 +3705,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Awan LLM Max",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "Awan LLM",
    "cost": 80.0,
    "estimate": false,
@@ -3718,7 +3812,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Awan LLM Plus",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "Awan LLM",
    "cost": 10.0,
    "estimate": false,
@@ -3825,7 +3919,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Awan LLM Pro",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "Awan LLM",
    "cost": 20.0,
    "estimate": false,
@@ -4504,7 +4598,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Charm Hyper Shred Animal",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "Charm Hyper",
    "cost": 200.0,
    "estimate": true,
@@ -4958,7 +5052,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Charm Hyper Shred Classic",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "Charm Hyper",
    "cost": 20.0,
    "estimate": true,
@@ -5412,7 +5506,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Charm Hyper Shred Diet",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "Charm Hyper",
    "cost": 10.0,
    "estimate": true,
@@ -5866,7 +5960,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Charm Hyper Shred Energy",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "Charm Hyper",
    "cost": 50.0,
    "estimate": true,
@@ -6320,7 +6414,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Charm Hyper Shred Nitro",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "Charm Hyper",
    "cost": 100.0,
    "estimate": true,
@@ -8407,7 +8501,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "DevPass Lite",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "DevPass",
    "cost": 29.0,
    "estimate": true,
@@ -8439,7 +8533,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "DevPass Max",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "DevPass",
    "cost": 179.0,
    "estimate": true,
@@ -8471,7 +8565,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "DevPass Pro",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "DevPass",
    "cost": 79.0,
    "estimate": true,
@@ -9866,7 +9960,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Ollama Cloud Pro",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "Ollama",
    "cost": 20.0,
    "estimate": false,
@@ -11791,9 +11885,9 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Regolo Boost",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "Regolo",
-   "cost": 98.0,
+   "cost": 97.9,
    "estimate": true,
    "quotaBasis": "benchmark_tokens",
    "notes": "EUR 89/month; 50M tokens/day and up to 1.5B tokens/month, before VAT",
@@ -12238,7 +12332,7 @@ window.WIZARD_DATA = {
    "lineupPartial": false,
    "capacity": 36065.57,
    "capacityModel": "Brick v1 Beta",
-   "requestsPerDollar": 368.0160204081633,
+   "requestsPerDollar": 368.3919305413687,
    "free": false,
    "hasFreeModels": false,
    "strength": 65.7,
@@ -12263,9 +12357,9 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Regolo Core",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "Regolo",
-   "cost": 43.0,
+   "cost": 42.9,
    "estimate": true,
    "quotaBasis": "benchmark_tokens",
    "notes": "EUR 39/month; 20M tokens/day and up to 600M tokens/month, before VAT",
@@ -12710,7 +12804,7 @@ window.WIZARD_DATA = {
    "lineupPartial": false,
    "capacity": 14426.23,
    "capacityModel": "Brick v1 Beta",
-   "requestsPerDollar": 335.49372093023254,
+   "requestsPerDollar": 336.27575757575755,
    "free": false,
    "hasFreeModels": false,
    "strength": 65.7,
@@ -12735,9 +12829,9 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Regolo Pro",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "Regolo",
-   "cost": 186.0,
+   "cost": 185.9,
    "estimate": true,
    "quotaBasis": "benchmark_tokens",
    "notes": "EUR 169/month; 100M tokens/day and up to 3B tokens/month, before VAT",
@@ -13182,7 +13276,7 @@ window.WIZARD_DATA = {
    "lineupPartial": false,
    "capacity": 72131.15,
    "capacityModel": "Brick v1 Beta",
-   "requestsPerDollar": 387.80188172043006,
+   "requestsPerDollar": 388.0104895104895,
    "free": false,
    "hasFreeModels": false,
    "strength": 65.7,
@@ -13207,9 +13301,9 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Regolo Scale",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "Regolo",
-   "cost": 352.0,
+   "cost": 350.9,
    "estimate": true,
    "quotaBasis": "benchmark_tokens",
    "notes": "EUR 319/month; 200M tokens/day and up to 6B tokens/month, before VAT",
@@ -13654,7 +13748,7 @@ window.WIZARD_DATA = {
    "lineupPartial": false,
    "capacity": 144262.3,
    "capacityModel": "Brick v1 Beta",
-   "requestsPerDollar": 409.83607954545454,
+   "requestsPerDollar": 411.1208321459105,
    "free": false,
    "hasFreeModels": false,
    "strength": 65.7,
@@ -13679,7 +13773,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Standard Compute Economy",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "Standard Compute",
    "cost": 39.0,
    "estimate": false,
@@ -13710,8 +13804,8 @@ window.WIZARD_DATA = {
    "hasLineup": false
   },
   {
-   "name": "Standard Compute Max",
-   "retrieved": "2026-12-13",
+   "name": "Standard Compute Pro",
+   "retrieved": "2026-12-20",
    "provider": "Standard Compute",
    "cost": 249.0,
    "estimate": false,
@@ -13743,9 +13837,41 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Standard Compute Standard",
-   "retrieved": "2026-12-13",
+   "retrieved": "2026-12-20",
    "provider": "Standard Compute",
    "cost": 89.0,
+   "estimate": false,
+   "quotaBasis": "variable_compute",
+   "notes": "Flat-rate smart routing with a private monthly compute budget; no public numeric request quota",
+   "source": "https://standardcompute.com/",
+   "concurrency": null,
+   "usageValue": null,
+   "models": [],
+   "freeModels": [],
+   "planCapacity": null,
+   "capacityBasis": "none",
+   "lineupPartial": true,
+   "capacity": null,
+   "capacityModel": null,
+   "requestsPerDollar": null,
+   "free": false,
+   "hasFreeModels": false,
+   "strength": null,
+   "strengthModel": null,
+   "tier": "unranked",
+   "tierModel": null,
+   "hasFlash": false,
+   "flashModel": null,
+   "flashIndex": null,
+   "families": [],
+   "scoredModels": 0,
+   "hasLineup": false
+  },
+  {
+   "name": "Standard Compute Starter",
+   "retrieved": "2026-12-20",
+   "provider": "Standard Compute",
+   "cost": 19.0,
    "estimate": false,
    "quotaBasis": "variable_compute",
    "notes": "Flat-rate smart routing with a private monthly compute budget; no public numeric request quota",
@@ -14311,7 +14437,7 @@ window.WIZARD_DATA = {
   },
   {
    "name": "Synthetic Big",
-   "retrieved": "2026-12-15",
+   "retrieved": "2026-12-20",
    "provider": "Synthetic",
    "cost": 90.0,
    "estimate": true,
@@ -14321,6 +14447,43 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [
+    {
+     "name": "Kimi K3.1 Pro",
+     "family": "kimi",
+     "index": 71.5,
+     "swe": null,
+     "terminal": 63.6,
+     "outputPrice": 8.1,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 71.5,
+      "reasoning": 58.3,
+      "math": 63.1,
+      "knowledge": null,
+      "agentic": 49.6,
+      "overall": 57.6
+     },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "unranked",
+      "agentic": "capable",
+      "overall": "strong"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 7744.93,
+     "sharedCapacity": false,
+     "scored": true
+    },
     {
      "name": "GLM-5.3",
      "family": "glm",
@@ -14398,40 +14561,36 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "Kimi K3",
-     "family": "kimi",
-     "index": 59.1,
-     "swe": 93.3,
-     "terminal": 17.2,
-     "outputPrice": 15.9,
-     "costPerSolved": 0.81,
+     "name": "DeepSeek V4.1 Flash 1214",
+     "family": "deepseek",
+     "index": 71.0,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.6,
+     "costPerSolved": null,
      "tier": "strong",
      "scores": {
-      "coding": 59.1,
-      "reasoning": 49.0,
-      "math": 53.5,
-      "knowledge": 52.9,
-      "agentic": 42.4,
-      "overall": 49.6
+      "coding": 71.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 58.7
      },
      "z": {
-      "coding": -0.015227749992861294,
-      "reasoning": -0.06599298131927021,
-      "math": 0.23320776419588246,
-      "knowledge": 0.195173974999827,
-      "agentic": -0.5098427776315532
+      "coding": 0.8245269508329754
      },
      "tiers": {
       "coding": "strong",
-      "reasoning": "capable",
-      "math": "strong",
-      "knowledge": "capable",
-      "agentic": "budget",
-      "overall": "capable"
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "strong"
      },
-     "flash": false,
+     "flash": true,
      "evidence": "A",
-     "capacity": 3538.15,
+     "capacity": 132919.81,
      "sharedCapacity": false,
      "scored": true
     },
@@ -14470,116 +14629,6 @@ window.WIZARD_DATA = {
      "flash": true,
      "evidence": "A",
      "capacity": 50013.89,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 59.5,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "capable",
-     "scores": {
-      "coding": 59.5,
-      "reasoning": 54.1,
-      "math": 50.5,
-      "knowledge": 50.2,
-      "agentic": 50.5,
-      "overall": 51.0
-     },
-     "z": {
-      "coding": 0.012999298774393627,
-      "reasoning": 0.2726455561704283,
-      "math": 0.03517548021544428,
-      "knowledge": 0.014496905150593091,
-      "agentic": 0.030138179627125703
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "strong",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "capable",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": 132919.81,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "DeepSeek V4.1 Flash",
-     "family": "deepseek",
-     "index": 50.3,
-     "swe": null,
-     "terminal": 19.7,
-     "outputPrice": 0.48,
-     "costPerSolved": null,
-     "tier": "capable",
-     "scores": {
-      "coding": 50.3,
-      "reasoning": 52.4,
-      "math": 48.0,
-      "knowledge": 49.0,
-      "agentic": 38.5,
-      "overall": 46.1
-     },
-     "z": {
-      "coding": -0.636222822872472,
-      "reasoning": 0.15910591716426395,
-      "math": -0.13067471284860652,
-      "knowledge": -0.06971926205304606,
-      "agentic": -0.7637913080252278
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "capable",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "budget",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": 132919.81,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "Nemotron 3 Super",
-     "family": "nvidia",
-     "index": 45.0,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 0.4,
-     "costPerSolved": null,
-     "tier": "budget",
-     "scores": {
-      "coding": 45.0,
-      "reasoning": null,
-      "math": null,
-      "knowledge": null,
-      "agentic": null,
-      "overall": 39.3
-     },
-     "z": {
-      "coding": -1.010231219038601
-     },
-     "tiers": {
-      "coding": "budget",
-      "reasoning": "unranked",
-      "math": "unranked",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "budget"
-     },
-     "flash": false,
-     "evidence": "C",
-     "capacity": 47593.87,
      "sharedCapacity": false,
      "scored": true
     },
@@ -14654,6 +14703,70 @@ window.WIZARD_DATA = {
      "capacity": 359856.06,
      "sharedCapacity": false,
      "scored": true
+    },
+    {
+     "name": "Amazon Ergo",
+     "family": "amazon",
+     "index": null,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 2.34,
+     "costPerSolved": null,
+     "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
+     "flash": false,
+     "evidence": "D",
+     "capacity": 19413.29,
+     "sharedCapacity": false,
+     "scored": false
+    },
+    {
+     "name": "Inkling 2 Mini",
+     "family": "thinkingmachines",
+     "index": null,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.099,
+     "costPerSolved": null,
+     "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
+     "flash": false,
+     "evidence": "D",
+     "capacity": 169587.34,
+     "sharedCapacity": false,
+     "scored": false
     }
    ],
    "freeModels": [],
@@ -14665,27 +14778,28 @@ window.WIZARD_DATA = {
    "requestsPerDollar": 3998.4006666666664,
    "free": false,
    "hasFreeModels": false,
-   "strength": 65.7,
-   "strengthModel": "GLM-5.3",
+   "strength": 71.5,
+   "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
-   "tierModel": "GLM-5.3",
+   "tierModel": "Kimi K3.1 Pro",
    "hasFlash": true,
-   "flashModel": "GLM-5.3-Flash",
-   "flashIndex": 52.9,
+   "flashModel": "DeepSeek V4.1 Flash 1214",
+   "flashIndex": 71.0,
    "families": [
+    "amazon",
     "deepseek",
     "glm",
     "kimi",
-    "nvidia",
     "openai",
-    "qwen"
+    "qwen",
+    "thinkingmachines"
    ],
-   "scoredModels": 9,
+   "scoredModels": 7,
    "hasLineup": true
   },
   {
    "name": "Synthetic Go",
-   "retrieved": "2026-12-15",
+   "retrieved": "2026-12-20",
    "provider": "Synthetic",
    "cost": 9.0,
    "estimate": true,
@@ -14695,6 +14809,43 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [
+    {
+     "name": "Kimi K3.1 Pro",
+     "family": "kimi",
+     "index": 71.5,
+     "swe": null,
+     "terminal": 63.6,
+     "outputPrice": 8.1,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 71.5,
+      "reasoning": 58.3,
+      "math": 63.1,
+      "knowledge": null,
+      "agentic": 49.6,
+      "overall": 57.6
+     },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "unranked",
+      "agentic": "capable",
+      "overall": "strong"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 774.49,
+     "sharedCapacity": false,
+     "scored": true
+    },
     {
      "name": "GLM-5.3",
      "family": "glm",
@@ -14772,40 +14923,36 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "Kimi K3",
-     "family": "kimi",
-     "index": 59.1,
-     "swe": 93.3,
-     "terminal": 17.2,
-     "outputPrice": 15.9,
-     "costPerSolved": 0.81,
+     "name": "DeepSeek V4.1 Flash 1214",
+     "family": "deepseek",
+     "index": 71.0,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.6,
+     "costPerSolved": null,
      "tier": "strong",
      "scores": {
-      "coding": 59.1,
-      "reasoning": 49.0,
-      "math": 53.5,
-      "knowledge": 52.9,
-      "agentic": 42.4,
-      "overall": 49.6
+      "coding": 71.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 58.7
      },
      "z": {
-      "coding": -0.015227749992861294,
-      "reasoning": -0.06599298131927021,
-      "math": 0.23320776419588246,
-      "knowledge": 0.195173974999827,
-      "agentic": -0.5098427776315532
+      "coding": 0.8245269508329754
      },
      "tiers": {
       "coding": "strong",
-      "reasoning": "capable",
-      "math": "strong",
-      "knowledge": "capable",
-      "agentic": "budget",
-      "overall": "capable"
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "strong"
      },
-     "flash": false,
+     "flash": true,
      "evidence": "A",
-     "capacity": 353.82,
+     "capacity": 13291.98,
      "sharedCapacity": false,
      "scored": true
     },
@@ -14844,116 +14991,6 @@ window.WIZARD_DATA = {
      "flash": true,
      "evidence": "A",
      "capacity": 5001.39,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 59.5,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "capable",
-     "scores": {
-      "coding": 59.5,
-      "reasoning": 54.1,
-      "math": 50.5,
-      "knowledge": 50.2,
-      "agentic": 50.5,
-      "overall": 51.0
-     },
-     "z": {
-      "coding": 0.012999298774393627,
-      "reasoning": 0.2726455561704283,
-      "math": 0.03517548021544428,
-      "knowledge": 0.014496905150593091,
-      "agentic": 0.030138179627125703
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "strong",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "capable",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": 13291.98,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "DeepSeek V4.1 Flash",
-     "family": "deepseek",
-     "index": 50.3,
-     "swe": null,
-     "terminal": 19.7,
-     "outputPrice": 0.48,
-     "costPerSolved": null,
-     "tier": "capable",
-     "scores": {
-      "coding": 50.3,
-      "reasoning": 52.4,
-      "math": 48.0,
-      "knowledge": 49.0,
-      "agentic": 38.5,
-      "overall": 46.1
-     },
-     "z": {
-      "coding": -0.636222822872472,
-      "reasoning": 0.15910591716426395,
-      "math": -0.13067471284860652,
-      "knowledge": -0.06971926205304606,
-      "agentic": -0.7637913080252278
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "capable",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "budget",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": 13291.98,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "Nemotron 3 Super",
-     "family": "nvidia",
-     "index": 45.0,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 0.4,
-     "costPerSolved": null,
-     "tier": "budget",
-     "scores": {
-      "coding": 45.0,
-      "reasoning": null,
-      "math": null,
-      "knowledge": null,
-      "agentic": null,
-      "overall": 39.3
-     },
-     "z": {
-      "coding": -1.010231219038601
-     },
-     "tiers": {
-      "coding": "budget",
-      "reasoning": "unranked",
-      "math": "unranked",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "budget"
-     },
-     "flash": false,
-     "evidence": "C",
-     "capacity": 4759.39,
      "sharedCapacity": false,
      "scored": true
     },
@@ -15028,6 +15065,70 @@ window.WIZARD_DATA = {
      "capacity": 35985.61,
      "sharedCapacity": false,
      "scored": true
+    },
+    {
+     "name": "Amazon Ergo",
+     "family": "amazon",
+     "index": null,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 2.34,
+     "costPerSolved": null,
+     "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
+     "flash": false,
+     "evidence": "D",
+     "capacity": 1941.33,
+     "sharedCapacity": false,
+     "scored": false
+    },
+    {
+     "name": "Inkling 2 Mini",
+     "family": "thinkingmachines",
+     "index": null,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.099,
+     "costPerSolved": null,
+     "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
+     "flash": false,
+     "evidence": "D",
+     "capacity": 16958.73,
+     "sharedCapacity": false,
+     "scored": false
     }
    ],
    "freeModels": [],
@@ -15039,27 +15140,28 @@ window.WIZARD_DATA = {
    "requestsPerDollar": 3998.4011111111113,
    "free": false,
    "hasFreeModels": false,
-   "strength": 65.7,
-   "strengthModel": "GLM-5.3",
+   "strength": 71.5,
+   "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
-   "tierModel": "GLM-5.3",
+   "tierModel": "Kimi K3.1 Pro",
    "hasFlash": true,
-   "flashModel": "GLM-5.3-Flash",
-   "flashIndex": 52.9,
+   "flashModel": "DeepSeek V4.1 Flash 1214",
+   "flashIndex": 71.0,
    "families": [
+    "amazon",
     "deepseek",
     "glm",
     "kimi",
-    "nvidia",
     "openai",
-    "qwen"
+    "qwen",
+    "thinkingmachines"
    ],
-   "scoredModels": 9,
+   "scoredModels": 7,
    "hasLineup": true
   },
   {
    "name": "Synthetic Standard",
-   "retrieved": "2026-12-15",
+   "retrieved": "2026-12-20",
    "provider": "Synthetic",
    "cost": 30.0,
    "estimate": true,
@@ -15069,6 +15171,43 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [
+    {
+     "name": "Kimi K3.1 Pro",
+     "family": "kimi",
+     "index": 71.5,
+     "swe": null,
+     "terminal": 63.6,
+     "outputPrice": 8.1,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 71.5,
+      "reasoning": 58.3,
+      "math": 63.1,
+      "knowledge": null,
+      "agentic": 49.6,
+      "overall": 57.6
+     },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "unranked",
+      "agentic": "capable",
+      "overall": "strong"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 2581.64,
+     "sharedCapacity": false,
+     "scored": true
+    },
     {
      "name": "GLM-5.3",
      "family": "glm",
@@ -15146,40 +15285,36 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "Kimi K3",
-     "family": "kimi",
-     "index": 59.1,
-     "swe": 93.3,
-     "terminal": 17.2,
-     "outputPrice": 15.9,
-     "costPerSolved": 0.81,
+     "name": "DeepSeek V4.1 Flash 1214",
+     "family": "deepseek",
+     "index": 71.0,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.6,
+     "costPerSolved": null,
      "tier": "strong",
      "scores": {
-      "coding": 59.1,
-      "reasoning": 49.0,
-      "math": 53.5,
-      "knowledge": 52.9,
-      "agentic": 42.4,
-      "overall": 49.6
+      "coding": 71.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 58.7
      },
      "z": {
-      "coding": -0.015227749992861294,
-      "reasoning": -0.06599298131927021,
-      "math": 0.23320776419588246,
-      "knowledge": 0.195173974999827,
-      "agentic": -0.5098427776315532
+      "coding": 0.8245269508329754
      },
      "tiers": {
       "coding": "strong",
-      "reasoning": "capable",
-      "math": "strong",
-      "knowledge": "capable",
-      "agentic": "budget",
-      "overall": "capable"
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "strong"
      },
-     "flash": false,
+     "flash": true,
      "evidence": "A",
-     "capacity": 1179.38,
+     "capacity": 44306.6,
      "sharedCapacity": false,
      "scored": true
     },
@@ -15218,116 +15353,6 @@ window.WIZARD_DATA = {
      "flash": true,
      "evidence": "A",
      "capacity": 16671.3,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 59.5,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "capable",
-     "scores": {
-      "coding": 59.5,
-      "reasoning": 54.1,
-      "math": 50.5,
-      "knowledge": 50.2,
-      "agentic": 50.5,
-      "overall": 51.0
-     },
-     "z": {
-      "coding": 0.012999298774393627,
-      "reasoning": 0.2726455561704283,
-      "math": 0.03517548021544428,
-      "knowledge": 0.014496905150593091,
-      "agentic": 0.030138179627125703
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "strong",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "capable",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": 44306.6,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "DeepSeek V4.1 Flash",
-     "family": "deepseek",
-     "index": 50.3,
-     "swe": null,
-     "terminal": 19.7,
-     "outputPrice": 0.48,
-     "costPerSolved": null,
-     "tier": "capable",
-     "scores": {
-      "coding": 50.3,
-      "reasoning": 52.4,
-      "math": 48.0,
-      "knowledge": 49.0,
-      "agentic": 38.5,
-      "overall": 46.1
-     },
-     "z": {
-      "coding": -0.636222822872472,
-      "reasoning": 0.15910591716426395,
-      "math": -0.13067471284860652,
-      "knowledge": -0.06971926205304606,
-      "agentic": -0.7637913080252278
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "capable",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "budget",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": 44306.6,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "Nemotron 3 Super",
-     "family": "nvidia",
-     "index": 45.0,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 0.4,
-     "costPerSolved": null,
-     "tier": "budget",
-     "scores": {
-      "coding": 45.0,
-      "reasoning": null,
-      "math": null,
-      "knowledge": null,
-      "agentic": null,
-      "overall": 39.3
-     },
-     "z": {
-      "coding": -1.010231219038601
-     },
-     "tiers": {
-      "coding": "budget",
-      "reasoning": "unranked",
-      "math": "unranked",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "budget"
-     },
-     "flash": false,
-     "evidence": "C",
-     "capacity": 15864.62,
      "sharedCapacity": false,
      "scored": true
     },
@@ -15402,6 +15427,70 @@ window.WIZARD_DATA = {
      "capacity": 119952.02,
      "sharedCapacity": false,
      "scored": true
+    },
+    {
+     "name": "Amazon Ergo",
+     "family": "amazon",
+     "index": null,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 2.34,
+     "costPerSolved": null,
+     "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
+     "flash": false,
+     "evidence": "D",
+     "capacity": 6471.1,
+     "sharedCapacity": false,
+     "scored": false
+    },
+    {
+     "name": "Inkling 2 Mini",
+     "family": "thinkingmachines",
+     "index": null,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.099,
+     "costPerSolved": null,
+     "tier": "unranked",
+     "scores": {
+      "coding": null,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": null
+     },
+     "z": {},
+     "tiers": {
+      "coding": "unranked",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "unranked"
+     },
+     "flash": false,
+     "evidence": "D",
+     "capacity": 56529.11,
+     "sharedCapacity": false,
+     "scored": false
     }
    ],
    "freeModels": [],
@@ -15413,22 +15502,23 @@ window.WIZARD_DATA = {
    "requestsPerDollar": 3998.400666666667,
    "free": false,
    "hasFreeModels": false,
-   "strength": 65.7,
-   "strengthModel": "GLM-5.3",
+   "strength": 71.5,
+   "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
-   "tierModel": "GLM-5.3",
+   "tierModel": "Kimi K3.1 Pro",
    "hasFlash": true,
-   "flashModel": "GLM-5.3-Flash",
-   "flashIndex": 52.9,
+   "flashModel": "DeepSeek V4.1 Flash 1214",
+   "flashIndex": 71.0,
    "families": [
+    "amazon",
     "deepseek",
     "glm",
     "kimi",
-    "nvidia",
     "openai",
-    "qwen"
+    "qwen",
+    "thinkingmachines"
    ],
-   "scoredModels": 9,
+   "scoredModels": 7,
    "hasLineup": true
   },
   {

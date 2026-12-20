@@ -49,7 +49,7 @@ class CatalogTests(unittest.TestCase):
         for row in catalog.plan_rows():
             self.assertTrue(row["plan_id"])
             record = catalog.plan(row["plan_id"])
-            self.assertIsNotNone(record.get("cost", record.get("cost_cny")))
+            self.assertIsNotNone(catalog.plan_cost(record))
 
     def test_model_names_resolve_back_to_their_id(self):
         # the wizard and reports look models up by display name

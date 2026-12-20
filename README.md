@@ -67,7 +67,7 @@ These plans do not publish a universal request count. The CSV marks them with `E
 | Plan | Monthly Cost | Current basis | Estimate caveat |
 | :--- | ---: | :--- | :--- |
 | StepFun Flash Mini | $6.99 | 400M monthly credits | 400M monthly credits; no longer available for new purchases (grandfathered subscribers keep the tier) |
-| Synthetic Go | $9 | 21.6M-2.2B/month | Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. |
+| Synthetic Go | $9 | 47.2M-2.2B/month | Generous limits and reliable access. $9/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. |
 | Baidu Comate Personal Professional | $9.72 | 25K monthly credits | CNY 70/month (listed; resellers note 59 promo) with 25,000 credits/month; credits burn per token at per-model rates; Auto-Free fallback at 150k tokens/h |
 | StepFun Flash Plus | $9.99 | 1.6B monthly credits | 1.6B monthly credits; old request-based Coding Plan replaced by Token Plan |
 | Charm Hyper Shred Diet | $10 | 100/5h; 180/week credits; 2 concurrent requests | $10/month; 180 Hypercredits/week (≈$9.00 inference/week); 100 credits per 5-hour window; 2 concurrent requests. |
@@ -79,28 +79,28 @@ These plans do not publish a universal request count. The CSV marks them with `E
 | ChatGPT Plus | $20 | 5-350/5h | Published range: 15-150 local messages per 5h |
 | DevPass Lite | $29 | $58 of usage value | 2x provider-rate usage; 10% weekly frontier fair-use allowance |
 | StepFun Flash Pro | $29 | 8B monthly credits | 8B monthly credits; old request-based Coding Plan replaced by Token Plan |
-| Synthetic Standard | $30 | 71.9M-7.32B/month | Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. |
+| Synthetic Standard | $30 | 157M-7.32B/month | Larger limits for more demanding projects. $30/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. |
 | Baidu Comate Personal Flagship | $38.89 | 100K monthly credits | CNY 280/month (listed; resellers note 199 promo) with 100,000 credits/month; credits burn per token at per-model rates; Auto-Free fallback at 500k tokens/h |
 | GitHub Copilot Pro+ | $39 | $70 of usage value | $70 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($31/month) |
 | Kimi Allegretto | $39 | 500/5h; 150 monthly credits | Approximate Kimi Code estimate; 150 shared monthly agent credits; quota is shared with Kimi membership |
-| Regolo Core | $43 | 20M/day | EUR 39/month; 20M tokens/day and up to 600M tokens/month, before VAT |
+| Regolo Core | $42.90 | 20M/day | EUR 39/month; 20M tokens/day and up to 600M tokens/month, before VAT |
 | Charm Hyper Shred Energy | $50 | 250/5h; 400/week credits; 4 concurrent requests | $50/month; 400 Hypercredits/week (≈$20.00 inference/week); 250 credits per 5-hour window; 4 concurrent requests. |
 | StepFun Flash Max | $59 | 20B monthly credits | 20B monthly credits; tier repriced from $99/40B (verified 2026-12-15) |
 | Z.ai Pro | $72 | 12,000/5h credits; 60,000/week credits | 12,000/60,000 credits; request estimate uses GLM-5.3 and peak multipliers |
 | DevPass Pro | $79 | $158 of usage value | 2x provider-rate usage; 12% weekly frontier fair-use allowance |
-| Synthetic Big | $90 | 216M-22B/month | Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. |
-| Regolo Boost | $98 | 50M/day | EUR 89/month; 50M tokens/day and up to 1.5B tokens/month, before VAT |
+| Synthetic Big | $90 | 472M-22B/month | Biggest limits for the biggest projects. $90/month; weekly credit limit regenerates (2% every ~3.4 h, full reset in 1 week); no 5-hour or monthly limits. |
+| Regolo Boost | $97.90 | 50M/day | EUR 89/month; 50M tokens/day and up to 1.5B tokens/month, before VAT |
 | Kimi Allegro | $99 | 800/5h; 360 monthly credits | Approximate Kimi Code estimate; 360 shared monthly agent credits; quota is shared with Kimi membership |
 | Charm Hyper Shred Nitro | $100 | 400/5h; 690/week credits; 8 concurrent requests | $100/month; 690 Hypercredits/week (≈$34.50 inference/week); 400 credits per 5-hour window; 8 concurrent requests. |
 | GitHub Copilot Max | $100 | $200 of usage value | $200 monthly AI credits; request count varies by model and task; plus a variable flex allotment ($100/month) |
 | Z.ai Max | $160 | 28,000/5h credits; 140,000/week credits | 28,000/140,000 credits; request estimate uses GLM-5.3 and peak multipliers |
 | DevPass Max | $179 | $358 of usage value | 2x provider-rate usage; 15% weekly frontier fair-use allowance |
-| Regolo Pro | $186 | 100M/day | EUR 169/month; 100M tokens/day and up to 3B tokens/month, before VAT |
+| Regolo Pro | $185.90 | 100M/day | EUR 169/month; 100M tokens/day and up to 3B tokens/month, before VAT |
 | Kimi Vivace | $199 | 1,200/5h; 720 monthly credits | Approximate upper-tier Kimi Code estimate; 720 shared monthly agent credits; quota is shared with Kimi membership |
 | Charm Hyper Shred Animal | $200 | 700/5h; 1,200/week credits; 12 concurrent requests | $200/month; 1,200 Hypercredits/week (≈$60.00 inference/week); 700 credits per 5-hour window; 12 concurrent requests. |
-| Regolo Scale | $352 | 200M/day | EUR 319/month; 200M tokens/day and up to 6B tokens/month, before VAT |
+| Regolo Scale | $350.90 | 200M/day | EUR 319/month; 200M tokens/day and up to 6B tokens/month, before VAT |
 
-Sources: [Baidu Comate](https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a), [Charm Hyper](https://hyper.charm.land/docs/plans-billing.md), [DevPass](https://devpass.llmgateway.io/pricing), [GitHub Copilot](https://github.com/features/copilot/plans), [Kimi](https://www.kimi.ai/help/membership/membership-pricing), [OpenAI](https://developers.openai.com/codex/pricing), [OpenCode](https://opencode.ai/console/go), [Regolo](https://regolo.ai/pricing/), [StepFun](https://platform.stepfun.ai/docs/en/step-plan/overview), [Synthetic](https://synthetic.new/pricing), [Z.ai](https://docs.z.ai/devpack/overview).
+Sources: [Baidu Comate](https://cloud.baidu.com/doc/COMATE/s/rlnvnio4a), [Charm Hyper](https://hyper.charm.land/), [DevPass](https://devpass.llmgateway.io/pricing), [GitHub Copilot](https://github.com/features/copilot/plans), [Kimi](https://www.kimi.ai/help/membership/membership-pricing), [OpenAI](https://developers.openai.com/codex/pricing), [OpenCode](https://opencode.ai/console/go), [Regolo](https://regolo.ai/pricing/), [StepFun](https://platform.stepfun.ai/docs/en/step-plan/overview), [Synthetic](https://synthetic.new/pricing), [Z.ai](https://docs.z.ai/devpack/overview).
 
 <!-- END GENERATED: benchmark-estimates -->
 
@@ -119,6 +119,7 @@ Here, a "numeric budget" means a finite allowance such as dollars of model usage
 | Claude Free | $0 | No fixed message count; usage depends on model, task, and context |
 | GitHub Copilot Free | $0 | Limited chat and agent usage (no published request count); 2,000 inline suggestions per month |
 | ChatGPT Go | $8 | GPT-6 Luna at Standard speed in the desktop app, subject to rollout |
+| Standard Compute Starter | $19 | Flat-rate smart routing with a private monthly compute budget; no public numeric request quota |
 | Claude Pro | $20 | $17/month effective annual price is documented separately |
 | Neuralwatt Basic | $20 | $20/month buys 2.35 kWh at $8.50/kWh; covers about $23.53 of listed token prices; energy allowance, monthly; every request is held to its listed token price |
 | Ollama Cloud Pro | $20 | Usage is model- and token-dependent; session and weekly limits are not published numerically |
@@ -137,7 +138,7 @@ Here, a "numeric budget" means a finite allowance such as dollars of model usage
 | Claude Ultra | $200 | 20x Pro usage every week; no 5-hour limit for verified accounts; $200/month in API credits |
 | MiniMax Scale | $200 | 11.5x Go usage; all models subject only to the weekly limit; usage relative, no fixed prompt count |
 | Neuralwatt Max | $200 | $200/month buys 28.57 kWh at $7.00/kWh; covers about $285.71 of listed token prices; energy allowance, monthly; every request is held to its listed token price |
-| Standard Compute Max | $249 | Flat-rate smart routing with a private monthly compute budget; no public numeric request quota |
+| Standard Compute Pro | $249 | Flat-rate smart routing with a private monthly compute budget; no public numeric request quota |
 
 Sources: [Anthropic](https://claude.com/pricing), [Awan LLM](https://awanllm.com/pricing), [Featherless](https://featherless.ai/docs/plans), [GitHub Copilot](https://github.com/features/copilot/plans), [MiniMax](https://platform.minimax.io/docs/guides/pricing-token-plan), [Neuralwatt](https://portal.neuralwatt.com/pricing), [Ollama](https://ollama.com/pricing), [OpenAI](https://developers.openai.com/codex/pricing), [Standard Compute](https://standardcompute.com/).
 
