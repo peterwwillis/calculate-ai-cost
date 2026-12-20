@@ -145,6 +145,52 @@ Version discipline: SWE-Bench Pro is not SWE-bench Verified, and
 Terminal-Bench 2.1 is not Terminal-Bench 4. Maker numbers on those boards are
 kept in notes, never written into the tracked columns.
 
+## Coding resweep (retrieved 2026-12-19)
+
+A second pass over <https://llmbenchmark.ai> (Vibe Coding Index, CC BY 4.0;
+credit "Source: LLMBenchmark.ai (https://llmbenchmark.ai), CC BY 4.0"; robots.txt
+allows all, no terms page) filled **13 of the 34 models that had no coding
+index**:
+
+| Model | Coding index | Terminal-Bench 4 (Vals) | Evidence |
+| :--- | ---: | ---: | :--- |
+| GPT-6.3 Astra | 90.3 (#1) | 68.7% | A |
+| GPT-6.2 Astra | 81.8 (#4) | 63.1% | A |
+| GPT-6.2 Sol | 79.6 (#9) | 60.6% | A |
+| Gemini 4 Argon | 74.5 (#14) | 57.6% | A |
+| MiniMax M4 | 67.0 (#24) | 45.0% | A |
+| Qwen4 Max | 65.3 (#29) | 48.5% | A |
+| Claude Haiku 5.5 | 63.6 (#31) | 36.4% | A |
+| Grok 4.7 | 56.7 (#53) | 28.8% | A |
+| GLM-5 | 56.3 (#55) | - | B (2 benchmarks) |
+| MiMo-V2.5 | 56.2 | - | B (2 benchmarks, retired) |
+| MiniMax M2.5 | 55.2 (#59) | - | B (2 benchmarks) |
+| Step 5 Preview | 49.7 | 31.8% | A (retired) |
+| MiMo-V2.5-Pro | 30.5 | 0.5% | A (retired; the 0.5% Terminal-Bench drags it below MiMo-V2.5) |
+
+The other 21 models still have no coding index: the board marks them "Not
+benchmarked" or "not enough data" (one benchmark only), or the maker reports a
+SWE-bench number that is not an index board (GPT-OSS 20B 60.7%,
+Step 3.7 Flash 76.5%, GLM-4.7-Flash 59.2%, gpt-oss-120b 62.4% - all maker
+self-reported, already in notes). Qwen3.5 Plus has one index board only
+(SWE-bench Vals 71.2%). Apertus 70B, Brick v1 Beta, Copilot Fusion, LongCat 2.5,
+Seed-Code, Dola Seed 2.0 and the Muse Spark Contributor builds are not in the
+board's catalog at all.
+
+**Values that moved since Dec 13** (still from the same board, not yet applied
+to `data/models.json`): DeepSeek V4.1 Flash 1214 is now measured at **71.0**
+(was a lineage copy of 1017 at 63.0), Hy4 flash is now measured at **41.3**
+(was a lineage copy), Kimi K3.1 Pro 75.1 -> 71.5, MiMo-V2.6-Pro 55.9 -> 51.1,
+DeepSeek V4.1 Flash-1017 63.0 -> 59.5, GPT-6.1 Terra 74.3 -> 71.8, Claude
+Opus 5.5 84.6 -> 83.2, Claude Sonnet 5.5 81.6 -> 80.0, GLM-5.4 64.3 -> 61.2;
+19 moved in all, 21 identical. Four scores have been withdrawn by the
+board (Gemma 4 31B, Qwen3.7 Plus, Nemotron 3 Super, GPT-6.1 Luna - three of
+those are lineage estimates).
+
+The Dec 13 index figures for GPT-6.3 Astra (88.8) and GPT-6.2 Astra (83.9)
+quoted in the table above are no longer the board values; the current ones are
+90.3 and 81.8.
+
 ## Sources (all retrieved December 13, 2026)
 
 - Vibe Coding Index / cost-per-solved rankings: <https://llmbenchmark.ai/rankings/vibe-coding>, <https://llmbenchmark.ai/best/cheapest-working-answer>, <https://llmbenchmark.ai/benchmarks/swe-bench-verified>

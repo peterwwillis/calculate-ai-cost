@@ -27,13 +27,6 @@ window.WIZARD_DATA = {
    "kind": "no-benchmark",
    "provider": "",
    "plan": "",
-   "model": "Claude Haiku 5.5",
-   "detail": "evidence D, no measured or estimated coding score; used by: Claude Free, OpenCode Go, OpenCode Go, routing.run Basic"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
    "model": "Dola Seed 2.0",
    "detail": "evidence D, no measured or estimated coding score; unused"
   },
@@ -41,50 +34,8 @@ window.WIZARD_DATA = {
    "kind": "no-benchmark",
    "provider": "",
    "plan": "",
-   "model": "GLM-5",
-   "detail": "evidence D, no measured or estimated coding score; used by: Alibaba Cloud Studio Pro"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
-   "model": "GPT-6.2 Astra",
-   "detail": "evidence D, no measured or estimated coding score; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
-   "model": "GPT-6.2 Sol",
-   "detail": "evidence D, no measured or estimated coding score; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
-   "model": "GPT-6.3 Astra",
-   "detail": "evidence D, no measured or estimated coding score; used by: ChatGPT Plus, ChatGPT Pro $100, ChatGPT Pro $200"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
    "model": "GPT-OSS 20B",
    "detail": "evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
-   "model": "Gemini 4 Argon",
-   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go, routing.run Basic"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
-   "model": "Grok 4.7",
-   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go, routing.run Basic"
   },
   {
    "kind": "no-benchmark",
@@ -113,20 +64,6 @@ window.WIZARD_DATA = {
    "plan": "",
    "model": "LongCat 2.5",
    "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
-   "model": "MiniMax M2.5",
-   "detail": "evidence D, no measured or estimated coding score; used by: Alibaba Cloud Studio Pro"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
-   "model": "MiniMax M4",
-   "detail": "evidence D, no measured or estimated coding score; used by: MiniMax Build, MiniMax Explore, MiniMax Go, MiniMax Scale, OpenCode Go, OpenCode Go"
   },
   {
    "kind": "no-benchmark",
@@ -181,13 +118,6 @@ window.WIZARD_DATA = {
    "kind": "no-benchmark",
    "provider": "",
    "plan": "",
-   "model": "Qwen4 Max",
-   "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
    "model": "Seed-Code",
    "detail": "evidence D, no measured or estimated coding score; used by: BytePlus Lite, BytePlus Pro"
   },
@@ -204,13 +134,6 @@ window.WIZARD_DATA = {
    "plan": "",
    "model": "Step 5",
    "detail": "evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go, StepFun Flash Max, StepFun Flash Mini, StepFun Flash Plus, StepFun Flash Pro"
-  },
-  {
-   "kind": "no-benchmark",
-   "provider": "",
-   "plan": "",
-   "model": "Step 5 Preview",
-   "detail": "evidence D, no measured or estimated coding score; used by: StepFun Flash Max, StepFun Flash Mini, StepFun Flash Plus, StepFun Flash Pro"
   },
   {
    "kind": "no-lineup",
@@ -1436,6 +1359,32 @@ window.WIZARD_DATA = {
    "plans": 12
   },
   {
+   "name": "Gemini 4 Argon",
+   "family": "google",
+   "tier": "frontier",
+   "index": 74.5,
+   "swe": null,
+   "outputPrice": 20.0,
+   "flash": false,
+   "scores": {
+    "coding": 74.5,
+    "reasoning": 64.3,
+    "math": 61.9,
+    "knowledge": 62.9,
+    "agentic": 65.3,
+    "overall": 65.8
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "frontier",
+    "math": "strong",
+    "knowledge": "frontier",
+    "agentic": "frontier",
+    "overall": "frontier"
+   },
+   "plans": 2
+  },
+  {
    "name": "GPT-6.1 Terra",
    "family": "openai",
    "tier": "frontier",
@@ -1592,6 +1541,32 @@ window.WIZARD_DATA = {
    "plans": 3
   },
   {
+   "name": "MiniMax M4",
+   "family": "minimax",
+   "tier": "strong",
+   "index": 67.0,
+   "swe": null,
+   "outputPrice": 3.1,
+   "flash": false,
+   "scores": {
+    "coding": 67.0,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 67.0
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "frontier"
+   },
+   "plans": 5
+  },
+  {
    "name": "GPT-5.5",
    "family": "openai",
    "tier": "strong",
@@ -1616,6 +1591,32 @@ window.WIZARD_DATA = {
     "overall": "strong"
    },
    "plans": 3
+  },
+  {
+   "name": "Qwen4 Max",
+   "family": "qwen",
+   "tier": "strong",
+   "index": 65.3,
+   "swe": null,
+   "outputPrice": 4.2749999999999995,
+   "flash": false,
+   "scores": {
+    "coding": 65.3,
+    "reasoning": 47.4,
+    "math": 53.8,
+    "knowledge": 54.5,
+    "agentic": 57.4,
+    "overall": 55.7
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "capable",
+    "math": "strong",
+    "knowledge": "strong",
+    "agentic": "strong",
+    "overall": "strong"
+   },
+   "plans": 1
   },
   {
    "name": "GLM-5.4",
@@ -1668,6 +1669,32 @@ window.WIZARD_DATA = {
     "overall": "capable"
    },
    "plans": 7
+  },
+  {
+   "name": "Claude Haiku 5.5",
+   "family": "claude",
+   "tier": "strong",
+   "index": 63.6,
+   "swe": null,
+   "outputPrice": 0.5,
+   "flash": false,
+   "scores": {
+    "coding": 63.6,
+    "reasoning": 51.8,
+    "math": 55.3,
+    "knowledge": 42.4,
+    "agentic": 44.6,
+    "overall": 51.5
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "capable",
+    "math": "strong",
+    "knowledge": "budget",
+    "agentic": "budget",
+    "overall": "capable"
+   },
+   "plans": 3
   },
   {
    "name": "GLM-5.1",
@@ -2034,6 +2061,32 @@ window.WIZARD_DATA = {
    "plans": 2
   },
   {
+   "name": "Grok 4.7",
+   "family": "xai",
+   "tier": "capable",
+   "index": 56.7,
+   "swe": null,
+   "outputPrice": 6.0,
+   "flash": false,
+   "scores": {
+    "coding": 56.7,
+    "reasoning": 51.4,
+    "math": 41.4,
+    "knowledge": 54.6,
+    "agentic": 48.2,
+    "overall": 50.5
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "capable",
+    "math": "budget",
+    "knowledge": "strong",
+    "agentic": "capable",
+    "overall": "capable"
+   },
+   "plans": 2
+  },
+  {
    "name": "Kimi K2.7 Code",
    "family": "kimi",
    "tier": "capable",
@@ -2058,6 +2111,32 @@ window.WIZARD_DATA = {
     "overall": "budget"
    },
    "plans": 2
+  },
+  {
+   "name": "GLM-5",
+   "family": "glm",
+   "tier": "capable",
+   "index": 56.3,
+   "swe": null,
+   "outputPrice": 3.1999999999999997,
+   "flash": false,
+   "scores": {
+    "coding": 56.3,
+    "reasoning": 32.6,
+    "math": 46.6,
+    "knowledge": 51.0,
+    "agentic": null,
+    "overall": 46.6
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "budget",
+    "math": "capable",
+    "knowledge": "capable",
+    "agentic": "unranked",
+    "overall": "capable"
+   },
+   "plans": 1
   },
   {
    "name": "MiMo-V2.6-Pro",
@@ -2110,6 +2189,32 @@ window.WIZARD_DATA = {
     "overall": "budget"
    },
    "plans": 3
+  },
+  {
+   "name": "MiniMax M2.5",
+   "family": "minimax",
+   "tier": "capable",
+   "index": 55.2,
+   "swe": null,
+   "outputPrice": 1.2,
+   "flash": false,
+   "scores": {
+    "coding": 55.2,
+    "reasoning": 28.4,
+    "math": 34.7,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 39.4
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "budget",
+    "math": "budget",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "budget"
+   },
+   "plans": 1
   },
   {
    "name": "GPT-6 Luna",
@@ -2240,6 +2345,32 @@ window.WIZARD_DATA = {
     "overall": "budget"
    },
    "plans": 8
+  },
+  {
+   "name": "Step 5 Preview",
+   "family": "stepfun",
+   "tier": "budget",
+   "index": 49.7,
+   "swe": null,
+   "outputPrice": null,
+   "flash": false,
+   "scores": {
+    "coding": 49.7,
+    "reasoning": null,
+    "math": 47.1,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 48.4
+   },
+   "tiers": {
+    "coding": "budget",
+    "reasoning": "unranked",
+    "math": "capable",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "capable"
+   },
+   "plans": 4
   },
   {
    "name": "MiMo-V2.6-Flash",
@@ -2450,58 +2581,6 @@ window.WIZARD_DATA = {
    "plans": 4
   },
   {
-   "name": "Claude Haiku 5.5",
-   "family": "claude",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": 0.5,
-   "flash": false,
-   "scores": {
-    "coding": null,
-    "reasoning": 51.8,
-    "math": 55.3,
-    "knowledge": 42.4,
-    "agentic": 44.6,
-    "overall": 48.5
-   },
-   "tiers": {
-    "coding": "unranked",
-    "reasoning": "capable",
-    "math": "strong",
-    "knowledge": "budget",
-    "agentic": "budget",
-    "overall": "capable"
-   },
-   "plans": 3
-  },
-  {
-   "name": "GLM-5",
-   "family": "glm",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": 3.1999999999999997,
-   "flash": false,
-   "scores": {
-    "coding": null,
-    "reasoning": 32.6,
-    "math": 46.6,
-    "knowledge": 51.0,
-    "agentic": null,
-    "overall": 43.4
-   },
-   "tiers": {
-    "coding": "unranked",
-    "reasoning": "budget",
-    "math": "capable",
-    "knowledge": "capable",
-    "agentic": "unranked",
-    "overall": "budget"
-   },
-   "plans": 1
-  },
-  {
    "name": "GPT-OSS 20B",
    "family": "openai",
    "tier": "unranked",
@@ -2526,58 +2605,6 @@ window.WIZARD_DATA = {
     "overall": "budget"
    },
    "plans": 4
-  },
-  {
-   "name": "Gemini 4 Argon",
-   "family": "google",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": 20.0,
-   "flash": false,
-   "scores": {
-    "coding": null,
-    "reasoning": 64.3,
-    "math": 61.9,
-    "knowledge": 62.9,
-    "agentic": 65.3,
-    "overall": 63.6
-   },
-   "tiers": {
-    "coding": "unranked",
-    "reasoning": "frontier",
-    "math": "strong",
-    "knowledge": "frontier",
-    "agentic": "frontier",
-    "overall": "frontier"
-   },
-   "plans": 2
-  },
-  {
-   "name": "Grok 4.7",
-   "family": "xai",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": 6.0,
-   "flash": false,
-   "scores": {
-    "coding": null,
-    "reasoning": 51.4,
-    "math": 41.4,
-    "knowledge": 54.6,
-    "agentic": 48.2,
-    "overall": 48.9
-   },
-   "tiers": {
-    "coding": "unranked",
-    "reasoning": "capable",
-    "math": "budget",
-    "knowledge": "strong",
-    "agentic": "capable",
-    "overall": "capable"
-   },
-   "plans": 2
   },
   {
    "name": "Llama 3.1 70B",
@@ -2656,58 +2683,6 @@ window.WIZARD_DATA = {
     "overall": "unranked"
    },
    "plans": 1
-  },
-  {
-   "name": "MiniMax M2.5",
-   "family": "minimax",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": 1.2,
-   "flash": false,
-   "scores": {
-    "coding": null,
-    "reasoning": 28.4,
-    "math": 34.7,
-    "knowledge": null,
-    "agentic": null,
-    "overall": 31.6
-   },
-   "tiers": {
-    "coding": "unranked",
-    "reasoning": "budget",
-    "math": "budget",
-    "knowledge": "unranked",
-    "agentic": "unranked",
-    "overall": "budget"
-   },
-   "plans": 1
-  },
-  {
-   "name": "MiniMax M4",
-   "family": "minimax",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": 3.1,
-   "flash": false,
-   "scores": {
-    "coding": null,
-    "reasoning": null,
-    "math": null,
-    "knowledge": null,
-    "agentic": null,
-    "overall": null
-   },
-   "tiers": {
-    "coding": "unranked",
-    "reasoning": "unranked",
-    "math": "unranked",
-    "knowledge": "unranked",
-    "agentic": "unranked",
-    "overall": "unranked"
-   },
-   "plans": 5
   },
   {
    "name": "Mistral Small 4 119B",
@@ -2892,32 +2867,6 @@ window.WIZARD_DATA = {
    "plans": 2
   },
   {
-   "name": "Qwen4 Max",
-   "family": "qwen",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": 4.2749999999999995,
-   "flash": false,
-   "scores": {
-    "coding": null,
-    "reasoning": 47.4,
-    "math": 53.8,
-    "knowledge": 54.5,
-    "agentic": 57.4,
-    "overall": 53.3
-   },
-   "tiers": {
-    "coding": "unranked",
-    "reasoning": "capable",
-    "math": "strong",
-    "knowledge": "strong",
-    "agentic": "strong",
-    "overall": "strong"
-   },
-   "plans": 1
-  },
-  {
    "name": "Seed-Code",
    "family": "bytedance",
    "tier": "unranked",
@@ -2994,32 +2943,6 @@ window.WIZARD_DATA = {
     "overall": "unranked"
    },
    "plans": 5
-  },
-  {
-   "name": "Step 5 Preview",
-   "family": "stepfun",
-   "tier": "unranked",
-   "index": null,
-   "swe": null,
-   "outputPrice": null,
-   "flash": false,
-   "scores": {
-    "coding": null,
-    "reasoning": null,
-    "math": 47.1,
-    "knowledge": null,
-    "agentic": null,
-    "overall": 47.1
-   },
-   "tiers": {
-    "coding": "unranked",
-    "reasoning": "unranked",
-    "math": "capable",
-    "knowledge": "unranked",
-    "agentic": "unranked",
-    "overall": "capable"
-   },
-   "plans": 4
   }
  ],
  "plans": [
@@ -3098,6 +3021,37 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "GLM-5",
+     "family": "glm",
+     "index": 56.3,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 3.1999999999999997,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 56.3,
+      "reasoning": 32.6,
+      "math": 46.6,
+      "knowledge": 51.0,
+      "agentic": null,
+      "overall": 46.6
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "budget",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "B",
+     "capacity": 90000.0,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
      "name": "Kimi K2.5",
      "family": "kimi",
      "index": 55.5,
@@ -3129,55 +3083,24 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "GLM-5",
-     "family": "glm",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 3.1999999999999997,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "scores": {
-      "coding": null,
-      "reasoning": 32.6,
-      "math": 46.6,
-      "knowledge": 51.0,
-      "agentic": null,
-      "overall": 43.4
-     },
-     "tiers": {
-      "coding": "unranked",
-      "reasoning": "budget",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "unranked",
-      "overall": "budget"
-     },
-     "flash": false,
-     "evidence": "D",
-     "capacity": 90000.0,
-     "sharedCapacity": true,
-     "scored": false
-    },
-    {
      "name": "MiniMax M2.5",
      "family": "minimax",
-     "index": null,
+     "index": 55.2,
      "swe": null,
      "terminal": null,
      "outputPrice": 1.2,
      "costPerSolved": null,
-     "tier": "unranked",
+     "tier": "capable",
      "scores": {
-      "coding": null,
+      "coding": 55.2,
       "reasoning": 28.4,
       "math": 34.7,
       "knowledge": null,
       "agentic": null,
-      "overall": 31.6
+      "overall": 39.4
      },
      "tiers": {
-      "coding": "unranked",
+      "coding": "capable",
       "reasoning": "budget",
       "math": "budget",
       "knowledge": "unranked",
@@ -3185,10 +3108,10 @@ window.WIZARD_DATA = {
       "overall": "budget"
      },
      "flash": false,
-     "evidence": "D",
+     "evidence": "B",
      "capacity": 90000.0,
      "sharedCapacity": true,
-     "scored": false
+     "scored": true
     },
     {
      "name": "Qwen3.5 Plus",
@@ -3242,7 +3165,7 @@ window.WIZARD_DATA = {
     "minimax",
     "qwen"
    ],
-   "scoredModels": 3,
+   "scoredModels": 5,
    "hasLineup": true
   },
   {
@@ -7072,22 +6995,22 @@ window.WIZARD_DATA = {
     {
      "name": "Claude Haiku 5.5",
      "family": "claude",
-     "index": null,
+     "index": 63.6,
      "swe": null,
-     "terminal": null,
+     "terminal": 36.4,
      "outputPrice": 0.5,
      "costPerSolved": null,
-     "tier": "unranked",
+     "tier": "strong",
      "scores": {
-      "coding": null,
+      "coding": 63.6,
       "reasoning": 51.8,
       "math": 55.3,
       "knowledge": 42.4,
       "agentic": 44.6,
-      "overall": 48.5
+      "overall": 51.5
      },
      "tiers": {
-      "coding": "unranked",
+      "coding": "strong",
       "reasoning": "capable",
       "math": "strong",
       "knowledge": "budget",
@@ -7095,10 +7018,10 @@ window.WIZARD_DATA = {
       "overall": "capable"
      },
      "flash": false,
-     "evidence": "D",
+     "evidence": "A",
      "capacity": null,
      "sharedCapacity": false,
-     "scored": false
+     "scored": true
     }
    ],
    "planCapacity": null,
@@ -7118,7 +7041,7 @@ window.WIZARD_DATA = {
    "families": [
     "claude"
    ],
-   "scoredModels": 1,
+   "scoredModels": 2,
    "hasLineup": true
   },
   {
@@ -8203,6 +8126,37 @@ window.WIZARD_DATA = {
    "usageValue": null,
    "models": [
     {
+     "name": "MiniMax M4",
+     "family": "minimax",
+     "index": 67.0,
+     "swe": null,
+     "terminal": 45.0,
+     "outputPrice": 3.1,
+     "costPerSolved": null,
+     "tier": "strong",
+     "scores": {
+      "coding": 67.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 67.0
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "MiniMax M3.1 Flash",
      "family": "minimax",
      "index": 50.9,
@@ -8263,37 +8217,6 @@ window.WIZARD_DATA = {
      "capacity": null,
      "sharedCapacity": false,
      "scored": true
-    },
-    {
-     "name": "MiniMax M4",
-     "family": "minimax",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 3.1,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "scores": {
-      "coding": null,
-      "reasoning": null,
-      "math": null,
-      "knowledge": null,
-      "agentic": null,
-      "overall": null
-     },
-     "tiers": {
-      "coding": "unranked",
-      "reasoning": "unranked",
-      "math": "unranked",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "unranked"
-     },
-     "flash": false,
-     "evidence": "D",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": false
     }
    ],
    "planCapacity": null,
@@ -8303,10 +8226,10 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 50.9,
-   "strengthModel": "MiniMax M3.1 Flash",
-   "tier": "capable",
-   "tierModel": "MiniMax M3.1 Flash",
+   "strength": 67.0,
+   "strengthModel": "MiniMax M4",
+   "tier": "strong",
+   "tierModel": "MiniMax M4",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
@@ -8314,7 +8237,7 @@ window.WIZARD_DATA = {
     "deepseek",
     "minimax"
    ],
-   "scoredModels": 2,
+   "scoredModels": 3,
    "hasLineup": true
   },
   {
@@ -8330,6 +8253,37 @@ window.WIZARD_DATA = {
    "usageValue": null,
    "models": [
     {
+     "name": "MiniMax M4",
+     "family": "minimax",
+     "index": 67.0,
+     "swe": null,
+     "terminal": 45.0,
+     "outputPrice": 3.1,
+     "costPerSolved": null,
+     "tier": "strong",
+     "scores": {
+      "coding": 67.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 67.0
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "MiniMax M3.1 Flash",
      "family": "minimax",
      "index": 50.9,
@@ -8390,37 +8344,6 @@ window.WIZARD_DATA = {
      "capacity": null,
      "sharedCapacity": false,
      "scored": true
-    },
-    {
-     "name": "MiniMax M4",
-     "family": "minimax",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 3.1,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "scores": {
-      "coding": null,
-      "reasoning": null,
-      "math": null,
-      "knowledge": null,
-      "agentic": null,
-      "overall": null
-     },
-     "tiers": {
-      "coding": "unranked",
-      "reasoning": "unranked",
-      "math": "unranked",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "unranked"
-     },
-     "flash": false,
-     "evidence": "D",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": false
     }
    ],
    "planCapacity": null,
@@ -8430,10 +8353,10 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 50.9,
-   "strengthModel": "MiniMax M3.1 Flash",
-   "tier": "capable",
-   "tierModel": "MiniMax M3.1 Flash",
+   "strength": 67.0,
+   "strengthModel": "MiniMax M4",
+   "tier": "strong",
+   "tierModel": "MiniMax M4",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
@@ -8441,7 +8364,7 @@ window.WIZARD_DATA = {
     "deepseek",
     "minimax"
    ],
-   "scoredModels": 2,
+   "scoredModels": 3,
    "hasLineup": true
   },
   {
@@ -8457,6 +8380,37 @@ window.WIZARD_DATA = {
    "usageValue": null,
    "models": [
     {
+     "name": "MiniMax M4",
+     "family": "minimax",
+     "index": 67.0,
+     "swe": null,
+     "terminal": 45.0,
+     "outputPrice": 3.1,
+     "costPerSolved": null,
+     "tier": "strong",
+     "scores": {
+      "coding": 67.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 67.0
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "MiniMax M3.1 Flash",
      "family": "minimax",
      "index": 50.9,
@@ -8517,37 +8471,6 @@ window.WIZARD_DATA = {
      "capacity": null,
      "sharedCapacity": false,
      "scored": true
-    },
-    {
-     "name": "MiniMax M4",
-     "family": "minimax",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 3.1,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "scores": {
-      "coding": null,
-      "reasoning": null,
-      "math": null,
-      "knowledge": null,
-      "agentic": null,
-      "overall": null
-     },
-     "tiers": {
-      "coding": "unranked",
-      "reasoning": "unranked",
-      "math": "unranked",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "unranked"
-     },
-     "flash": false,
-     "evidence": "D",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": false
     }
    ],
    "planCapacity": null,
@@ -8557,10 +8480,10 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 50.9,
-   "strengthModel": "MiniMax M3.1 Flash",
-   "tier": "capable",
-   "tierModel": "MiniMax M3.1 Flash",
+   "strength": 67.0,
+   "strengthModel": "MiniMax M4",
+   "tier": "strong",
+   "tierModel": "MiniMax M4",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
@@ -8568,7 +8491,7 @@ window.WIZARD_DATA = {
     "deepseek",
     "minimax"
    ],
-   "scoredModels": 2,
+   "scoredModels": 3,
    "hasLineup": true
   },
   {
@@ -8584,6 +8507,37 @@ window.WIZARD_DATA = {
    "usageValue": null,
    "models": [
     {
+     "name": "MiniMax M4",
+     "family": "minimax",
+     "index": 67.0,
+     "swe": null,
+     "terminal": 45.0,
+     "outputPrice": 3.1,
+     "costPerSolved": null,
+     "tier": "strong",
+     "scores": {
+      "coding": 67.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 67.0
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "MiniMax M3.1 Flash",
      "family": "minimax",
      "index": 50.9,
@@ -8644,37 +8598,6 @@ window.WIZARD_DATA = {
      "capacity": null,
      "sharedCapacity": false,
      "scored": true
-    },
-    {
-     "name": "MiniMax M4",
-     "family": "minimax",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 3.1,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "scores": {
-      "coding": null,
-      "reasoning": null,
-      "math": null,
-      "knowledge": null,
-      "agentic": null,
-      "overall": null
-     },
-     "tiers": {
-      "coding": "unranked",
-      "reasoning": "unranked",
-      "math": "unranked",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "unranked"
-     },
-     "flash": false,
-     "evidence": "D",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": false
     }
    ],
    "planCapacity": null,
@@ -8684,10 +8607,10 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 50.9,
-   "strengthModel": "MiniMax M3.1 Flash",
-   "tier": "capable",
-   "tierModel": "MiniMax M3.1 Flash",
+   "strength": 67.0,
+   "strengthModel": "MiniMax M4",
+   "tier": "strong",
+   "tierModel": "MiniMax M4",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
@@ -8695,7 +8618,7 @@ window.WIZARD_DATA = {
     "deepseek",
     "minimax"
    ],
-   "scoredModels": 2,
+   "scoredModels": 3,
    "hasLineup": true
   },
   {
@@ -9429,6 +9352,37 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "Gemini 4 Argon",
+     "family": "google",
+     "index": 74.5,
+     "swe": null,
+     "terminal": 57.6,
+     "outputPrice": 20.0,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 74.5,
+      "reasoning": 64.3,
+      "math": 61.9,
+      "knowledge": 62.9,
+      "agentic": 65.3,
+      "overall": 65.8
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "strong",
+      "knowledge": "frontier",
+      "agentic": "frontier",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 226.59,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "GLM-5.3",
      "family": "glm",
      "index": 65.7,
@@ -9491,6 +9445,68 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "MiniMax M4",
+     "family": "minimax",
+     "index": 67.0,
+     "swe": null,
+     "terminal": 45.0,
+     "outputPrice": 3.1,
+     "costPerSolved": null,
+     "tier": "strong",
+     "scores": {
+      "coding": 67.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 67.0
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 1167.32,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "Qwen4 Max",
+     "family": "qwen",
+     "index": 65.3,
+     "swe": null,
+     "terminal": 48.5,
+     "outputPrice": 4.2749999999999995,
+     "costPerSolved": null,
+     "tier": "strong",
+     "scores": {
+      "coding": 65.3,
+      "reasoning": 47.4,
+      "math": 53.8,
+      "knowledge": 54.5,
+      "agentic": 57.4,
+      "overall": 55.7
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "strong",
+      "agentic": "strong",
+      "overall": "strong"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 687.29,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "GLM-5.4",
      "family": "glm",
      "index": 64.3,
@@ -9549,6 +9565,37 @@ window.WIZARD_DATA = {
      "flash": false,
      "evidence": "A",
      "capacity": 408.16,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "Claude Haiku 5.5",
+     "family": "claude",
+     "index": 63.6,
+     "swe": null,
+     "terminal": 36.4,
+     "outputPrice": 0.5,
+     "costPerSolved": null,
+     "tier": "strong",
+     "scores": {
+      "coding": 63.6,
+      "reasoning": 51.8,
+      "math": 55.3,
+      "knowledge": 42.4,
+      "agentic": 44.6,
+      "overall": 51.5
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 7853.4,
      "sharedCapacity": false,
      "scored": true
     },
@@ -9770,6 +9817,37 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "Grok 4.7",
+     "family": "xai",
+     "index": 56.7,
+     "swe": null,
+     "terminal": 28.8,
+     "outputPrice": 6.0,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 56.7,
+      "reasoning": 51.4,
+      "math": 41.4,
+      "knowledge": 54.6,
+      "agentic": 48.2,
+      "overall": 50.5
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "strong",
+      "agentic": "capable",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 303.03,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "MiMo-V2.6-Pro",
      "family": "mimo",
      "index": 55.9,
@@ -9925,99 +10003,6 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "Claude Haiku 5.5",
-     "family": "claude",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 0.5,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "scores": {
-      "coding": null,
-      "reasoning": 51.8,
-      "math": 55.3,
-      "knowledge": 42.4,
-      "agentic": 44.6,
-      "overall": 48.5
-     },
-     "tiers": {
-      "coding": "unranked",
-      "reasoning": "capable",
-      "math": "strong",
-      "knowledge": "budget",
-      "agentic": "budget",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "D",
-     "capacity": 7853.4,
-     "sharedCapacity": false,
-     "scored": false
-    },
-    {
-     "name": "Gemini 4 Argon",
-     "family": "google",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 20.0,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "scores": {
-      "coding": null,
-      "reasoning": 64.3,
-      "math": 61.9,
-      "knowledge": 62.9,
-      "agentic": 65.3,
-      "overall": 63.6
-     },
-     "tiers": {
-      "coding": "unranked",
-      "reasoning": "frontier",
-      "math": "strong",
-      "knowledge": "frontier",
-      "agentic": "frontier",
-      "overall": "frontier"
-     },
-     "flash": false,
-     "evidence": "D",
-     "capacity": 226.59,
-     "sharedCapacity": false,
-     "scored": false
-    },
-    {
-     "name": "Grok 4.7",
-     "family": "xai",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 6.0,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "scores": {
-      "coding": null,
-      "reasoning": 51.4,
-      "math": 41.4,
-      "knowledge": 54.6,
-      "agentic": 48.2,
-      "overall": 48.9
-     },
-     "tiers": {
-      "coding": "unranked",
-      "reasoning": "capable",
-      "math": "budget",
-      "knowledge": "strong",
-      "agentic": "capable",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "D",
-     "capacity": 303.03,
-     "sharedCapacity": false,
-     "scored": false
-    },
-    {
      "name": "LongCat 2.5",
      "family": "longcat",
      "index": null,
@@ -10045,37 +10030,6 @@ window.WIZARD_DATA = {
      "flash": false,
      "evidence": "D",
      "capacity": 14265.34,
-     "sharedCapacity": false,
-     "scored": false
-    },
-    {
-     "name": "MiniMax M4",
-     "family": "minimax",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 3.1,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "scores": {
-      "coding": null,
-      "reasoning": null,
-      "math": null,
-      "knowledge": null,
-      "agentic": null,
-      "overall": null
-     },
-     "tiers": {
-      "coding": "unranked",
-      "reasoning": "unranked",
-      "math": "unranked",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "unranked"
-     },
-     "flash": false,
-     "evidence": "D",
-     "capacity": 1167.32,
      "sharedCapacity": false,
      "scored": false
     },
@@ -10173,37 +10127,6 @@ window.WIZARD_DATA = {
      "scored": false
     },
     {
-     "name": "Qwen4 Max",
-     "family": "qwen",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 4.2749999999999995,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "scores": {
-      "coding": null,
-      "reasoning": 47.4,
-      "math": 53.8,
-      "knowledge": 54.5,
-      "agentic": 57.4,
-      "overall": 53.3
-     },
-     "tiers": {
-      "coding": "unranked",
-      "reasoning": "capable",
-      "math": "strong",
-      "knowledge": "strong",
-      "agentic": "strong",
-      "overall": "strong"
-     },
-     "flash": false,
-     "evidence": "D",
-     "capacity": 687.29,
-     "sharedCapacity": false,
-     "scored": false
-    },
-    {
      "name": "Step 5",
      "family": "stepfun",
      "index": null,
@@ -10265,7 +10188,7 @@ window.WIZARD_DATA = {
     "stepfun",
     "xai"
    ],
-   "scoredModels": 17,
+   "scoredModels": 22,
    "hasLineup": true
   },
   {
@@ -12307,6 +12230,37 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "Gemini 4 Argon",
+     "family": "google",
+     "index": 74.5,
+     "swe": null,
+     "terminal": 57.6,
+     "outputPrice": 20.0,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 74.5,
+      "reasoning": 64.3,
+      "math": 61.9,
+      "knowledge": 62.9,
+      "agentic": 65.3,
+      "overall": 65.8
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "strong",
+      "knowledge": "frontier",
+      "agentic": "frontier",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "GPT-6.1 Terra",
      "family": "openai",
      "index": 74.3,
@@ -12431,6 +12385,37 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "Claude Haiku 5.5",
+     "family": "claude",
+     "index": 63.6,
+     "swe": null,
+     "terminal": 36.4,
+     "outputPrice": 0.5,
+     "costPerSolved": null,
+     "tier": "strong",
+     "scores": {
+      "coding": 63.6,
+      "reasoning": 51.8,
+      "math": 55.3,
+      "knowledge": 42.4,
+      "agentic": 44.6,
+      "overall": 51.5
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "budget",
+      "agentic": "budget",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "Kimi K3",
      "family": "kimi",
      "index": 58.2,
@@ -12487,6 +12472,37 @@ window.WIZARD_DATA = {
       "overall": "capable"
      },
      "flash": true,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "Grok 4.7",
+     "family": "xai",
+     "index": 56.7,
+     "swe": null,
+     "terminal": 28.8,
+     "outputPrice": 6.0,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 56.7,
+      "reasoning": 51.4,
+      "math": 41.4,
+      "knowledge": 54.6,
+      "agentic": 48.2,
+      "overall": 50.5
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "budget",
+      "knowledge": "strong",
+      "agentic": "capable",
+      "overall": "capable"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": null,
      "sharedCapacity": false,
@@ -12679,99 +12695,6 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "Claude Haiku 5.5",
-     "family": "claude",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 0.5,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "scores": {
-      "coding": null,
-      "reasoning": 51.8,
-      "math": 55.3,
-      "knowledge": 42.4,
-      "agentic": 44.6,
-      "overall": 48.5
-     },
-     "tiers": {
-      "coding": "unranked",
-      "reasoning": "capable",
-      "math": "strong",
-      "knowledge": "budget",
-      "agentic": "budget",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "D",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": false
-    },
-    {
-     "name": "Gemini 4 Argon",
-     "family": "google",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 20.0,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "scores": {
-      "coding": null,
-      "reasoning": 64.3,
-      "math": 61.9,
-      "knowledge": 62.9,
-      "agentic": 65.3,
-      "overall": 63.6
-     },
-     "tiers": {
-      "coding": "unranked",
-      "reasoning": "frontier",
-      "math": "strong",
-      "knowledge": "frontier",
-      "agentic": "frontier",
-      "overall": "frontier"
-     },
-     "flash": false,
-     "evidence": "D",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": false
-    },
-    {
-     "name": "Grok 4.7",
-     "family": "xai",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 6.0,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "scores": {
-      "coding": null,
-      "reasoning": 51.4,
-      "math": 41.4,
-      "knowledge": 54.6,
-      "agentic": 48.2,
-      "overall": 48.9
-     },
-     "tiers": {
-      "coding": "unranked",
-      "reasoning": "capable",
-      "math": "budget",
-      "knowledge": "strong",
-      "agentic": "capable",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "D",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": false
-    },
-    {
      "name": "Qwen3.8 Flash",
      "family": "qwen",
      "index": null,
@@ -12829,7 +12752,7 @@ window.WIZARD_DATA = {
     "qwen",
     "xai"
    ],
-   "scoredModels": 18,
+   "scoredModels": 21,
    "hasLineup": true
   },
   {
@@ -12935,6 +12858,37 @@ window.WIZARD_DATA = {
    "usageValue": 2857.14,
    "models": [
     {
+     "name": "Step 5 Preview",
+     "family": "stepfun",
+     "index": 49.7,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": null,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 49.7,
+      "reasoning": null,
+      "math": 47.1,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 48.4
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "capable",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 71073.21,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
      "name": "Step 3.7 Flash",
      "family": "stepfun",
      "index": null,
@@ -12989,37 +12943,6 @@ window.WIZARD_DATA = {
       "knowledge": "unranked",
       "agentic": "unranked",
       "overall": "unranked"
-     },
-     "flash": false,
-     "evidence": "D",
-     "capacity": 71073.21,
-     "sharedCapacity": true,
-     "scored": false
-    },
-    {
-     "name": "Step 5 Preview",
-     "family": "stepfun",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": null,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "scores": {
-      "coding": null,
-      "reasoning": null,
-      "math": 47.1,
-      "knowledge": null,
-      "agentic": null,
-      "overall": 47.1
-     },
-     "tiers": {
-      "coding": "unranked",
-      "reasoning": "unranked",
-      "math": "capable",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "capable"
      },
      "flash": false,
      "evidence": "D",
@@ -13035,17 +12958,17 @@ window.WIZARD_DATA = {
    "capacityModel": "Step 5",
    "requestsPerDollar": 1204.6306779661018,
    "free": false,
-   "strength": null,
-   "strengthModel": null,
-   "tier": "unranked",
-   "tierModel": null,
+   "strength": 49.7,
+   "strengthModel": "Step 5 Preview",
+   "tier": "budget",
+   "tierModel": "Step 5 Preview",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
    "families": [
     "stepfun"
    ],
-   "scoredModels": 0,
+   "scoredModels": 1,
    "hasLineup": true
   },
   {
@@ -13061,6 +12984,37 @@ window.WIZARD_DATA = {
    "usageValue": 57.14,
    "models": [
     {
+     "name": "Step 5 Preview",
+     "family": "stepfun",
+     "index": 49.7,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": null,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 49.7,
+      "reasoning": null,
+      "math": 47.1,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 48.4
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "capable",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 1421.46,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
      "name": "Step 3.7 Flash",
      "family": "stepfun",
      "index": null,
@@ -13115,37 +13069,6 @@ window.WIZARD_DATA = {
       "knowledge": "unranked",
       "agentic": "unranked",
       "overall": "unranked"
-     },
-     "flash": false,
-     "evidence": "D",
-     "capacity": 1421.46,
-     "sharedCapacity": true,
-     "scored": false
-    },
-    {
-     "name": "Step 5 Preview",
-     "family": "stepfun",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": null,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "scores": {
-      "coding": null,
-      "reasoning": null,
-      "math": 47.1,
-      "knowledge": null,
-      "agentic": null,
-      "overall": 47.1
-     },
-     "tiers": {
-      "coding": "unranked",
-      "reasoning": "unranked",
-      "math": "capable",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "capable"
      },
      "flash": false,
      "evidence": "D",
@@ -13161,17 +13084,17 @@ window.WIZARD_DATA = {
    "capacityModel": "Step 5",
    "requestsPerDollar": 203.35622317596565,
    "free": false,
-   "strength": null,
-   "strengthModel": null,
-   "tier": "unranked",
-   "tierModel": null,
+   "strength": 49.7,
+   "strengthModel": "Step 5 Preview",
+   "tier": "budget",
+   "tierModel": "Step 5 Preview",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
    "families": [
     "stepfun"
    ],
-   "scoredModels": 0,
+   "scoredModels": 1,
    "hasLineup": true
   },
   {
@@ -13187,6 +13110,37 @@ window.WIZARD_DATA = {
    "usageValue": 228.57,
    "models": [
     {
+     "name": "Step 5 Preview",
+     "family": "stepfun",
+     "index": 49.7,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": null,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 49.7,
+      "reasoning": null,
+      "math": 47.1,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 48.4
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "capable",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 5685.86,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
      "name": "Step 3.7 Flash",
      "family": "stepfun",
      "index": null,
@@ -13241,37 +13195,6 @@ window.WIZARD_DATA = {
       "knowledge": "unranked",
       "agentic": "unranked",
       "overall": "unranked"
-     },
-     "flash": false,
-     "evidence": "D",
-     "capacity": 5685.86,
-     "sharedCapacity": true,
-     "scored": false
-    },
-    {
-     "name": "Step 5 Preview",
-     "family": "stepfun",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": null,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "scores": {
-      "coding": null,
-      "reasoning": null,
-      "math": 47.1,
-      "knowledge": null,
-      "agentic": null,
-      "overall": 47.1
-     },
-     "tiers": {
-      "coding": "unranked",
-      "reasoning": "unranked",
-      "math": "capable",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "capable"
      },
      "flash": false,
      "evidence": "D",
@@ -13287,17 +13210,17 @@ window.WIZARD_DATA = {
    "capacityModel": "Step 5",
    "requestsPerDollar": 569.1551551551551,
    "free": false,
-   "strength": null,
-   "strengthModel": null,
-   "tier": "unranked",
-   "tierModel": null,
+   "strength": 49.7,
+   "strengthModel": "Step 5 Preview",
+   "tier": "budget",
+   "tierModel": "Step 5 Preview",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
    "families": [
     "stepfun"
    ],
-   "scoredModels": 0,
+   "scoredModels": 1,
    "hasLineup": true
   },
   {
@@ -13312,6 +13235,37 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": 1142.86,
    "models": [
+    {
+     "name": "Step 5 Preview",
+     "family": "stepfun",
+     "index": 49.7,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": null,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 49.7,
+      "reasoning": null,
+      "math": 47.1,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 48.4
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "capable",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 28429.28,
+     "sharedCapacity": true,
+     "scored": true
+    },
     {
      "name": "Step 3.7 Flash",
      "family": "stepfun",
@@ -13373,37 +13327,6 @@ window.WIZARD_DATA = {
      "capacity": 28429.28,
      "sharedCapacity": true,
      "scored": false
-    },
-    {
-     "name": "Step 5 Preview",
-     "family": "stepfun",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": null,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "scores": {
-      "coding": null,
-      "reasoning": null,
-      "math": 47.1,
-      "knowledge": null,
-      "agentic": null,
-      "overall": 47.1
-     },
-     "tiers": {
-      "coding": "unranked",
-      "reasoning": "unranked",
-      "math": "capable",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "D",
-     "capacity": 28429.28,
-     "sharedCapacity": true,
-     "scored": false
     }
    ],
    "planCapacity": 28429.28,
@@ -13413,17 +13336,17 @@ window.WIZARD_DATA = {
    "capacityModel": "Step 5",
    "requestsPerDollar": 980.3199999999999,
    "free": false,
-   "strength": null,
-   "strengthModel": null,
-   "tier": "unranked",
-   "tierModel": null,
+   "strength": 49.7,
+   "strengthModel": "Step 5 Preview",
+   "tier": "budget",
+   "tierModel": "Step 5 Preview",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
    "families": [
     "stepfun"
    ],
-   "scoredModels": 0,
+   "scoredModels": 1,
    "hasLineup": true
   },
   {
