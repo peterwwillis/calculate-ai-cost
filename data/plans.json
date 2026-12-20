@@ -1448,51 +1448,6 @@
       ]
     },
     {
-      "id": "routing-run-basic",
-      "name": "routing.run Basic",
-      "provider": "routing-run",
-      "cost": 0.0,
-      "source": "https://routing.run/pricing",
-      "notes": "Prepaid credits, pay-as-you-go from $5 minimum top-up; every model priced under list (30-80% below on the 2026-12-15 page); credits do not expire",
-      "quota_basis": "variable_usage",
-      "estimate": true,
-      "lineup": [
-        "claude-fable-5-2",
-        "claude-opus-5-5",
-        "claude-sonnet-5-5",
-        "claude-haiku-5-5",
-        "gpt-6-astra",
-        "gpt-6-1-sol",
-        "gpt-6-1-terra",
-        "gpt-6-luna",
-        "gpt-oss-120b",
-        "gemini-4-argon",
-        "deepseek-v4-pro",
-        "deepseek-v4-1-flash",
-        "kimi-k3",
-        "kimi-k3-1-pro",
-        "kimi-k2-7-code",
-        "glm-5-3",
-        "glm-5-3-flash",
-        "qwen3-8-max",
-        "qwen3-8-flash",
-        "minimax-m3",
-        "grok-4-7",
-        "mimo-v2-6-pro"
-      ],
-      "lineup_basis": "routing.run pricing page (retrieved 2026-12-19): 29 models from 12 labs at 30-80% under list, 22 of them tracked here. Not tracked, so left out: Claude Opus 5, Claude Sonnet 5, Gemini 4 Carbon, Gemini 4 Hydrogen, Gemini 3.8 Flash, Mistral Large 4, Nemotron 3 Ultra. Exact catalog at api.routing.run/v1/pricing",
-      "lineup_complete": false,
-      "rows": [
-        {
-          "solution": "routing.run Basic",
-          "plan_id": "routing-run-basic",
-          "provider": "routing-run",
-          "model": "",
-          "notes": "Pay-as-you-go from a prepaid balance; no monthly plan or included credit"
-        }
-      ]
-    },
-    {
       "id": "standard-compute-economy",
       "name": "Standard Compute Economy",
       "provider": "standard-compute",

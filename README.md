@@ -26,6 +26,8 @@ through `scripts/catalog.py`. A fact is written once:
 | [data/models.json](./data/models.json) | model ids, display names, families, OpenRouter ids, output price, coding benchmark and evidence grade |
 | [data/plans.json](./data/plans.json) | every subscription plan (cost, provider, source, notes, model lineup) and the hand-maintained API offers |
 
+`data/plans.json` tracks subscription plans only: prepaid/PAYG-only API
+providers are not plans (see [ADR 0001](./docs/adrs/0001-subscription-plans-only.md)).
 Rows reference plans and models by id, so nothing is matched by name. To
 update prices, add a plan or fix a score, edit the JSON file and run `make`;
 `make test` checks that every reference resolves and every id is unique.
@@ -111,7 +113,6 @@ Here, a "numeric budget" means a finite allowance such as dollars of model usage
 | :--- | ---: | :--- |
 | Claude Free | $0 | No fixed message count; usage depends on model, task, and context |
 | GitHub Copilot Free | $0 | Limited chat and agent usage (no published request count); 2,000 inline suggestions per month |
-| routing.run Basic | $0 | Prepaid credits, pay-as-you-go from $5 minimum top-up; every model priced under list (30-80% below on the 2026-12-15 page); credits do not expire |
 | ChatGPT Go | $8 | GPT-6 Luna at Standard speed in the desktop app, subject to rollout |
 | Claude Pro | $20 | $17/month effective annual price is documented separately |
 | Neuralwatt Basic | $20 | $20/month buys 2.35 kWh at $8.50/kWh; covers about $23.53 of listed token prices; energy allowance, monthly; every request is held to its listed token price |
@@ -133,7 +134,7 @@ Here, a "numeric budget" means a finite allowance such as dollars of model usage
 | Neuralwatt Max | $200 | $200/month buys 28.57 kWh at $7.00/kWh; covers about $285.71 of listed token prices; energy allowance, monthly; every request is held to its listed token price |
 | Standard Compute Max | $249 | Flat-rate smart routing with a private monthly compute budget; no public numeric request quota |
 
-Sources: [Anthropic](https://claude.com/pricing), [Awan LLM](https://awanllm.com/pricing), [Featherless](https://featherless.ai/docs/plans), [GitHub Copilot](https://github.com/features/copilot/plans), [MiniMax](https://platform.minimax.io/docs/guides/pricing-token-plan), [Neuralwatt](https://portal.neuralwatt.com/pricing), [Ollama](https://ollama.com/pricing), [OpenAI](https://developers.openai.com/codex/pricing), [Standard Compute](https://standardcompute.com/), [routing.run](https://routing.run/pricing).
+Sources: [Anthropic](https://claude.com/pricing), [Awan LLM](https://awanllm.com/pricing), [Featherless](https://featherless.ai/docs/plans), [GitHub Copilot](https://github.com/features/copilot/plans), [MiniMax](https://platform.minimax.io/docs/guides/pricing-token-plan), [Neuralwatt](https://portal.neuralwatt.com/pricing), [Ollama](https://ollama.com/pricing), [OpenAI](https://developers.openai.com/codex/pricing), [Standard Compute](https://standardcompute.com/).
 <!-- END GENERATED: tracked-not-ranked -->
 
 Unavailable or custom tiers are excluded from the calculator: BlackBox individual plans, Cerebras Code Pro/Max, Ollama Max, enterprise/custom tiers, and Featherless business/custom tiers.

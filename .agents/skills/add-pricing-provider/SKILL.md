@@ -40,6 +40,12 @@ The user should specify the provider name and the pricing URL(s).
 
 ## Step 1: understand the data
 
+**Scope check first.** `plans` tracks subscription products only (see
+`docs/adrs/0001-subscription-plans-only.md`). A provider that sells only
+prepaid pay-as-you-go API credits is out of scope: do not add a $0 plan for
+it. If a tracked provider moves to PAYG-only pricing, remove its plan row
+instead of keeping a placeholder.
+
 | File | Holds |
 | :--- | :--- |
 | `data/assumptions.json` | shared numbers: request profile, working month, benchmark model, tier floors, flash threshold, budget cap, tie window |

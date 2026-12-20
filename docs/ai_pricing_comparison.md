@@ -243,14 +243,6 @@ Source: [Synthetic](https://synthetic.new/pricing).
 | Z.ai Max | $160 | 28,000/5h credits; 140,000/week credits | 3 models | 28,000/140,000 credits; request estimate uses GLM-5.3 and peak multipliers. |
 
 Source: [Z.ai](https://docs.z.ai/devpack/overview).
-
-### routing.run (retrieved 2026-12-15)
-
-| Plan | Monthly cost | Published basis | Model lineup | Notes |
-| :--- | ---: | :--- | :--- | :--- |
-| routing.run Basic | $0 | not published | 22 models listed | Prepaid credits, pay-as-you-go from $5 minimum top-up; every model priced under list (30-80% below on the 2026-12-15 page); credits do not expire. |
-
-Source: [routing.run](https://routing.run/pricing).
 <!-- END GENERATED: subscription-plans -->
 
 ## Caveats That Are Not Data
@@ -272,5 +264,8 @@ current pricing is enterprise committed token spend. Cerebras currently
 advertises Free Trial, Developer, and Enterprise inference access rather than
 the previously listed $50/$200 Code subscriptions, and the old plans were sold
 out. Charm Hyper no longer offers a free tier; Pay As You Go is prepaid-only,
-so the former Free (Pay As You Go) row was removed. Those plans are not
-included in the current calculator.
+so the former Free (Pay As You Go) row was removed. routing.run has no
+subscription plan either - it is prepaid pay-as-you-go API credits from $5,
+so its former Basic row was removed; only subscription products are tracked
+as plans ([ADR 0001](./adrs/0001-subscription-plans-only.md)). Those plans
+are not included in the current calculator.

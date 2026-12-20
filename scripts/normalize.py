@@ -99,8 +99,8 @@ def dollar_value_allowance(sub):
     """Credits or allowances stated as (or convertible to) dollars of model
     usage at the reference model's list prices.
 
-    GitHub Copilot AI credits, ChatGPT credits, Anthropic API credits,
-    routing.run credit: all publish a dollar value of usage.
+    GitHub Copilot AI credits, ChatGPT credits, Anthropic API credits: all
+    publish a dollar value of usage.
     """
     value = sub.get("benchmark_value_usd")
     if not value:
@@ -234,7 +234,6 @@ ROUTINES = {
     "devpass": dollar_value_allowance,
     "openai": dollar_value_allowance,
     "anthropic": dollar_value_allowance,
-    "routing-run": dollar_value_allowance,
     "synthetic": token_allowance,
     # published but not convertible into monthly benchmark requests
     "neuralwatt": not_convertible(

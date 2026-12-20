@@ -112,7 +112,7 @@ window.WIZARD_DATA = {
    "provider": "",
    "plan": "",
    "model": "Qwen3.8 Flash",
-   "detail": "evidence B, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go, routing.run Basic"
+   "detail": "evidence B, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
   },
   {
    "kind": "no-benchmark",
@@ -598,160 +598,6 @@ window.WIZARD_DATA = {
    "detail": "in the lineup but the plan publishes no limit for it"
   },
   {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "Claude Fable 5.2",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "Claude Haiku 5.5",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "Claude Opus 5.5",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "Claude Sonnet 5.5",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "DeepSeek V4 Pro",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "DeepSeek V4.1 Flash",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "GLM-5.3",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "GLM-5.3-Flash",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "GPT-6 Astra",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "GPT-6 Luna",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "GPT-6.1 Sol",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "GPT-6.1 Terra",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "Gemini 4 Argon",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "Grok 4.7",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "Kimi K2.7 Code",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "Kimi K3",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "Kimi K3.1 Pro",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "MiMo-V2.6-Pro",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "MiniMax M3",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "Qwen3.8 Flash",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "Qwen3.8 Max",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
-   "kind": "no-model-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "gpt-oss-120b",
-   "detail": "in the lineup but the plan publishes no limit for it"
-  },
-  {
    "kind": "no-price",
    "provider": "",
    "plan": "",
@@ -949,13 +795,6 @@ window.WIZARD_DATA = {
   },
   {
    "kind": "no-rate-limit",
-   "provider": "routing-run",
-   "plan": "routing.run Basic",
-   "model": "",
-   "detail": "quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity"
-  },
-  {
-   "kind": "no-rate-limit",
    "provider": "standard-compute",
    "plan": "Standard Compute Economy",
    "model": "",
@@ -1088,49 +927,49 @@ window.WIZARD_DATA = {
   {
    "id": "glm",
    "label": "Z.ai GLM",
-   "models": 57,
-   "plans": 23
+   "models": 55,
+   "plans": 22
   },
   {
    "id": "openai",
    "label": "OpenAI GPT",
-   "models": 52,
-   "plans": 22
+   "models": 47,
+   "plans": 21
   },
   {
    "id": "qwen",
    "label": "Qwen",
-   "models": 34,
-   "plans": 15
+   "models": 32,
+   "plans": 14
   },
   {
    "id": "deepseek",
    "label": "DeepSeek",
-   "models": 34,
-   "plans": 21
+   "models": 32,
+   "plans": 20
   },
   {
    "id": "kimi",
    "label": "Kimi",
-   "models": 32,
-   "plans": 18
+   "models": 29,
+   "plans": 17
   },
   {
    "id": "minimax",
    "label": "MiniMax",
-   "models": 20,
-   "plans": 13
-  },
-  {
-   "id": "claude",
-   "label": "Anthropic Claude",
-   "models": 16,
-   "plans": 6
+   "models": 19,
+   "plans": 12
   },
   {
    "id": "stepfun",
    "label": "StepFun",
    "models": 13,
+   "plans": 5
+  },
+  {
+   "id": "claude",
+   "label": "Anthropic Claude",
+   "models": 12,
    "plans": 5
   },
   {
@@ -1142,14 +981,8 @@ window.WIZARD_DATA = {
   {
    "id": "google",
    "label": "Google",
-   "models": 8,
-   "plans": 8
-  },
-  {
-   "id": "mimo",
-   "label": "Xiaomi MiMo",
-   "models": 5,
-   "plans": 3
+   "models": 7,
+   "plans": 7
   },
   {
    "id": "apertus",
@@ -1170,6 +1003,12 @@ window.WIZARD_DATA = {
    "plans": 4
   },
   {
+   "id": "mimo",
+   "label": "Xiaomi MiMo",
+   "models": 4,
+   "plans": 2
+  },
+  {
    "id": "nvidia",
    "label": "NVIDIA Nemotron",
    "models": 4,
@@ -1188,15 +1027,15 @@ window.WIZARD_DATA = {
    "plans": 2
   },
   {
-   "id": "xai",
-   "label": "xAI Grok",
-   "models": 2,
-   "plans": 2
-  },
-  {
    "id": "meta",
    "label": "Meta Muse",
    "models": 2,
+   "plans": 1
+  },
+  {
+   "id": "xai",
+   "label": "xAI Grok",
+   "models": 1,
    "plans": 1
   },
   {
@@ -1238,7 +1077,7 @@ window.WIZARD_DATA = {
     "agentic": "frontier",
     "overall": "frontier"
    },
-   "plans": 4
+   "plans": 3
   },
   {
    "name": "Claude Opus 5.5",
@@ -1271,7 +1110,7 @@ window.WIZARD_DATA = {
     "agentic": "strong",
     "overall": "frontier"
    },
-   "plans": 4
+   "plans": 3
   },
   {
    "name": "Claude Sonnet 5.5",
@@ -1304,7 +1143,7 @@ window.WIZARD_DATA = {
     "agentic": "strong",
     "overall": "strong"
    },
-   "plans": 5
+   "plans": 4
   },
   {
    "name": "GPT-6 Astra",
@@ -1337,7 +1176,7 @@ window.WIZARD_DATA = {
     "agentic": "strong",
     "overall": "frontier"
    },
-   "plans": 4
+   "plans": 3
   },
   {
    "name": "GPT-6.1 Sol",
@@ -1370,7 +1209,7 @@ window.WIZARD_DATA = {
     "agentic": "strong",
     "overall": "strong"
    },
-   "plans": 4
+   "plans": 3
   },
   {
    "name": "Gemini 4 Argon",
@@ -1403,7 +1242,7 @@ window.WIZARD_DATA = {
     "agentic": "frontier",
     "overall": "frontier"
    },
-   "plans": 2
+   "plans": 1
   },
   {
    "name": "Kimi K3.1 Pro",
@@ -1435,7 +1274,7 @@ window.WIZARD_DATA = {
     "agentic": "capable",
     "overall": "strong"
    },
-   "plans": 12
+   "plans": 11
   },
   {
    "name": "GLM-5.3",
@@ -1468,7 +1307,7 @@ window.WIZARD_DATA = {
     "agentic": "capable",
     "overall": "capable"
    },
-   "plans": 20
+   "plans": 19
   },
   {
    "name": "DeepSeek V4 Pro",
@@ -1500,7 +1339,7 @@ window.WIZARD_DATA = {
     "agentic": "unranked",
     "overall": "budget"
    },
-   "plans": 10
+   "plans": 9
   },
   {
    "name": "Copilot Fusion",
@@ -1593,7 +1432,7 @@ window.WIZARD_DATA = {
     "agentic": "strong",
     "overall": "strong"
    },
-   "plans": 4
+   "plans": 3
   },
   {
    "name": "DeepSeek V4.1 Flash 1214",
@@ -1782,7 +1621,7 @@ window.WIZARD_DATA = {
     "agentic": "unranked",
     "overall": "capable"
    },
-   "plans": 7
+   "plans": 6
   },
   {
    "name": "Claude Haiku 5.5",
@@ -1815,7 +1654,7 @@ window.WIZARD_DATA = {
     "agentic": "budget",
     "overall": "capable"
    },
-   "plans": 3
+   "plans": 2
   },
   {
    "name": "GLM-5.1",
@@ -1914,7 +1753,7 @@ window.WIZARD_DATA = {
     "agentic": "budget",
     "overall": "capable"
    },
-   "plans": 14
+   "plans": 13
   },
   {
    "name": "GLM-5.3-Flash",
@@ -1947,7 +1786,7 @@ window.WIZARD_DATA = {
     "agentic": "capable",
     "overall": "budget"
    },
-   "plans": 14
+   "plans": 13
   },
   {
    "name": "GPT-5.6 Luna",
@@ -2300,7 +2139,7 @@ window.WIZARD_DATA = {
     "agentic": "capable",
     "overall": "capable"
    },
-   "plans": 2
+   "plans": 1
   },
   {
    "name": "Kimi K2.7 Code",
@@ -2333,7 +2172,7 @@ window.WIZARD_DATA = {
     "agentic": "budget",
     "overall": "budget"
    },
-   "plans": 2
+   "plans": 1
   },
   {
    "name": "GLM-5",
@@ -2487,7 +2326,7 @@ window.WIZARD_DATA = {
     "agentic": "capable",
     "overall": "capable"
    },
-   "plans": 3
+   "plans": 2
   },
   {
    "name": "DeepSeek V4.1 Flash",
@@ -2520,7 +2359,7 @@ window.WIZARD_DATA = {
     "agentic": "budget",
     "overall": "capable"
    },
-   "plans": 13
+   "plans": 12
   },
   {
    "name": "MiniMax M3",
@@ -2553,7 +2392,7 @@ window.WIZARD_DATA = {
     "agentic": "budget",
     "overall": "budget"
    },
-   "plans": 8
+   "plans": 7
   },
   {
    "name": "Step 5 Preview",
@@ -2616,7 +2455,7 @@ window.WIZARD_DATA = {
     "agentic": "budget",
     "overall": "capable"
    },
-   "plans": 3
+   "plans": 2
   },
   {
    "name": "MiniMax M3.1 Flash",
@@ -2830,7 +2669,7 @@ window.WIZARD_DATA = {
     "agentic": "budget",
     "overall": "budget"
    },
-   "plans": 14
+   "plans": 13
   },
   {
    "name": "Apertus 70B",
@@ -3214,7 +3053,7 @@ window.WIZARD_DATA = {
     "agentic": "unranked",
     "overall": "unranked"
    },
-   "plans": 2
+   "plans": 1
   },
   {
    "name": "Seed-Code",
@@ -13836,874 +13675,6 @@ window.WIZARD_DATA = {
     "qwen"
    ],
    "scoredModels": 6,
-   "hasLineup": true
-  },
-  {
-   "name": "routing.run Basic",
-   "retrieved": "2026-12-15",
-   "provider": "routing.run",
-   "cost": 0.0,
-   "estimate": true,
-   "quotaBasis": "variable_usage",
-   "notes": "Prepaid credits, pay-as-you-go from $5 minimum top-up; every model priced under list (30-80% below on the 2026-12-15 page); credits do not expire",
-   "source": "https://routing.run/pricing",
-   "concurrency": null,
-   "usageValue": null,
-   "models": [
-    {
-     "name": "Claude Fable 5.2",
-     "family": "claude",
-     "index": 84.5,
-     "swe": null,
-     "terminal": 65.2,
-     "outputPrice": 40.0,
-     "costPerSolved": null,
-     "tier": "frontier",
-     "scores": {
-      "coding": 84.5,
-      "reasoning": 70.4,
-      "math": 66.0,
-      "knowledge": 68.0,
-      "agentic": 69.8,
-      "overall": 68.4
-     },
-     "z": {
-      "coding": 1.7771898467278324,
-      "reasoning": 1.3620367610526147,
-      "math": 1.06800894720952,
-      "knowledge": 1.1998919393070313,
-      "agentic": 1.3196530176659174
-     },
-     "tiers": {
-      "coding": "frontier",
-      "reasoning": "frontier",
-      "math": "frontier",
-      "knowledge": "frontier",
-      "agentic": "frontier",
-      "overall": "frontier"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "Claude Opus 5.5",
-     "family": "claude",
-     "index": 83.2,
-     "swe": null,
-     "terminal": 65.2,
-     "outputPrice": 20.0,
-     "costPerSolved": null,
-     "tier": "frontier",
-     "scores": {
-      "coding": 83.2,
-      "reasoning": 66.3,
-      "math": 64.8,
-      "knowledge": 59.2,
-      "agentic": 59.1,
-      "overall": 63.6
-     },
-     "z": {
-      "coding": 1.6854519382342539,
-      "reasoning": 1.084401012838495,
-      "math": 0.98650431336399,
-      "knowledge": 0.6157113013694521,
-      "agentic": 0.6091252353206791
-     },
-     "tiers": {
-      "coding": "frontier",
-      "reasoning": "frontier",
-      "math": "frontier",
-      "knowledge": "strong",
-      "agentic": "strong",
-      "overall": "frontier"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "Claude Sonnet 5.5",
-     "family": "claude",
-     "index": 80.0,
-     "swe": null,
-     "terminal": 64.1,
-     "outputPrice": 10.0,
-     "costPerSolved": null,
-     "tier": "frontier",
-     "scores": {
-      "coding": 80.0,
-      "reasoning": 62.2,
-      "math": 62.8,
-      "knowledge": 52.6,
-      "agentic": 53.4,
-      "overall": 59.7
-     },
-     "z": {
-      "coding": 1.4596355480962135,
-      "reasoning": 0.8149596808476519,
-      "math": 0.8530797146757821,
-      "knowledge": 0.1709153376715036,
-      "agentic": 0.22765340377596635
-     },
-     "tiers": {
-      "coding": "frontier",
-      "reasoning": "frontier",
-      "math": "frontier",
-      "knowledge": "capable",
-      "agentic": "strong",
-      "overall": "strong"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "GPT-6 Astra",
-     "family": "openai",
-     "index": 79.6,
-     "swe": null,
-     "terminal": 59.6,
-     "outputPrice": 50.0,
-     "costPerSolved": null,
-     "tier": "frontier",
-     "scores": {
-      "coding": 79.6,
-      "reasoning": 67.2,
-      "math": 65.4,
-      "knowledge": 62.5,
-      "agentic": 61.9,
-      "overall": 64.3
-     },
-     "z": {
-      "coding": 1.431408499328958,
-      "reasoning": 1.1443319961014344,
-      "math": 1.0293863395986558,
-      "knowledge": 0.8353568901770907,
-      "agentic": 0.7905603246305557
-     },
-     "tiers": {
-      "coding": "frontier",
-      "reasoning": "frontier",
-      "math": "frontier",
-      "knowledge": "frontier",
-      "agentic": "strong",
-      "overall": "frontier"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "GPT-6.1 Sol",
-     "family": "openai",
-     "index": 75.5,
-     "swe": null,
-     "terminal": 55.0,
-     "outputPrice": 10.0,
-     "costPerSolved": null,
-     "tier": "frontier",
-     "scores": {
-      "coding": 75.5,
-      "reasoning": 65.2,
-      "math": 65.7,
-      "knowledge": 61.8,
-      "agentic": 53.1,
-      "overall": 61.5
-     },
-     "z": {
-      "coding": 1.1420812494645944,
-      "reasoning": 1.01441934454552,
-      "math": 1.0465088911293028,
-      "knowledge": 0.7858878383564053,
-      "agentic": 0.20517358873250233
-     },
-     "tiers": {
-      "coding": "frontier",
-      "reasoning": "frontier",
-      "math": "frontier",
-      "knowledge": "strong",
-      "agentic": "strong",
-      "overall": "strong"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "Gemini 4 Argon",
-     "family": "google",
-     "index": 74.5,
-     "swe": null,
-     "terminal": 57.6,
-     "outputPrice": 20.0,
-     "costPerSolved": null,
-     "tier": "frontier",
-     "scores": {
-      "coding": 74.5,
-      "reasoning": 64.3,
-      "math": 61.9,
-      "knowledge": 62.9,
-      "agentic": 65.3,
-      "overall": 62.9
-     },
-     "z": {
-      "coding": 1.071513627546457,
-      "reasoning": 0.9500792053593582,
-      "math": 0.7933796504731381,
-      "knowledge": 0.8608748003973312,
-      "agentic": 1.021146421037119
-     },
-     "tiers": {
-      "coding": "frontier",
-      "reasoning": "frontier",
-      "math": "strong",
-      "knowledge": "frontier",
-      "agentic": "frontier",
-      "overall": "frontier"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "Kimi K3.1 Pro",
-     "family": "kimi",
-     "index": 71.5,
-     "swe": null,
-     "terminal": 63.6,
-     "outputPrice": 8.1,
-     "costPerSolved": null,
-     "tier": "frontier",
-     "scores": {
-      "coding": 71.5,
-      "reasoning": 58.3,
-      "math": 63.1,
-      "knowledge": null,
-      "agentic": 49.6,
-      "overall": 57.6
-     },
-     "z": {
-      "coding": 0.8598107617920443,
-      "reasoning": 0.5518286641600344,
-      "math": 0.8762818514575217,
-      "agentic": -0.028899725695525992
-     },
-     "tiers": {
-      "coding": "frontier",
-      "reasoning": "strong",
-      "math": "frontier",
-      "knowledge": "unranked",
-      "agentic": "capable",
-      "overall": "strong"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "GLM-5.3",
-     "family": "glm",
-     "index": 65.7,
-     "swe": 95.4,
-     "terminal": 41.2,
-     "outputPrice": 1.4,
-     "costPerSolved": 0.36,
-     "tier": "frontier",
-     "scores": {
-      "coding": 65.7,
-      "reasoning": 50.6,
-      "math": 47.0,
-      "knowledge": 48.8,
-      "agentic": 50.1,
-      "overall": 50.6
-     },
-     "z": {
-      "coding": 0.45051855466684665,
-      "reasoning": 0.037861899743713914,
-      "math": -0.1988885588825331,
-      "knowledge": -0.08256693414310605,
-      "agentic": 0.005527267964504337
-     },
-     "tiers": {
-      "coding": "frontier",
-      "reasoning": "capable",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "capable",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "DeepSeek V4 Pro",
-     "family": "deepseek",
-     "index": 51.9,
-     "swe": 96.4,
-     "terminal": 14.1,
-     "outputPrice": 1.5791,
-     "costPerSolved": 0.1,
-     "tier": "frontier",
-     "scores": {
-      "coding": 51.9,
-      "reasoning": 43.9,
-      "math": 37.1,
-      "knowledge": 50.3,
-      "agentic": null,
-      "overall": 44.1
-     },
-     "z": {
-      "coding": -0.5233146278034518,
-      "reasoning": -0.4071902139289871,
-      "math": -0.8580369262703016,
-      "knowledge": 0.01763646979400776
-     },
-     "tiers": {
-      "coding": "frontier",
-      "reasoning": "budget",
-      "math": "budget",
-      "knowledge": "capable",
-      "agentic": "unranked",
-      "overall": "budget"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "GPT-6.1 Terra",
-     "family": "openai",
-     "index": 71.8,
-     "swe": null,
-     "terminal": 49.5,
-     "outputPrice": 5.0,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 71.8,
-      "reasoning": 61.5,
-      "math": 62.1,
-      "knowledge": 55.7,
-      "agentic": 54.5,
-      "overall": 58.6
-     },
-     "z": {
-      "coding": 0.8809810483674854,
-      "reasoning": 0.7658836255120618,
-      "math": 0.809728932673785,
-      "knowledge": 0.3798123248885177,
-      "agentic": 0.29893715736990395
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "strong",
-      "math": "frontier",
-      "knowledge": "strong",
-      "agentic": "strong",
-      "overall": "strong"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "Qwen3.8 Max",
-     "family": "qwen",
-     "index": 64.8,
-     "swe": 85.6,
-     "terminal": null,
-     "outputPrice": 6.0,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 64.8,
-      "reasoning": 47.5,
-      "math": 47.9,
-      "knowledge": 51.5,
-      "agentic": null,
-      "overall": 50.6
-     },
-     "z": {
-      "coding": 0.38700769494052245,
-      "reasoning": -0.16636194882958383,
-      "math": -0.1379527184366946,
-      "knowledge": 0.09850032101011998
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "capable",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "unranked",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "Claude Haiku 5.5",
-     "family": "claude",
-     "index": 63.6,
-     "swe": null,
-     "terminal": 36.4,
-     "outputPrice": 0.5,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 63.6,
-      "reasoning": 51.8,
-      "math": 55.3,
-      "knowledge": 42.4,
-      "agentic": 44.6,
-      "overall": 49.7
-     },
-     "z": {
-      "coding": 0.3023265486387577,
-      "reasoning": 0.12174010182182284,
-      "math": 0.3516034323871154,
-      "knowledge": -0.5077158493921751,
-      "agentic": -0.36320670990375503
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "capable",
-      "math": "strong",
-      "knowledge": "budget",
-      "agentic": "budget",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "Kimi K3",
-     "family": "kimi",
-     "index": 59.1,
-     "swe": 93.3,
-     "terminal": 17.2,
-     "outputPrice": 15.9,
-     "costPerSolved": 0.81,
-     "tier": "strong",
-     "scores": {
-      "coding": 59.1,
-      "reasoning": 49.0,
-      "math": 53.5,
-      "knowledge": 52.9,
-      "agentic": 42.4,
-      "overall": 49.6
-     },
-     "z": {
-      "coding": -0.015227749992861294,
-      "reasoning": -0.06599298131927021,
-      "math": 0.23320776419588246,
-      "knowledge": 0.195173974999827,
-      "agentic": -0.5098427776315532
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "capable",
-      "math": "strong",
-      "knowledge": "capable",
-      "agentic": "budget",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "GLM-5.3-Flash",
-     "family": "glm",
-     "index": 52.9,
-     "swe": 92.0,
-     "terminal": 37.4,
-     "outputPrice": 0.24,
-     "costPerSolved": 0.02,
-     "tier": "strong",
-     "scores": {
-      "coding": 52.9,
-      "reasoning": 41.0,
-      "math": 40.8,
-      "knowledge": 52.7,
-      "agentic": 47.5,
-      "overall": 45.5
-     },
-     "z": {
-      "coding": -0.4527470058853143,
-      "reasoning": -0.5983382261376676,
-      "math": -0.6144180229900583,
-      "knowledge": 0.1817496537827371,
-      "agentic": -0.16543241558876964
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "budget",
-      "math": "budget",
-      "knowledge": "capable",
-      "agentic": "capable",
-      "overall": "budget"
-     },
-     "flash": true,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "Grok 4.7",
-     "family": "xai",
-     "index": 56.7,
-     "swe": null,
-     "terminal": 28.8,
-     "outputPrice": 6.0,
-     "costPerSolved": null,
-     "tier": "capable",
-     "scores": {
-      "coding": 56.7,
-      "reasoning": 51.4,
-      "math": 41.4,
-      "knowledge": 54.6,
-      "agentic": 48.2,
-      "overall": 48.7
-     },
-     "z": {
-      "coding": -0.1845900425963913,
-      "reasoning": 0.09524667793598895,
-      "math": -0.5746351434746888,
-      "knowledge": 0.30648084844732665,
-      "agentic": -0.11765756515634294
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "capable",
-      "math": "budget",
-      "knowledge": "strong",
-      "agentic": "capable",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "Kimi K2.7 Code",
-     "family": "kimi",
-     "index": 56.5,
-     "swe": 78.2,
-     "terminal": null,
-     "outputPrice": 3.5,
-     "costPerSolved": 0.35,
-     "tier": "capable",
-     "scores": {
-      "coding": 56.5,
-      "reasoning": 38.8,
-      "math": 41.3,
-      "knowledge": 46.0,
-      "agentic": 37.3,
-      "overall": 42.8
-     },
-     "z": {
-      "coding": -0.19870356698001904,
-      "reasoning": -0.749859988232074,
-      "math": -0.5812011474631987,
-      "knowledge": -0.2667677265359216,
-      "agentic": -0.8492711498018646
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "budget",
-      "math": "budget",
-      "knowledge": "capable",
-      "agentic": "budget",
-      "overall": "budget"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "MiMo-V2.6-Pro",
-     "family": "mimo",
-     "index": 51.1,
-     "swe": null,
-     "terminal": 27.0,
-     "outputPrice": 0.87,
-     "costPerSolved": null,
-     "tier": "capable",
-     "scores": {
-      "coding": 51.1,
-      "reasoning": null,
-      "math": 56.3,
-      "knowledge": null,
-      "agentic": 48.6,
-      "overall": 48.9
-     },
-     "z": {
-      "coding": -0.5797687253379618,
-      "math": 0.41858259928897723,
-      "agentic": -0.09344939093475957
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "unranked",
-      "math": "strong",
-      "knowledge": "unranked",
-      "agentic": "capable",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "DeepSeek V4.1 Flash",
-     "family": "deepseek",
-     "index": 50.3,
-     "swe": null,
-     "terminal": 19.7,
-     "outputPrice": 0.48,
-     "costPerSolved": null,
-     "tier": "capable",
-     "scores": {
-      "coding": 50.3,
-      "reasoning": 52.4,
-      "math": 48.0,
-      "knowledge": 49.0,
-      "agentic": 38.5,
-      "overall": 46.1
-     },
-     "z": {
-      "coding": -0.636222822872472,
-      "reasoning": 0.15910591716426395,
-      "math": -0.13067471284860652,
-      "knowledge": -0.06971926205304606,
-      "agentic": -0.7637913080252278
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "capable",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "budget",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "MiniMax M3",
-     "family": "minimax",
-     "index": 29.3,
-     "swe": 75.0,
-     "terminal": null,
-     "outputPrice": 1.2,
-     "costPerSolved": 0.56,
-     "tier": "capable",
-     "scores": {
-      "coding": 29.3,
-      "reasoning": 36.1,
-      "math": 39.5,
-      "knowledge": 53.2,
-      "agentic": 37.3,
-      "overall": 38.0
-     },
-     "z": {
-      "coding": -2.1181428831533604,
-      "reasoning": -0.9258791298407246,
-      "math": -0.6981040222853936,
-      "knowledge": 0.21501102833121197,
-      "agentic": -0.8447722107609889
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "budget",
-      "math": "budget",
-      "knowledge": "strong",
-      "agentic": "budget",
-      "overall": "budget"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "GPT-6 Luna",
-     "family": "openai",
-     "index": 48.9,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 0.5,
-     "costPerSolved": null,
-     "tier": "budget",
-     "scores": {
-      "coding": 48.9,
-      "reasoning": 46.2,
-      "math": 54.5,
-      "knowledge": 48.7,
-      "agentic": 40.2,
-      "overall": 46.1
-     },
-     "z": {
-      "coding": -0.7350174935578645,
-      "reasoning": -0.25571430674765994,
-      "math": 0.29667607529113926,
-      "knowledge": -0.08448254327883584,
-      "agentic": -0.6522665971971288
-     },
-     "tiers": {
-      "coding": "budget",
-      "reasoning": "capable",
-      "math": "strong",
-      "knowledge": "capable",
-      "agentic": "budget",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "gpt-oss-120b",
-     "family": "openai",
-     "index": null,
-     "swe": 62.4,
-     "terminal": null,
-     "outputPrice": 0.36,
-     "costPerSolved": 0.55,
-     "tier": "budget",
-     "scores": {
-      "coding": null,
-      "reasoning": 28.0,
-      "math": 50.7,
-      "knowledge": 42.5,
-      "agentic": 14.9,
-      "overall": 35.7
-     },
-     "z": {
-      "reasoning": -1.46554241367008,
-      "math": 0.04563065636610858,
-      "knowledge": -0.5024843369287434,
-      "agentic": -2.3429189113725726
-     },
-     "tiers": {
-      "coding": "budget",
-      "reasoning": "budget",
-      "math": "capable",
-      "knowledge": "budget",
-      "agentic": "budget",
-      "overall": "budget"
-     },
-     "flash": false,
-     "evidence": "B",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "Qwen3.8 Flash",
-     "family": "qwen",
-     "index": null,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 0.47,
-     "costPerSolved": null,
-     "tier": "unranked",
-     "scores": {
-      "coding": null,
-      "reasoning": null,
-      "math": null,
-      "knowledge": null,
-      "agentic": null,
-      "overall": null
-     },
-     "z": {},
-     "tiers": {
-      "coding": "unranked",
-      "reasoning": "unranked",
-      "math": "unranked",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "unranked"
-     },
-     "flash": false,
-     "evidence": "B",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": false
-    }
-   ],
-   "freeModels": [],
-   "planCapacity": null,
-   "capacityBasis": "none",
-   "lineupPartial": true,
-   "capacity": null,
-   "capacityModel": null,
-   "requestsPerDollar": null,
-   "free": true,
-   "hasFreeModels": false,
-   "strength": 84.5,
-   "strengthModel": "Claude Fable 5.2",
-   "tier": "frontier",
-   "tierModel": "Claude Fable 5.2",
-   "hasFlash": true,
-   "flashModel": "GLM-5.3-Flash",
-   "flashIndex": 52.9,
-   "families": [
-    "claude",
-    "deepseek",
-    "glm",
-    "google",
-    "kimi",
-    "mimo",
-    "minimax",
-    "openai",
-    "qwen",
-    "xai"
-   ],
-   "scoredModels": 21,
    "hasLineup": true
   },
   {

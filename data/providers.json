@@ -80,12 +80,6 @@
       "retrieved": "2026-12-15"
     },
     {
-      "id": "routing-run",
-      "label": "routing.run",
-      "source": "https://routing.run/pricing",
-      "retrieved": "2026-12-15"
-    },
-    {
       "id": "standard-compute",
       "label": "Standard Compute",
       "source": "https://standardcompute.com/",

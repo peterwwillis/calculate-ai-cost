@@ -13,7 +13,7 @@ CRITICAL,no-benchmark,,,Muse Spark 1.3 Contributor,"evidence D, no measured or e
 CRITICAL,no-benchmark,,,Qwen3.5 122B,"evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
 CRITICAL,no-benchmark,,,Qwen3.5 9B,"evidence D, no measured or estimated coding score; used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
 CRITICAL,no-benchmark,,,Qwen3.5 Plus,"evidence D, no measured or estimated coding score; used by: Alibaba Cloud Studio Pro"
-CRITICAL,no-benchmark,,,Qwen3.8 Flash,"evidence B, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go, routing.run Basic"
+CRITICAL,no-benchmark,,,Qwen3.8 Flash,"evidence B, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go"
 CRITICAL,no-benchmark,,,Seed-Code,"evidence D, no measured or estimated coding score; used by: BytePlus Lite, BytePlus Pro"
 CRITICAL,no-benchmark,,,Step 3.7 Flash,"evidence B, no measured or estimated coding score; used by: StepFun Flash Max, StepFun Flash Mini, StepFun Flash Plus, StepFun Flash Pro"
 CRITICAL,no-benchmark,,,Step 5,"evidence D, no measured or estimated coding score; used by: OpenCode Go, OpenCode Go, StepFun Flash Max, StepFun Flash Mini, StepFun Flash Plus, StepFun Flash Pro"
@@ -83,28 +83,6 @@ CRITICAL,no-model-rate-limit,openai,ChatGPT Pro $100,GPT-5.5,in the lineup but t
 CRITICAL,no-model-rate-limit,openai,ChatGPT Pro $200,GPT-5.4,in the lineup but the plan publishes no limit for it
 CRITICAL,no-model-rate-limit,openai,ChatGPT Pro $200,GPT-5.4-mini,in the lineup but the plan publishes no limit for it
 CRITICAL,no-model-rate-limit,openai,ChatGPT Pro $200,GPT-5.5,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Claude Fable 5.2,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Claude Haiku 5.5,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Claude Opus 5.5,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Claude Sonnet 5.5,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,DeepSeek V4 Pro,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,DeepSeek V4.1 Flash,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,GLM-5.3,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,GLM-5.3-Flash,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,GPT-6 Astra,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,GPT-6 Luna,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,GPT-6.1 Sol,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,GPT-6.1 Terra,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Gemini 4 Argon,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Grok 4.7,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Kimi K2.7 Code,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Kimi K3,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Kimi K3.1 Pro,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,MiMo-V2.6-Pro,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,MiniMax M3,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Qwen3.8 Flash,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,Qwen3.8 Max,in the lineup but the plan publishes no limit for it
-CRITICAL,no-model-rate-limit,routing-run,routing.run Basic,gpt-oss-120b,in the lineup but the plan publishes no limit for it
 CRITICAL,no-price,,,Apertus 70B,"used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
 CRITICAL,no-price,,,Brick v1 Beta,"used by: Regolo Boost, Regolo Boost, Regolo Core, Regolo Core, Regolo Pro, Regolo Pro, Regolo Scale, Regolo Scale"
 CRITICAL,no-price,,,Copilot Fusion,"used by: GitHub Copilot Max, GitHub Copilot Pro, GitHub Copilot Pro+"
@@ -133,7 +111,6 @@ CRITICAL,no-rate-limit,openai,ChatGPT Go,,quota basis 'variable_usage' publishes
 CRITICAL,no-rate-limit,openai,ChatGPT Plus,,quota basis 'published_range_lower_bound' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,openai,ChatGPT Pro $100,,quota basis 'None' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,openai,ChatGPT Pro $200,,quota basis 'None' publishes no numeric allowance; not comparable on capacity
-CRITICAL,no-rate-limit,routing-run,routing.run Basic,,quota basis 'variable_usage' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,standard-compute,Standard Compute Economy,,quota basis 'variable_compute' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,standard-compute,Standard Compute Max,,quota basis 'variable_compute' publishes no numeric allowance; not comparable on capacity
 CRITICAL,no-rate-limit,standard-compute,Standard Compute Standard,,quota basis 'variable_compute' publishes no numeric allowance; not comparable on capacity

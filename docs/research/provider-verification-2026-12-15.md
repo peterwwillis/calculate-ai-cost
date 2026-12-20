@@ -82,7 +82,9 @@ fetched and the data corrected:
 - **routing.run** - there is no monthly plan: it is prepaid credits,
   pay-as-you-go from a $5 minimum top-up, credits never expiring, 29 models
   from 12 labs at 30-80% under list. The old "$10/month includes $10 credit"
-  row was wrong and is corrected to variable_usage at $0.
+  row was wrong. On 2026-12-19 the remaining $0 placeholder was removed too:
+  PAYG-only providers are not subscription plans
+  ([ADR 0001](../adrs/0001-subscription-plans-only.md)).
 - **OpenRouter** - free-tier limits confirmed: 50 requests/day below
   10 credits purchased, 1,000/day at 10+ (the higher tier kicks in at 9
   credits), 20 requests/minute on both. Data unchanged.

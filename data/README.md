@@ -22,6 +22,10 @@ data/  ->  scripts/calculate.py  ->  subscription_vs_api_comparison.csv
 
 ## Rules
 
+- **Subscription plans only.** `plans` holds recurring subscription products
+  with a monthly cost. A prepaid/PAYG-only API provider is not a plan; do not
+  add a $0 placeholder for it. See
+  [docs/adrs/0001-subscription-plans-only.md](../docs/adrs/0001-subscription-plans-only.md).
 - **Reference by id.** A row names a `model_id`; a plan names a `provider` id.
   Nothing is matched by display name, so renaming a model is safe.
 - **Store published numbers.** If a provider publishes credits and a
