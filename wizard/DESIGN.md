@@ -29,13 +29,16 @@ change breaks one of these, the test fails with the DESIGN.md section named.
   Agentic & tool use). Any number can be picked; clicking `Generic` clears the
   selection. **With none picked the wizard uses the generic score** (the mean
   of a model's standardised category scores, discounted when few categories
-  back it). A model's score in a selection is the mean of its category scores;
-  a category it has no score for is skipped, never counted as zero. Each
-  category score is computed in `scripts/catalog.py` from standardised
-  benchmark scores (so an easy and a hard benchmark count equally, and one
-  benchmark alone cannot lead a category). A model reaches a tier when it
-  reaches it in **any** selected category.
-  [tests: category_selector, category_changes_ranking]
+  back it). A model's score in a selection of one category is that category's
+  score; in a selection of several it is the mean of the model's standard
+  scores (coding included, on the same standard scale), discounted by the
+  share of the selected categories the model has. A category it has no score
+  for is skipped, never counted as zero. Each category score is computed in
+  `scripts/catalog.py` from standardised benchmark scores (so an easy and a
+  hard benchmark count equally, and one benchmark alone cannot lead a
+  category). A model reaches a tier when it reaches it in **any** selected
+  category. [tests: category_selector, category_changes_ranking,
+  several_categories_discount_missing_scores]
 - **Budget**: a plan whose `cost` exceeds the budget is hidden. Free plans
   (cost 0) always pass any budget. [test: budget_filter]
 - **Model families / picks**: selecting a family puts all its models in use;

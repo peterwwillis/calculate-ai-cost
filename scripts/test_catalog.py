@@ -185,6 +185,32 @@ class CatalogTests(unittest.TestCase):
         self.assertGreaterEqual(len(have), 3,
                                 f"generic leader {leader['name']} has only {have}")
 
+    def test_z_scores_match_the_category_scores(self):
+        """The picker averages z when several categories are selected, so z
+        must encode exactly the standardised category scores (and the coding
+        index on the coding-index scale)."""
+        cats = catalog.benchmark_categories()
+        scale = cats["scale"]
+        mean, sd = catalog.benchmark_statistics()["coding_index"]
+        for model in catalog.models():
+            scores = catalog.category_scores(model)
+            zs = catalog.category_z_scores(model)
+            for category_id, z in zs.items():
+                if category_id == "coding":
+                    expected = (scores["coding"] - mean) / sd
+                    self.assertAlmostEqual(z, expected, places=6,
+                                           msg=model["name"])
+                else:
+                    expected = scale["mean"] + scale["step"] * z
+                    expected = round(max(0.0, min(100.0, expected)), 1)
+                    self.assertAlmostEqual(scores[category_id], expected,
+                                           delta=0.06, msg=model["name"])
+            for category_id, value in scores.items():
+                if category_id == "overall":
+                    continue
+                self.assertEqual(value is None, category_id not in zs,
+                                 f"{model['name']} {category_id}")
+
 
 if __name__ == "__main__":
     unittest.main()

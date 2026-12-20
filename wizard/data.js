@@ -1079,6 +1079,11 @@ window.WIZARD_DATA = {
   },
   "legend": "generic score \u2265 62 / 53 / 46 (the mean of the model's category scores)"
  },
+ "scale": {
+  "mean": 50,
+  "step": 15,
+  "evidence": 1
+ },
  "families": [
   {
    "id": "glm",
@@ -1218,6 +1223,13 @@ window.WIZARD_DATA = {
     "agentic": 69.8,
     "overall": 68.4
    },
+   "z": {
+    "coding": 1.7771898467278324,
+    "reasoning": 1.3620367610526147,
+    "math": 1.06800894720952,
+    "knowledge": 1.1998919393070313,
+    "agentic": 1.3196530176659174
+   },
    "tiers": {
     "coding": "frontier",
     "reasoning": "frontier",
@@ -1243,6 +1255,13 @@ window.WIZARD_DATA = {
     "knowledge": 59.2,
     "agentic": 59.1,
     "overall": 63.6
+   },
+   "z": {
+    "coding": 1.6854519382342539,
+    "reasoning": 1.084401012838495,
+    "math": 0.98650431336399,
+    "knowledge": 0.6157113013694521,
+    "agentic": 0.6091252353206791
    },
    "tiers": {
     "coding": "frontier",
@@ -1270,6 +1289,13 @@ window.WIZARD_DATA = {
     "agentic": 53.4,
     "overall": 59.7
    },
+   "z": {
+    "coding": 1.4596355480962135,
+    "reasoning": 0.8149596808476519,
+    "math": 0.8530797146757821,
+    "knowledge": 0.1709153376715036,
+    "agentic": 0.22765340377596635
+   },
    "tiers": {
     "coding": "frontier",
     "reasoning": "frontier",
@@ -1295,6 +1321,13 @@ window.WIZARD_DATA = {
     "knowledge": 62.5,
     "agentic": 61.9,
     "overall": 64.3
+   },
+   "z": {
+    "coding": 1.431408499328958,
+    "reasoning": 1.1443319961014344,
+    "math": 1.0293863395986558,
+    "knowledge": 0.8353568901770907,
+    "agentic": 0.7905603246305557
    },
    "tiers": {
     "coding": "frontier",
@@ -1322,6 +1355,13 @@ window.WIZARD_DATA = {
     "agentic": 53.1,
     "overall": 61.5
    },
+   "z": {
+    "coding": 1.1420812494645944,
+    "reasoning": 1.01441934454552,
+    "math": 1.0465088911293028,
+    "knowledge": 0.7858878383564053,
+    "agentic": 0.20517358873250233
+   },
    "tiers": {
     "coding": "frontier",
     "reasoning": "frontier",
@@ -1347,6 +1387,13 @@ window.WIZARD_DATA = {
     "knowledge": 62.9,
     "agentic": 65.3,
     "overall": 62.9
+   },
+   "z": {
+    "coding": 1.071513627546457,
+    "reasoning": 0.9500792053593582,
+    "math": 0.7933796504731381,
+    "knowledge": 0.8608748003973312,
+    "agentic": 1.021146421037119
    },
    "tiers": {
     "coding": "frontier",
@@ -1374,6 +1421,12 @@ window.WIZARD_DATA = {
     "agentic": 49.6,
     "overall": 57.6
    },
+   "z": {
+    "coding": 0.8598107617920443,
+    "reasoning": 0.5518286641600344,
+    "math": 0.8762818514575217,
+    "agentic": -0.028899725695525992
+   },
    "tiers": {
     "coding": "frontier",
     "reasoning": "strong",
@@ -1399,6 +1452,13 @@ window.WIZARD_DATA = {
     "knowledge": 48.8,
     "agentic": 50.1,
     "overall": 50.6
+   },
+   "z": {
+    "coding": 0.45051855466684665,
+    "reasoning": 0.037861899743713914,
+    "math": -0.1988885588825331,
+    "knowledge": -0.08256693414310605,
+    "agentic": 0.005527267964504337
    },
    "tiers": {
     "coding": "frontier",
@@ -1426,6 +1486,12 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": 44.1
    },
+   "z": {
+    "coding": -0.5233146278034518,
+    "reasoning": -0.4071902139289871,
+    "math": -0.8580369262703016,
+    "knowledge": 0.01763646979400776
+   },
    "tiers": {
     "coding": "frontier",
     "reasoning": "budget",
@@ -1452,6 +1518,7 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": null
    },
+   "z": {},
    "tiers": {
     "coding": "frontier",
     "reasoning": "unranked",
@@ -1477,6 +1544,13 @@ window.WIZARD_DATA = {
     "knowledge": 37.4,
     "agentic": 41.0,
     "overall": 46.3
+   },
+   "z": {
+    "coding": 1.0291730543955748,
+    "reasoning": -0.5003492603853991,
+    "math": -0.4220028688554114,
+    "knowledge": -0.8379766580192688,
+    "agentic": -0.6017492502906133
    },
    "tiers": {
     "coding": "strong",
@@ -1504,6 +1578,13 @@ window.WIZARD_DATA = {
     "agentic": 54.5,
     "overall": 58.6
    },
+   "z": {
+    "coding": 0.8809810483674854,
+    "reasoning": 0.7658836255120618,
+    "math": 0.809728932673785,
+    "knowledge": 0.3798123248885177,
+    "agentic": 0.29893715736990395
+   },
    "tiers": {
     "coding": "strong",
     "reasoning": "strong",
@@ -1529,6 +1610,9 @@ window.WIZARD_DATA = {
     "knowledge": null,
     "agentic": null,
     "overall": 58.7
+   },
+   "z": {
+    "coding": 0.8245269508329754
    },
    "tiers": {
     "coding": "strong",
@@ -1556,6 +1640,13 @@ window.WIZARD_DATA = {
     "agentic": 45.2,
     "overall": 56.0
    },
+   "z": {
+    "coding": 0.577540274119494,
+    "reasoning": 0.6576747256936054,
+    "math": 0.8161781993368036,
+    "knowledge": 0.45680361304511363,
+    "agentic": -0.3202173743861483
+   },
    "tiers": {
     "coding": "strong",
     "reasoning": "strong",
@@ -1581,6 +1672,9 @@ window.WIZARD_DATA = {
     "knowledge": null,
     "agentic": null,
     "overall": 55.8
+   },
+   "z": {
+    "coding": 0.5422564631604253
    },
    "tiers": {
     "coding": "strong",
@@ -1608,6 +1702,13 @@ window.WIZARD_DATA = {
     "agentic": 48.0,
     "overall": 54.5
    },
+   "z": {
+    "coding": 0.5351997009686119,
+    "reasoning": 0.5804010024569869,
+    "math": 0.2580159168378226,
+    "knowledge": 0.41012528535190773,
+    "agentic": -0.1354617769019859
+   },
    "tiers": {
     "coding": "strong",
     "reasoning": "strong",
@@ -1633,6 +1734,13 @@ window.WIZARD_DATA = {
     "knowledge": 54.5,
     "agentic": 57.4,
     "overall": 53.5
+   },
+   "z": {
+    "coding": 0.42229150589959125,
+    "reasoning": -0.17384524882884478,
+    "math": 0.252190138562849,
+    "knowledge": 0.2991198802284603,
+    "agentic": 0.4914126843790721
    },
    "tiers": {
     "coding": "strong",
@@ -1660,6 +1768,12 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": 50.6
    },
+   "z": {
+    "coding": 0.38700769494052245,
+    "reasoning": -0.16636194882958383,
+    "math": -0.1379527184366946,
+    "knowledge": 0.09850032101011998
+   },
    "tiers": {
     "coding": "strong",
     "reasoning": "capable",
@@ -1685,6 +1799,13 @@ window.WIZARD_DATA = {
     "knowledge": 42.4,
     "agentic": 44.6,
     "overall": 49.7
+   },
+   "z": {
+    "coding": 0.3023265486387577,
+    "reasoning": 0.12174010182182284,
+    "math": 0.3516034323871154,
+    "knowledge": -0.5077158493921751,
+    "agentic": -0.36320670990375503
    },
    "tiers": {
     "coding": "strong",
@@ -1712,6 +1833,13 @@ window.WIZARD_DATA = {
     "agentic": 39.5,
     "overall": 44.2
    },
+   "z": {
+    "coding": 0.29526978644694385,
+    "reasoning": -0.7038792595810831,
+    "math": -0.7489313090890846,
+    "knowledge": -0.26851192911559657,
+    "agentic": -0.700806161452969
+   },
    "tiers": {
     "coding": "strong",
     "reasoning": "budget",
@@ -1737,6 +1865,13 @@ window.WIZARD_DATA = {
     "knowledge": 46.6,
     "agentic": 24.3,
     "overall": 42.8
+   },
+   "z": {
+    "coding": 0.28821302425512996,
+    "reasoning": -0.4406521896304549,
+    "math": -0.5496448816546067,
+    "knowledge": -0.2234417148302428,
+    "agentic": -1.7154738891130368
    },
    "tiers": {
     "coding": "strong",
@@ -1764,6 +1899,13 @@ window.WIZARD_DATA = {
     "agentic": 42.4,
     "overall": 49.6
    },
+   "z": {
+    "coding": -0.015227749992861294,
+    "reasoning": -0.06599298131927021,
+    "math": 0.23320776419588246,
+    "knowledge": 0.195173974999827,
+    "agentic": -0.5098427776315532
+   },
    "tiers": {
     "coding": "strong",
     "reasoning": "capable",
@@ -1789,6 +1931,13 @@ window.WIZARD_DATA = {
     "knowledge": 52.7,
     "agentic": 47.5,
     "overall": 45.5
+   },
+   "z": {
+    "coding": -0.4527470058853143,
+    "reasoning": -0.5983382261376676,
+    "math": -0.6144180229900583,
+    "knowledge": 0.1817496537827371,
+    "agentic": -0.16543241558876964
    },
    "tiers": {
     "coding": "strong",
@@ -1816,6 +1965,13 @@ window.WIZARD_DATA = {
     "agentic": 37.6,
     "overall": 45.7
    },
+   "z": {
+    "coding": -0.7561877801333056,
+    "reasoning": -0.25191962938092566,
+    "math": 0.3382772159873699,
+    "knowledge": -0.06336347059392752,
+    "agentic": -0.8248025942580665
+   },
    "tiers": {
     "coding": "strong",
     "reasoning": "capable",
@@ -1841,6 +1997,10 @@ window.WIZARD_DATA = {
     "knowledge": null,
     "agentic": null,
     "overall": 39.8
+   },
+   "z": {
+    "coding": -1.123139414107621,
+    "reasoning": -0.5453115518168884
    },
    "tiers": {
     "coding": "strong",
@@ -1868,6 +2028,9 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": 36.5
    },
+   "z": {
+    "coding": -1.27133142013571
+   },
    "tiers": {
     "coding": "strong",
     "reasoning": "unranked",
@@ -1893,6 +2056,13 @@ window.WIZARD_DATA = {
     "knowledge": 51.1,
     "agentic": 43.2,
     "overall": 50.7
+   },
+   "z": {
+    "coding": 0.18236159137792365,
+    "reasoning": 0.28780420263366707,
+    "math": 0.1525996392468839,
+    "knowledge": 0.07611594802946905,
+    "agentic": -0.45654433963949315
    },
    "tiers": {
     "coding": "capable",
@@ -1920,6 +2090,13 @@ window.WIZARD_DATA = {
     "agentic": 53.7,
     "overall": 50.3
    },
+   "z": {
+    "coding": 0.13296425603522766,
+    "reasoning": -0.016954897860394093,
+    "math": -0.07545036815051072,
+    "knowledge": -0.1841183279520774,
+    "agentic": 0.24846997617178807
+   },
    "tiers": {
     "coding": "capable",
     "reasoning": "capable",
@@ -1945,6 +2122,12 @@ window.WIZARD_DATA = {
     "knowledge": 55.8,
     "agentic": null,
     "overall": 53.6
+   },
+   "z": {
+    "coding": 0.09768044507615889,
+    "reasoning": 0.08503288125626499,
+    "math": 0.48883168056637605,
+    "knowledge": 0.38808975288719155
    },
    "tiers": {
     "coding": "capable",
@@ -1972,6 +2155,13 @@ window.WIZARD_DATA = {
     "agentic": 42.4,
     "overall": 45.6
    },
+   "z": {
+    "coding": 0.03416958534983469,
+    "reasoning": -0.4753194567196611,
+    "math": -0.4603737372633346,
+    "knowledge": -0.20911599110032775,
+    "agentic": -0.507351782695317
+   },
    "tiers": {
     "coding": "capable",
     "reasoning": "budget",
@@ -1997,6 +2187,13 @@ window.WIZARD_DATA = {
     "knowledge": 50.2,
     "agentic": 50.5,
     "overall": 51.0
+   },
+   "z": {
+    "coding": 0.012999298774393627,
+    "reasoning": 0.2726455561704283,
+    "math": 0.03517548021544428,
+    "knowledge": 0.014496905150593091,
+    "agentic": 0.030138179627125703
    },
    "tiers": {
     "coding": "capable",
@@ -2024,6 +2221,12 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": 44.8
    },
+   "z": {
+    "coding": -0.02228451218467515,
+    "reasoning": -0.7729826047355282,
+    "math": -0.6674031529281994,
+    "knowledge": -0.08095279333142849
+   },
    "tiers": {
     "coding": "capable",
     "reasoning": "budget",
@@ -2049,6 +2252,12 @@ window.WIZARD_DATA = {
     "knowledge": 51.1,
     "agentic": null,
     "overall": 46.1
+   },
+   "z": {
+    "coding": -0.02228451218467515,
+    "reasoning": -0.45616870157090755,
+    "math": -0.754056078982788,
+    "knowledge": 0.07246228026632023
    },
    "tiers": {
     "coding": "capable",
@@ -2076,6 +2285,13 @@ window.WIZARD_DATA = {
     "agentic": 48.2,
     "overall": 48.7
    },
+   "z": {
+    "coding": -0.1845900425963913,
+    "reasoning": 0.09524667793598895,
+    "math": -0.5746351434746888,
+    "knowledge": 0.30648084844732665,
+    "agentic": -0.11765756515634294
+   },
    "tiers": {
     "coding": "capable",
     "reasoning": "capable",
@@ -2101,6 +2317,13 @@ window.WIZARD_DATA = {
     "knowledge": 46.0,
     "agentic": 37.3,
     "overall": 42.8
+   },
+   "z": {
+    "coding": -0.19870356698001904,
+    "reasoning": -0.749859988232074,
+    "math": -0.5812011474631987,
+    "knowledge": -0.2667677265359216,
+    "agentic": -0.8492711498018646
    },
    "tiers": {
     "coding": "capable",
@@ -2128,6 +2351,12 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": 44.9
    },
+   "z": {
+    "coding": -0.21281709136364674,
+    "reasoning": -1.1577481067752364,
+    "math": -0.22437652465505645,
+    "knowledge": 0.06771065533082343
+   },
    "tiers": {
     "coding": "capable",
     "reasoning": "budget",
@@ -2153,6 +2382,11 @@ window.WIZARD_DATA = {
     "knowledge": 40.7,
     "agentic": null,
     "overall": 40.9
+   },
+   "z": {
+    "coding": -0.2692711888981566,
+    "reasoning": -1.2206615774497669,
+    "knowledge": -0.6208046570992002
    },
    "tiers": {
     "coding": "capable",
@@ -2180,6 +2414,11 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": 38.1
    },
+   "z": {
+    "coding": -0.29044147547359767,
+    "reasoning": -1.4366923986040154,
+    "math": -1.019900764669306
+   },
    "tiers": {
     "coding": "capable",
     "reasoning": "budget",
@@ -2205,6 +2444,9 @@ window.WIZARD_DATA = {
     "knowledge": null,
     "agentic": null,
     "overall": 43.9
+   },
+   "z": {
+    "coding": -0.5797687253379618
    },
    "tiers": {
     "coding": "capable",
@@ -2232,6 +2474,11 @@ window.WIZARD_DATA = {
     "agentic": 48.6,
     "overall": 48.9
    },
+   "z": {
+    "coding": -0.5797687253379618,
+    "math": 0.41858259928897723,
+    "agentic": -0.09344939093475957
+   },
    "tiers": {
     "coding": "capable",
     "reasoning": "unranked",
@@ -2257,6 +2504,13 @@ window.WIZARD_DATA = {
     "knowledge": 49.0,
     "agentic": 38.5,
     "overall": 46.1
+   },
+   "z": {
+    "coding": -0.636222822872472,
+    "reasoning": 0.15910591716426395,
+    "math": -0.13067471284860652,
+    "knowledge": -0.06971926205304606,
+    "agentic": -0.7637913080252278
    },
    "tiers": {
     "coding": "capable",
@@ -2284,6 +2538,13 @@ window.WIZARD_DATA = {
     "agentic": 37.3,
     "overall": 38.0
    },
+   "z": {
+    "coding": -2.1181428831533604,
+    "reasoning": -0.9258791298407246,
+    "math": -0.6981040222853936,
+    "knowledge": 0.21501102833121197,
+    "agentic": -0.8447722107609889
+   },
    "tiers": {
     "coding": "capable",
     "reasoning": "budget",
@@ -2309,6 +2570,10 @@ window.WIZARD_DATA = {
     "knowledge": null,
     "agentic": null,
     "overall": 44.7
+   },
+   "z": {
+    "coding": -0.6785633960233541,
+    "math": -0.19168307026908227
    },
    "tiers": {
     "coding": "budget",
@@ -2336,6 +2601,13 @@ window.WIZARD_DATA = {
     "agentic": 40.2,
     "overall": 46.1
    },
+   "z": {
+    "coding": -0.7350174935578645,
+    "reasoning": -0.25571430674765994,
+    "math": 0.29667607529113926,
+    "knowledge": -0.08448254327883584,
+    "agentic": -0.6522665971971288
+   },
    "tiers": {
     "coding": "budget",
     "reasoning": "capable",
@@ -2361,6 +2633,9 @@ window.WIZARD_DATA = {
     "knowledge": null,
     "agentic": null,
     "overall": 41.3
+   },
+   "z": {
+    "coding": -0.8196986398596293
    },
    "tiers": {
     "coding": "budget",
@@ -2388,6 +2663,10 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": 46.1
    },
+   "z": {
+    "coding": -0.8973230239695807,
+    "math": 0.2660161818994623
+   },
    "tiers": {
     "coding": "budget",
     "reasoning": "unranked",
@@ -2413,6 +2692,9 @@ window.WIZARD_DATA = {
     "knowledge": null,
     "agentic": null,
     "overall": 39.3
+   },
+   "z": {
+    "coding": -1.010231219038601
    },
    "tiers": {
     "coding": "budget",
@@ -2440,6 +2722,12 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": 36.5
    },
+   "z": {
+    "coding": -1.9205535417825752,
+    "reasoning": -0.8802432195639708,
+    "math": -0.771921238254781,
+    "knowledge": -0.45497717116007663
+   },
    "tiers": {
     "coding": "budget",
     "reasoning": "budget",
@@ -2465,6 +2753,12 @@ window.WIZARD_DATA = {
     "knowledge": 42.5,
     "agentic": null,
     "overall": 36.9
+   },
+   "z": {
+    "coding": -2.6403432853475786,
+    "reasoning": -0.32369195686076296,
+    "math": -0.42764035755863006,
+    "knowledge": -0.5024843369287434
    },
    "tiers": {
     "coding": "budget",
@@ -2492,6 +2786,10 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": 26.4
    },
+   "z": {
+    "math": -1.8929602275948394,
+    "knowledge": -1.9612331921261352
+   },
    "tiers": {
     "coding": "budget",
     "reasoning": "unranked",
@@ -2517,6 +2815,12 @@ window.WIZARD_DATA = {
     "knowledge": 42.5,
     "agentic": 14.9,
     "overall": 35.7
+   },
+   "z": {
+    "reasoning": -1.46554241367008,
+    "math": 0.04563065636610858,
+    "knowledge": -0.5024843369287434,
+    "agentic": -2.3429189113725726
    },
    "tiers": {
     "coding": "budget",
@@ -2544,6 +2848,7 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": null
    },
+   "z": {},
    "tiers": {
     "coding": "unranked",
     "reasoning": "unranked",
@@ -2570,6 +2875,7 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": null
    },
+   "z": {},
    "tiers": {
     "coding": "unranked",
     "reasoning": "unranked",
@@ -2595,6 +2901,11 @@ window.WIZARD_DATA = {
     "knowledge": 21.2,
     "agentic": null,
     "overall": 30.3
+   },
+   "z": {
+    "reasoning": -1.5165050919234244,
+    "math": -1.1102427814885412,
+    "knowledge": -1.9184685677066677
    },
    "tiers": {
     "coding": "unranked",
@@ -2622,6 +2933,11 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": 22.5
    },
+   "z": {
+    "reasoning": -1.8064956921903643,
+    "math": -2.542190977465955,
+    "knowledge": -2.0039978165456027
+   },
    "tiers": {
     "coding": "unranked",
     "reasoning": "budget",
@@ -2647,6 +2963,11 @@ window.WIZARD_DATA = {
     "knowledge": 7.7,
     "agentic": null,
     "overall": 16.2
+   },
+   "z": {
+    "reasoning": -2.390952965060755,
+    "math": -2.599832959931147,
+    "knowledge": -2.821277305450982
    },
    "tiers": {
     "coding": "unranked",
@@ -2674,6 +2995,7 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": null
    },
+   "z": {},
    "tiers": {
     "coding": "unranked",
     "reasoning": "unranked",
@@ -2699,6 +3021,9 @@ window.WIZARD_DATA = {
     "knowledge": null,
     "agentic": null,
     "overall": 36.8
+   },
+   "z": {
+    "reasoning": -1.2491143786431569
    },
    "tiers": {
     "coding": "unranked",
@@ -2726,6 +3051,12 @@ window.WIZARD_DATA = {
     "agentic": 40.2,
     "overall": 49.1
    },
+   "z": {
+    "reasoning": 0.15012558895918954,
+    "math": -0.16988786778486586,
+    "knowledge": 0.398952223345622,
+    "agentic": -0.6562959872832759
+   },
    "tiers": {
     "coding": "unranked",
     "reasoning": "capable",
@@ -2751,6 +3082,11 @@ window.WIZARD_DATA = {
     "knowledge": null,
     "agentic": 41.0,
     "overall": 49.2
+   },
+   "z": {
+    "reasoning": 0.28755694760578776,
+    "math": 0.12708291179499842,
+    "agentic": -0.5991517866242961
    },
    "tiers": {
     "coding": "unranked",
@@ -2778,6 +3114,9 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": 44.2
    },
+   "z": {
+    "reasoning": -0.5480666456859901
+   },
    "tiers": {
     "coding": "unranked",
     "reasoning": "budget",
@@ -2803,6 +3142,11 @@ window.WIZARD_DATA = {
     "knowledge": 44.7,
     "agentic": null,
     "overall": 37.7
+   },
+   "z": {
+    "reasoning": -1.1360170456854568,
+    "math": -1.3529458655525097,
+    "knowledge": -0.3504323389928588
    },
    "tiers": {
     "coding": "unranked",
@@ -2830,6 +3174,11 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": 43.8
    },
+   "z": {
+    "reasoning": -0.7968750307101382,
+    "math": -0.02111269175148282,
+    "knowledge": -0.6031655478741967
+   },
    "tiers": {
     "coding": "unranked",
     "reasoning": "budget",
@@ -2856,6 +3205,7 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": null
    },
+   "z": {},
    "tiers": {
     "coding": "unranked",
     "reasoning": "unranked",
@@ -2882,6 +3232,7 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": null
    },
+   "z": {},
    "tiers": {
     "coding": "unranked",
     "reasoning": "unranked",
@@ -2908,6 +3259,7 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": null
    },
+   "z": {},
    "tiers": {
     "coding": "unranked",
     "reasoning": "unranked",
@@ -2934,6 +3286,7 @@ window.WIZARD_DATA = {
     "agentic": null,
     "overall": null
    },
+   "z": {},
    "tiers": {
     "coding": "unranked",
     "reasoning": "unranked",
@@ -2975,6 +3328,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.8
      },
+     "z": {
+      "coding": -0.02228451218467515,
+      "reasoning": -0.7729826047355282,
+      "math": -0.6674031529281994,
+      "knowledge": -0.08095279333142849
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "budget",
@@ -3005,6 +3364,12 @@ window.WIZARD_DATA = {
       "knowledge": 51.1,
       "agentic": null,
       "overall": 46.1
+     },
+     "z": {
+      "coding": -0.02228451218467515,
+      "reasoning": -0.45616870157090755,
+      "math": -0.754056078982788,
+      "knowledge": 0.07246228026632023
      },
      "tiers": {
       "coding": "capable",
@@ -3037,6 +3402,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.9
      },
+     "z": {
+      "coding": -0.21281709136364674,
+      "reasoning": -1.1577481067752364,
+      "math": -0.22437652465505645,
+      "knowledge": 0.06771065533082343
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "budget",
@@ -3067,6 +3438,11 @@ window.WIZARD_DATA = {
       "knowledge": 40.7,
       "agentic": null,
       "overall": 40.9
+     },
+     "z": {
+      "coding": -0.2692711888981566,
+      "reasoning": -1.2206615774497669,
+      "knowledge": -0.6208046570992002
      },
      "tiers": {
       "coding": "capable",
@@ -3099,6 +3475,11 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 38.1
      },
+     "z": {
+      "coding": -0.29044147547359767,
+      "reasoning": -1.4366923986040154,
+      "math": -1.019900764669306
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "budget",
@@ -3129,6 +3510,11 @@ window.WIZARD_DATA = {
       "knowledge": 41.0,
       "agentic": null,
       "overall": 43.8
+     },
+     "z": {
+      "reasoning": -0.7968750307101382,
+      "math": -0.02111269175148282,
+      "knowledge": -0.6031655478741967
      },
      "tiers": {
       "coding": "unranked",
@@ -3197,6 +3583,11 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 22.5
      },
+     "z": {
+      "reasoning": -1.8064956921903643,
+      "math": -2.542190977465955,
+      "knowledge": -2.0039978165456027
+     },
      "tiers": {
       "coding": "unranked",
       "reasoning": "budget",
@@ -3227,6 +3618,11 @@ window.WIZARD_DATA = {
       "knowledge": 7.7,
       "agentic": null,
       "overall": 16.2
+     },
+     "z": {
+      "reasoning": -2.390952965060755,
+      "math": -2.599832959931147,
+      "knowledge": -2.821277305450982
      },
      "tiers": {
       "coding": "unranked",
@@ -3292,6 +3688,11 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 22.5
      },
+     "z": {
+      "reasoning": -1.8064956921903643,
+      "math": -2.542190977465955,
+      "knowledge": -2.0039978165456027
+     },
      "tiers": {
       "coding": "unranked",
       "reasoning": "budget",
@@ -3322,6 +3723,11 @@ window.WIZARD_DATA = {
       "knowledge": 7.7,
       "agentic": null,
       "overall": 16.2
+     },
+     "z": {
+      "reasoning": -2.390952965060755,
+      "math": -2.599832959931147,
+      "knowledge": -2.821277305450982
      },
      "tiers": {
       "coding": "unranked",
@@ -3387,6 +3793,11 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 22.5
      },
+     "z": {
+      "reasoning": -1.8064956921903643,
+      "math": -2.542190977465955,
+      "knowledge": -2.0039978165456027
+     },
      "tiers": {
       "coding": "unranked",
       "reasoning": "budget",
@@ -3417,6 +3828,11 @@ window.WIZARD_DATA = {
       "knowledge": 7.7,
       "agentic": null,
       "overall": 16.2
+     },
+     "z": {
+      "reasoning": -2.390952965060755,
+      "math": -2.599832959931147,
+      "knowledge": -2.821277305450982
      },
      "tiers": {
       "coding": "unranked",
@@ -3482,6 +3898,11 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 22.5
      },
+     "z": {
+      "reasoning": -1.8064956921903643,
+      "math": -2.542190977465955,
+      "knowledge": -2.0039978165456027
+     },
      "tiers": {
       "coding": "unranked",
       "reasoning": "budget",
@@ -3512,6 +3933,11 @@ window.WIZARD_DATA = {
       "knowledge": 7.7,
       "agentic": null,
       "overall": 16.2
+     },
+     "z": {
+      "reasoning": -2.390952965060755,
+      "math": -2.599832959931147,
+      "knowledge": -2.821277305450982
      },
      "tiers": {
       "coding": "unranked",
@@ -3577,6 +4003,11 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 22.5
      },
+     "z": {
+      "reasoning": -1.8064956921903643,
+      "math": -2.542190977465955,
+      "knowledge": -2.0039978165456027
+     },
      "tiers": {
       "coding": "unranked",
       "reasoning": "budget",
@@ -3607,6 +4038,11 @@ window.WIZARD_DATA = {
       "knowledge": 7.7,
       "agentic": null,
       "overall": 16.2
+     },
+     "z": {
+      "reasoning": -2.390952965060755,
+      "math": -2.599832959931147,
+      "knowledge": -2.821277305450982
      },
      "tiers": {
       "coding": "unranked",
@@ -3732,6 +4168,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.1
      },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "budget",
@@ -3762,6 +4204,13 @@ window.WIZARD_DATA = {
       "knowledge": 46.0,
       "agentic": 39.5,
       "overall": 44.2
+     },
+     "z": {
+      "coding": 0.29526978644694385,
+      "reasoning": -0.7038792595810831,
+      "math": -0.7489313090890846,
+      "knowledge": -0.26851192911559657,
+      "agentic": -0.700806161452969
      },
      "tiers": {
       "coding": "strong",
@@ -3794,6 +4243,10 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 39.8
      },
+     "z": {
+      "coding": -1.123139414107621,
+      "reasoning": -0.5453115518168884
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "budget",
@@ -3824,6 +4277,13 @@ window.WIZARD_DATA = {
       "knowledge": 46.9,
       "agentic": 42.4,
       "overall": 45.6
+     },
+     "z": {
+      "coding": 0.03416958534983469,
+      "reasoning": -0.4753194567196611,
+      "math": -0.4603737372633346,
+      "knowledge": -0.20911599110032775,
+      "agentic": -0.507351782695317
      },
      "tiers": {
       "coding": "capable",
@@ -3856,6 +4316,11 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 40.9
      },
+     "z": {
+      "coding": -0.2692711888981566,
+      "reasoning": -1.2206615774497669,
+      "knowledge": -0.6208046570992002
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "budget",
@@ -3887,6 +4352,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -3954,6 +4420,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.1
      },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "budget",
@@ -3984,6 +4456,13 @@ window.WIZARD_DATA = {
       "knowledge": 46.0,
       "agentic": 39.5,
       "overall": 44.2
+     },
+     "z": {
+      "coding": 0.29526978644694385,
+      "reasoning": -0.7038792595810831,
+      "math": -0.7489313090890846,
+      "knowledge": -0.26851192911559657,
+      "agentic": -0.700806161452969
      },
      "tiers": {
       "coding": "strong",
@@ -4016,6 +4495,10 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 39.8
      },
+     "z": {
+      "coding": -1.123139414107621,
+      "reasoning": -0.5453115518168884
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "budget",
@@ -4046,6 +4529,13 @@ window.WIZARD_DATA = {
       "knowledge": 46.9,
       "agentic": 42.4,
       "overall": 45.6
+     },
+     "z": {
+      "coding": 0.03416958534983469,
+      "reasoning": -0.4753194567196611,
+      "math": -0.4603737372633346,
+      "knowledge": -0.20911599110032775,
+      "agentic": -0.507351782695317
      },
      "tiers": {
       "coding": "capable",
@@ -4078,6 +4568,11 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 40.9
      },
+     "z": {
+      "coding": -0.2692711888981566,
+      "reasoning": -1.2206615774497669,
+      "knowledge": -0.6208046570992002
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "budget",
@@ -4109,6 +4604,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -4176,6 +4672,12 @@ window.WIZARD_DATA = {
       "agentic": 49.6,
       "overall": 57.6
      },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "strong",
@@ -4206,6 +4708,13 @@ window.WIZARD_DATA = {
       "knowledge": 48.8,
       "agentic": 50.1,
       "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
      },
      "tiers": {
       "coding": "frontier",
@@ -4238,6 +4747,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.1
      },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "budget",
@@ -4268,6 +4783,13 @@ window.WIZARD_DATA = {
       "knowledge": 37.4,
       "agentic": 41.0,
       "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
      },
      "tiers": {
       "coding": "strong",
@@ -4300,6 +4822,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.38700769494052245,
+      "reasoning": -0.16636194882958383,
+      "math": -0.1379527184366946,
+      "knowledge": 0.09850032101011998
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "capable",
@@ -4330,6 +4858,13 @@ window.WIZARD_DATA = {
       "knowledge": 52.9,
       "agentic": 42.4,
       "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
      },
      "tiers": {
       "coding": "strong",
@@ -4362,6 +4897,13 @@ window.WIZARD_DATA = {
       "agentic": 47.5,
       "overall": 45.5
      },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "budget",
@@ -4392,6 +4934,13 @@ window.WIZARD_DATA = {
       "knowledge": 47.2,
       "agentic": 53.7,
       "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
      },
      "tiers": {
       "coding": "capable",
@@ -4424,6 +4973,13 @@ window.WIZARD_DATA = {
       "agentic": 50.5,
       "overall": 51.0
      },
+     "z": {
+      "coding": 0.012999298774393627,
+      "reasoning": 0.2726455561704283,
+      "math": 0.03517548021544428,
+      "knowledge": 0.014496905150593091,
+      "agentic": 0.030138179627125703
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "strong",
@@ -4455,6 +5011,13 @@ window.WIZARD_DATA = {
       "agentic": 37.3,
       "overall": 38.0
      },
+     "z": {
+      "coding": -2.1181428831533604,
+      "reasoning": -0.9258791298407246,
+      "math": -0.6981040222853936,
+      "knowledge": 0.21501102833121197,
+      "agentic": -0.8447722107609889
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "budget",
@@ -4485,6 +5048,12 @@ window.WIZARD_DATA = {
       "knowledge": 42.5,
       "agentic": 14.9,
       "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
      },
      "tiers": {
       "coding": "budget",
@@ -4555,6 +5124,12 @@ window.WIZARD_DATA = {
       "agentic": 49.6,
       "overall": 57.6
      },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "strong",
@@ -4585,6 +5160,13 @@ window.WIZARD_DATA = {
       "knowledge": 48.8,
       "agentic": 50.1,
       "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
      },
      "tiers": {
       "coding": "frontier",
@@ -4617,6 +5199,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.1
      },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "budget",
@@ -4647,6 +5235,13 @@ window.WIZARD_DATA = {
       "knowledge": 37.4,
       "agentic": 41.0,
       "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
      },
      "tiers": {
       "coding": "strong",
@@ -4679,6 +5274,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.38700769494052245,
+      "reasoning": -0.16636194882958383,
+      "math": -0.1379527184366946,
+      "knowledge": 0.09850032101011998
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "capable",
@@ -4709,6 +5310,13 @@ window.WIZARD_DATA = {
       "knowledge": 52.9,
       "agentic": 42.4,
       "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
      },
      "tiers": {
       "coding": "strong",
@@ -4741,6 +5349,13 @@ window.WIZARD_DATA = {
       "agentic": 47.5,
       "overall": 45.5
      },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "budget",
@@ -4771,6 +5386,13 @@ window.WIZARD_DATA = {
       "knowledge": 47.2,
       "agentic": 53.7,
       "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
      },
      "tiers": {
       "coding": "capable",
@@ -4803,6 +5425,13 @@ window.WIZARD_DATA = {
       "agentic": 50.5,
       "overall": 51.0
      },
+     "z": {
+      "coding": 0.012999298774393627,
+      "reasoning": 0.2726455561704283,
+      "math": 0.03517548021544428,
+      "knowledge": 0.014496905150593091,
+      "agentic": 0.030138179627125703
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "strong",
@@ -4834,6 +5463,13 @@ window.WIZARD_DATA = {
       "agentic": 37.3,
       "overall": 38.0
      },
+     "z": {
+      "coding": -2.1181428831533604,
+      "reasoning": -0.9258791298407246,
+      "math": -0.6981040222853936,
+      "knowledge": 0.21501102833121197,
+      "agentic": -0.8447722107609889
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "budget",
@@ -4864,6 +5500,12 @@ window.WIZARD_DATA = {
       "knowledge": 42.5,
       "agentic": 14.9,
       "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
      },
      "tiers": {
       "coding": "budget",
@@ -4934,6 +5576,12 @@ window.WIZARD_DATA = {
       "agentic": 49.6,
       "overall": 57.6
      },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "strong",
@@ -4964,6 +5612,13 @@ window.WIZARD_DATA = {
       "knowledge": 48.8,
       "agentic": 50.1,
       "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
      },
      "tiers": {
       "coding": "frontier",
@@ -4996,6 +5651,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.1
      },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "budget",
@@ -5026,6 +5687,13 @@ window.WIZARD_DATA = {
       "knowledge": 37.4,
       "agentic": 41.0,
       "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
      },
      "tiers": {
       "coding": "strong",
@@ -5058,6 +5726,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.38700769494052245,
+      "reasoning": -0.16636194882958383,
+      "math": -0.1379527184366946,
+      "knowledge": 0.09850032101011998
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "capable",
@@ -5088,6 +5762,13 @@ window.WIZARD_DATA = {
       "knowledge": 52.9,
       "agentic": 42.4,
       "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
      },
      "tiers": {
       "coding": "strong",
@@ -5120,6 +5801,13 @@ window.WIZARD_DATA = {
       "agentic": 47.5,
       "overall": 45.5
      },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "budget",
@@ -5150,6 +5838,13 @@ window.WIZARD_DATA = {
       "knowledge": 47.2,
       "agentic": 53.7,
       "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
      },
      "tiers": {
       "coding": "capable",
@@ -5182,6 +5877,13 @@ window.WIZARD_DATA = {
       "agentic": 50.5,
       "overall": 51.0
      },
+     "z": {
+      "coding": 0.012999298774393627,
+      "reasoning": 0.2726455561704283,
+      "math": 0.03517548021544428,
+      "knowledge": 0.014496905150593091,
+      "agentic": 0.030138179627125703
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "strong",
@@ -5213,6 +5915,13 @@ window.WIZARD_DATA = {
       "agentic": 37.3,
       "overall": 38.0
      },
+     "z": {
+      "coding": -2.1181428831533604,
+      "reasoning": -0.9258791298407246,
+      "math": -0.6981040222853936,
+      "knowledge": 0.21501102833121197,
+      "agentic": -0.8447722107609889
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "budget",
@@ -5243,6 +5952,12 @@ window.WIZARD_DATA = {
       "knowledge": 42.5,
       "agentic": 14.9,
       "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
      },
      "tiers": {
       "coding": "budget",
@@ -5313,6 +6028,12 @@ window.WIZARD_DATA = {
       "agentic": 49.6,
       "overall": 57.6
      },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "strong",
@@ -5343,6 +6064,13 @@ window.WIZARD_DATA = {
       "knowledge": 48.8,
       "agentic": 50.1,
       "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
      },
      "tiers": {
       "coding": "frontier",
@@ -5375,6 +6103,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.1
      },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "budget",
@@ -5405,6 +6139,13 @@ window.WIZARD_DATA = {
       "knowledge": 37.4,
       "agentic": 41.0,
       "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
      },
      "tiers": {
       "coding": "strong",
@@ -5437,6 +6178,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.38700769494052245,
+      "reasoning": -0.16636194882958383,
+      "math": -0.1379527184366946,
+      "knowledge": 0.09850032101011998
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "capable",
@@ -5467,6 +6214,13 @@ window.WIZARD_DATA = {
       "knowledge": 52.9,
       "agentic": 42.4,
       "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
      },
      "tiers": {
       "coding": "strong",
@@ -5499,6 +6253,13 @@ window.WIZARD_DATA = {
       "agentic": 47.5,
       "overall": 45.5
      },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "budget",
@@ -5529,6 +6290,13 @@ window.WIZARD_DATA = {
       "knowledge": 47.2,
       "agentic": 53.7,
       "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
      },
      "tiers": {
       "coding": "capable",
@@ -5561,6 +6329,13 @@ window.WIZARD_DATA = {
       "agentic": 50.5,
       "overall": 51.0
      },
+     "z": {
+      "coding": 0.012999298774393627,
+      "reasoning": 0.2726455561704283,
+      "math": 0.03517548021544428,
+      "knowledge": 0.014496905150593091,
+      "agentic": 0.030138179627125703
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "strong",
@@ -5592,6 +6367,13 @@ window.WIZARD_DATA = {
       "agentic": 37.3,
       "overall": 38.0
      },
+     "z": {
+      "coding": -2.1181428831533604,
+      "reasoning": -0.9258791298407246,
+      "math": -0.6981040222853936,
+      "knowledge": 0.21501102833121197,
+      "agentic": -0.8447722107609889
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "budget",
@@ -5622,6 +6404,12 @@ window.WIZARD_DATA = {
       "knowledge": 42.5,
       "agentic": 14.9,
       "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
      },
      "tiers": {
       "coding": "budget",
@@ -5692,6 +6480,12 @@ window.WIZARD_DATA = {
       "agentic": 49.6,
       "overall": 57.6
      },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "strong",
@@ -5722,6 +6516,13 @@ window.WIZARD_DATA = {
       "knowledge": 48.8,
       "agentic": 50.1,
       "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
      },
      "tiers": {
       "coding": "frontier",
@@ -5754,6 +6555,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.1
      },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "budget",
@@ -5784,6 +6591,13 @@ window.WIZARD_DATA = {
       "knowledge": 37.4,
       "agentic": 41.0,
       "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
      },
      "tiers": {
       "coding": "strong",
@@ -5816,6 +6630,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.38700769494052245,
+      "reasoning": -0.16636194882958383,
+      "math": -0.1379527184366946,
+      "knowledge": 0.09850032101011998
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "capable",
@@ -5846,6 +6666,13 @@ window.WIZARD_DATA = {
       "knowledge": 52.9,
       "agentic": 42.4,
       "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
      },
      "tiers": {
       "coding": "strong",
@@ -5878,6 +6705,13 @@ window.WIZARD_DATA = {
       "agentic": 47.5,
       "overall": 45.5
      },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "budget",
@@ -5908,6 +6742,13 @@ window.WIZARD_DATA = {
       "knowledge": 47.2,
       "agentic": 53.7,
       "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
      },
      "tiers": {
       "coding": "capable",
@@ -5940,6 +6781,13 @@ window.WIZARD_DATA = {
       "agentic": 50.5,
       "overall": 51.0
      },
+     "z": {
+      "coding": 0.012999298774393627,
+      "reasoning": 0.2726455561704283,
+      "math": 0.03517548021544428,
+      "knowledge": 0.014496905150593091,
+      "agentic": 0.030138179627125703
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "strong",
@@ -5971,6 +6819,13 @@ window.WIZARD_DATA = {
       "agentic": 37.3,
       "overall": 38.0
      },
+     "z": {
+      "coding": -2.1181428831533604,
+      "reasoning": -0.9258791298407246,
+      "math": -0.6981040222853936,
+      "knowledge": 0.21501102833121197,
+      "agentic": -0.8447722107609889
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "budget",
@@ -6001,6 +6856,12 @@ window.WIZARD_DATA = {
       "knowledge": 42.5,
       "agentic": 14.9,
       "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
      },
      "tiers": {
       "coding": "budget",
@@ -6071,6 +6932,13 @@ window.WIZARD_DATA = {
       "agentic": 40.2,
       "overall": 46.1
      },
+     "z": {
+      "coding": -0.7350174935578645,
+      "reasoning": -0.25571430674765994,
+      "math": 0.29667607529113926,
+      "knowledge": -0.08448254327883584,
+      "agentic": -0.6522665971971288
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "capable",
@@ -6135,6 +7003,13 @@ window.WIZARD_DATA = {
       "agentic": 61.9,
       "overall": 64.3
      },
+     "z": {
+      "coding": 1.431408499328958,
+      "reasoning": 1.1443319961014344,
+      "math": 1.0293863395986558,
+      "knowledge": 0.8353568901770907,
+      "agentic": 0.7905603246305557
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "frontier",
@@ -6165,6 +7040,13 @@ window.WIZARD_DATA = {
       "knowledge": 61.8,
       "agentic": 53.1,
       "overall": 61.5
+     },
+     "z": {
+      "coding": 1.1420812494645944,
+      "reasoning": 1.01441934454552,
+      "math": 1.0465088911293028,
+      "knowledge": 0.7858878383564053,
+      "agentic": 0.20517358873250233
      },
      "tiers": {
       "coding": "frontier",
@@ -6197,6 +7079,13 @@ window.WIZARD_DATA = {
       "agentic": 54.5,
       "overall": 58.6
      },
+     "z": {
+      "coding": 0.8809810483674854,
+      "reasoning": 0.7658836255120618,
+      "math": 0.809728932673785,
+      "knowledge": 0.3798123248885177,
+      "agentic": 0.29893715736990395
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "strong",
@@ -6227,6 +7116,13 @@ window.WIZARD_DATA = {
       "knowledge": 56.9,
       "agentic": 45.2,
       "overall": 56.0
+     },
+     "z": {
+      "coding": 0.577540274119494,
+      "reasoning": 0.6576747256936054,
+      "math": 0.8161781993368036,
+      "knowledge": 0.45680361304511363,
+      "agentic": -0.3202173743861483
      },
      "tiers": {
       "coding": "strong",
@@ -6259,6 +7155,13 @@ window.WIZARD_DATA = {
       "agentic": 48.0,
       "overall": 54.5
      },
+     "z": {
+      "coding": 0.5351997009686119,
+      "reasoning": 0.5804010024569869,
+      "math": 0.2580159168378226,
+      "knowledge": 0.41012528535190773,
+      "agentic": -0.1354617769019859
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "strong",
@@ -6289,6 +7192,13 @@ window.WIZARD_DATA = {
       "knowledge": 51.1,
       "agentic": 43.2,
       "overall": 50.7
+     },
+     "z": {
+      "coding": 0.18236159137792365,
+      "reasoning": 0.28780420263366707,
+      "math": 0.1525996392468839,
+      "knowledge": 0.07611594802946905,
+      "agentic": -0.45654433963949315
      },
      "tiers": {
       "coding": "capable",
@@ -6321,6 +7231,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 43.9
      },
+     "z": {
+      "coding": -0.5797687253379618
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "unranked",
@@ -6351,6 +7264,12 @@ window.WIZARD_DATA = {
       "knowledge": 43.2,
       "agentic": null,
       "overall": 36.5
+     },
+     "z": {
+      "coding": -1.9205535417825752,
+      "reasoning": -0.8802432195639708,
+      "math": -0.771921238254781,
+      "knowledge": -0.45497717116007663
      },
      "tiers": {
       "coding": "budget",
@@ -6416,6 +7335,13 @@ window.WIZARD_DATA = {
       "agentic": 61.9,
       "overall": 64.3
      },
+     "z": {
+      "coding": 1.431408499328958,
+      "reasoning": 1.1443319961014344,
+      "math": 1.0293863395986558,
+      "knowledge": 0.8353568901770907,
+      "agentic": 0.7905603246305557
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "frontier",
@@ -6446,6 +7372,13 @@ window.WIZARD_DATA = {
       "knowledge": 61.8,
       "agentic": 53.1,
       "overall": 61.5
+     },
+     "z": {
+      "coding": 1.1420812494645944,
+      "reasoning": 1.01441934454552,
+      "math": 1.0465088911293028,
+      "knowledge": 0.7858878383564053,
+      "agentic": 0.20517358873250233
      },
      "tiers": {
       "coding": "frontier",
@@ -6478,6 +7411,13 @@ window.WIZARD_DATA = {
       "agentic": 54.5,
       "overall": 58.6
      },
+     "z": {
+      "coding": 0.8809810483674854,
+      "reasoning": 0.7658836255120618,
+      "math": 0.809728932673785,
+      "knowledge": 0.3798123248885177,
+      "agentic": 0.29893715736990395
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "strong",
@@ -6508,6 +7448,13 @@ window.WIZARD_DATA = {
       "knowledge": 56.9,
       "agentic": 45.2,
       "overall": 56.0
+     },
+     "z": {
+      "coding": 0.577540274119494,
+      "reasoning": 0.6576747256936054,
+      "math": 0.8161781993368036,
+      "knowledge": 0.45680361304511363,
+      "agentic": -0.3202173743861483
      },
      "tiers": {
       "coding": "strong",
@@ -6540,6 +7487,13 @@ window.WIZARD_DATA = {
       "agentic": 48.0,
       "overall": 54.5
      },
+     "z": {
+      "coding": 0.5351997009686119,
+      "reasoning": 0.5804010024569869,
+      "math": 0.2580159168378226,
+      "knowledge": 0.41012528535190773,
+      "agentic": -0.1354617769019859
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "strong",
@@ -6570,6 +7524,13 @@ window.WIZARD_DATA = {
       "knowledge": 51.1,
       "agentic": 43.2,
       "overall": 50.7
+     },
+     "z": {
+      "coding": 0.18236159137792365,
+      "reasoning": 0.28780420263366707,
+      "math": 0.1525996392468839,
+      "knowledge": 0.07611594802946905,
+      "agentic": -0.45654433963949315
      },
      "tiers": {
       "coding": "capable",
@@ -6602,6 +7563,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 43.9
      },
+     "z": {
+      "coding": -0.5797687253379618
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "unranked",
@@ -6632,6 +7596,12 @@ window.WIZARD_DATA = {
       "knowledge": 43.2,
       "agentic": null,
       "overall": 36.5
+     },
+     "z": {
+      "coding": -1.9205535417825752,
+      "reasoning": -0.8802432195639708,
+      "math": -0.771921238254781,
+      "knowledge": -0.45497717116007663
      },
      "tiers": {
       "coding": "budget",
@@ -6697,6 +7667,13 @@ window.WIZARD_DATA = {
       "agentic": 61.9,
       "overall": 64.3
      },
+     "z": {
+      "coding": 1.431408499328958,
+      "reasoning": 1.1443319961014344,
+      "math": 1.0293863395986558,
+      "knowledge": 0.8353568901770907,
+      "agentic": 0.7905603246305557
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "frontier",
@@ -6727,6 +7704,13 @@ window.WIZARD_DATA = {
       "knowledge": 61.8,
       "agentic": 53.1,
       "overall": 61.5
+     },
+     "z": {
+      "coding": 1.1420812494645944,
+      "reasoning": 1.01441934454552,
+      "math": 1.0465088911293028,
+      "knowledge": 0.7858878383564053,
+      "agentic": 0.20517358873250233
      },
      "tiers": {
       "coding": "frontier",
@@ -6759,6 +7743,13 @@ window.WIZARD_DATA = {
       "agentic": 54.5,
       "overall": 58.6
      },
+     "z": {
+      "coding": 0.8809810483674854,
+      "reasoning": 0.7658836255120618,
+      "math": 0.809728932673785,
+      "knowledge": 0.3798123248885177,
+      "agentic": 0.29893715736990395
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "strong",
@@ -6789,6 +7780,13 @@ window.WIZARD_DATA = {
       "knowledge": 56.9,
       "agentic": 45.2,
       "overall": 56.0
+     },
+     "z": {
+      "coding": 0.577540274119494,
+      "reasoning": 0.6576747256936054,
+      "math": 0.8161781993368036,
+      "knowledge": 0.45680361304511363,
+      "agentic": -0.3202173743861483
      },
      "tiers": {
       "coding": "strong",
@@ -6821,6 +7819,13 @@ window.WIZARD_DATA = {
       "agentic": 48.0,
       "overall": 54.5
      },
+     "z": {
+      "coding": 0.5351997009686119,
+      "reasoning": 0.5804010024569869,
+      "math": 0.2580159168378226,
+      "knowledge": 0.41012528535190773,
+      "agentic": -0.1354617769019859
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "strong",
@@ -6851,6 +7856,13 @@ window.WIZARD_DATA = {
       "knowledge": 51.1,
       "agentic": 43.2,
       "overall": 50.7
+     },
+     "z": {
+      "coding": 0.18236159137792365,
+      "reasoning": 0.28780420263366707,
+      "math": 0.1525996392468839,
+      "knowledge": 0.07611594802946905,
+      "agentic": -0.45654433963949315
      },
      "tiers": {
       "coding": "capable",
@@ -6883,6 +7895,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 43.9
      },
+     "z": {
+      "coding": -0.5797687253379618
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "unranked",
@@ -6913,6 +7928,12 @@ window.WIZARD_DATA = {
       "knowledge": 43.2,
       "agentic": null,
       "overall": 36.5
+     },
+     "z": {
+      "coding": -1.9205535417825752,
+      "reasoning": -0.8802432195639708,
+      "math": -0.771921238254781,
+      "knowledge": -0.45497717116007663
      },
      "tiers": {
       "coding": "budget",
@@ -6978,6 +7999,13 @@ window.WIZARD_DATA = {
       "agentic": 53.4,
       "overall": 59.7
      },
+     "z": {
+      "coding": 1.4596355480962135,
+      "reasoning": 0.8149596808476519,
+      "math": 0.8530797146757821,
+      "knowledge": 0.1709153376715036,
+      "agentic": 0.22765340377596635
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "frontier",
@@ -7008,6 +8036,13 @@ window.WIZARD_DATA = {
       "knowledge": 42.4,
       "agentic": 44.6,
       "overall": 49.7
+     },
+     "z": {
+      "coding": 0.3023265486387577,
+      "reasoning": 0.12174010182182284,
+      "math": 0.3516034323871154,
+      "knowledge": -0.5077158493921751,
+      "agentic": -0.36320670990375503
      },
      "tiers": {
       "coding": "strong",
@@ -7073,6 +8108,13 @@ window.WIZARD_DATA = {
       "agentic": 69.8,
       "overall": 68.4
      },
+     "z": {
+      "coding": 1.7771898467278324,
+      "reasoning": 1.3620367610526147,
+      "math": 1.06800894720952,
+      "knowledge": 1.1998919393070313,
+      "agentic": 1.3196530176659174
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "frontier",
@@ -7104,6 +8146,13 @@ window.WIZARD_DATA = {
       "agentic": 59.1,
       "overall": 63.6
      },
+     "z": {
+      "coding": 1.6854519382342539,
+      "reasoning": 1.084401012838495,
+      "math": 0.98650431336399,
+      "knowledge": 0.6157113013694521,
+      "agentic": 0.6091252353206791
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "frontier",
@@ -7134,6 +8183,13 @@ window.WIZARD_DATA = {
       "knowledge": 52.6,
       "agentic": 53.4,
       "overall": 59.7
+     },
+     "z": {
+      "coding": 1.4596355480962135,
+      "reasoning": 0.8149596808476519,
+      "math": 0.8530797146757821,
+      "knowledge": 0.1709153376715036,
+      "agentic": 0.22765340377596635
      },
      "tiers": {
       "coding": "frontier",
@@ -7199,6 +8255,13 @@ window.WIZARD_DATA = {
       "agentic": 69.8,
       "overall": 68.4
      },
+     "z": {
+      "coding": 1.7771898467278324,
+      "reasoning": 1.3620367610526147,
+      "math": 1.06800894720952,
+      "knowledge": 1.1998919393070313,
+      "agentic": 1.3196530176659174
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "frontier",
@@ -7230,6 +8293,13 @@ window.WIZARD_DATA = {
       "agentic": 59.1,
       "overall": 63.6
      },
+     "z": {
+      "coding": 1.6854519382342539,
+      "reasoning": 1.084401012838495,
+      "math": 0.98650431336399,
+      "knowledge": 0.6157113013694521,
+      "agentic": 0.6091252353206791
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "frontier",
@@ -7260,6 +8330,13 @@ window.WIZARD_DATA = {
       "knowledge": 52.6,
       "agentic": 53.4,
       "overall": 59.7
+     },
+     "z": {
+      "coding": 1.4596355480962135,
+      "reasoning": 0.8149596808476519,
+      "math": 0.8530797146757821,
+      "knowledge": 0.1709153376715036,
+      "agentic": 0.22765340377596635
      },
      "tiers": {
       "coding": "frontier",
@@ -7325,6 +8402,13 @@ window.WIZARD_DATA = {
       "agentic": 69.8,
       "overall": 68.4
      },
+     "z": {
+      "coding": 1.7771898467278324,
+      "reasoning": 1.3620367610526147,
+      "math": 1.06800894720952,
+      "knowledge": 1.1998919393070313,
+      "agentic": 1.3196530176659174
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "frontier",
@@ -7356,6 +8440,13 @@ window.WIZARD_DATA = {
       "agentic": 59.1,
       "overall": 63.6
      },
+     "z": {
+      "coding": 1.6854519382342539,
+      "reasoning": 1.084401012838495,
+      "math": 0.98650431336399,
+      "knowledge": 0.6157113013694521,
+      "agentic": 0.6091252353206791
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "frontier",
@@ -7386,6 +8477,13 @@ window.WIZARD_DATA = {
       "knowledge": 52.6,
       "agentic": 53.4,
       "overall": 59.7
+     },
+     "z": {
+      "coding": 1.4596355480962135,
+      "reasoning": 0.8149596808476519,
+      "math": 0.8530797146757821,
+      "knowledge": 0.1709153376715036,
+      "agentic": 0.22765340377596635
      },
      "tiers": {
       "coding": "frontier",
@@ -7601,6 +8699,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "frontier",
       "reasoning": "unranked",
@@ -7665,6 +8764,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "frontier",
       "reasoning": "unranked",
@@ -7729,6 +8829,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "frontier",
       "reasoning": "unranked",
@@ -7792,6 +8893,12 @@ window.WIZARD_DATA = {
       "knowledge": null,
       "agentic": 49.6,
       "overall": 57.6
+     },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
      },
      "tiers": {
       "coding": "frontier",
@@ -7857,6 +8964,12 @@ window.WIZARD_DATA = {
       "agentic": 49.6,
       "overall": 57.6
      },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "strong",
@@ -7887,6 +9000,13 @@ window.WIZARD_DATA = {
       "knowledge": 52.9,
       "agentic": 42.4,
       "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
      },
      "tiers": {
       "coding": "strong",
@@ -7952,6 +9072,12 @@ window.WIZARD_DATA = {
       "agentic": 49.6,
       "overall": 57.6
      },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "strong",
@@ -7982,6 +9108,13 @@ window.WIZARD_DATA = {
       "knowledge": 52.9,
       "agentic": 42.4,
       "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
      },
      "tiers": {
       "coding": "strong",
@@ -8047,6 +9180,12 @@ window.WIZARD_DATA = {
       "agentic": 49.6,
       "overall": 57.6
      },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "strong",
@@ -8077,6 +9216,13 @@ window.WIZARD_DATA = {
       "knowledge": 52.9,
       "agentic": 42.4,
       "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
      },
      "tiers": {
       "coding": "strong",
@@ -8142,6 +9288,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 55.8
      },
+     "z": {
+      "coding": 0.5422564631604253
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "unranked",
@@ -8173,6 +9322,13 @@ window.WIZARD_DATA = {
       "agentic": 38.5,
       "overall": 46.1
      },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "capable",
@@ -8203,6 +9359,9 @@ window.WIZARD_DATA = {
       "knowledge": null,
       "agentic": null,
       "overall": 41.3
+     },
+     "z": {
+      "coding": -0.8196986398596293
      },
      "tiers": {
       "coding": "budget",
@@ -8269,6 +9428,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 55.8
      },
+     "z": {
+      "coding": 0.5422564631604253
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "unranked",
@@ -8300,6 +9462,13 @@ window.WIZARD_DATA = {
       "agentic": 38.5,
       "overall": 46.1
      },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "capable",
@@ -8330,6 +9499,9 @@ window.WIZARD_DATA = {
       "knowledge": null,
       "agentic": null,
       "overall": 41.3
+     },
+     "z": {
+      "coding": -0.8196986398596293
      },
      "tiers": {
       "coding": "budget",
@@ -8396,6 +9568,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 55.8
      },
+     "z": {
+      "coding": 0.5422564631604253
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "unranked",
@@ -8427,6 +9602,13 @@ window.WIZARD_DATA = {
       "agentic": 38.5,
       "overall": 46.1
      },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "capable",
@@ -8457,6 +9639,9 @@ window.WIZARD_DATA = {
       "knowledge": null,
       "agentic": null,
       "overall": 41.3
+     },
+     "z": {
+      "coding": -0.8196986398596293
      },
      "tiers": {
       "coding": "budget",
@@ -8523,6 +9708,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 55.8
      },
+     "z": {
+      "coding": 0.5422564631604253
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "unranked",
@@ -8554,6 +9742,13 @@ window.WIZARD_DATA = {
       "agentic": 38.5,
       "overall": 46.1
      },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "capable",
@@ -8584,6 +9779,9 @@ window.WIZARD_DATA = {
       "knowledge": null,
       "agentic": null,
       "overall": 41.3
+     },
+     "z": {
+      "coding": -0.8196986398596293
      },
      "tiers": {
       "coding": "budget",
@@ -8770,6 +9968,12 @@ window.WIZARD_DATA = {
       "agentic": 49.6,
       "overall": 57.6
      },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "strong",
@@ -8800,6 +10004,13 @@ window.WIZARD_DATA = {
       "knowledge": 48.8,
       "agentic": 50.1,
       "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
      },
      "tiers": {
       "coding": "frontier",
@@ -8832,6 +10043,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.1
      },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "budget",
@@ -8862,6 +10079,13 @@ window.WIZARD_DATA = {
       "knowledge": 46.6,
       "agentic": 24.3,
       "overall": 42.8
+     },
+     "z": {
+      "coding": 0.28821302425512996,
+      "reasoning": -0.4406521896304549,
+      "math": -0.5496448816546067,
+      "knowledge": -0.2234417148302428,
+      "agentic": -1.7154738891130368
      },
      "tiers": {
       "coding": "strong",
@@ -8894,6 +10118,13 @@ window.WIZARD_DATA = {
       "agentic": 42.4,
       "overall": 49.6
      },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "capable",
@@ -8924,6 +10155,13 @@ window.WIZARD_DATA = {
       "knowledge": 52.7,
       "agentic": 47.5,
       "overall": 45.5
+     },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
      },
      "tiers": {
       "coding": "strong",
@@ -8956,6 +10194,13 @@ window.WIZARD_DATA = {
       "agentic": 53.7,
       "overall": 50.3
      },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "capable",
@@ -8986,6 +10231,12 @@ window.WIZARD_DATA = {
       "knowledge": 55.8,
       "agentic": null,
       "overall": 53.6
+     },
+     "z": {
+      "coding": 0.09768044507615889,
+      "reasoning": 0.08503288125626499,
+      "math": 0.48883168056637605,
+      "knowledge": 0.38808975288719155
      },
      "tiers": {
       "coding": "capable",
@@ -9018,6 +10269,13 @@ window.WIZARD_DATA = {
       "agentic": 42.4,
       "overall": 45.6
      },
+     "z": {
+      "coding": 0.03416958534983469,
+      "reasoning": -0.4753194567196611,
+      "math": -0.4603737372633346,
+      "knowledge": -0.20911599110032775,
+      "agentic": -0.507351782695317
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "budget",
@@ -9048,6 +10306,13 @@ window.WIZARD_DATA = {
       "knowledge": 46.0,
       "agentic": 37.3,
       "overall": 42.8
+     },
+     "z": {
+      "coding": -0.19870356698001904,
+      "reasoning": -0.749859988232074,
+      "math": -0.5812011474631987,
+      "knowledge": -0.2667677265359216,
+      "agentic": -0.8492711498018646
      },
      "tiers": {
       "coding": "capable",
@@ -9080,6 +10345,11 @@ window.WIZARD_DATA = {
       "agentic": 48.6,
       "overall": 48.9
      },
+     "z": {
+      "coding": -0.5797687253379618,
+      "math": 0.41858259928897723,
+      "agentic": -0.09344939093475957
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "unranked",
@@ -9110,6 +10380,13 @@ window.WIZARD_DATA = {
       "knowledge": 49.0,
       "agentic": 38.5,
       "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
      },
      "tiers": {
       "coding": "capable",
@@ -9142,6 +10419,13 @@ window.WIZARD_DATA = {
       "agentic": 37.3,
       "overall": 38.0
      },
+     "z": {
+      "coding": -2.1181428831533604,
+      "reasoning": -0.9258791298407246,
+      "math": -0.6981040222853936,
+      "knowledge": 0.21501102833121197,
+      "agentic": -0.8447722107609889
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "budget",
@@ -9172,6 +10456,9 @@ window.WIZARD_DATA = {
       "knowledge": null,
       "agentic": null,
       "overall": 41.3
+     },
+     "z": {
+      "coding": -0.8196986398596293
      },
      "tiers": {
       "coding": "budget",
@@ -9204,6 +10491,10 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 46.1
      },
+     "z": {
+      "coding": -0.8973230239695807,
+      "math": 0.2660161818994623
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "unranked",
@@ -9235,6 +10526,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 39.3
      },
+     "z": {
+      "coding": -1.010231219038601
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "unranked",
@@ -9265,6 +10559,12 @@ window.WIZARD_DATA = {
       "knowledge": 42.5,
       "agentic": 14.9,
       "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
      },
      "tiers": {
       "coding": "budget",
@@ -9337,6 +10637,13 @@ window.WIZARD_DATA = {
       "agentic": 65.3,
       "overall": 62.9
      },
+     "z": {
+      "coding": 1.071513627546457,
+      "reasoning": 0.9500792053593582,
+      "math": 0.7933796504731381,
+      "knowledge": 0.8608748003973312,
+      "agentic": 1.021146421037119
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "frontier",
@@ -9367,6 +10674,12 @@ window.WIZARD_DATA = {
       "knowledge": null,
       "agentic": 49.6,
       "overall": 57.6
+     },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
      },
      "tiers": {
       "coding": "frontier",
@@ -9399,6 +10712,13 @@ window.WIZARD_DATA = {
       "agentic": 50.1,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "capable",
@@ -9429,6 +10749,12 @@ window.WIZARD_DATA = {
       "knowledge": 50.3,
       "agentic": null,
       "overall": 44.1
+     },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
      },
      "tiers": {
       "coding": "frontier",
@@ -9461,6 +10787,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 58.7
      },
+     "z": {
+      "coding": 0.8245269508329754
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "unranked",
@@ -9491,6 +10820,9 @@ window.WIZARD_DATA = {
       "knowledge": null,
       "agentic": null,
       "overall": 55.8
+     },
+     "z": {
+      "coding": 0.5422564631604253
      },
      "tiers": {
       "coding": "strong",
@@ -9523,6 +10855,13 @@ window.WIZARD_DATA = {
       "agentic": 57.4,
       "overall": 53.5
      },
+     "z": {
+      "coding": 0.42229150589959125,
+      "reasoning": -0.17384524882884478,
+      "math": 0.252190138562849,
+      "knowledge": 0.2991198802284603,
+      "agentic": 0.4914126843790721
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "capable",
@@ -9553,6 +10892,12 @@ window.WIZARD_DATA = {
       "knowledge": 51.5,
       "agentic": null,
       "overall": 50.6
+     },
+     "z": {
+      "coding": 0.38700769494052245,
+      "reasoning": -0.16636194882958383,
+      "math": -0.1379527184366946,
+      "knowledge": 0.09850032101011998
      },
      "tiers": {
       "coding": "strong",
@@ -9585,6 +10930,13 @@ window.WIZARD_DATA = {
       "agentic": 44.6,
       "overall": 49.7
      },
+     "z": {
+      "coding": 0.3023265486387577,
+      "reasoning": 0.12174010182182284,
+      "math": 0.3516034323871154,
+      "knowledge": -0.5077158493921751,
+      "agentic": -0.36320670990375503
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "capable",
@@ -9615,6 +10967,13 @@ window.WIZARD_DATA = {
       "knowledge": 52.9,
       "agentic": 42.4,
       "overall": 49.6
+     },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
      },
      "tiers": {
       "coding": "strong",
@@ -9647,6 +11006,13 @@ window.WIZARD_DATA = {
       "agentic": 47.5,
       "overall": 45.5
      },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "budget",
@@ -9677,6 +11043,13 @@ window.WIZARD_DATA = {
       "knowledge": 49.0,
       "agentic": 37.6,
       "overall": 45.7
+     },
+     "z": {
+      "coding": -0.7561877801333056,
+      "reasoning": -0.25191962938092566,
+      "math": 0.3382772159873699,
+      "knowledge": -0.06336347059392752,
+      "agentic": -0.8248025942580665
      },
      "tiers": {
       "coding": "strong",
@@ -9709,6 +11082,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 36.5
      },
+     "z": {
+      "coding": -1.27133142013571
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "unranked",
@@ -9739,6 +11115,13 @@ window.WIZARD_DATA = {
       "knowledge": 47.2,
       "agentic": 53.7,
       "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
      },
      "tiers": {
       "coding": "capable",
@@ -9771,6 +11154,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 53.6
      },
+     "z": {
+      "coding": 0.09768044507615889,
+      "reasoning": 0.08503288125626499,
+      "math": 0.48883168056637605,
+      "knowledge": 0.38808975288719155
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "capable",
@@ -9801,6 +11190,12 @@ window.WIZARD_DATA = {
       "knowledge": 51.1,
       "agentic": null,
       "overall": 46.1
+     },
+     "z": {
+      "coding": -0.02228451218467515,
+      "reasoning": -0.45616870157090755,
+      "math": -0.754056078982788,
+      "knowledge": 0.07246228026632023
      },
      "tiers": {
       "coding": "capable",
@@ -9833,6 +11228,13 @@ window.WIZARD_DATA = {
       "agentic": 48.2,
       "overall": 48.7
      },
+     "z": {
+      "coding": -0.1845900425963913,
+      "reasoning": 0.09524667793598895,
+      "math": -0.5746351434746888,
+      "knowledge": 0.30648084844732665,
+      "agentic": -0.11765756515634294
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "capable",
@@ -9863,6 +11265,11 @@ window.WIZARD_DATA = {
       "knowledge": null,
       "agentic": 48.6,
       "overall": 48.9
+     },
+     "z": {
+      "coding": -0.5797687253379618,
+      "math": 0.41858259928897723,
+      "agentic": -0.09344939093475957
      },
      "tiers": {
       "coding": "capable",
@@ -9895,6 +11302,13 @@ window.WIZARD_DATA = {
       "agentic": 37.3,
       "overall": 38.0
      },
+     "z": {
+      "coding": -2.1181428831533604,
+      "reasoning": -0.9258791298407246,
+      "math": -0.6981040222853936,
+      "knowledge": 0.21501102833121197,
+      "agentic": -0.8447722107609889
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "budget",
@@ -9925,6 +11339,13 @@ window.WIZARD_DATA = {
       "knowledge": 48.7,
       "agentic": 40.2,
       "overall": 46.1
+     },
+     "z": {
+      "coding": -0.7350174935578645,
+      "reasoning": -0.25571430674765994,
+      "math": 0.29667607529113926,
+      "knowledge": -0.08448254327883584,
+      "agentic": -0.6522665971971288
      },
      "tiers": {
       "coding": "budget",
@@ -9957,6 +11378,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 41.3
      },
+     "z": {
+      "coding": -0.8196986398596293
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "unranked",
@@ -9987,6 +11411,10 @@ window.WIZARD_DATA = {
       "knowledge": null,
       "agentic": null,
       "overall": 46.1
+     },
+     "z": {
+      "coding": -0.8973230239695807,
+      "math": 0.2660161818994623
      },
      "tiers": {
       "coding": "budget",
@@ -10019,6 +11447,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -10049,6 +11478,12 @@ window.WIZARD_DATA = {
       "knowledge": 56.0,
       "agentic": 40.2,
       "overall": 49.1
+     },
+     "z": {
+      "reasoning": 0.15012558895918954,
+      "math": -0.16988786778486586,
+      "knowledge": 0.398952223345622,
+      "agentic": -0.6562959872832759
      },
      "tiers": {
       "coding": "unranked",
@@ -10081,6 +11516,11 @@ window.WIZARD_DATA = {
       "agentic": 41.0,
       "overall": 49.2
      },
+     "z": {
+      "reasoning": 0.28755694760578776,
+      "math": 0.12708291179499842,
+      "agentic": -0.5991517866242961
+     },
      "tiers": {
       "coding": "unranked",
       "reasoning": "strong",
@@ -10112,6 +11552,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -10143,6 +11584,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -10220,6 +11662,13 @@ window.WIZARD_DATA = {
       "agentic": 50.1,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "capable",
@@ -10250,6 +11699,12 @@ window.WIZARD_DATA = {
       "knowledge": 42.5,
       "agentic": null,
       "overall": 36.9
+     },
+     "z": {
+      "coding": -2.6403432853475786,
+      "reasoning": -0.32369195686076296,
+      "math": -0.42764035755863006,
+      "knowledge": -0.5024843369287434
      },
      "tiers": {
       "coding": "budget",
@@ -10316,6 +11771,13 @@ window.WIZARD_DATA = {
       "agentic": 50.1,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "capable",
@@ -10346,6 +11808,12 @@ window.WIZARD_DATA = {
       "knowledge": 42.5,
       "agentic": null,
       "overall": 36.9
+     },
+     "z": {
+      "coding": -2.6403432853475786,
+      "reasoning": -0.32369195686076296,
+      "math": -0.42764035755863006,
+      "knowledge": -0.5024843369287434
      },
      "tiers": {
       "coding": "budget",
@@ -10412,6 +11880,13 @@ window.WIZARD_DATA = {
       "agentic": 50.1,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "capable",
@@ -10442,6 +11917,13 @@ window.WIZARD_DATA = {
       "knowledge": 37.4,
       "agentic": 41.0,
       "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
      },
      "tiers": {
       "coding": "strong",
@@ -10474,6 +11956,13 @@ window.WIZARD_DATA = {
       "agentic": 42.4,
       "overall": 45.6
      },
+     "z": {
+      "coding": 0.03416958534983469,
+      "reasoning": -0.4753194567196611,
+      "math": -0.4603737372633346,
+      "knowledge": -0.20911599110032775,
+      "agentic": -0.507351782695317
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "budget",
@@ -10504,6 +11993,13 @@ window.WIZARD_DATA = {
       "knowledge": 49.0,
       "agentic": 38.5,
       "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
      },
      "tiers": {
       "coding": "capable",
@@ -10536,6 +12032,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 36.9
      },
+     "z": {
+      "coding": -2.6403432853475786,
+      "reasoning": -0.32369195686076296,
+      "math": -0.42764035755863006,
+      "knowledge": -0.5024843369287434
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "budget",
@@ -10566,6 +12068,12 @@ window.WIZARD_DATA = {
       "knowledge": 42.5,
       "agentic": 14.9,
       "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
      },
      "tiers": {
       "coding": "budget",
@@ -10598,6 +12106,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -10629,6 +12138,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -10659,6 +12169,11 @@ window.WIZARD_DATA = {
       "knowledge": 21.2,
       "agentic": null,
       "overall": 30.3
+     },
+     "z": {
+      "reasoning": -1.5165050919234244,
+      "math": -1.1102427814885412,
+      "knowledge": -1.9184685677066677
      },
      "tiers": {
       "coding": "unranked",
@@ -10691,6 +12206,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 36.8
      },
+     "z": {
+      "reasoning": -1.2491143786431569
+     },
      "tiers": {
       "coding": "unranked",
       "reasoning": "budget",
@@ -10722,6 +12240,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.2
      },
+     "z": {
+      "reasoning": -0.5480666456859901
+     },
      "tiers": {
       "coding": "unranked",
       "reasoning": "budget",
@@ -10752,6 +12273,11 @@ window.WIZARD_DATA = {
       "knowledge": 44.7,
       "agentic": null,
       "overall": 37.7
+     },
+     "z": {
+      "reasoning": -1.1360170456854568,
+      "math": -1.3529458655525097,
+      "knowledge": -0.3504323389928588
      },
      "tiers": {
       "coding": "unranked",
@@ -10824,6 +12350,13 @@ window.WIZARD_DATA = {
       "agentic": 50.1,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "capable",
@@ -10854,6 +12387,13 @@ window.WIZARD_DATA = {
       "knowledge": 37.4,
       "agentic": 41.0,
       "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
      },
      "tiers": {
       "coding": "strong",
@@ -10886,6 +12426,13 @@ window.WIZARD_DATA = {
       "agentic": 42.4,
       "overall": 45.6
      },
+     "z": {
+      "coding": 0.03416958534983469,
+      "reasoning": -0.4753194567196611,
+      "math": -0.4603737372633346,
+      "knowledge": -0.20911599110032775,
+      "agentic": -0.507351782695317
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "budget",
@@ -10916,6 +12463,13 @@ window.WIZARD_DATA = {
       "knowledge": 49.0,
       "agentic": 38.5,
       "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
      },
      "tiers": {
       "coding": "capable",
@@ -10948,6 +12502,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 36.9
      },
+     "z": {
+      "coding": -2.6403432853475786,
+      "reasoning": -0.32369195686076296,
+      "math": -0.42764035755863006,
+      "knowledge": -0.5024843369287434
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "budget",
@@ -10978,6 +12538,12 @@ window.WIZARD_DATA = {
       "knowledge": 42.5,
       "agentic": 14.9,
       "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
      },
      "tiers": {
       "coding": "budget",
@@ -11010,6 +12576,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -11041,6 +12608,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -11071,6 +12639,11 @@ window.WIZARD_DATA = {
       "knowledge": 21.2,
       "agentic": null,
       "overall": 30.3
+     },
+     "z": {
+      "reasoning": -1.5165050919234244,
+      "math": -1.1102427814885412,
+      "knowledge": -1.9184685677066677
      },
      "tiers": {
       "coding": "unranked",
@@ -11103,6 +12676,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 36.8
      },
+     "z": {
+      "reasoning": -1.2491143786431569
+     },
      "tiers": {
       "coding": "unranked",
       "reasoning": "budget",
@@ -11134,6 +12710,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.2
      },
+     "z": {
+      "reasoning": -0.5480666456859901
+     },
      "tiers": {
       "coding": "unranked",
       "reasoning": "budget",
@@ -11164,6 +12743,11 @@ window.WIZARD_DATA = {
       "knowledge": 44.7,
       "agentic": null,
       "overall": 37.7
+     },
+     "z": {
+      "reasoning": -1.1360170456854568,
+      "math": -1.3529458655525097,
+      "knowledge": -0.3504323389928588
      },
      "tiers": {
       "coding": "unranked",
@@ -11236,6 +12820,13 @@ window.WIZARD_DATA = {
       "agentic": 50.1,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "capable",
@@ -11266,6 +12857,13 @@ window.WIZARD_DATA = {
       "knowledge": 37.4,
       "agentic": 41.0,
       "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
      },
      "tiers": {
       "coding": "strong",
@@ -11298,6 +12896,13 @@ window.WIZARD_DATA = {
       "agentic": 42.4,
       "overall": 45.6
      },
+     "z": {
+      "coding": 0.03416958534983469,
+      "reasoning": -0.4753194567196611,
+      "math": -0.4603737372633346,
+      "knowledge": -0.20911599110032775,
+      "agentic": -0.507351782695317
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "budget",
@@ -11328,6 +12933,13 @@ window.WIZARD_DATA = {
       "knowledge": 49.0,
       "agentic": 38.5,
       "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
      },
      "tiers": {
       "coding": "capable",
@@ -11360,6 +12972,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 36.9
      },
+     "z": {
+      "coding": -2.6403432853475786,
+      "reasoning": -0.32369195686076296,
+      "math": -0.42764035755863006,
+      "knowledge": -0.5024843369287434
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "budget",
@@ -11390,6 +13008,12 @@ window.WIZARD_DATA = {
       "knowledge": 42.5,
       "agentic": 14.9,
       "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
      },
      "tiers": {
       "coding": "budget",
@@ -11422,6 +13046,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -11453,6 +13078,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -11483,6 +13109,11 @@ window.WIZARD_DATA = {
       "knowledge": 21.2,
       "agentic": null,
       "overall": 30.3
+     },
+     "z": {
+      "reasoning": -1.5165050919234244,
+      "math": -1.1102427814885412,
+      "knowledge": -1.9184685677066677
      },
      "tiers": {
       "coding": "unranked",
@@ -11515,6 +13146,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 36.8
      },
+     "z": {
+      "reasoning": -1.2491143786431569
+     },
      "tiers": {
       "coding": "unranked",
       "reasoning": "budget",
@@ -11546,6 +13180,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.2
      },
+     "z": {
+      "reasoning": -0.5480666456859901
+     },
      "tiers": {
       "coding": "unranked",
       "reasoning": "budget",
@@ -11576,6 +13213,11 @@ window.WIZARD_DATA = {
       "knowledge": 44.7,
       "agentic": null,
       "overall": 37.7
+     },
+     "z": {
+      "reasoning": -1.1360170456854568,
+      "math": -1.3529458655525097,
+      "knowledge": -0.3504323389928588
      },
      "tiers": {
       "coding": "unranked",
@@ -11648,6 +13290,13 @@ window.WIZARD_DATA = {
       "agentic": 50.1,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "capable",
@@ -11678,6 +13327,13 @@ window.WIZARD_DATA = {
       "knowledge": 37.4,
       "agentic": 41.0,
       "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
      },
      "tiers": {
       "coding": "strong",
@@ -11710,6 +13366,13 @@ window.WIZARD_DATA = {
       "agentic": 42.4,
       "overall": 45.6
      },
+     "z": {
+      "coding": 0.03416958534983469,
+      "reasoning": -0.4753194567196611,
+      "math": -0.4603737372633346,
+      "knowledge": -0.20911599110032775,
+      "agentic": -0.507351782695317
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "budget",
@@ -11740,6 +13403,13 @@ window.WIZARD_DATA = {
       "knowledge": 49.0,
       "agentic": 38.5,
       "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
      },
      "tiers": {
       "coding": "capable",
@@ -11772,6 +13442,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 36.9
      },
+     "z": {
+      "coding": -2.6403432853475786,
+      "reasoning": -0.32369195686076296,
+      "math": -0.42764035755863006,
+      "knowledge": -0.5024843369287434
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "budget",
@@ -11802,6 +13478,12 @@ window.WIZARD_DATA = {
       "knowledge": 42.5,
       "agentic": 14.9,
       "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
      },
      "tiers": {
       "coding": "budget",
@@ -11834,6 +13516,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -11865,6 +13548,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -11895,6 +13579,11 @@ window.WIZARD_DATA = {
       "knowledge": 21.2,
       "agentic": null,
       "overall": 30.3
+     },
+     "z": {
+      "reasoning": -1.5165050919234244,
+      "math": -1.1102427814885412,
+      "knowledge": -1.9184685677066677
      },
      "tiers": {
       "coding": "unranked",
@@ -11927,6 +13616,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 36.8
      },
+     "z": {
+      "reasoning": -1.2491143786431569
+     },
      "tiers": {
       "coding": "unranked",
       "reasoning": "budget",
@@ -11958,6 +13650,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.2
      },
+     "z": {
+      "reasoning": -0.5480666456859901
+     },
      "tiers": {
       "coding": "unranked",
       "reasoning": "budget",
@@ -11988,6 +13683,11 @@ window.WIZARD_DATA = {
       "knowledge": 44.7,
       "agentic": null,
       "overall": 37.7
+     },
+     "z": {
+      "reasoning": -1.1360170456854568,
+      "math": -1.3529458655525097,
+      "knowledge": -0.3504323389928588
      },
      "tiers": {
       "coding": "unranked",
@@ -12060,6 +13760,13 @@ window.WIZARD_DATA = {
       "agentic": 69.8,
       "overall": 68.4
      },
+     "z": {
+      "coding": 1.7771898467278324,
+      "reasoning": 1.3620367610526147,
+      "math": 1.06800894720952,
+      "knowledge": 1.1998919393070313,
+      "agentic": 1.3196530176659174
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "frontier",
@@ -12090,6 +13797,13 @@ window.WIZARD_DATA = {
       "knowledge": 59.2,
       "agentic": 59.1,
       "overall": 63.6
+     },
+     "z": {
+      "coding": 1.6854519382342539,
+      "reasoning": 1.084401012838495,
+      "math": 0.98650431336399,
+      "knowledge": 0.6157113013694521,
+      "agentic": 0.6091252353206791
      },
      "tiers": {
       "coding": "frontier",
@@ -12122,6 +13836,13 @@ window.WIZARD_DATA = {
       "agentic": 53.4,
       "overall": 59.7
      },
+     "z": {
+      "coding": 1.4596355480962135,
+      "reasoning": 0.8149596808476519,
+      "math": 0.8530797146757821,
+      "knowledge": 0.1709153376715036,
+      "agentic": 0.22765340377596635
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "frontier",
@@ -12152,6 +13873,13 @@ window.WIZARD_DATA = {
       "knowledge": 62.5,
       "agentic": 61.9,
       "overall": 64.3
+     },
+     "z": {
+      "coding": 1.431408499328958,
+      "reasoning": 1.1443319961014344,
+      "math": 1.0293863395986558,
+      "knowledge": 0.8353568901770907,
+      "agentic": 0.7905603246305557
      },
      "tiers": {
       "coding": "frontier",
@@ -12184,6 +13912,13 @@ window.WIZARD_DATA = {
       "agentic": 53.1,
       "overall": 61.5
      },
+     "z": {
+      "coding": 1.1420812494645944,
+      "reasoning": 1.01441934454552,
+      "math": 1.0465088911293028,
+      "knowledge": 0.7858878383564053,
+      "agentic": 0.20517358873250233
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "frontier",
@@ -12214,6 +13949,13 @@ window.WIZARD_DATA = {
       "knowledge": 62.9,
       "agentic": 65.3,
       "overall": 62.9
+     },
+     "z": {
+      "coding": 1.071513627546457,
+      "reasoning": 0.9500792053593582,
+      "math": 0.7933796504731381,
+      "knowledge": 0.8608748003973312,
+      "agentic": 1.021146421037119
      },
      "tiers": {
       "coding": "frontier",
@@ -12246,6 +13988,12 @@ window.WIZARD_DATA = {
       "agentic": 49.6,
       "overall": 57.6
      },
+     "z": {
+      "coding": 0.8598107617920443,
+      "reasoning": 0.5518286641600344,
+      "math": 0.8762818514575217,
+      "agentic": -0.028899725695525992
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "strong",
@@ -12276,6 +14024,13 @@ window.WIZARD_DATA = {
       "knowledge": 48.8,
       "agentic": 50.1,
       "overall": 50.6
+     },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
      },
      "tiers": {
       "coding": "frontier",
@@ -12308,6 +14063,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.1
      },
+     "z": {
+      "coding": -0.5233146278034518,
+      "reasoning": -0.4071902139289871,
+      "math": -0.8580369262703016,
+      "knowledge": 0.01763646979400776
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "budget",
@@ -12338,6 +14099,13 @@ window.WIZARD_DATA = {
       "knowledge": 55.7,
       "agentic": 54.5,
       "overall": 58.6
+     },
+     "z": {
+      "coding": 0.8809810483674854,
+      "reasoning": 0.7658836255120618,
+      "math": 0.809728932673785,
+      "knowledge": 0.3798123248885177,
+      "agentic": 0.29893715736990395
      },
      "tiers": {
       "coding": "strong",
@@ -12370,6 +14138,12 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.38700769494052245,
+      "reasoning": -0.16636194882958383,
+      "math": -0.1379527184366946,
+      "knowledge": 0.09850032101011998
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "capable",
@@ -12400,6 +14174,13 @@ window.WIZARD_DATA = {
       "knowledge": 42.4,
       "agentic": 44.6,
       "overall": 49.7
+     },
+     "z": {
+      "coding": 0.3023265486387577,
+      "reasoning": 0.12174010182182284,
+      "math": 0.3516034323871154,
+      "knowledge": -0.5077158493921751,
+      "agentic": -0.36320670990375503
      },
      "tiers": {
       "coding": "strong",
@@ -12432,6 +14213,13 @@ window.WIZARD_DATA = {
       "agentic": 42.4,
       "overall": 49.6
      },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "capable",
@@ -12462,6 +14250,13 @@ window.WIZARD_DATA = {
       "knowledge": 52.7,
       "agentic": 47.5,
       "overall": 45.5
+     },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
      },
      "tiers": {
       "coding": "strong",
@@ -12494,6 +14289,13 @@ window.WIZARD_DATA = {
       "agentic": 48.2,
       "overall": 48.7
      },
+     "z": {
+      "coding": -0.1845900425963913,
+      "reasoning": 0.09524667793598895,
+      "math": -0.5746351434746888,
+      "knowledge": 0.30648084844732665,
+      "agentic": -0.11765756515634294
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "capable",
@@ -12524,6 +14326,13 @@ window.WIZARD_DATA = {
       "knowledge": 46.0,
       "agentic": 37.3,
       "overall": 42.8
+     },
+     "z": {
+      "coding": -0.19870356698001904,
+      "reasoning": -0.749859988232074,
+      "math": -0.5812011474631987,
+      "knowledge": -0.2667677265359216,
+      "agentic": -0.8492711498018646
      },
      "tiers": {
       "coding": "capable",
@@ -12556,6 +14365,11 @@ window.WIZARD_DATA = {
       "agentic": 48.6,
       "overall": 48.9
      },
+     "z": {
+      "coding": -0.5797687253379618,
+      "math": 0.41858259928897723,
+      "agentic": -0.09344939093475957
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "unranked",
@@ -12586,6 +14400,13 @@ window.WIZARD_DATA = {
       "knowledge": 49.0,
       "agentic": 38.5,
       "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
      },
      "tiers": {
       "coding": "capable",
@@ -12618,6 +14439,13 @@ window.WIZARD_DATA = {
       "agentic": 37.3,
       "overall": 38.0
      },
+     "z": {
+      "coding": -2.1181428831533604,
+      "reasoning": -0.9258791298407246,
+      "math": -0.6981040222853936,
+      "knowledge": 0.21501102833121197,
+      "agentic": -0.8447722107609889
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "budget",
@@ -12648,6 +14476,13 @@ window.WIZARD_DATA = {
       "knowledge": 48.7,
       "agentic": 40.2,
       "overall": 46.1
+     },
+     "z": {
+      "coding": -0.7350174935578645,
+      "reasoning": -0.25571430674765994,
+      "math": 0.29667607529113926,
+      "knowledge": -0.08448254327883584,
+      "agentic": -0.6522665971971288
      },
      "tiers": {
       "coding": "budget",
@@ -12680,6 +14515,12 @@ window.WIZARD_DATA = {
       "agentic": 14.9,
       "overall": 35.7
      },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "budget",
@@ -12711,6 +14552,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -12874,6 +14716,10 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.7
      },
+     "z": {
+      "coding": -0.6785633960233541,
+      "math": -0.19168307026908227
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "unranked",
@@ -12905,6 +14751,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -12936,6 +14783,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -13000,6 +14848,10 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.7
      },
+     "z": {
+      "coding": -0.6785633960233541,
+      "math": -0.19168307026908227
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "unranked",
@@ -13031,6 +14883,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -13062,6 +14915,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -13126,6 +14980,10 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.7
      },
+     "z": {
+      "coding": -0.6785633960233541,
+      "math": -0.19168307026908227
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "unranked",
@@ -13157,6 +15015,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -13188,6 +15047,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -13252,6 +15112,10 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 44.7
      },
+     "z": {
+      "coding": -0.6785633960233541,
+      "math": -0.19168307026908227
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "unranked",
@@ -13283,6 +15147,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -13314,6 +15179,7 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": null
      },
+     "z": {},
      "tiers": {
       "coding": "unranked",
       "reasoning": "unranked",
@@ -13378,6 +15244,13 @@ window.WIZARD_DATA = {
       "agentic": 50.1,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "capable",
@@ -13408,6 +15281,13 @@ window.WIZARD_DATA = {
       "knowledge": 37.4,
       "agentic": 41.0,
       "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
      },
      "tiers": {
       "coding": "strong",
@@ -13440,6 +15320,13 @@ window.WIZARD_DATA = {
       "agentic": 42.4,
       "overall": 49.6
      },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "capable",
@@ -13470,6 +15357,13 @@ window.WIZARD_DATA = {
       "knowledge": 52.7,
       "agentic": 47.5,
       "overall": 45.5
+     },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
      },
      "tiers": {
       "coding": "strong",
@@ -13502,6 +15396,13 @@ window.WIZARD_DATA = {
       "agentic": 50.5,
       "overall": 51.0
      },
+     "z": {
+      "coding": 0.012999298774393627,
+      "reasoning": 0.2726455561704283,
+      "math": 0.03517548021544428,
+      "knowledge": 0.014496905150593091,
+      "agentic": 0.030138179627125703
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "strong",
@@ -13532,6 +15433,13 @@ window.WIZARD_DATA = {
       "knowledge": 49.0,
       "agentic": 38.5,
       "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
      },
      "tiers": {
       "coding": "capable",
@@ -13564,6 +15472,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 39.3
      },
+     "z": {
+      "coding": -1.010231219038601
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "unranked",
@@ -13595,6 +15506,10 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 26.4
      },
+     "z": {
+      "math": -1.8929602275948394,
+      "knowledge": -1.9612331921261352
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "unranked",
@@ -13625,6 +15540,12 @@ window.WIZARD_DATA = {
       "knowledge": 42.5,
       "agentic": 14.9,
       "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
      },
      "tiers": {
       "coding": "budget",
@@ -13695,6 +15616,13 @@ window.WIZARD_DATA = {
       "agentic": 50.1,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "capable",
@@ -13725,6 +15653,13 @@ window.WIZARD_DATA = {
       "knowledge": 37.4,
       "agentic": 41.0,
       "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
      },
      "tiers": {
       "coding": "strong",
@@ -13757,6 +15692,13 @@ window.WIZARD_DATA = {
       "agentic": 42.4,
       "overall": 49.6
      },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "capable",
@@ -13787,6 +15729,13 @@ window.WIZARD_DATA = {
       "knowledge": 52.7,
       "agentic": 47.5,
       "overall": 45.5
+     },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
      },
      "tiers": {
       "coding": "strong",
@@ -13819,6 +15768,13 @@ window.WIZARD_DATA = {
       "agentic": 50.5,
       "overall": 51.0
      },
+     "z": {
+      "coding": 0.012999298774393627,
+      "reasoning": 0.2726455561704283,
+      "math": 0.03517548021544428,
+      "knowledge": 0.014496905150593091,
+      "agentic": 0.030138179627125703
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "strong",
@@ -13849,6 +15805,13 @@ window.WIZARD_DATA = {
       "knowledge": 49.0,
       "agentic": 38.5,
       "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
      },
      "tiers": {
       "coding": "capable",
@@ -13881,6 +15844,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 39.3
      },
+     "z": {
+      "coding": -1.010231219038601
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "unranked",
@@ -13912,6 +15878,10 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 26.4
      },
+     "z": {
+      "math": -1.8929602275948394,
+      "knowledge": -1.9612331921261352
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "unranked",
@@ -13942,6 +15912,12 @@ window.WIZARD_DATA = {
       "knowledge": 42.5,
       "agentic": 14.9,
       "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
      },
      "tiers": {
       "coding": "budget",
@@ -14012,6 +15988,13 @@ window.WIZARD_DATA = {
       "agentic": 50.1,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "capable",
@@ -14042,6 +16025,13 @@ window.WIZARD_DATA = {
       "knowledge": 37.4,
       "agentic": 41.0,
       "overall": 46.3
+     },
+     "z": {
+      "coding": 1.0291730543955748,
+      "reasoning": -0.5003492603853991,
+      "math": -0.4220028688554114,
+      "knowledge": -0.8379766580192688,
+      "agentic": -0.6017492502906133
      },
      "tiers": {
       "coding": "strong",
@@ -14074,6 +16064,13 @@ window.WIZARD_DATA = {
       "agentic": 42.4,
       "overall": 49.6
      },
+     "z": {
+      "coding": -0.015227749992861294,
+      "reasoning": -0.06599298131927021,
+      "math": 0.23320776419588246,
+      "knowledge": 0.195173974999827,
+      "agentic": -0.5098427776315532
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "capable",
@@ -14104,6 +16101,13 @@ window.WIZARD_DATA = {
       "knowledge": 52.7,
       "agentic": 47.5,
       "overall": 45.5
+     },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
      },
      "tiers": {
       "coding": "strong",
@@ -14136,6 +16140,13 @@ window.WIZARD_DATA = {
       "agentic": 50.5,
       "overall": 51.0
      },
+     "z": {
+      "coding": 0.012999298774393627,
+      "reasoning": 0.2726455561704283,
+      "math": 0.03517548021544428,
+      "knowledge": 0.014496905150593091,
+      "agentic": 0.030138179627125703
+     },
      "tiers": {
       "coding": "capable",
       "reasoning": "strong",
@@ -14166,6 +16177,13 @@ window.WIZARD_DATA = {
       "knowledge": 49.0,
       "agentic": 38.5,
       "overall": 46.1
+     },
+     "z": {
+      "coding": -0.636222822872472,
+      "reasoning": 0.15910591716426395,
+      "math": -0.13067471284860652,
+      "knowledge": -0.06971926205304606,
+      "agentic": -0.7637913080252278
      },
      "tiers": {
       "coding": "capable",
@@ -14198,6 +16216,9 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 39.3
      },
+     "z": {
+      "coding": -1.010231219038601
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "unranked",
@@ -14229,6 +16250,10 @@ window.WIZARD_DATA = {
       "agentic": null,
       "overall": 26.4
      },
+     "z": {
+      "math": -1.8929602275948394,
+      "knowledge": -1.9612331921261352
+     },
      "tiers": {
       "coding": "budget",
       "reasoning": "unranked",
@@ -14259,6 +16284,12 @@ window.WIZARD_DATA = {
       "knowledge": 42.5,
       "agentic": 14.9,
       "overall": 35.7
+     },
+     "z": {
+      "reasoning": -1.46554241367008,
+      "math": 0.04563065636610858,
+      "knowledge": -0.5024843369287434,
+      "agentic": -2.3429189113725726
      },
      "tiers": {
       "coding": "budget",
@@ -14329,6 +16360,13 @@ window.WIZARD_DATA = {
       "agentic": 50.1,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "capable",
@@ -14360,6 +16398,13 @@ window.WIZARD_DATA = {
       "agentic": 47.5,
       "overall": 45.5
      },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "budget",
@@ -14390,6 +16435,13 @@ window.WIZARD_DATA = {
       "knowledge": 47.2,
       "agentic": 53.7,
       "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
      },
      "tiers": {
       "coding": "capable",
@@ -14455,6 +16507,13 @@ window.WIZARD_DATA = {
       "agentic": 50.1,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "capable",
@@ -14486,6 +16545,13 @@ window.WIZARD_DATA = {
       "agentic": 47.5,
       "overall": 45.5
      },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "budget",
@@ -14516,6 +16582,13 @@ window.WIZARD_DATA = {
       "knowledge": 47.2,
       "agentic": 53.7,
       "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
      },
      "tiers": {
       "coding": "capable",
@@ -14581,6 +16654,13 @@ window.WIZARD_DATA = {
       "agentic": 50.1,
       "overall": 50.6
      },
+     "z": {
+      "coding": 0.45051855466684665,
+      "reasoning": 0.037861899743713914,
+      "math": -0.1988885588825331,
+      "knowledge": -0.08256693414310605,
+      "agentic": 0.005527267964504337
+     },
      "tiers": {
       "coding": "frontier",
       "reasoning": "capable",
@@ -14612,6 +16692,13 @@ window.WIZARD_DATA = {
       "agentic": 47.5,
       "overall": 45.5
      },
+     "z": {
+      "coding": -0.4527470058853143,
+      "reasoning": -0.5983382261376676,
+      "math": -0.6144180229900583,
+      "knowledge": 0.1817496537827371,
+      "agentic": -0.16543241558876964
+     },
      "tiers": {
       "coding": "strong",
       "reasoning": "budget",
@@ -14642,6 +16729,13 @@ window.WIZARD_DATA = {
       "knowledge": 47.2,
       "agentic": 53.7,
       "overall": 50.3
+     },
+     "z": {
+      "coding": 0.13296425603522766,
+      "reasoning": -0.016954897860394093,
+      "math": -0.07545036815051072,
+      "knowledge": -0.1841183279520774,
+      "agentic": 0.24846997617178807
      },
      "tiers": {
       "coding": "capable",

@@ -22,6 +22,13 @@ categories back it (√(n ÷ (n+1))). Without that discount a model with only a
 coding score (DeepSeek V4.1 Flash 1214) outranked models measured in all five
 categories and put OpenCode Go above ChatGPT under the strongest-model sort.
 
+When **several categories are selected** in the picker, a model's score is the
+mean of its standard scores for them (coding standardised with the rest, so the
+raw coding index's 0–100 scale cannot outweigh a standardised category),
+discounted by the share of the selected categories the model actually has:
+× √(present ÷ selected). Without that, OpenCode Go's Kimi K3.1 Pro (coding score
+only) sat above ChatGPT in a Coding + Knowledge selection.
+
 | Category | Benchmarks (all in `data/assumptions.json` → `benchmark_categories.benchmarks`) | Models scored |
 | :--- | :--- | ---: |
 | Coding | the repo's existing `coding_index` (Vibe Coding Index) + the SWE-bench Verified / Terminal-Bench tier rule in `coding_tiers` | 44 / 78 |

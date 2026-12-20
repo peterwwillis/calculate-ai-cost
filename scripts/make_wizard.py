@@ -150,6 +150,7 @@ def model_payload(model_id, bench_by_key, capacity, shared):
         "costPerSolved": fnum(bench.get("cost_per_solved")),
         "tier": tier,
         "scores": scores,
+        "z": catalog.category_z_scores(entry),
         "tiers": category_tiers(scores, bench),
         "flash": is_strong_flash(bench, tier, scored),
         "evidence": (bench.get("evidence") or "").strip() or None,
@@ -363,6 +364,7 @@ def model_catalog(plans):
                     "outputPrice": model["outputPrice"],
                     "flash": model["flash"],
                     "scores": model["scores"],
+                    "z": model["z"],
                     "tiers": model["tiers"],
                     "plans": 0,
                 }
@@ -419,6 +421,9 @@ def build_payload():
                   if not key.startswith("_")},
         "categories": categories,
         "generic": generic,
+        "scale": {key: value for key, value
+                  in catalog.benchmark_categories()["scale"].items()
+                  if not key.startswith("_")},
         "families": family_catalog(plans),
         "models": model_catalog(plans),
         "plans": sorted(plans.values(), key=lambda p: p["name"].lower()),

@@ -290,6 +290,25 @@ class WizardBrowserTests(unittest.TestCase):
         ab("click", "#reset")
         self.assertEqual(eval_js("location.hash || '(empty)'"), "(empty)")
 
+    def test_several_categories_discount_missing_scores(self):
+        """DESIGN.md 2: with two categories selected, a model missing one of
+        them is discounted, and the wording never doubles the word benchmark."""
+        self.click_chip("category-chips", "Coding")
+        self.click_chip("category-chips", "Knowledge")
+        self.set_sort("strength")
+        cards = "\n".join(self.card_texts()[:12])
+        chatgpt = cards.find("ChatGPT Plus")
+        opencode = cards.find("OpenCode Go")
+        self.assertGreaterEqual(chatgpt, 0, cards[:200])
+        self.assertGreaterEqual(opencode, 0, cards[:200])
+        # OpenCode Go's Kimi K3.1 Pro has no knowledge score, so it must not
+        # jump above ChatGPT Plus (GPT-6 Astra, scored in both)
+        self.assertLess(chatgpt, opencode,
+                        "a plan missing a selected category outranked ChatGPT")
+        text = self.body_text()
+        self.assertNotIn("benchmark benchmark", text)
+        self.assertIn("no benchmark in the selected categories", text)
+
     def test_warning_banner(self):
         """DESIGN.md 1: data gaps render above the results with a count and
         a collapsed list."""

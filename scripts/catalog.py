@@ -221,8 +221,25 @@ def category_scores(model_entry):
     on both. A benchmark the model was not run on is skipped, never counted as
     zero. 'coding' is the model's coding_index - the three-measure rule in
     coding_tiers stays the tier test for it. The generic score is the mean of
-    the model's category scores.
+    the model's standardised category scores, discounted by category count.
     """
+    scores, _z = category_scores_and_z(model_entry)
+    return scores
+
+
+def category_z_scores(model_entry):
+    """category id -> standard score for one model record.
+
+    The picker averages these when several categories are selected, so the
+    coding index (which has its own 0-100 scale) is comparable with the four
+    standardised categories.
+    """
+    _scores, z = category_scores_and_z(model_entry)
+    return z
+
+
+def category_scores_and_z(model_entry):
+    """(category scores, category standard scores) for one model record."""
     cats = benchmark_categories()
     benchmark = model_entry.get("benchmark") or {}
     by_benchmark = benchmark.get("scores") or {}
@@ -267,7 +284,7 @@ def category_scores(model_entry):
         scores[generic] = category_score_from_z(generic_z)
     else:
         scores[generic] = None
-    return scores
+    return scores, z_scores
 
 
 def scale_evidence():

@@ -93,6 +93,16 @@
     return cat.label.split(' &')[0].toLowerCase() + ' score';
   }
 
+  /* "no coding benchmark" / "no benchmark in the selected categories" */
+  function missingScore(kind) {
+    if (state.categories.length > 1) {
+      return kind === 'benchmark'
+        ? 'no benchmark in the selected categories'
+        : 'no score in the selected categories';
+    }
+    return 'no ' + strengthLabel() + ' ' + kind;
+  }
+
   function metricLabel(metric) {
     if (metric === 'strength') return strengthLabel() + ' score';
     return METRIC_LABEL[metric];
@@ -176,17 +186,33 @@
     return picked.length ? picked : [DATA.generic];
   }
 
+  function scoreFromZ(z) {
+    var scale = DATA.scale;
+    return Math.max(0, Math.min(100, scale.mean + scale.step * z));
+  }
+
+  /* A model's score in the active selection. One category uses its own
+   * score (the coding index for coding). Several categories average the
+   * standard scores, so the coding index is comparable with the standardised
+   * categories, and discount a model that is missing some of the selected
+   * categories: without that a model with only a coding score became its own
+   * mean in a Coding + Knowledge selection. */
   function modelScore(model, prof) {
     prof = prof || profile();
-    var values = [];
+    if (prof.length === 1) {
+      return model.scores ? model.scores[prof[0].id] : null;
+    }
+    var zs = [];
     prof.forEach(function (cat) {
-      var value = model.scores ? model.scores[cat.id] : null;
-      if (value !== null && value !== undefined) values.push(value);
+      var z = model.z ? model.z[cat.id] : null;
+      if (z !== null && z !== undefined) zs.push(z);
     });
-    if (!values.length) return null;
+    if (!zs.length) return null;
     var total = 0;
-    values.forEach(function (value) { total += value; });
-    return total / values.length;
+    zs.forEach(function (z) { total += z; });
+    var mean = total / zs.length;
+    var coverage = Math.sqrt(zs.length / prof.length);
+    return scoreFromZ(mean * coverage);
   }
 
   function modelTier(model, prof) {
@@ -745,7 +771,7 @@
   }
 
   function notRankedReason(row, metric) {
-    var missing = 'no ' + strengthLabel() + ' benchmark for its models';
+    var missing = missingScore('benchmark') + ' for its models';
     if (metric === 'overall') {
       if (row.strength === null) return missing;
       if (row.value === null) return 'no published or convertible capacity';
@@ -827,7 +853,7 @@
       value: row.strength === null ? 'unscored' : fmtNumber(row.strength),
       label: row.strengthModel
         ? 'best ' + strengthName() + ' \u00b7 ' + row.strengthModel
-        : 'no ' + strengthLabel() + ' benchmark'
+        : missingScore('benchmark')
     });
     return metrics.map(function (metric) {
       return '<div class="metric"><b>' + esc(metric.value) + '</b><span>' +
@@ -963,7 +989,7 @@
   function unscoredSupplyWarning(row) {
     if (!row.supply || row.shared || modelScore(row.supply) !== null) return '';
     var line = 'The allowance comes from ' + row.supply.name +
-      ', which has no ' + strengthLabel() + ' score';
+      ', which has ' + missingScore('score');
     if (state.strength === null) {
       line += '. Raise the strength floor to keep such models out of the count';
     }
@@ -1103,7 +1129,7 @@
     }).join('');
     return '<details class="unranked-block"' + (forceOpen ? ' open' : '') + '>' +
       '<summary>Not ranked by this metric (' + rows.length +
-      '): no capacity or no ' + esc(strengthLabel()) + ' benchmark</summary>' + items +
+      '): no capacity or ' + esc(missingScore('benchmark')) + '</summary>' + items +
       '</details>';
   }
 

@@ -116,6 +116,21 @@ class WizardPayloadTests(unittest.TestCase):
                       if m["scores"].get(category_id) is not None]
             self.assertGreater(len(scored), 20, category_id)
 
+    def test_payload_carries_the_score_scale_and_standard_scores(self):
+        scale = self.payload["scale"]
+        self.assertEqual(scale["mean"], 50)
+        self.assertEqual(scale["step"], 15)
+        ids = [c["id"] for c in self.payload["categories"]]
+        for model in self.payload["models"]:
+            for category_id in ids:
+                if model["scores"][category_id] is None:
+                    self.assertNotIn(category_id, model["z"], model["name"])
+                else:
+                    self.assertIn(category_id, model["z"], model["name"])
+        for plan in self.plans:
+            for model in plan["models"]:
+                self.assertIn("z", model, model["name"])
+
 
 if __name__ == "__main__":
     unittest.main()
