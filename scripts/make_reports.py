@@ -388,9 +388,8 @@ def model_value_ranking(rows, outfile):
         else:
             other_api_rows.append(r)
 
-    out = []
-    for model_id in sorted(plans_by_model,
-                           key=lambda m: (names.get(m, m).lower(), m)):
+    groups = []
+    for model_id in plans_by_model:
         model_name = names.get(model_id, model_id)
         offerings = []
 
@@ -439,6 +438,14 @@ def model_value_ranking(rows, outfile):
 
         offerings.sort(key=lambda o: (o["CPR"] is None, o["CPR"] or 0,
                                       o["Offering"]))
+        best_cpr = offerings[0]["CPR"] if offerings else None
+        groups.append((best_cpr is None, best_cpr or 0, model_name.lower(),
+                       model_name, offerings))
+
+    # models ordered by their cheapest offering, lowest price first
+    groups.sort(key=lambda g: g[:4])
+    out = []
+    for _no_price, _best, _key, model_name, offerings in groups:
         for i, offering in enumerate(offerings, 1):
             out.append({
                 "Model": model_name,
