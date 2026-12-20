@@ -185,13 +185,73 @@ def tokens_with_model_multiplier(sub):
         f"{model['name']} = {tokens_monthly:,.0f} tokens/month"), True
 
 
-def token_allowance(sub):
-    """Synthetic: monthly token allowance per model at discounted rates."""
+def synthetic_usage_value(sub):
+    """(dollar value of a Synthetic allowance, its subscription rates).
+
+    Synthetic publishes a token allowance per plan and model, and two rate
+    sets (usage-based and subscription-discounted). The token count is the
+    plan's value divided by the blended discounted rate for Synthetic's fixed
+    token mix (data/assumptions.json synthetic_token_mix), so tokens x blended
+    rate recovers the dollars of metered usage the allowance represents.
+    """
     tokens = sub.get("tokens_monthly")
-    if not tokens:
+    model_id = sub.get("model_id") or ""
+    if not tokens or not model_id:
+        return None, None
+    try:
+        model = catalog.model(model_id)
+    except KeyError:
+        return None, None
+    rates = (model.get("synthetic") or {}).get("subscription_per_million")
+    if not rates:
+        return None, None
+    mix = catalog.assumptions()["synthetic_token_mix"]
+    blend = (mix["fresh_input"] * rates["input"]
+             + mix["cached_input"] * rates["cached_input"]
+             + mix["output"] * rates["output"])
+    return tokens * blend / 1e6, rates
+
+
+def _synthetic_request_cost(rates, cache_hit_rate):
+    profile = _profile()
+    return (
+        profile["input_tokens"] * (1 - cache_hit_rate) * rates["input"]
+        + profile["input_tokens"] * cache_hit_rate * rates["cached_input"]
+        + profile["output_tokens"] * rates["output"]
+    ) / 1e6
+
+
+def synthetic_allowance(sub):
+    """Synthetic: the token allowance is a dollar value at discounted rates.
+
+    Synthetic deducts usage at its subscription-discounted per-token rates, so
+    one benchmark request costs those rates applied to the request profile and
+    the plan buys (allowance value / request cost) requests.
+    """
+    value, rates = synthetic_usage_value(sub)
+    if value is None:
         return None, "", False
-    return tokens / catalog.tokens_per_request(), (
-        f"{tokens:,.0f} token monthly allowance"), True
+    cost = _synthetic_request_cost(rates, _profile()["cache_hit_rate"])
+    if cost <= 0:
+        return None, "", False
+    return value / cost, (
+        f"${value:,.2f} of discounted usage ({sub['tokens_monthly']:,} token "
+        f"allowance at {rates['input']:g}/{rates['cached_input']:g}/{rates['output']:g} "
+        f"per-M subscription rates); one benchmark request = ${cost:.6f}"), True
+
+
+def synthetic_worst_case(sub):
+    """Synthetic worst case: same allowance at the 50% cache-hit profile."""
+    value, rates = synthetic_usage_value(sub)
+    if value is None:
+        return None, ""
+    cost = _synthetic_request_cost(rates, _profile()["worst_case_cache_hit_rate"])
+    if cost <= 0:
+        return None, ""
+    return value / cost, (
+        f"Discounted usage at a "
+        f"{_profile()['worst_case_cache_hit_rate']:.0%} cache-hit floor; "
+        f"one benchmark request = ${cost:.6f}")
 
 
 def published_window_and_shared_pool(sub):
@@ -234,7 +294,7 @@ ROUTINES = {
     "devpass": dollar_value_allowance,
     "openai": dollar_value_allowance,
     "anthropic": dollar_value_allowance,
-    "synthetic": token_allowance,
+    "synthetic": synthetic_allowance,
     # published but not convertible into monthly benchmark requests
     "neuralwatt": not_convertible(
         "energy allowance (kWh of GPU work); no token or request rate published"),
@@ -259,3 +319,12 @@ def normalize(sub):
     if routine is None:
         return None, "", False
     return routine(sub)
+
+
+def worst_case(sub):
+    """(capacity, basis) at the 50% cache-hit profile when the provider's own
+    rates apply to it; (None, '') when the calculator's generic branches should
+    handle the row instead."""
+    if (sub.get("provider") or "") == "synthetic":
+        return synthetic_worst_case(sub)
+    return None, ""

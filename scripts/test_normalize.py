@@ -114,12 +114,24 @@ class RoutineTests(unittest.TestCase):
         self.assertIsNone(capacity)
         self.assertIn("multiplier", basis)
 
-    def test_synthetic_tokens_are_already_standard(self):
-        sub = {"provider": "synthetic", "tokens_monthly": 7_317_073_171}
-        capacity, _, comparable = normalize.normalize(sub)
+    def test_synthetic_allowance_is_valued_at_its_discounted_rates(self):
+        # gpt-oss-120b subscription rates: 0.01 / 0.003 / 0.05 per million
+        # mix 0.09 fresh + 0.90 cached + 0.01 output = $0.0041/M
+        # 7,317,073,171 tokens x $0.0041/M = $30.00 of discounted usage
+        # one benchmark request = 9000x0.01 + 51000x0.003 + 1000x0.05 = $0.000293
+        sub = {"provider": "synthetic", "model_id": "gpt-oss-120b",
+               "tokens_monthly": 7_317_073_171}
+        capacity, basis, comparable = normalize.normalize(sub)
         self.assertTrue(comparable)
-        self.assertAlmostEqual(capacity,
-                               7_317_073_171 / catalog.tokens_per_request())
+        self.assertAlmostEqual(capacity, 30.0 / 0.000293, places=2)
+        self.assertIn("discounted usage", basis)
+
+    def test_synthetic_worst_case_uses_a_50_percent_cache_floor(self):
+        sub = {"provider": "synthetic", "model_id": "gpt-oss-120b",
+               "tokens_monthly": 7_317_073_171}
+        capacity, _ = normalize.worst_case(sub)
+        worst_case_request = (30000 * 0.01 + 30000 * 0.003 + 1000 * 0.05) / 1e6
+        self.assertAlmostEqual(capacity, 30.0 / worst_case_request, places=2)
 
     def test_energy_and_concurrency_providers_are_explicitly_not_comparable(self):
         for provider, reason in (("neuralwatt", "kWh"), ("featherless", "concurrency")):

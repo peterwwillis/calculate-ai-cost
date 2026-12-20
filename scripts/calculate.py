@@ -355,6 +355,7 @@ def _subscription_result(sub):
 
     worst_case_capacity = None
     worst_case_basis = None
+    routed_worst_capacity, routed_worst_basis = normalize.worst_case(sub)
     worst_case_input_price = sub.get("worst_case_input_price_per_million")
     worst_case_cached_price = sub.get("worst_case_cached_price_per_million")
     worst_case_output_price = sub.get("worst_case_output_price_per_million")
@@ -376,6 +377,9 @@ def _subscription_result(sub):
     elif sub.get("benchmark_value_usd") is not None and WORST_CASE_REQUEST_COST > 0:
         worst_case_capacity = sub["benchmark_value_usd"] / WORST_CASE_REQUEST_COST
         worst_case_basis = f"{BENCHMARK_MODEL} direct-API equivalent at ${WORST_CASE_REQUEST_COST:.4f}/request with a 50% cache-hit floor"
+    elif routed_worst_capacity is not None:
+        worst_case_capacity = routed_worst_capacity
+        worst_case_basis = routed_worst_basis
     elif token_capacity is not None:
         worst_case_capacity = token_capacity
         worst_case_basis = "Published token allowance; request count uses the same token profile"

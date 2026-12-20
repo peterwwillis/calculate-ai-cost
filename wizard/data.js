@@ -14480,7 +14480,7 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "A",
-     "capacity": 7744.93,
+     "capacity": 5514.71,
      "sharedCapacity": false,
      "scored": true
     },
@@ -14518,7 +14518,7 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "A",
-     "capacity": 12193.47,
+     "capacity": 9605.12,
      "sharedCapacity": false,
      "scored": true
     },
@@ -14556,7 +14556,7 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "A",
-     "capacity": 19236.11,
+     "capacity": 15734.27,
      "sharedCapacity": false,
      "scored": true
     },
@@ -14590,7 +14590,7 @@ window.WIZARD_DATA = {
      },
      "flash": true,
      "evidence": "A",
-     "capacity": 132919.81,
+     "capacity": 90634.44,
      "sharedCapacity": false,
      "scored": true
     },
@@ -14628,7 +14628,7 @@ window.WIZARD_DATA = {
      },
      "flash": true,
      "evidence": "A",
-     "capacity": 50013.89,
+     "capacity": 41474.65,
      "sharedCapacity": false,
      "scored": true
     },
@@ -14663,7 +14663,7 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "B",
-     "capacity": 359856.06,
+     "capacity": 307167.24,
      "sharedCapacity": false,
      "scored": true
     },
@@ -14700,7 +14700,7 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "B",
-     "capacity": 359856.06,
+     "capacity": 307167.24,
      "sharedCapacity": false,
      "scored": true
     },
@@ -14732,7 +14732,7 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "D",
-     "capacity": 19413.29,
+     "capacity": 12482.66,
      "sharedCapacity": false,
      "scored": false
     },
@@ -14764,18 +14764,18 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "D",
-     "capacity": 169587.34,
+     "capacity": 141509.43,
      "sharedCapacity": false,
      "scored": false
     }
    ],
    "freeModels": [],
-   "planCapacity": 359856.06,
+   "planCapacity": 307167.24,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
-   "capacity": 359856.06,
+   "capacity": 307167.24,
    "capacityModel": "gpt-oss-120b",
-   "requestsPerDollar": 3998.4006666666664,
+   "requestsPerDollar": 3412.9693333333335,
    "free": false,
    "hasFreeModels": false,
    "strength": 71.5,
@@ -14842,7 +14842,7 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "A",
-     "capacity": 774.49,
+     "capacity": 551.47,
      "sharedCapacity": false,
      "scored": true
     },
@@ -14880,7 +14880,7 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "A",
-     "capacity": 1219.35,
+     "capacity": 960.51,
      "sharedCapacity": false,
      "scored": true
     },
@@ -14918,7 +14918,7 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "A",
-     "capacity": 1923.61,
+     "capacity": 1573.43,
      "sharedCapacity": false,
      "scored": true
     },
@@ -14952,7 +14952,7 @@ window.WIZARD_DATA = {
      },
      "flash": true,
      "evidence": "A",
-     "capacity": 13291.98,
+     "capacity": 9063.44,
      "sharedCapacity": false,
      "scored": true
     },
@@ -14990,7 +14990,7 @@ window.WIZARD_DATA = {
      },
      "flash": true,
      "evidence": "A",
-     "capacity": 5001.39,
+     "capacity": 4147.47,
      "sharedCapacity": false,
      "scored": true
     },
@@ -15025,7 +15025,7 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "B",
-     "capacity": 35985.61,
+     "capacity": 30716.72,
      "sharedCapacity": false,
      "scored": true
     },
@@ -15062,7 +15062,7 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "B",
-     "capacity": 35985.61,
+     "capacity": 30716.72,
      "sharedCapacity": false,
      "scored": true
     },
@@ -15094,7 +15094,7 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "D",
-     "capacity": 1941.33,
+     "capacity": 1248.27,
      "sharedCapacity": false,
      "scored": false
     },
@@ -15126,18 +15126,18 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "D",
-     "capacity": 16958.73,
+     "capacity": 14150.94,
      "sharedCapacity": false,
      "scored": false
     }
    ],
    "freeModels": [],
-   "planCapacity": 35985.61,
+   "planCapacity": 30716.72,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
-   "capacity": 35985.61,
+   "capacity": 30716.72,
    "capacityModel": "gpt-oss-120b",
-   "requestsPerDollar": 3998.4011111111113,
+   "requestsPerDollar": 3412.968888888889,
    "free": false,
    "hasFreeModels": false,
    "strength": 71.5,
@@ -15204,7 +15204,7 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "A",
-     "capacity": 2581.64,
+     "capacity": 1838.24,
      "sharedCapacity": false,
      "scored": true
     },
@@ -15242,7 +15242,7 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "A",
-     "capacity": 4064.49,
+     "capacity": 3201.71,
      "sharedCapacity": false,
      "scored": true
     },
@@ -15280,7 +15280,7 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "A",
-     "capacity": 6412.04,
+     "capacity": 5244.76,
      "sharedCapacity": false,
      "scored": true
     },
@@ -15314,7 +15314,7 @@ window.WIZARD_DATA = {
      },
      "flash": true,
      "evidence": "A",
-     "capacity": 44306.6,
+     "capacity": 30211.48,
      "sharedCapacity": false,
      "scored": true
     },
@@ -15352,7 +15352,7 @@ window.WIZARD_DATA = {
      },
      "flash": true,
      "evidence": "A",
-     "capacity": 16671.3,
+     "capacity": 13824.88,
      "sharedCapacity": false,
      "scored": true
     },
@@ -15387,7 +15387,7 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "B",
-     "capacity": 119952.02,
+     "capacity": 102389.08,
      "sharedCapacity": false,
      "scored": true
     },
@@ -15424,7 +15424,7 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "B",
-     "capacity": 119952.02,
+     "capacity": 102389.08,
      "sharedCapacity": false,
      "scored": true
     },
@@ -15456,7 +15456,7 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "D",
-     "capacity": 6471.1,
+     "capacity": 4160.89,
      "sharedCapacity": false,
      "scored": false
     },
@@ -15488,18 +15488,18 @@ window.WIZARD_DATA = {
      },
      "flash": false,
      "evidence": "D",
-     "capacity": 56529.11,
+     "capacity": 47169.81,
      "sharedCapacity": false,
      "scored": false
     }
    ],
    "freeModels": [],
-   "planCapacity": 119952.02,
+   "planCapacity": 102389.08,
    "capacityBasis": "benchmark estimate",
    "lineupPartial": false,
-   "capacity": 119952.02,
+   "capacity": 102389.08,
    "capacityModel": "gpt-oss-120b",
-   "requestsPerDollar": 3998.400666666667,
+   "requestsPerDollar": 3412.9693333333335,
    "free": false,
    "hasFreeModels": false,
    "strength": 71.5,

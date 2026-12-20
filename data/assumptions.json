@@ -7,6 +7,12 @@
     "cache_hit_rate": 0.85,
     "worst_case_cache_hit_rate": 0.5
   },
+  "synthetic_token_mix": {
+    "_comment": "Synthetic converts a plan's dollar allowance into the published token count with this fixed mix of token types at its subscription-discounted rates (tokens = plan value / blended rate). Checked 2026-12-20: 0.09 x input + 0.90 x cached input + 0.01 x output reproduces tokensbyPlan for all nine models, and the same mix at usage-based rates reproduces usageDollarsByPlan.",
+    "fresh_input": 0.09,
+    "cached_input": 0.9,
+    "output": 0.01
+  },
   "working_month": {
     "days_per_month": 22,
     "hours_per_day": 8,
