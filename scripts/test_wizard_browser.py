@@ -513,6 +513,30 @@ class WizardBrowserTests(unittest.TestCase):
 
     # ---- 6. presentation invariants ------------------------------------
 
+    def test_how_it_works_box(self):
+        """DESIGN.md 7: a collapsed box explains the scoring and sorting and
+        links the authoritative repository."""
+        box = eval_js("""(function(){
+          const d = document.getElementById('how-it-works');
+          return {exists: !!d, open: d ? d.open : null,
+                  summary: d ? d.querySelector('summary').textContent.trim() : '',
+                  link: d ? !!d.querySelector(
+                    'a[href="https://github.com/peterwwillis/calculate-ai-cost"]')
+                    : false,
+                  text: d ? d.textContent : ''};
+        })()""")
+        self.assertTrue(box["exists"], "explanation box missing")
+        self.assertFalse(box["open"], "the box must start collapsed")
+        self.assertIn("scores", box["summary"].lower())
+        self.assertTrue(box["link"], "missing the repository link")
+        data = self.payload()
+        text = " ".join(box["text"].split())
+        for word in ("standardised", "Best overall", "Not ranked"):
+            self.assertIn(word, text)
+        for tier in ("frontier", "strong", "capable"):
+            self.assertIn(str(data["generic"]["floors"][tier]), text)
+        self.assertIn(data["categories"][0]["legend"], text)
+
     def test_warning_banner_styling(self):
         """DESIGN.md 6: the gap banner is readable on the dark theme."""
         colors = eval_js("""(function(){

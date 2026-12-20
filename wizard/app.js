@@ -1416,6 +1416,35 @@
     }
   }
 
+  /* The "How this picker scores and sorts" box quotes the same numbers as the
+     payload: the score scale, the tier floors, the coding rule and the
+     request size. */
+  function fillAbout() {
+    var set = function (id, value) {
+      var node = document.getElementById(id);
+      if (node && value !== null && value !== undefined) {
+        node.textContent = value;
+      }
+    };
+    var scale = DATA.scale;
+    if (scale) {
+      set('about-scale', scale.mean + ' + ' + scale.step + ' \u00d7 z');
+    }
+    var floors = DATA.generic ? DATA.generic.floors : null;
+    if (floors) {
+      set('about-floor-frontier', floors.frontier);
+      set('about-floor-strong', floors.strong);
+      set('about-floor-capable', floors.capable);
+    }
+    var coding = null;
+    DATA.categories.forEach(function (cat) {
+      if (cat.id === 'coding') coding = cat;
+    });
+    if (coding) set('about-coding-rule', coding.legend);
+    set('about-request-tokens',
+        DATA.benchmarkRequestTokens.toLocaleString('en-US'));
+  }
+
   function fillAssumptions() {
     var list = document.getElementById('assumption-list');
     list.innerHTML = DATA.assumptions.map(function (line) {
@@ -1428,6 +1457,7 @@
   function init() {
     cacheElements();
     fillDataWarnings();
+    fillAbout();
     readHash();
     // A shared link can name a model that the data no longer has; drop it so
     // the pickers and the filter cannot disagree.

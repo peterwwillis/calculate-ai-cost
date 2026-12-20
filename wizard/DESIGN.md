@@ -108,6 +108,16 @@ change breaks one of these, the test fails with the DESIGN.md section named.
 - Model chips display tokens with M/B suffixes, the flash badge only on
   flash-named models, and the active benchmark score. [test: model_chips]
 
+## 7. Explaining the method
+
+- A **collapsed** box (`#how-it-works`, "How this picker scores and sorts")
+  above the controls explains the category scores (standardised benchmarks,
+  tiers, generic score), the filters and the sorts. Its numbers come from the
+  payload (`scale`, `floors`, the coding legend, `benchmarkRequestTokens`), and
+  it links the authoritative repository:
+  <https://github.com/peterwwillis/calculate-ai-cost>.
+  [test: how_it_works_box]
+
 ## Running the tests
 
 ```bash
