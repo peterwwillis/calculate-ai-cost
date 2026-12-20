@@ -460,6 +460,21 @@ class WizardBrowserTests(unittest.TestCase):
         # the separate Not ranked block would repeat the same plans
         self.assertEqual(eval_js("document.getElementById('unranked').innerText"), "")
 
+    def test_free_budget_lists_every_free_plan_as_a_card(self):
+        """DESIGN.md 3: the Free budget shows every matching free plan as a
+        card, including the ones without a published capacity."""
+        self.click_budget("Free")
+        data = self.payload()
+        free_plans = [p["name"] for p in data["plans"] if p["cost"] == 0]
+        self.assertTrue(free_plans)
+        titles = eval_js(
+            "[...document.querySelectorAll('#plan-list li.plan h3')]"
+            ".map(h => h.textContent)")
+        for name in free_plans:
+            self.assertIn(name, titles, f"free plan missing from the cards: {name}")
+        # nothing hidden in a separate collapsed block
+        self.assertEqual(eval_js("document.getElementById('unranked').innerText"), "")
+
     def test_free_budget_shows_plans(self):
         """DESIGN.md 3: the Free budget lists every free plan, never an empty
         list (free plans have published lineups now)."""

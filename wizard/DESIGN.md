@@ -83,6 +83,10 @@ change breaks one of these, the test fails with the DESIGN.md section named.
   main list instead — cheapest first, each card stating why it has no rank. A
   filter that matches plans never shows an empty list (the Free budget used to
   show nothing at all). [test: empty_ranked_shows_plans]
+- When **every matching plan is free** (the Free budget), all of them are shown
+  as cards — the ranked ones first, then the rest with their reason — instead
+  of hiding half of them in a collapsed "Not ranked" block.
+  [test: free_budget_lists_every_free_plan_as_a_card]
 
 ## 4. Explanations
 

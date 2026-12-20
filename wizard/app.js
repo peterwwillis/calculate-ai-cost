@@ -1251,14 +1251,23 @@
       excluded.length + ' hidden by filters'
     ].join(' \u00b7 ') + ' \u00b7 ' + sortOption().label;
     var noRank = !ranked.length && unranked.length > 0;
+    /* Free plans are mostly without a published quota, so under the Free
+     * budget the "Not ranked" block would hide half of them. When every
+     * matching plan is free, list all of them as cards instead. */
+    var allFree = included.length > 0 && included.every(function (row) {
+      return row.plan.cost === 0;
+    });
+    var extraCards = (noRank || allFree) && unranked.length
+      ? fallbackCardsHtml(unranked, metric) : '';
     el.planList.innerHTML = ranked.length
       ? ranked.map(function (row, index) {
           return planCardHtml(row, index, ranked, metric);
-        }).join('')
+        }).join('') + extraCards
       : '<li class="empty">' + emptyStateHtml(included) + '</li>' +
         (noRank ? fallbackCardsHtml(unranked, metric) : '');
     // the cards above already list these plans with their reason
-    el.unranked.innerHTML = noRank ? '' : renderUnranked(unranked, metric, false);
+    el.unranked.innerHTML = noRank || allFree
+      ? '' : renderUnranked(unranked, metric, false);
     el.hidden.textContent = hiddenNoteHtml(excluded);
     writeHash();
   }
