@@ -1203,41 +1203,15 @@ window.WIZARD_DATA = {
  ],
  "models": [
   {
-   "name": "Claude Opus 5.5",
-   "family": "claude",
-   "tier": "frontier",
-   "index": 84.6,
-   "swe": null,
-   "outputPrice": 20.0,
-   "flash": false,
-   "scores": {
-    "coding": 84.6,
-    "reasoning": 66.3,
-    "math": 64.8,
-    "knowledge": 59.2,
-    "agentic": 59.1,
-    "overall": 66.8
-   },
-   "tiers": {
-    "coding": "frontier",
-    "reasoning": "frontier",
-    "math": "frontier",
-    "knowledge": "strong",
-    "agentic": "strong",
-    "overall": "frontier"
-   },
-   "plans": 4
-  },
-  {
    "name": "Claude Fable 5.2",
    "family": "claude",
    "tier": "frontier",
-   "index": 84.4,
+   "index": 84.5,
    "swe": null,
    "outputPrice": 40.0,
    "flash": false,
    "scores": {
-    "coding": 84.4,
+    "coding": 84.5,
     "reasoning": 70.4,
     "math": 66.0,
     "knowledge": 68.0,
@@ -1255,20 +1229,46 @@ window.WIZARD_DATA = {
    "plans": 4
   },
   {
+   "name": "Claude Opus 5.5",
+   "family": "claude",
+   "tier": "frontier",
+   "index": 83.2,
+   "swe": null,
+   "outputPrice": 20.0,
+   "flash": false,
+   "scores": {
+    "coding": 83.2,
+    "reasoning": 66.3,
+    "math": 64.8,
+    "knowledge": 59.2,
+    "agentic": 59.1,
+    "overall": 66.5
+   },
+   "tiers": {
+    "coding": "frontier",
+    "reasoning": "frontier",
+    "math": "frontier",
+    "knowledge": "strong",
+    "agentic": "strong",
+    "overall": "frontier"
+   },
+   "plans": 4
+  },
+  {
    "name": "Claude Sonnet 5.5",
    "family": "claude",
    "tier": "frontier",
-   "index": 81.6,
+   "index": 80.0,
    "swe": null,
    "outputPrice": 10.0,
    "flash": false,
    "scores": {
-    "coding": 81.6,
+    "coding": 80.0,
     "reasoning": 62.2,
     "math": 62.8,
     "knowledge": 52.6,
     "agentic": 53.4,
-    "overall": 62.5
+    "overall": 62.2
    },
    "tiers": {
     "coding": "frontier",
@@ -1284,17 +1284,17 @@ window.WIZARD_DATA = {
    "name": "GPT-6 Astra",
    "family": "openai",
    "tier": "frontier",
-   "index": 81.0,
+   "index": 79.6,
    "swe": null,
    "outputPrice": 50.0,
    "flash": false,
    "scores": {
-    "coding": 81.0,
+    "coding": 79.6,
     "reasoning": 67.2,
     "math": 65.4,
     "knowledge": 62.5,
     "agentic": 61.9,
-    "overall": 67.6
+    "overall": 67.3
    },
    "tiers": {
     "coding": "frontier",
@@ -1310,17 +1310,17 @@ window.WIZARD_DATA = {
    "name": "GPT-6.1 Sol",
    "family": "openai",
    "tier": "frontier",
-   "index": 76.6,
+   "index": 75.5,
    "swe": null,
    "outputPrice": 10.0,
    "flash": false,
    "scores": {
-    "coding": 76.6,
+    "coding": 75.5,
     "reasoning": 65.2,
     "math": 65.7,
     "knowledge": 61.8,
     "agentic": 53.1,
-    "overall": 64.5
+    "overall": 64.3
    },
    "tiers": {
     "coding": "frontier",
@@ -1331,32 +1331,6 @@ window.WIZARD_DATA = {
     "overall": "frontier"
    },
    "plans": 4
-  },
-  {
-   "name": "Kimi K3.1 Pro",
-   "family": "kimi",
-   "tier": "frontier",
-   "index": 75.1,
-   "swe": null,
-   "outputPrice": 8.1,
-   "flash": false,
-   "scores": {
-    "coding": 75.1,
-    "reasoning": 58.3,
-    "math": 63.1,
-    "knowledge": null,
-    "agentic": 49.6,
-    "overall": 61.5
-   },
-   "tiers": {
-    "coding": "frontier",
-    "reasoning": "strong",
-    "math": "frontier",
-    "knowledge": "unranked",
-    "agentic": "capable",
-    "overall": "strong"
-   },
-   "plans": 12
   },
   {
    "name": "Gemini 4 Argon",
@@ -1385,30 +1359,30 @@ window.WIZARD_DATA = {
    "plans": 2
   },
   {
-   "name": "GPT-6.1 Terra",
-   "family": "openai",
+   "name": "Kimi K3.1 Pro",
+   "family": "kimi",
    "tier": "frontier",
-   "index": 74.3,
+   "index": 71.5,
    "swe": null,
-   "outputPrice": 5.0,
+   "outputPrice": 8.1,
    "flash": false,
    "scores": {
-    "coding": 74.3,
-    "reasoning": 61.5,
-    "math": 62.1,
-    "knowledge": 55.7,
-    "agentic": 54.5,
-    "overall": 61.6
+    "coding": 71.5,
+    "reasoning": 58.3,
+    "math": 63.1,
+    "knowledge": null,
+    "agentic": 49.6,
+    "overall": 60.6
    },
    "tiers": {
     "coding": "frontier",
     "reasoning": "strong",
     "math": "frontier",
-    "knowledge": "strong",
-    "agentic": "strong",
+    "knowledge": "unranked",
+    "agentic": "capable",
     "overall": "strong"
    },
-   "plans": 4
+   "plans": 12
   },
   {
    "name": "GLM-5.3",
@@ -1492,17 +1466,17 @@ window.WIZARD_DATA = {
    "name": "Qwen3.8-27B",
    "family": "qwen",
    "tier": "strong",
-   "index": 72.2,
+   "index": 73.9,
    "swe": 86.0,
    "outputPrice": 1.96,
    "flash": false,
    "scores": {
-    "coding": 72.2,
+    "coding": 73.9,
     "reasoning": 42.5,
     "math": 43.7,
     "knowledge": 37.4,
     "agentic": 41.0,
-    "overall": 47.4
+    "overall": 47.7
    },
    "tiers": {
     "coding": "strong",
@@ -1513,6 +1487,58 @@ window.WIZARD_DATA = {
     "overall": "capable"
    },
    "plans": 12
+  },
+  {
+   "name": "GPT-6.1 Terra",
+   "family": "openai",
+   "tier": "strong",
+   "index": 71.8,
+   "swe": null,
+   "outputPrice": 5.0,
+   "flash": false,
+   "scores": {
+    "coding": 71.8,
+    "reasoning": 61.5,
+    "math": 62.1,
+    "knowledge": 55.7,
+    "agentic": 54.5,
+    "overall": 61.1
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "strong",
+    "math": "frontier",
+    "knowledge": "strong",
+    "agentic": "strong",
+    "overall": "strong"
+   },
+   "plans": 4
+  },
+  {
+   "name": "DeepSeek V4.1 Flash 1214",
+   "family": "deepseek",
+   "tier": "strong",
+   "index": 71.0,
+   "swe": null,
+   "outputPrice": 0.6,
+   "flash": true,
+   "scores": {
+    "coding": 71.0,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 71.0
+   },
+   "tiers": {
+    "coding": "strong",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "frontier"
+   },
+   "plans": 1
   },
   {
    "name": "GPT-6 Sol",
@@ -1619,46 +1645,20 @@ window.WIZARD_DATA = {
    "plans": 1
   },
   {
-   "name": "GLM-5.4",
-   "family": "glm",
-   "tier": "strong",
-   "index": 64.3,
-   "swe": null,
-   "outputPrice": 4.4,
-   "flash": false,
-   "scores": {
-    "coding": 64.3,
-    "reasoning": 49.7,
-    "math": 48.9,
-    "knowledge": 47.2,
-    "agentic": 53.7,
-    "overall": 52.8
-   },
-   "tiers": {
-    "coding": "strong",
-    "reasoning": "capable",
-    "math": "capable",
-    "knowledge": "capable",
-    "agentic": "strong",
-    "overall": "capable"
-   },
-   "plans": 10
-  },
-  {
    "name": "Qwen3.8 Max",
    "family": "qwen",
    "tier": "strong",
-   "index": 64.1,
+   "index": 64.8,
    "swe": 85.6,
    "outputPrice": 6.0,
    "flash": false,
    "scores": {
-    "coding": 64.1,
+    "coding": 64.8,
     "reasoning": 47.5,
     "math": 47.9,
     "knowledge": 51.5,
     "agentic": null,
-    "overall": 52.8
+    "overall": 52.9
    },
    "tiers": {
     "coding": "strong",
@@ -1749,72 +1749,20 @@ window.WIZARD_DATA = {
    "plans": 1
   },
   {
-   "name": "DeepSeek V4.1 Flash 1214",
-   "family": "deepseek",
-   "tier": "strong",
-   "index": 63.0,
-   "swe": null,
-   "outputPrice": 0.6,
-   "flash": true,
-   "scores": {
-    "coding": 63.0,
-    "reasoning": null,
-    "math": null,
-    "knowledge": null,
-    "agentic": null,
-    "overall": 63.0
-   },
-   "tiers": {
-    "coding": "strong",
-    "reasoning": "unranked",
-    "math": "unranked",
-    "knowledge": "unranked",
-    "agentic": "unranked",
-    "overall": "frontier"
-   },
-   "plans": 1
-  },
-  {
-   "name": "DeepSeek V4.1 Flash-1017",
-   "family": "deepseek",
-   "tier": "strong",
-   "index": 63.0,
-   "swe": null,
-   "outputPrice": 0.25,
-   "flash": true,
-   "scores": {
-    "coding": 63.0,
-    "reasoning": 54.1,
-    "math": 50.5,
-    "knowledge": 50.2,
-    "agentic": 50.5,
-    "overall": 53.7
-   },
-   "tiers": {
-    "coding": "strong",
-    "reasoning": "strong",
-    "math": "capable",
-    "knowledge": "capable",
-    "agentic": "capable",
-    "overall": "strong"
-   },
-   "plans": 8
-  },
-  {
    "name": "Kimi K3",
    "family": "kimi",
    "tier": "strong",
-   "index": 58.2,
+   "index": 59.1,
    "swe": 93.3,
    "outputPrice": 15.9,
    "flash": false,
    "scores": {
-    "coding": 58.2,
+    "coding": 59.1,
     "reasoning": 49.0,
     "math": 53.5,
     "knowledge": 52.9,
     "agentic": 42.4,
-    "overall": 51.2
+    "overall": 51.4
    },
    "tiers": {
     "coding": "strong",
@@ -1830,17 +1778,17 @@ window.WIZARD_DATA = {
    "name": "GLM-5.3-Flash",
    "family": "glm",
    "tier": "strong",
-   "index": 54.0,
+   "index": 52.9,
    "swe": 92.0,
    "outputPrice": 0.24,
    "flash": true,
    "scores": {
-    "coding": 54.0,
+    "coding": 52.9,
     "reasoning": 41.0,
     "math": 40.8,
     "knowledge": 52.7,
     "agentic": 47.5,
-    "overall": 47.2
+    "overall": 47.0
    },
    "tiers": {
     "coding": "strong",
@@ -1908,17 +1856,17 @@ window.WIZARD_DATA = {
    "name": "Hy4 flash",
    "family": "hunyuan",
    "tier": "strong",
-   "index": 43.4,
+   "index": 41.3,
    "swe": 88.8,
    "outputPrice": 0.28099999999999997,
    "flash": true,
    "scores": {
-    "coding": 43.4,
+    "coding": 41.3,
     "reasoning": null,
     "math": null,
     "knowledge": null,
     "agentic": null,
-    "overall": 43.4
+    "overall": 41.3
    },
    "tiers": {
     "coding": "strong",
@@ -1957,6 +1905,32 @@ window.WIZARD_DATA = {
    "plans": 3
   },
   {
+   "name": "GLM-5.4",
+   "family": "glm",
+   "tier": "capable",
+   "index": 61.2,
+   "swe": null,
+   "outputPrice": 4.4,
+   "flash": false,
+   "scores": {
+    "coding": 61.2,
+    "reasoning": 49.7,
+    "math": 48.9,
+    "knowledge": 47.2,
+    "agentic": 53.7,
+    "overall": 52.1
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "capable",
+    "math": "capable",
+    "knowledge": "capable",
+    "agentic": "strong",
+    "overall": "capable"
+   },
+   "plans": 10
+  },
+  {
    "name": "Hy4",
    "family": "hunyuan",
    "tier": "capable",
@@ -1986,12 +1960,12 @@ window.WIZARD_DATA = {
    "name": "GLM-5.2",
    "family": "glm",
    "tier": "capable",
-   "index": 59.7,
+   "index": 59.8,
    "swe": 82.8,
    "outputPrice": 5.800000000000001,
    "flash": false,
    "scores": {
-    "coding": 59.7,
+    "coding": 59.8,
     "reasoning": 42.9,
     "math": 43.1,
     "knowledge": 46.9,
@@ -2007,6 +1981,32 @@ window.WIZARD_DATA = {
     "overall": "capable"
    },
    "plans": 7
+  },
+  {
+   "name": "DeepSeek V4.1 Flash-1017",
+   "family": "deepseek",
+   "tier": "capable",
+   "index": 59.5,
+   "swe": null,
+   "outputPrice": 0.25,
+   "flash": false,
+   "scores": {
+    "coding": 59.5,
+    "reasoning": 54.1,
+    "math": 50.5,
+    "knowledge": 50.2,
+    "agentic": 50.5,
+    "overall": 53.0
+   },
+   "tiers": {
+    "coding": "capable",
+    "reasoning": "strong",
+    "math": "capable",
+    "knowledge": "capable",
+    "agentic": "capable",
+    "overall": "strong"
+   },
+   "plans": 8
   },
   {
    "name": "Qwen3.6 Plus",
@@ -2139,32 +2139,6 @@ window.WIZARD_DATA = {
    "plans": 1
   },
   {
-   "name": "MiMo-V2.6-Pro",
-   "family": "mimo",
-   "tier": "capable",
-   "index": 55.9,
-   "swe": null,
-   "outputPrice": 0.87,
-   "flash": false,
-   "scores": {
-    "coding": 55.9,
-    "reasoning": null,
-    "math": 56.3,
-    "knowledge": null,
-    "agentic": 48.6,
-    "overall": 53.6
-   },
-   "tiers": {
-    "coding": "capable",
-    "reasoning": "unranked",
-    "math": "strong",
-    "knowledge": "unranked",
-    "agentic": "capable",
-    "overall": "strong"
-   },
-   "plans": 3
-  },
-  {
    "name": "Kimi K2.5",
    "family": "kimi",
    "tier": "capable",
@@ -2217,32 +2191,6 @@ window.WIZARD_DATA = {
    "plans": 1
   },
   {
-   "name": "GPT-6 Luna",
-   "family": "openai",
-   "tier": "capable",
-   "index": 51.1,
-   "swe": null,
-   "outputPrice": 0.5,
-   "flash": false,
-   "scores": {
-    "coding": 51.1,
-    "reasoning": 46.2,
-    "math": 54.5,
-    "knowledge": 48.7,
-    "agentic": 40.2,
-    "overall": 48.1
-   },
-   "tiers": {
-    "coding": "capable",
-    "reasoning": "capable",
-    "math": "strong",
-    "knowledge": "capable",
-    "agentic": "budget",
-    "overall": "capable"
-   },
-   "plans": 3
-  },
-  {
    "name": "GPT-6.1 Luna",
    "family": "openai",
    "tier": "capable",
@@ -2269,30 +2217,30 @@ window.WIZARD_DATA = {
    "plans": 3
   },
   {
-   "name": "MiniMax M3.1 Flash",
-   "family": "minimax",
+   "name": "MiMo-V2.6-Pro",
+   "family": "mimo",
    "tier": "capable",
-   "index": 50.9,
+   "index": 51.1,
    "swe": null,
-   "outputPrice": 0.6,
+   "outputPrice": 0.87,
    "flash": false,
    "scores": {
-    "coding": 50.9,
+    "coding": 51.1,
     "reasoning": null,
-    "math": null,
+    "math": 56.3,
     "knowledge": null,
-    "agentic": null,
-    "overall": 50.9
+    "agentic": 48.6,
+    "overall": 52.0
    },
    "tiers": {
     "coding": "capable",
     "reasoning": "unranked",
-    "math": "unranked",
+    "math": "strong",
     "knowledge": "unranked",
-    "agentic": "unranked",
+    "agentic": "capable",
     "overall": "capable"
    },
-   "plans": 6
+   "plans": 3
   },
   {
    "name": "DeepSeek V4.1 Flash",
@@ -2371,6 +2319,58 @@ window.WIZARD_DATA = {
     "overall": "capable"
    },
    "plans": 4
+  },
+  {
+   "name": "GPT-6 Luna",
+   "family": "openai",
+   "tier": "budget",
+   "index": 48.9,
+   "swe": null,
+   "outputPrice": 0.5,
+   "flash": false,
+   "scores": {
+    "coding": 48.9,
+    "reasoning": 46.2,
+    "math": 54.5,
+    "knowledge": 48.7,
+    "agentic": 40.2,
+    "overall": 47.7
+   },
+   "tiers": {
+    "coding": "budget",
+    "reasoning": "capable",
+    "math": "strong",
+    "knowledge": "capable",
+    "agentic": "budget",
+    "overall": "capable"
+   },
+   "plans": 3
+  },
+  {
+   "name": "MiniMax M3.1 Flash",
+   "family": "minimax",
+   "tier": "budget",
+   "index": 47.7,
+   "swe": null,
+   "outputPrice": 0.6,
+   "flash": false,
+   "scores": {
+    "coding": 47.7,
+    "reasoning": null,
+    "math": null,
+    "knowledge": null,
+    "agentic": null,
+    "overall": 47.7
+   },
+   "tiers": {
+    "coding": "budget",
+    "reasoning": "unranked",
+    "math": "unranked",
+    "knowledge": "unranked",
+    "agentic": "unranked",
+    "overall": "capable"
+   },
+   "plans": 6
   },
   {
    "name": "MiMo-V2.6-Flash",
@@ -3811,14 +3811,14 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.2",
      "family": "glm",
-     "index": 59.7,
+     "index": 59.8,
      "swe": 82.8,
      "terminal": null,
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
      "scores": {
-      "coding": 59.7,
+      "coding": 59.8,
       "reasoning": 42.9,
       "math": 43.1,
       "knowledge": 46.9,
@@ -4033,14 +4033,14 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.2",
      "family": "glm",
-     "index": 59.7,
+     "index": 59.8,
      "swe": 82.8,
      "terminal": null,
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
      "scores": {
-      "coding": 59.7,
+      "coding": 59.8,
       "reasoning": 42.9,
       "math": 43.1,
       "knowledge": 46.9,
@@ -4162,19 +4162,19 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 75.1,
+      "coding": 71.5,
       "reasoning": 58.3,
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 61.5
+      "overall": 60.6
      },
      "tiers": {
       "coding": "frontier",
@@ -4255,19 +4255,19 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
      "scores": {
-      "coding": 72.2,
+      "coding": 73.9,
       "reasoning": 42.5,
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.4
+      "overall": 47.7
      },
      "tiers": {
       "coding": "strong",
@@ -4284,52 +4284,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "GLM-5.4",
-     "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": 44.2,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 64.3,
-      "reasoning": 49.7,
-      "math": 48.9,
-      "knowledge": 47.2,
-      "agentic": 53.7,
-      "overall": 52.8
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "capable",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "strong",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": 6567.16,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
      "name": "Qwen3.8 Max",
      "family": "qwen",
-     "index": 64.1,
+     "index": 64.8,
      "swe": 85.6,
      "terminal": null,
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
      "scores": {
-      "coding": 64.1,
+      "coding": 64.8,
       "reasoning": 47.5,
       "math": 47.9,
       "knowledge": 51.5,
       "agentic": null,
-      "overall": 52.8
+      "overall": 52.9
      },
      "tiers": {
       "coding": "strong",
@@ -4346,52 +4315,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 63.0,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 63.0,
-      "reasoning": 54.1,
-      "math": 50.5,
-      "knowledge": 50.2,
-      "agentic": 50.5,
-      "overall": 53.7
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "strong",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "capable",
-      "overall": "strong"
-     },
-     "flash": true,
-     "evidence": "A",
-     "capacity": 6567.16,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
      "scores": {
-      "coding": 58.2,
+      "coding": 59.1,
       "reasoning": 49.0,
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.2
+      "overall": 51.4
      },
      "tiers": {
       "coding": "strong",
@@ -4410,19 +4348,19 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
      "scores": {
-      "coding": 54.0,
+      "coding": 52.9,
       "reasoning": 41.0,
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.2
+      "overall": 47.0
      },
      "tiers": {
       "coding": "strong",
@@ -4433,6 +4371,68 @@ window.WIZARD_DATA = {
       "overall": "capable"
      },
      "flash": true,
+     "evidence": "A",
+     "capacity": 6567.16,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 52.1
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 6567.16,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash-1017",
+     "family": "deepseek",
+     "index": 59.5,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.25,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 59.5,
+      "reasoning": 54.1,
+      "math": 50.5,
+      "knowledge": 50.2,
+      "agentic": 50.5,
+      "overall": 53.0
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "strong"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": 6567.16,
      "sharedCapacity": true,
@@ -4508,13 +4508,13 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Pro",
    "requestsPerDollar": 32.8358,
    "free": false,
-   "strength": 75.1,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
    "hasFlash": true,
-   "flashModel": "DeepSeek V4.1 Flash-1017",
-   "flashIndex": 63.0,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 52.9,
    "families": [
     "deepseek",
     "glm",
@@ -4541,19 +4541,19 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 75.1,
+      "coding": 71.5,
       "reasoning": 58.3,
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 61.5
+      "overall": 60.6
      },
      "tiers": {
       "coding": "frontier",
@@ -4634,19 +4634,19 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
      "scores": {
-      "coding": 72.2,
+      "coding": 73.9,
       "reasoning": 42.5,
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.4
+      "overall": 47.7
      },
      "tiers": {
       "coding": "strong",
@@ -4663,52 +4663,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "GLM-5.4",
-     "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": 44.2,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 64.3,
-      "reasoning": 49.7,
-      "math": 48.9,
-      "knowledge": 47.2,
-      "agentic": 53.7,
-      "overall": 52.8
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "capable",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "strong",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": 1368.16,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
      "name": "Qwen3.8 Max",
      "family": "qwen",
-     "index": 64.1,
+     "index": 64.8,
      "swe": 85.6,
      "terminal": null,
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
      "scores": {
-      "coding": 64.1,
+      "coding": 64.8,
       "reasoning": 47.5,
       "math": 47.9,
       "knowledge": 51.5,
       "agentic": null,
-      "overall": 52.8
+      "overall": 52.9
      },
      "tiers": {
       "coding": "strong",
@@ -4725,52 +4694,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 63.0,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 63.0,
-      "reasoning": 54.1,
-      "math": 50.5,
-      "knowledge": 50.2,
-      "agentic": 50.5,
-      "overall": 53.7
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "strong",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "capable",
-      "overall": "strong"
-     },
-     "flash": true,
-     "evidence": "A",
-     "capacity": 1368.16,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
      "scores": {
-      "coding": 58.2,
+      "coding": 59.1,
       "reasoning": 49.0,
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.2
+      "overall": 51.4
      },
      "tiers": {
       "coding": "strong",
@@ -4789,19 +4727,19 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
      "scores": {
-      "coding": 54.0,
+      "coding": 52.9,
       "reasoning": 41.0,
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.2
+      "overall": 47.0
      },
      "tiers": {
       "coding": "strong",
@@ -4812,6 +4750,68 @@ window.WIZARD_DATA = {
       "overall": "capable"
      },
      "flash": true,
+     "evidence": "A",
+     "capacity": 1368.16,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 52.1
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 1368.16,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash-1017",
+     "family": "deepseek",
+     "index": 59.5,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.25,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 59.5,
+      "reasoning": 54.1,
+      "math": 50.5,
+      "knowledge": 50.2,
+      "agentic": 50.5,
+      "overall": 53.0
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "strong"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": 1368.16,
      "sharedCapacity": true,
@@ -4887,13 +4887,13 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Pro",
    "requestsPerDollar": 68.408,
    "free": false,
-   "strength": 75.1,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
    "hasFlash": true,
-   "flashModel": "DeepSeek V4.1 Flash-1017",
-   "flashIndex": 63.0,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 52.9,
    "families": [
     "deepseek",
     "glm",
@@ -4920,19 +4920,19 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 75.1,
+      "coding": 71.5,
       "reasoning": 58.3,
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 61.5
+      "overall": 60.6
      },
      "tiers": {
       "coding": "frontier",
@@ -5013,19 +5013,19 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
      "scores": {
-      "coding": 72.2,
+      "coding": 73.9,
       "reasoning": 42.5,
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.4
+      "overall": 47.7
      },
      "tiers": {
       "coding": "strong",
@@ -5042,52 +5042,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "GLM-5.4",
-     "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": 44.2,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 64.3,
-      "reasoning": 49.7,
-      "math": 48.9,
-      "knowledge": 47.2,
-      "agentic": 53.7,
-      "overall": 52.8
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "capable",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "strong",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": 985.07,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
      "name": "Qwen3.8 Max",
      "family": "qwen",
-     "index": 64.1,
+     "index": 64.8,
      "swe": 85.6,
      "terminal": null,
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
      "scores": {
-      "coding": 64.1,
+      "coding": 64.8,
       "reasoning": 47.5,
       "math": 47.9,
       "knowledge": 51.5,
       "agentic": null,
-      "overall": 52.8
+      "overall": 52.9
      },
      "tiers": {
       "coding": "strong",
@@ -5104,52 +5073,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 63.0,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 63.0,
-      "reasoning": 54.1,
-      "math": 50.5,
-      "knowledge": 50.2,
-      "agentic": 50.5,
-      "overall": 53.7
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "strong",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "capable",
-      "overall": "strong"
-     },
-     "flash": true,
-     "evidence": "A",
-     "capacity": 985.07,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
      "scores": {
-      "coding": 58.2,
+      "coding": 59.1,
       "reasoning": 49.0,
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.2
+      "overall": 51.4
      },
      "tiers": {
       "coding": "strong",
@@ -5168,19 +5106,19 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
      "scores": {
-      "coding": 54.0,
+      "coding": 52.9,
       "reasoning": 41.0,
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.2
+      "overall": 47.0
      },
      "tiers": {
       "coding": "strong",
@@ -5191,6 +5129,68 @@ window.WIZARD_DATA = {
       "overall": "capable"
      },
      "flash": true,
+     "evidence": "A",
+     "capacity": 985.07,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 52.1
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 985.07,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash-1017",
+     "family": "deepseek",
+     "index": 59.5,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.25,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 59.5,
+      "reasoning": 54.1,
+      "math": 50.5,
+      "knowledge": 50.2,
+      "agentic": 50.5,
+      "overall": 53.0
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "strong"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": 985.07,
      "sharedCapacity": true,
@@ -5266,13 +5266,13 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Pro",
    "requestsPerDollar": 98.507,
    "free": false,
-   "strength": 75.1,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
    "hasFlash": true,
-   "flashModel": "DeepSeek V4.1 Flash-1017",
-   "flashIndex": 63.0,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 52.9,
    "families": [
     "deepseek",
     "glm",
@@ -5299,19 +5299,19 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 75.1,
+      "coding": 71.5,
       "reasoning": 58.3,
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 61.5
+      "overall": 60.6
      },
      "tiers": {
       "coding": "frontier",
@@ -5392,19 +5392,19 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
      "scores": {
-      "coding": 72.2,
+      "coding": 73.9,
       "reasoning": 42.5,
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.4
+      "overall": 47.7
      },
      "tiers": {
       "coding": "strong",
@@ -5421,52 +5421,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "GLM-5.4",
-     "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": 44.2,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 64.3,
-      "reasoning": 49.7,
-      "math": 48.9,
-      "knowledge": 47.2,
-      "agentic": 53.7,
-      "overall": 52.8
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "capable",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "strong",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": 2189.05,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
      "name": "Qwen3.8 Max",
      "family": "qwen",
-     "index": 64.1,
+     "index": 64.8,
      "swe": 85.6,
      "terminal": null,
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
      "scores": {
-      "coding": 64.1,
+      "coding": 64.8,
       "reasoning": 47.5,
       "math": 47.9,
       "knowledge": 51.5,
       "agentic": null,
-      "overall": 52.8
+      "overall": 52.9
      },
      "tiers": {
       "coding": "strong",
@@ -5483,52 +5452,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 63.0,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 63.0,
-      "reasoning": 54.1,
-      "math": 50.5,
-      "knowledge": 50.2,
-      "agentic": 50.5,
-      "overall": 53.7
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "strong",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "capable",
-      "overall": "strong"
-     },
-     "flash": true,
-     "evidence": "A",
-     "capacity": 2189.05,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
      "scores": {
-      "coding": 58.2,
+      "coding": 59.1,
       "reasoning": 49.0,
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.2
+      "overall": 51.4
      },
      "tiers": {
       "coding": "strong",
@@ -5547,19 +5485,19 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
      "scores": {
-      "coding": 54.0,
+      "coding": 52.9,
       "reasoning": 41.0,
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.2
+      "overall": 47.0
      },
      "tiers": {
       "coding": "strong",
@@ -5570,6 +5508,68 @@ window.WIZARD_DATA = {
       "overall": "capable"
      },
      "flash": true,
+     "evidence": "A",
+     "capacity": 2189.05,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 52.1
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 2189.05,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash-1017",
+     "family": "deepseek",
+     "index": 59.5,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.25,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 59.5,
+      "reasoning": 54.1,
+      "math": 50.5,
+      "knowledge": 50.2,
+      "agentic": 50.5,
+      "overall": 53.0
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "strong"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": 2189.05,
      "sharedCapacity": true,
@@ -5645,13 +5645,13 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Pro",
    "requestsPerDollar": 43.781000000000006,
    "free": false,
-   "strength": 75.1,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
    "hasFlash": true,
-   "flashModel": "DeepSeek V4.1 Flash-1017",
-   "flashIndex": 63.0,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 52.9,
    "families": [
     "deepseek",
     "glm",
@@ -5678,19 +5678,19 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 75.1,
+      "coding": 71.5,
       "reasoning": 58.3,
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 61.5
+      "overall": 60.6
      },
      "tiers": {
       "coding": "frontier",
@@ -5771,19 +5771,19 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
      "scores": {
-      "coding": 72.2,
+      "coding": 73.9,
       "reasoning": 42.5,
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.4
+      "overall": 47.7
      },
      "tiers": {
       "coding": "strong",
@@ -5800,52 +5800,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "GLM-5.4",
-     "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": 44.2,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 64.3,
-      "reasoning": 49.7,
-      "math": 48.9,
-      "knowledge": 47.2,
-      "agentic": 53.7,
-      "overall": 52.8
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "capable",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "strong",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": 3776.12,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
      "name": "Qwen3.8 Max",
      "family": "qwen",
-     "index": 64.1,
+     "index": 64.8,
      "swe": 85.6,
      "terminal": null,
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
      "scores": {
-      "coding": 64.1,
+      "coding": 64.8,
       "reasoning": 47.5,
       "math": 47.9,
       "knowledge": 51.5,
       "agentic": null,
-      "overall": 52.8
+      "overall": 52.9
      },
      "tiers": {
       "coding": "strong",
@@ -5862,52 +5831,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 63.0,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 63.0,
-      "reasoning": 54.1,
-      "math": 50.5,
-      "knowledge": 50.2,
-      "agentic": 50.5,
-      "overall": 53.7
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "strong",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "capable",
-      "overall": "strong"
-     },
-     "flash": true,
-     "evidence": "A",
-     "capacity": 3776.12,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
      "scores": {
-      "coding": 58.2,
+      "coding": 59.1,
       "reasoning": 49.0,
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.2
+      "overall": 51.4
      },
      "tiers": {
       "coding": "strong",
@@ -5926,19 +5864,19 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
      "scores": {
-      "coding": 54.0,
+      "coding": 52.9,
       "reasoning": 41.0,
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.2
+      "overall": 47.0
      },
      "tiers": {
       "coding": "strong",
@@ -5949,6 +5887,68 @@ window.WIZARD_DATA = {
       "overall": "capable"
      },
      "flash": true,
+     "evidence": "A",
+     "capacity": 3776.12,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 52.1
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 3776.12,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash-1017",
+     "family": "deepseek",
+     "index": 59.5,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.25,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 59.5,
+      "reasoning": 54.1,
+      "math": 50.5,
+      "knowledge": 50.2,
+      "agentic": 50.5,
+      "overall": 53.0
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "strong"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": 3776.12,
      "sharedCapacity": true,
@@ -6024,13 +6024,13 @@ window.WIZARD_DATA = {
    "capacityModel": "DeepSeek V4 Pro",
    "requestsPerDollar": 37.7612,
    "free": false,
-   "strength": 75.1,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
    "hasFlash": true,
-   "flashModel": "DeepSeek V4.1 Flash-1017",
-   "flashIndex": 63.0,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 52.9,
    "families": [
     "deepseek",
     "glm",
@@ -6057,22 +6057,22 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6 Luna",
      "family": "openai",
-     "index": 51.1,
+     "index": 48.9,
      "swe": null,
      "terminal": null,
      "outputPrice": 0.5,
      "costPerSolved": null,
-     "tier": "capable",
+     "tier": "budget",
      "scores": {
-      "coding": 51.1,
+      "coding": 48.9,
       "reasoning": 46.2,
       "math": 54.5,
       "knowledge": 48.7,
       "agentic": 40.2,
-      "overall": 48.1
+      "overall": 47.7
      },
      "tiers": {
-      "coding": "capable",
+      "coding": "budget",
       "reasoning": "capable",
       "math": "strong",
       "knowledge": "capable",
@@ -6093,9 +6093,9 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 51.1,
+   "strength": 48.9,
    "strengthModel": "GPT-6 Luna",
-   "tier": "capable",
+   "tier": "budget",
    "tierModel": "GPT-6 Luna",
    "hasFlash": false,
    "flashModel": null,
@@ -6121,19 +6121,19 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6 Astra",
      "family": "openai",
-     "index": 81.0,
+     "index": 79.6,
      "swe": null,
      "terminal": 59.6,
      "outputPrice": 50.0,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 81.0,
+      "coding": 79.6,
       "reasoning": 67.2,
       "math": 65.4,
       "knowledge": 62.5,
       "agentic": 61.9,
-      "overall": 67.6
+      "overall": 67.3
      },
      "tiers": {
       "coding": "frontier",
@@ -6152,19 +6152,19 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6.1 Sol",
      "family": "openai",
-     "index": 76.6,
+     "index": 75.5,
      "swe": null,
      "terminal": 55.0,
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 76.6,
+      "coding": 75.5,
       "reasoning": 65.2,
       "math": 65.7,
       "knowledge": 61.8,
       "agentic": 53.1,
-      "overall": 64.5
+      "overall": 64.3
      },
      "tiers": {
       "coding": "frontier",
@@ -6183,22 +6183,22 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6.1 Terra",
      "family": "openai",
-     "index": 74.3,
+     "index": 71.8,
      "swe": null,
      "terminal": 49.5,
      "outputPrice": 5.0,
      "costPerSolved": null,
-     "tier": "frontier",
+     "tier": "strong",
      "scores": {
-      "coding": 74.3,
+      "coding": 71.8,
       "reasoning": 61.5,
       "math": 62.1,
       "knowledge": 55.7,
       "agentic": 54.5,
-      "overall": 61.6
+      "overall": 61.1
      },
      "tiers": {
-      "coding": "frontier",
+      "coding": "strong",
       "reasoning": "strong",
       "math": "frontier",
       "knowledge": "strong",
@@ -6374,7 +6374,7 @@ window.WIZARD_DATA = {
    "capacityModel": "GPT-6.1 Luna",
    "requestsPerDollar": 616.0,
    "free": false,
-   "strength": 81.0,
+   "strength": 79.6,
    "strengthModel": "GPT-6 Astra",
    "tier": "frontier",
    "tierModel": "GPT-6 Astra",
@@ -6402,19 +6402,19 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6 Astra",
      "family": "openai",
-     "index": 81.0,
+     "index": 79.6,
      "swe": null,
      "terminal": 59.6,
      "outputPrice": 50.0,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 81.0,
+      "coding": 79.6,
       "reasoning": 67.2,
       "math": 65.4,
       "knowledge": 62.5,
       "agentic": 61.9,
-      "overall": 67.6
+      "overall": 67.3
      },
      "tiers": {
       "coding": "frontier",
@@ -6433,19 +6433,19 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6.1 Sol",
      "family": "openai",
-     "index": 76.6,
+     "index": 75.5,
      "swe": null,
      "terminal": 55.0,
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 76.6,
+      "coding": 75.5,
       "reasoning": 65.2,
       "math": 65.7,
       "knowledge": 61.8,
       "agentic": 53.1,
-      "overall": 64.5
+      "overall": 64.3
      },
      "tiers": {
       "coding": "frontier",
@@ -6464,22 +6464,22 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6.1 Terra",
      "family": "openai",
-     "index": 74.3,
+     "index": 71.8,
      "swe": null,
      "terminal": 49.5,
      "outputPrice": 5.0,
      "costPerSolved": null,
-     "tier": "frontier",
+     "tier": "strong",
      "scores": {
-      "coding": 74.3,
+      "coding": 71.8,
       "reasoning": 61.5,
       "math": 62.1,
       "knowledge": 55.7,
       "agentic": 54.5,
-      "overall": 61.6
+      "overall": 61.1
      },
      "tiers": {
-      "coding": "frontier",
+      "coding": "strong",
       "reasoning": "strong",
       "math": "frontier",
       "knowledge": "strong",
@@ -6655,7 +6655,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 81.0,
+   "strength": 79.6,
    "strengthModel": "GPT-6 Astra",
    "tier": "frontier",
    "tierModel": "GPT-6 Astra",
@@ -6683,19 +6683,19 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6 Astra",
      "family": "openai",
-     "index": 81.0,
+     "index": 79.6,
      "swe": null,
      "terminal": 59.6,
      "outputPrice": 50.0,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 81.0,
+      "coding": 79.6,
       "reasoning": 67.2,
       "math": 65.4,
       "knowledge": 62.5,
       "agentic": 61.9,
-      "overall": 67.6
+      "overall": 67.3
      },
      "tiers": {
       "coding": "frontier",
@@ -6714,19 +6714,19 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6.1 Sol",
      "family": "openai",
-     "index": 76.6,
+     "index": 75.5,
      "swe": null,
      "terminal": 55.0,
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 76.6,
+      "coding": 75.5,
       "reasoning": 65.2,
       "math": 65.7,
       "knowledge": 61.8,
       "agentic": 53.1,
-      "overall": 64.5
+      "overall": 64.3
      },
      "tiers": {
       "coding": "frontier",
@@ -6745,22 +6745,22 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6.1 Terra",
      "family": "openai",
-     "index": 74.3,
+     "index": 71.8,
      "swe": null,
      "terminal": 49.5,
      "outputPrice": 5.0,
      "costPerSolved": null,
-     "tier": "frontier",
+     "tier": "strong",
      "scores": {
-      "coding": 74.3,
+      "coding": 71.8,
       "reasoning": 61.5,
       "math": 62.1,
       "knowledge": 55.7,
       "agentic": 54.5,
-      "overall": 61.6
+      "overall": 61.1
      },
      "tiers": {
-      "coding": "frontier",
+      "coding": "strong",
       "reasoning": "strong",
       "math": "frontier",
       "knowledge": "strong",
@@ -6936,7 +6936,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 81.0,
+   "strength": 79.6,
    "strengthModel": "GPT-6 Astra",
    "tier": "frontier",
    "tierModel": "GPT-6 Astra",
@@ -6964,19 +6964,19 @@ window.WIZARD_DATA = {
     {
      "name": "Claude Sonnet 5.5",
      "family": "claude",
-     "index": 81.6,
+     "index": 80.0,
      "swe": null,
      "terminal": 64.1,
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 81.6,
+      "coding": 80.0,
       "reasoning": 62.2,
       "math": 62.8,
       "knowledge": 52.6,
       "agentic": 53.4,
-      "overall": 62.5
+      "overall": 62.2
      },
      "tiers": {
       "coding": "frontier",
@@ -7031,7 +7031,7 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": true,
-   "strength": 81.6,
+   "strength": 80.0,
    "strengthModel": "Claude Sonnet 5.5",
    "tier": "frontier",
    "tierModel": "Claude Sonnet 5.5",
@@ -7057,47 +7057,16 @@ window.WIZARD_DATA = {
    "usageValue": null,
    "models": [
     {
-     "name": "Claude Opus 5.5",
-     "family": "claude",
-     "index": 84.6,
-     "swe": null,
-     "terminal": 65.2,
-     "outputPrice": 20.0,
-     "costPerSolved": null,
-     "tier": "frontier",
-     "scores": {
-      "coding": 84.6,
-      "reasoning": 66.3,
-      "math": 64.8,
-      "knowledge": 59.2,
-      "agentic": 59.1,
-      "overall": 66.8
-     },
-     "tiers": {
-      "coding": "frontier",
-      "reasoning": "frontier",
-      "math": "frontier",
-      "knowledge": "strong",
-      "agentic": "strong",
-      "overall": "frontier"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
      "name": "Claude Fable 5.2",
      "family": "claude",
-     "index": 84.4,
+     "index": 84.5,
      "swe": null,
      "terminal": 65.2,
      "outputPrice": 40.0,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 84.4,
+      "coding": 84.5,
       "reasoning": 70.4,
       "math": 66.0,
       "knowledge": 68.0,
@@ -7119,21 +7088,52 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "Claude Opus 5.5",
+     "family": "claude",
+     "index": 83.2,
+     "swe": null,
+     "terminal": 65.2,
+     "outputPrice": 20.0,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 83.2,
+      "reasoning": 66.3,
+      "math": 64.8,
+      "knowledge": 59.2,
+      "agentic": 59.1,
+      "overall": 66.5
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "strong",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "Claude Sonnet 5.5",
      "family": "claude",
-     "index": 81.6,
+     "index": 80.0,
      "swe": null,
      "terminal": 64.1,
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 81.6,
+      "coding": 80.0,
       "reasoning": 62.2,
       "math": 62.8,
       "knowledge": 52.6,
       "agentic": 53.4,
-      "overall": 62.5
+      "overall": 62.2
      },
      "tiers": {
       "coding": "frontier",
@@ -7157,10 +7157,10 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 84.6,
-   "strengthModel": "Claude Opus 5.5",
+   "strength": 84.5,
+   "strengthModel": "Claude Fable 5.2",
    "tier": "frontier",
-   "tierModel": "Claude Opus 5.5",
+   "tierModel": "Claude Fable 5.2",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
@@ -7183,47 +7183,16 @@ window.WIZARD_DATA = {
    "usageValue": null,
    "models": [
     {
-     "name": "Claude Opus 5.5",
-     "family": "claude",
-     "index": 84.6,
-     "swe": null,
-     "terminal": 65.2,
-     "outputPrice": 20.0,
-     "costPerSolved": null,
-     "tier": "frontier",
-     "scores": {
-      "coding": 84.6,
-      "reasoning": 66.3,
-      "math": 64.8,
-      "knowledge": 59.2,
-      "agentic": 59.1,
-      "overall": 66.8
-     },
-     "tiers": {
-      "coding": "frontier",
-      "reasoning": "frontier",
-      "math": "frontier",
-      "knowledge": "strong",
-      "agentic": "strong",
-      "overall": "frontier"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
      "name": "Claude Fable 5.2",
      "family": "claude",
-     "index": 84.4,
+     "index": 84.5,
      "swe": null,
      "terminal": 65.2,
      "outputPrice": 40.0,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 84.4,
+      "coding": 84.5,
       "reasoning": 70.4,
       "math": 66.0,
       "knowledge": 68.0,
@@ -7245,21 +7214,52 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "Claude Opus 5.5",
+     "family": "claude",
+     "index": 83.2,
+     "swe": null,
+     "terminal": 65.2,
+     "outputPrice": 20.0,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 83.2,
+      "reasoning": 66.3,
+      "math": 64.8,
+      "knowledge": 59.2,
+      "agentic": 59.1,
+      "overall": 66.5
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "strong",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "Claude Sonnet 5.5",
      "family": "claude",
-     "index": 81.6,
+     "index": 80.0,
      "swe": null,
      "terminal": 64.1,
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 81.6,
+      "coding": 80.0,
       "reasoning": 62.2,
       "math": 62.8,
       "knowledge": 52.6,
       "agentic": 53.4,
-      "overall": 62.5
+      "overall": 62.2
      },
      "tiers": {
       "coding": "frontier",
@@ -7283,10 +7283,10 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 84.6,
-   "strengthModel": "Claude Opus 5.5",
+   "strength": 84.5,
+   "strengthModel": "Claude Fable 5.2",
    "tier": "frontier",
-   "tierModel": "Claude Opus 5.5",
+   "tierModel": "Claude Fable 5.2",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
@@ -7309,47 +7309,16 @@ window.WIZARD_DATA = {
    "usageValue": null,
    "models": [
     {
-     "name": "Claude Opus 5.5",
-     "family": "claude",
-     "index": 84.6,
-     "swe": null,
-     "terminal": 65.2,
-     "outputPrice": 20.0,
-     "costPerSolved": null,
-     "tier": "frontier",
-     "scores": {
-      "coding": 84.6,
-      "reasoning": 66.3,
-      "math": 64.8,
-      "knowledge": 59.2,
-      "agentic": 59.1,
-      "overall": 66.8
-     },
-     "tiers": {
-      "coding": "frontier",
-      "reasoning": "frontier",
-      "math": "frontier",
-      "knowledge": "strong",
-      "agentic": "strong",
-      "overall": "frontier"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
      "name": "Claude Fable 5.2",
      "family": "claude",
-     "index": 84.4,
+     "index": 84.5,
      "swe": null,
      "terminal": 65.2,
      "outputPrice": 40.0,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 84.4,
+      "coding": 84.5,
       "reasoning": 70.4,
       "math": 66.0,
       "knowledge": 68.0,
@@ -7371,21 +7340,52 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "Claude Opus 5.5",
+     "family": "claude",
+     "index": 83.2,
+     "swe": null,
+     "terminal": 65.2,
+     "outputPrice": 20.0,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 83.2,
+      "reasoning": 66.3,
+      "math": 64.8,
+      "knowledge": 59.2,
+      "agentic": 59.1,
+      "overall": 66.5
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "strong",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "Claude Sonnet 5.5",
      "family": "claude",
-     "index": 81.6,
+     "index": 80.0,
      "swe": null,
      "terminal": 64.1,
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 81.6,
+      "coding": 80.0,
       "reasoning": 62.2,
       "math": 62.8,
       "knowledge": 52.6,
       "agentic": 53.4,
-      "overall": 62.5
+      "overall": 62.2
      },
      "tiers": {
       "coding": "frontier",
@@ -7409,10 +7409,10 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 84.6,
-   "strengthModel": "Claude Opus 5.5",
+   "strength": 84.5,
+   "strengthModel": "Claude Fable 5.2",
    "tier": "frontier",
-   "tierModel": "Claude Opus 5.5",
+   "tierModel": "Claude Fable 5.2",
    "hasFlash": false,
    "flashModel": null,
    "flashIndex": null,
@@ -7779,19 +7779,19 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 75.1,
+      "coding": 71.5,
       "reasoning": 58.3,
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 61.5
+      "overall": 60.6
      },
      "tiers": {
       "coding": "frontier",
@@ -7815,7 +7815,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Kimi K3.1 Pro",
    "requestsPerDollar": 451.28205128205127,
    "free": false,
-   "strength": 75.1,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
@@ -7843,19 +7843,19 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 75.1,
+      "coding": 71.5,
       "reasoning": 58.3,
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 61.5
+      "overall": 60.6
      },
      "tiers": {
       "coding": "frontier",
@@ -7874,19 +7874,19 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
      "scores": {
-      "coding": 58.2,
+      "coding": 59.1,
       "reasoning": 49.0,
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.2
+      "overall": 51.4
      },
      "tiers": {
       "coding": "strong",
@@ -7910,7 +7910,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Kimi K3.1 Pro",
    "requestsPerDollar": 284.44444444444446,
    "free": false,
-   "strength": 75.1,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
@@ -7938,19 +7938,19 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 75.1,
+      "coding": 71.5,
       "reasoning": 58.3,
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 61.5
+      "overall": 60.6
      },
      "tiers": {
       "coding": "frontier",
@@ -7969,19 +7969,19 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
      "scores": {
-      "coding": 58.2,
+      "coding": 59.1,
       "reasoning": 49.0,
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.2
+      "overall": 51.4
      },
      "tiers": {
       "coding": "strong",
@@ -8005,7 +8005,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Kimi K3.1 Pro",
    "requestsPerDollar": 555.7894736842105,
    "free": false,
-   "strength": 75.1,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
@@ -8033,19 +8033,19 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 75.1,
+      "coding": 71.5,
       "reasoning": 58.3,
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 61.5
+      "overall": 60.6
      },
      "tiers": {
       "coding": "frontier",
@@ -8064,19 +8064,19 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
      "scores": {
-      "coding": 58.2,
+      "coding": 59.1,
       "reasoning": 49.0,
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.2
+      "overall": 51.4
      },
      "tiers": {
       "coding": "strong",
@@ -8100,7 +8100,7 @@ window.WIZARD_DATA = {
    "capacityModel": "Kimi K3.1 Pro",
    "requestsPerDollar": 212.26130653266333,
    "free": false,
-   "strength": 75.1,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
@@ -8157,37 +8157,6 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "MiniMax M3.1 Flash",
-     "family": "minimax",
-     "index": 50.9,
-     "swe": null,
-     "terminal": 25.8,
-     "outputPrice": 0.6,
-     "costPerSolved": null,
-     "tier": "capable",
-     "scores": {
-      "coding": 50.9,
-      "reasoning": null,
-      "math": null,
-      "knowledge": null,
-      "agentic": null,
-      "overall": 50.9
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "unranked",
-      "math": "unranked",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
      "name": "DeepSeek V4.1 Flash",
      "family": "deepseek",
      "index": 50.3,
@@ -8210,6 +8179,37 @@ window.WIZARD_DATA = {
       "math": "capable",
       "knowledge": "capable",
       "agentic": "budget",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "MiniMax M3.1 Flash",
+     "family": "minimax",
+     "index": 47.7,
+     "swe": null,
+     "terminal": 25.8,
+     "outputPrice": 0.6,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 47.7,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 47.7
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
       "overall": "capable"
      },
      "flash": false,
@@ -8284,37 +8284,6 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "MiniMax M3.1 Flash",
-     "family": "minimax",
-     "index": 50.9,
-     "swe": null,
-     "terminal": 25.8,
-     "outputPrice": 0.6,
-     "costPerSolved": null,
-     "tier": "capable",
-     "scores": {
-      "coding": 50.9,
-      "reasoning": null,
-      "math": null,
-      "knowledge": null,
-      "agentic": null,
-      "overall": 50.9
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "unranked",
-      "math": "unranked",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
      "name": "DeepSeek V4.1 Flash",
      "family": "deepseek",
      "index": 50.3,
@@ -8337,6 +8306,37 @@ window.WIZARD_DATA = {
       "math": "capable",
       "knowledge": "capable",
       "agentic": "budget",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "MiniMax M3.1 Flash",
+     "family": "minimax",
+     "index": 47.7,
+     "swe": null,
+     "terminal": 25.8,
+     "outputPrice": 0.6,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 47.7,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 47.7
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
       "overall": "capable"
      },
      "flash": false,
@@ -8411,37 +8411,6 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "MiniMax M3.1 Flash",
-     "family": "minimax",
-     "index": 50.9,
-     "swe": null,
-     "terminal": 25.8,
-     "outputPrice": 0.6,
-     "costPerSolved": null,
-     "tier": "capable",
-     "scores": {
-      "coding": 50.9,
-      "reasoning": null,
-      "math": null,
-      "knowledge": null,
-      "agentic": null,
-      "overall": 50.9
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "unranked",
-      "math": "unranked",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
      "name": "DeepSeek V4.1 Flash",
      "family": "deepseek",
      "index": 50.3,
@@ -8464,6 +8433,37 @@ window.WIZARD_DATA = {
       "math": "capable",
       "knowledge": "capable",
       "agentic": "budget",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "MiniMax M3.1 Flash",
+     "family": "minimax",
+     "index": 47.7,
+     "swe": null,
+     "terminal": 25.8,
+     "outputPrice": 0.6,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 47.7,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 47.7
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
       "overall": "capable"
      },
      "flash": false,
@@ -8538,37 +8538,6 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "MiniMax M3.1 Flash",
-     "family": "minimax",
-     "index": 50.9,
-     "swe": null,
-     "terminal": 25.8,
-     "outputPrice": 0.6,
-     "costPerSolved": null,
-     "tier": "capable",
-     "scores": {
-      "coding": 50.9,
-      "reasoning": null,
-      "math": null,
-      "knowledge": null,
-      "agentic": null,
-      "overall": 50.9
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "unranked",
-      "math": "unranked",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
      "name": "DeepSeek V4.1 Flash",
      "family": "deepseek",
      "index": 50.3,
@@ -8591,6 +8560,37 @@ window.WIZARD_DATA = {
       "math": "capable",
       "knowledge": "capable",
       "agentic": "budget",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "MiniMax M3.1 Flash",
+     "family": "minimax",
+     "index": 47.7,
+     "swe": null,
+     "terminal": 25.8,
+     "outputPrice": 0.6,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 47.7,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 47.7
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
       "overall": "capable"
      },
      "flash": false,
@@ -8756,19 +8756,19 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3.1 Pro",
      "family": "kimi",
-     "index": 75.1,
+     "index": 71.5,
      "swe": null,
      "terminal": 63.6,
      "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 75.1,
+      "coding": 71.5,
       "reasoning": 58.3,
       "math": 63.1,
       "knowledge": null,
       "agentic": 49.6,
-      "overall": 61.5
+      "overall": 60.6
      },
      "tiers": {
       "coding": "frontier",
@@ -8847,37 +8847,6 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "GLM-5.4",
-     "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": 44.2,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 64.3,
-      "reasoning": 49.7,
-      "math": 48.9,
-      "knowledge": 47.2,
-      "agentic": 53.7,
-      "overall": 52.8
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "capable",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "strong",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
      "name": "Kimi K2.6",
      "family": "kimi",
      "index": 63.4,
@@ -8911,19 +8880,19 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
      "scores": {
-      "coding": 58.2,
+      "coding": 59.1,
       "reasoning": 49.0,
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.2
+      "overall": 51.4
      },
      "tiers": {
       "coding": "strong",
@@ -8942,19 +8911,19 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
      "scores": {
-      "coding": 54.0,
+      "coding": 52.9,
       "reasoning": 41.0,
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.2
+      "overall": 47.0
      },
      "tiers": {
       "coding": "strong",
@@ -8965,6 +8934,37 @@ window.WIZARD_DATA = {
       "overall": "capable"
      },
      "flash": true,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 52.1
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": null,
      "sharedCapacity": false,
@@ -9004,14 +9004,14 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.2",
      "family": "glm",
-     "index": 59.7,
+     "index": 59.8,
      "swe": 82.8,
      "terminal": null,
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
      "scores": {
-      "coding": 59.7,
+      "coding": 59.8,
       "reasoning": 42.9,
       "math": 43.1,
       "knowledge": 46.9,
@@ -9066,19 +9066,19 @@ window.WIZARD_DATA = {
     {
      "name": "MiMo-V2.6-Pro",
      "family": "mimo",
-     "index": 55.9,
+     "index": 51.1,
      "swe": null,
      "terminal": 27.0,
      "outputPrice": 0.87,
      "costPerSolved": null,
      "tier": "capable",
      "scores": {
-      "coding": 55.9,
+      "coding": 51.1,
       "reasoning": null,
       "math": 56.3,
       "knowledge": null,
       "agentic": 48.6,
-      "overall": 53.6
+      "overall": 52.0
      },
      "tiers": {
       "coding": "capable",
@@ -9086,37 +9086,6 @@ window.WIZARD_DATA = {
       "math": "strong",
       "knowledge": "unranked",
       "agentic": "capable",
-      "overall": "strong"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "MiniMax M3.1 Flash",
-     "family": "minimax",
-     "index": 50.9,
-     "swe": null,
-     "terminal": 25.8,
-     "outputPrice": 0.6,
-     "costPerSolved": null,
-     "tier": "capable",
-     "scores": {
-      "coding": 50.9,
-      "reasoning": null,
-      "math": null,
-      "knowledge": null,
-      "agentic": null,
-      "overall": 50.9
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "unranked",
-      "math": "unranked",
-      "knowledge": "unranked",
-      "agentic": "unranked",
       "overall": "capable"
      },
      "flash": false,
@@ -9180,6 +9149,37 @@ window.WIZARD_DATA = {
       "knowledge": "strong",
       "agentic": "budget",
       "overall": "budget"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "MiniMax M3.1 Flash",
+     "family": "minimax",
+     "index": 47.7,
+     "swe": null,
+     "terminal": 25.8,
+     "outputPrice": 0.6,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 47.7,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 47.7
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "capable"
      },
      "flash": false,
      "evidence": "A",
@@ -9288,13 +9288,13 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": false,
-   "strength": 75.1,
+   "strength": 71.5,
    "strengthModel": "Kimi K3.1 Pro",
    "tier": "frontier",
    "tierModel": "Kimi K3.1 Pro",
    "hasFlash": true,
    "flashModel": "GLM-5.3-Flash",
-   "flashIndex": 54.0,
+   "flashIndex": 52.9,
    "families": [
     "deepseek",
     "glm",
@@ -9320,37 +9320,6 @@ window.WIZARD_DATA = {
    "concurrency": null,
    "usageValue": null,
    "models": [
-    {
-     "name": "Kimi K3.1 Pro",
-     "family": "kimi",
-     "index": 75.1,
-     "swe": null,
-     "terminal": 63.6,
-     "outputPrice": 8.1,
-     "costPerSolved": null,
-     "tier": "frontier",
-     "scores": {
-      "coding": 75.1,
-      "reasoning": 58.3,
-      "math": 63.1,
-      "knowledge": null,
-      "agentic": 49.6,
-      "overall": 61.5
-     },
-     "tiers": {
-      "coding": "frontier",
-      "reasoning": "strong",
-      "math": "frontier",
-      "knowledge": "unranked",
-      "agentic": "capable",
-      "overall": "strong"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": 1570.68,
-     "sharedCapacity": false,
-     "scored": true
-    },
     {
      "name": "Gemini 4 Argon",
      "family": "google",
@@ -9379,6 +9348,37 @@ window.WIZARD_DATA = {
      "flash": false,
      "evidence": "A",
      "capacity": 226.59,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "Kimi K3.1 Pro",
+     "family": "kimi",
+     "index": 71.5,
+     "swe": null,
+     "terminal": 63.6,
+     "outputPrice": 8.1,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 71.5,
+      "reasoning": 58.3,
+      "math": 63.1,
+      "knowledge": null,
+      "agentic": 49.6,
+      "overall": 60.6
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "unranked",
+      "agentic": "capable",
+      "overall": "strong"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 1570.68,
      "sharedCapacity": false,
      "scored": true
     },
@@ -9445,6 +9445,37 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "DeepSeek V4.1 Flash 1214",
+     "family": "deepseek",
+     "index": 71.0,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.6,
+     "costPerSolved": null,
+     "tier": "strong",
+     "scores": {
+      "coding": 71.0,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 71.0
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "frontier"
+     },
+     "flash": true,
+     "evidence": "A",
+     "capacity": 47551.12,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "MiniMax M4",
      "family": "minimax",
      "index": 67.0,
@@ -9507,52 +9538,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "GLM-5.4",
-     "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": 44.2,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 64.3,
-      "reasoning": 49.7,
-      "math": 48.9,
-      "knowledge": 47.2,
-      "agentic": 53.7,
-      "overall": 52.8
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "capable",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "strong",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": 495.7,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
      "name": "Qwen3.8 Max",
      "family": "qwen",
-     "index": 64.1,
+     "index": 64.8,
      "swe": 85.6,
      "terminal": null,
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
      "scores": {
-      "coding": 64.1,
+      "coding": 64.8,
       "reasoning": 47.5,
       "math": 47.9,
       "knowledge": 51.5,
       "agentic": null,
-      "overall": 52.8
+      "overall": 52.9
      },
      "tiers": {
       "coding": "strong",
@@ -9600,52 +9600,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "DeepSeek V4.1 Flash 1214",
-     "family": "deepseek",
-     "index": 63.0,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.6,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 63.0,
-      "reasoning": null,
-      "math": null,
-      "knowledge": null,
-      "agentic": null,
-      "overall": 63.0
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "unranked",
-      "math": "unranked",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "frontier"
-     },
-     "flash": true,
-     "evidence": "C",
-     "capacity": 47551.12,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
      "scores": {
-      "coding": 58.2,
+      "coding": 59.1,
       "reasoning": 49.0,
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.2
+      "overall": 51.4
      },
      "tiers": {
       "coding": "strong",
@@ -9664,19 +9633,19 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
      "scores": {
-      "coding": 54.0,
+      "coding": 52.9,
       "reasoning": 41.0,
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.2
+      "overall": 47.0
      },
      "tiers": {
       "coding": "strong",
@@ -9726,19 +9695,19 @@ window.WIZARD_DATA = {
     {
      "name": "Hy4 flash",
      "family": "hunyuan",
-     "index": 43.4,
+     "index": 41.3,
      "swe": 88.8,
      "terminal": 11.8,
      "outputPrice": 0.28099999999999997,
      "costPerSolved": null,
      "tier": "strong",
      "scores": {
-      "coding": 43.4,
+      "coding": 41.3,
       "reasoning": null,
       "math": null,
       "knowledge": null,
       "agentic": null,
-      "overall": 43.4
+      "overall": 41.3
      },
      "tiers": {
       "coding": "strong",
@@ -9749,8 +9718,39 @@ window.WIZARD_DATA = {
       "overall": "budget"
      },
      "flash": true,
-     "evidence": "C",
+     "evidence": "A",
      "capacity": 93984.96,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 52.1
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 495.7,
      "sharedCapacity": false,
      "scored": true
     },
@@ -9850,19 +9850,19 @@ window.WIZARD_DATA = {
     {
      "name": "MiMo-V2.6-Pro",
      "family": "mimo",
-     "index": 55.9,
+     "index": 51.1,
      "swe": null,
      "terminal": 27.0,
      "outputPrice": 0.87,
      "costPerSolved": null,
      "tier": "capable",
      "scores": {
-      "coding": 55.9,
+      "coding": 51.1,
       "reasoning": null,
       "math": 56.3,
       "knowledge": null,
       "agentic": 48.6,
-      "overall": 53.6
+      "overall": 52.0
      },
      "tiers": {
       "coding": "capable",
@@ -9870,73 +9870,11 @@ window.WIZARD_DATA = {
       "math": "strong",
       "knowledge": "unranked",
       "agentic": "capable",
-      "overall": "strong"
+      "overall": "capable"
      },
      "flash": false,
      "evidence": "A",
      "capacity": 3018.96,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "GPT-6 Luna",
-     "family": "openai",
-     "index": 51.1,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 0.5,
-     "costPerSolved": null,
-     "tier": "capable",
-     "scores": {
-      "coding": 51.1,
-      "reasoning": 46.2,
-      "math": 54.5,
-      "knowledge": 48.7,
-      "agentic": 40.2,
-      "overall": 48.1
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "capable",
-      "math": "strong",
-      "knowledge": "capable",
-      "agentic": "budget",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": 7853.4,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "MiniMax M3.1 Flash",
-     "family": "minimax",
-     "index": 50.9,
-     "swe": null,
-     "terminal": 25.8,
-     "outputPrice": 0.6,
-     "costPerSolved": null,
-     "tier": "capable",
-     "scores": {
-      "coding": 50.9,
-      "reasoning": null,
-      "math": null,
-      "knowledge": null,
-      "agentic": null,
-      "overall": 50.9
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "unranked",
-      "math": "unranked",
-      "knowledge": "unranked",
-      "agentic": "unranked",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": 7366.48,
      "sharedCapacity": false,
      "scored": true
     },
@@ -9968,6 +9906,68 @@ window.WIZARD_DATA = {
      "flash": false,
      "evidence": "A",
      "capacity": 8620.69,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "GPT-6 Luna",
+     "family": "openai",
+     "index": 48.9,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.5,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 48.9,
+      "reasoning": 46.2,
+      "math": 54.5,
+      "knowledge": 48.7,
+      "agentic": 40.2,
+      "overall": 47.7
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 7853.4,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "MiniMax M3.1 Flash",
+     "family": "minimax",
+     "index": 47.7,
+     "swe": null,
+     "terminal": 25.8,
+     "outputPrice": 0.6,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 47.7,
+      "reasoning": null,
+      "math": null,
+      "knowledge": null,
+      "agentic": null,
+      "overall": 47.7
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "unranked",
+      "math": "unranked",
+      "knowledge": "unranked",
+      "agentic": "unranked",
+      "overall": "capable"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 7366.48,
      "sharedCapacity": false,
      "scored": true
     },
@@ -10165,13 +10165,13 @@ window.WIZARD_DATA = {
    "capacityModel": "Hy4 flash",
    "requestsPerDollar": 9398.496000000001,
    "free": false,
-   "strength": 75.1,
-   "strengthModel": "Kimi K3.1 Pro",
+   "strength": 74.5,
+   "strengthModel": "Gemini 4 Argon",
    "tier": "frontier",
-   "tierModel": "Kimi K3.1 Pro",
+   "tierModel": "Gemini 4 Argon",
    "hasFlash": true,
    "flashModel": "DeepSeek V4.1 Flash 1214",
-   "flashIndex": 63.0,
+   "flashIndex": 71.0,
    "families": [
     "claude",
     "deepseek",
@@ -10429,19 +10429,19 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
      "scores": {
-      "coding": 72.2,
+      "coding": 73.9,
       "reasoning": 42.5,
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.4
+      "overall": 47.7
      },
      "tiers": {
       "coding": "strong",
@@ -10460,14 +10460,14 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.2",
      "family": "glm",
-     "index": 59.7,
+     "index": 59.8,
      "swe": 82.8,
      "terminal": null,
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
      "scores": {
-      "coding": 59.7,
+      "coding": 59.8,
       "reasoning": 42.9,
       "math": 43.1,
       "knowledge": 46.9,
@@ -10841,19 +10841,19 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
      "scores": {
-      "coding": 72.2,
+      "coding": 73.9,
       "reasoning": 42.5,
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.4
+      "overall": 47.7
      },
      "tiers": {
       "coding": "strong",
@@ -10872,14 +10872,14 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.2",
      "family": "glm",
-     "index": 59.7,
+     "index": 59.8,
      "swe": 82.8,
      "terminal": null,
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
      "scores": {
-      "coding": 59.7,
+      "coding": 59.8,
       "reasoning": 42.9,
       "math": 43.1,
       "knowledge": 46.9,
@@ -11253,19 +11253,19 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
      "scores": {
-      "coding": 72.2,
+      "coding": 73.9,
       "reasoning": 42.5,
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.4
+      "overall": 47.7
      },
      "tiers": {
       "coding": "strong",
@@ -11284,14 +11284,14 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.2",
      "family": "glm",
-     "index": 59.7,
+     "index": 59.8,
      "swe": 82.8,
      "terminal": null,
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
      "scores": {
-      "coding": 59.7,
+      "coding": 59.8,
       "reasoning": 42.9,
       "math": 43.1,
       "knowledge": 46.9,
@@ -11665,19 +11665,19 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
      "scores": {
-      "coding": 72.2,
+      "coding": 73.9,
       "reasoning": 42.5,
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.4
+      "overall": 47.7
      },
      "tiers": {
       "coding": "strong",
@@ -11696,14 +11696,14 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.2",
      "family": "glm",
-     "index": 59.7,
+     "index": 59.8,
      "swe": 82.8,
      "terminal": null,
      "outputPrice": 5.800000000000001,
      "costPerSolved": 0.86,
      "tier": "capable",
      "scores": {
-      "coding": 59.7,
+      "coding": 59.8,
       "reasoning": 42.9,
       "math": 43.1,
       "knowledge": 46.9,
@@ -12044,47 +12044,16 @@ window.WIZARD_DATA = {
    "usageValue": null,
    "models": [
     {
-     "name": "Claude Opus 5.5",
-     "family": "claude",
-     "index": 84.6,
-     "swe": null,
-     "terminal": 65.2,
-     "outputPrice": 20.0,
-     "costPerSolved": null,
-     "tier": "frontier",
-     "scores": {
-      "coding": 84.6,
-      "reasoning": 66.3,
-      "math": 64.8,
-      "knowledge": 59.2,
-      "agentic": 59.1,
-      "overall": 66.8
-     },
-     "tiers": {
-      "coding": "frontier",
-      "reasoning": "frontier",
-      "math": "frontier",
-      "knowledge": "strong",
-      "agentic": "strong",
-      "overall": "frontier"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
      "name": "Claude Fable 5.2",
      "family": "claude",
-     "index": 84.4,
+     "index": 84.5,
      "swe": null,
      "terminal": 65.2,
      "outputPrice": 40.0,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 84.4,
+      "coding": 84.5,
       "reasoning": 70.4,
       "math": 66.0,
       "knowledge": 68.0,
@@ -12106,21 +12075,52 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "Claude Opus 5.5",
+     "family": "claude",
+     "index": 83.2,
+     "swe": null,
+     "terminal": 65.2,
+     "outputPrice": 20.0,
+     "costPerSolved": null,
+     "tier": "frontier",
+     "scores": {
+      "coding": 83.2,
+      "reasoning": 66.3,
+      "math": 64.8,
+      "knowledge": 59.2,
+      "agentic": 59.1,
+      "overall": 66.5
+     },
+     "tiers": {
+      "coding": "frontier",
+      "reasoning": "frontier",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "strong",
+      "overall": "frontier"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "Claude Sonnet 5.5",
      "family": "claude",
-     "index": 81.6,
+     "index": 80.0,
      "swe": null,
      "terminal": 64.1,
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 81.6,
+      "coding": 80.0,
       "reasoning": 62.2,
       "math": 62.8,
       "knowledge": 52.6,
       "agentic": 53.4,
-      "overall": 62.5
+      "overall": 62.2
      },
      "tiers": {
       "coding": "frontier",
@@ -12139,19 +12139,19 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6 Astra",
      "family": "openai",
-     "index": 81.0,
+     "index": 79.6,
      "swe": null,
      "terminal": 59.6,
      "outputPrice": 50.0,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 81.0,
+      "coding": 79.6,
       "reasoning": 67.2,
       "math": 65.4,
       "knowledge": 62.5,
       "agentic": 61.9,
-      "overall": 67.6
+      "overall": 67.3
      },
      "tiers": {
       "coding": "frontier",
@@ -12170,19 +12170,19 @@ window.WIZARD_DATA = {
     {
      "name": "GPT-6.1 Sol",
      "family": "openai",
-     "index": 76.6,
+     "index": 75.5,
      "swe": null,
      "terminal": 55.0,
      "outputPrice": 10.0,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 76.6,
+      "coding": 75.5,
       "reasoning": 65.2,
       "math": 65.7,
       "knowledge": 61.8,
       "agentic": 53.1,
-      "overall": 64.5
+      "overall": 64.3
      },
      "tiers": {
       "coding": "frontier",
@@ -12191,37 +12191,6 @@ window.WIZARD_DATA = {
       "knowledge": "strong",
       "agentic": "strong",
       "overall": "frontier"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "Kimi K3.1 Pro",
-     "family": "kimi",
-     "index": 75.1,
-     "swe": null,
-     "terminal": 63.6,
-     "outputPrice": 8.1,
-     "costPerSolved": null,
-     "tier": "frontier",
-     "scores": {
-      "coding": 75.1,
-      "reasoning": 58.3,
-      "math": 63.1,
-      "knowledge": null,
-      "agentic": 49.6,
-      "overall": 61.5
-     },
-     "tiers": {
-      "coding": "frontier",
-      "reasoning": "strong",
-      "math": "frontier",
-      "knowledge": "unranked",
-      "agentic": "capable",
-      "overall": "strong"
      },
      "flash": false,
      "evidence": "A",
@@ -12261,28 +12230,28 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "GPT-6.1 Terra",
-     "family": "openai",
-     "index": 74.3,
+     "name": "Kimi K3.1 Pro",
+     "family": "kimi",
+     "index": 71.5,
      "swe": null,
-     "terminal": 49.5,
-     "outputPrice": 5.0,
+     "terminal": 63.6,
+     "outputPrice": 8.1,
      "costPerSolved": null,
      "tier": "frontier",
      "scores": {
-      "coding": 74.3,
-      "reasoning": 61.5,
-      "math": 62.1,
-      "knowledge": 55.7,
-      "agentic": 54.5,
-      "overall": 61.6
+      "coding": 71.5,
+      "reasoning": 58.3,
+      "math": 63.1,
+      "knowledge": null,
+      "agentic": 49.6,
+      "overall": 60.6
      },
      "tiers": {
       "coding": "frontier",
       "reasoning": "strong",
       "math": "frontier",
-      "knowledge": "strong",
-      "agentic": "strong",
+      "knowledge": "unranked",
+      "agentic": "capable",
       "overall": "strong"
      },
      "flash": false,
@@ -12354,21 +12323,52 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
+     "name": "GPT-6.1 Terra",
+     "family": "openai",
+     "index": 71.8,
+     "swe": null,
+     "terminal": 49.5,
+     "outputPrice": 5.0,
+     "costPerSolved": null,
+     "tier": "strong",
+     "scores": {
+      "coding": 71.8,
+      "reasoning": 61.5,
+      "math": 62.1,
+      "knowledge": 55.7,
+      "agentic": 54.5,
+      "overall": 61.1
+     },
+     "tiers": {
+      "coding": "strong",
+      "reasoning": "strong",
+      "math": "frontier",
+      "knowledge": "strong",
+      "agentic": "strong",
+      "overall": "strong"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
      "name": "Qwen3.8 Max",
      "family": "qwen",
-     "index": 64.1,
+     "index": 64.8,
      "swe": 85.6,
      "terminal": null,
      "outputPrice": 6.0,
      "costPerSolved": null,
      "tier": "strong",
      "scores": {
-      "coding": 64.1,
+      "coding": 64.8,
       "reasoning": 47.5,
       "math": 47.9,
       "knowledge": 51.5,
       "agentic": null,
-      "overall": 52.8
+      "overall": 52.9
      },
      "tiers": {
       "coding": "strong",
@@ -12418,19 +12418,19 @@ window.WIZARD_DATA = {
     {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
      "scores": {
-      "coding": 58.2,
+      "coding": 59.1,
       "reasoning": 49.0,
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.2
+      "overall": 51.4
      },
      "tiers": {
       "coding": "strong",
@@ -12449,19 +12449,19 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
      "scores": {
-      "coding": 54.0,
+      "coding": 52.9,
       "reasoning": 41.0,
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.2
+      "overall": 47.0
      },
      "tiers": {
       "coding": "strong",
@@ -12542,19 +12542,19 @@ window.WIZARD_DATA = {
     {
      "name": "MiMo-V2.6-Pro",
      "family": "mimo",
-     "index": 55.9,
+     "index": 51.1,
      "swe": null,
      "terminal": 27.0,
      "outputPrice": 0.87,
      "costPerSolved": null,
      "tier": "capable",
      "scores": {
-      "coding": 55.9,
+      "coding": 51.1,
       "reasoning": null,
       "math": 56.3,
       "knowledge": null,
       "agentic": 48.6,
-      "overall": 53.6
+      "overall": 52.0
      },
      "tiers": {
       "coding": "capable",
@@ -12562,37 +12562,6 @@ window.WIZARD_DATA = {
       "math": "strong",
       "knowledge": "unranked",
       "agentic": "capable",
-      "overall": "strong"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": null,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
-     "name": "GPT-6 Luna",
-     "family": "openai",
-     "index": 51.1,
-     "swe": null,
-     "terminal": null,
-     "outputPrice": 0.5,
-     "costPerSolved": null,
-     "tier": "capable",
-     "scores": {
-      "coding": 51.1,
-      "reasoning": 46.2,
-      "math": 54.5,
-      "knowledge": 48.7,
-      "agentic": 40.2,
-      "overall": 48.1
-     },
-     "tiers": {
-      "coding": "capable",
-      "reasoning": "capable",
-      "math": "strong",
-      "knowledge": "capable",
-      "agentic": "budget",
       "overall": "capable"
      },
      "flash": false,
@@ -12656,6 +12625,37 @@ window.WIZARD_DATA = {
       "knowledge": "strong",
       "agentic": "budget",
       "overall": "budget"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": null,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "GPT-6 Luna",
+     "family": "openai",
+     "index": 48.9,
+     "swe": null,
+     "terminal": null,
+     "outputPrice": 0.5,
+     "costPerSolved": null,
+     "tier": "budget",
+     "scores": {
+      "coding": 48.9,
+      "reasoning": 46.2,
+      "math": 54.5,
+      "knowledge": 48.7,
+      "agentic": 40.2,
+      "overall": 47.7
+     },
+     "tiers": {
+      "coding": "budget",
+      "reasoning": "capable",
+      "math": "strong",
+      "knowledge": "capable",
+      "agentic": "budget",
+      "overall": "capable"
      },
      "flash": false,
      "evidence": "A",
@@ -12733,13 +12733,13 @@ window.WIZARD_DATA = {
    "capacityModel": null,
    "requestsPerDollar": null,
    "free": true,
-   "strength": 84.6,
-   "strengthModel": "Claude Opus 5.5",
+   "strength": 84.5,
+   "strengthModel": "Claude Fable 5.2",
    "tier": "frontier",
-   "tierModel": "Claude Opus 5.5",
+   "tierModel": "Claude Fable 5.2",
    "hasFlash": true,
    "flashModel": "GLM-5.3-Flash",
-   "flashIndex": 54.0,
+   "flashIndex": 52.9,
    "families": [
     "claude",
     "deepseek",
@@ -13395,19 +13395,19 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
      "scores": {
-      "coding": 72.2,
+      "coding": 73.9,
       "reasoning": 42.5,
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.4
+      "overall": 47.7
      },
      "tiers": {
       "coding": "strong",
@@ -13424,52 +13424,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 63.0,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 63.0,
-      "reasoning": 54.1,
-      "math": 50.5,
-      "knowledge": 50.2,
-      "agentic": 50.5,
-      "overall": 53.7
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "strong",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "capable",
-      "overall": "strong"
-     },
-     "flash": true,
-     "evidence": "A",
-     "capacity": 132919.81,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
      "scores": {
-      "coding": 58.2,
+      "coding": 59.1,
       "reasoning": 49.0,
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.2
+      "overall": 51.4
      },
      "tiers": {
       "coding": "strong",
@@ -13488,19 +13457,19 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
      "scores": {
-      "coding": 54.0,
+      "coding": 52.9,
       "reasoning": 41.0,
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.2
+      "overall": 47.0
      },
      "tiers": {
       "coding": "strong",
@@ -13513,6 +13482,37 @@ window.WIZARD_DATA = {
      "flash": true,
      "evidence": "A",
      "capacity": 50013.89,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash-1017",
+     "family": "deepseek",
+     "index": 59.5,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.25,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 59.5,
+      "reasoning": 54.1,
+      "math": 50.5,
+      "knowledge": 50.2,
+      "agentic": 50.5,
+      "overall": 53.0
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "strong"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 132919.81,
      "sharedCapacity": false,
      "scored": true
     },
@@ -13653,8 +13653,8 @@ window.WIZARD_DATA = {
    "tier": "frontier",
    "tierModel": "GLM-5.3",
    "hasFlash": true,
-   "flashModel": "DeepSeek V4.1 Flash-1017",
-   "flashIndex": 63.0,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 52.9,
    "families": [
     "deepseek",
     "glm",
@@ -13712,19 +13712,19 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
      "scores": {
-      "coding": 72.2,
+      "coding": 73.9,
       "reasoning": 42.5,
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.4
+      "overall": 47.7
      },
      "tiers": {
       "coding": "strong",
@@ -13741,52 +13741,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 63.0,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 63.0,
-      "reasoning": 54.1,
-      "math": 50.5,
-      "knowledge": 50.2,
-      "agentic": 50.5,
-      "overall": 53.7
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "strong",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "capable",
-      "overall": "strong"
-     },
-     "flash": true,
-     "evidence": "A",
-     "capacity": 13291.98,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
      "scores": {
-      "coding": 58.2,
+      "coding": 59.1,
       "reasoning": 49.0,
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.2
+      "overall": 51.4
      },
      "tiers": {
       "coding": "strong",
@@ -13805,19 +13774,19 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
      "scores": {
-      "coding": 54.0,
+      "coding": 52.9,
       "reasoning": 41.0,
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.2
+      "overall": 47.0
      },
      "tiers": {
       "coding": "strong",
@@ -13830,6 +13799,37 @@ window.WIZARD_DATA = {
      "flash": true,
      "evidence": "A",
      "capacity": 5001.39,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash-1017",
+     "family": "deepseek",
+     "index": 59.5,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.25,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 59.5,
+      "reasoning": 54.1,
+      "math": 50.5,
+      "knowledge": 50.2,
+      "agentic": 50.5,
+      "overall": 53.0
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "strong"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 13291.98,
      "sharedCapacity": false,
      "scored": true
     },
@@ -13970,8 +13970,8 @@ window.WIZARD_DATA = {
    "tier": "frontier",
    "tierModel": "GLM-5.3",
    "hasFlash": true,
-   "flashModel": "DeepSeek V4.1 Flash-1017",
-   "flashIndex": 63.0,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 52.9,
    "families": [
     "deepseek",
     "glm",
@@ -14029,19 +14029,19 @@ window.WIZARD_DATA = {
     {
      "name": "Qwen3.8-27B",
      "family": "qwen",
-     "index": 72.2,
+     "index": 73.9,
      "swe": 86.0,
      "terminal": null,
      "outputPrice": 1.96,
      "costPerSolved": 1.26,
      "tier": "strong",
      "scores": {
-      "coding": 72.2,
+      "coding": 73.9,
       "reasoning": 42.5,
       "math": 43.7,
       "knowledge": 37.4,
       "agentic": 41.0,
-      "overall": 47.4
+      "overall": 47.7
      },
      "tiers": {
       "coding": "strong",
@@ -14058,52 +14058,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "DeepSeek V4.1 Flash-1017",
-     "family": "deepseek",
-     "index": 63.0,
-     "swe": null,
-     "terminal": 31.8,
-     "outputPrice": 0.25,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 63.0,
-      "reasoning": 54.1,
-      "math": 50.5,
-      "knowledge": 50.2,
-      "agentic": 50.5,
-      "overall": 53.7
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "strong",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "capable",
-      "overall": "strong"
-     },
-     "flash": true,
-     "evidence": "A",
-     "capacity": 44306.6,
-     "sharedCapacity": false,
-     "scored": true
-    },
-    {
      "name": "Kimi K3",
      "family": "kimi",
-     "index": 58.2,
+     "index": 59.1,
      "swe": 93.3,
      "terminal": 17.2,
      "outputPrice": 15.9,
      "costPerSolved": 0.81,
      "tier": "strong",
      "scores": {
-      "coding": 58.2,
+      "coding": 59.1,
       "reasoning": 49.0,
       "math": 53.5,
       "knowledge": 52.9,
       "agentic": 42.4,
-      "overall": 51.2
+      "overall": 51.4
      },
      "tiers": {
       "coding": "strong",
@@ -14122,19 +14091,19 @@ window.WIZARD_DATA = {
     {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
      "scores": {
-      "coding": 54.0,
+      "coding": 52.9,
       "reasoning": 41.0,
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.2
+      "overall": 47.0
      },
      "tiers": {
       "coding": "strong",
@@ -14147,6 +14116,37 @@ window.WIZARD_DATA = {
      "flash": true,
      "evidence": "A",
      "capacity": 16671.3,
+     "sharedCapacity": false,
+     "scored": true
+    },
+    {
+     "name": "DeepSeek V4.1 Flash-1017",
+     "family": "deepseek",
+     "index": 59.5,
+     "swe": null,
+     "terminal": 31.8,
+     "outputPrice": 0.25,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 59.5,
+      "reasoning": 54.1,
+      "math": 50.5,
+      "knowledge": 50.2,
+      "agentic": 50.5,
+      "overall": 53.0
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "strong",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "capable",
+      "overall": "strong"
+     },
+     "flash": false,
+     "evidence": "A",
+     "capacity": 44306.6,
      "sharedCapacity": false,
      "scored": true
     },
@@ -14287,8 +14287,8 @@ window.WIZARD_DATA = {
    "tier": "frontier",
    "tierModel": "GLM-5.3",
    "hasFlash": true,
-   "flashModel": "DeepSeek V4.1 Flash-1017",
-   "flashIndex": 63.0,
+   "flashModel": "GLM-5.3-Flash",
+   "flashIndex": 52.9,
    "families": [
     "deepseek",
     "glm",
@@ -14344,52 +14344,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "GLM-5.4",
-     "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": 44.2,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 64.3,
-      "reasoning": 49.7,
-      "math": 48.9,
-      "knowledge": 47.2,
-      "agentic": 53.7,
-      "overall": 52.8
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "capable",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "strong",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": 4074.07,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
      "scores": {
-      "coding": 54.0,
+      "coding": 52.9,
       "reasoning": 41.0,
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.2
+      "overall": 47.0
      },
      "tiers": {
       "coding": "strong",
@@ -14400,6 +14369,37 @@ window.WIZARD_DATA = {
       "overall": "capable"
      },
      "flash": true,
+     "evidence": "A",
+     "capacity": 4074.07,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 52.1
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": 4074.07,
      "sharedCapacity": true,
@@ -14419,7 +14419,7 @@ window.WIZARD_DATA = {
    "tierModel": "GLM-5.3",
    "hasFlash": true,
    "flashModel": "GLM-5.3-Flash",
-   "flashIndex": 54.0,
+   "flashIndex": 52.9,
    "families": [
     "glm"
    ],
@@ -14470,52 +14470,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "GLM-5.4",
-     "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": 44.2,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 64.3,
-      "reasoning": 49.7,
-      "math": 48.9,
-      "knowledge": 47.2,
-      "agentic": 53.7,
-      "overall": 52.8
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "capable",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "strong",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": 57037.04,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
      "scores": {
-      "coding": 54.0,
+      "coding": 52.9,
       "reasoning": 41.0,
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.2
+      "overall": 47.0
      },
      "tiers": {
       "coding": "strong",
@@ -14526,6 +14495,37 @@ window.WIZARD_DATA = {
       "overall": "capable"
      },
      "flash": true,
+     "evidence": "A",
+     "capacity": 57037.04,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 52.1
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": 57037.04,
      "sharedCapacity": true,
@@ -14545,7 +14545,7 @@ window.WIZARD_DATA = {
    "tierModel": "GLM-5.3",
    "hasFlash": true,
    "flashModel": "GLM-5.3-Flash",
-   "flashIndex": 54.0,
+   "flashIndex": 52.9,
    "families": [
     "glm"
    ],
@@ -14596,52 +14596,21 @@ window.WIZARD_DATA = {
      "scored": true
     },
     {
-     "name": "GLM-5.4",
-     "family": "glm",
-     "index": 64.3,
-     "swe": null,
-     "terminal": 44.2,
-     "outputPrice": 4.4,
-     "costPerSolved": null,
-     "tier": "strong",
-     "scores": {
-      "coding": 64.3,
-      "reasoning": 49.7,
-      "math": 48.9,
-      "knowledge": 47.2,
-      "agentic": 53.7,
-      "overall": 52.8
-     },
-     "tiers": {
-      "coding": "strong",
-      "reasoning": "capable",
-      "math": "capable",
-      "knowledge": "capable",
-      "agentic": "strong",
-      "overall": "capable"
-     },
-     "flash": false,
-     "evidence": "A",
-     "capacity": 24444.44,
-     "sharedCapacity": true,
-     "scored": true
-    },
-    {
      "name": "GLM-5.3-Flash",
      "family": "glm",
-     "index": 54.0,
+     "index": 52.9,
      "swe": 92.0,
      "terminal": 37.4,
      "outputPrice": 0.24,
      "costPerSolved": 0.02,
      "tier": "strong",
      "scores": {
-      "coding": 54.0,
+      "coding": 52.9,
       "reasoning": 41.0,
       "math": 40.8,
       "knowledge": 52.7,
       "agentic": 47.5,
-      "overall": 47.2
+      "overall": 47.0
      },
      "tiers": {
       "coding": "strong",
@@ -14652,6 +14621,37 @@ window.WIZARD_DATA = {
       "overall": "capable"
      },
      "flash": true,
+     "evidence": "A",
+     "capacity": 24444.44,
+     "sharedCapacity": true,
+     "scored": true
+    },
+    {
+     "name": "GLM-5.4",
+     "family": "glm",
+     "index": 61.2,
+     "swe": null,
+     "terminal": 44.2,
+     "outputPrice": 4.4,
+     "costPerSolved": null,
+     "tier": "capable",
+     "scores": {
+      "coding": 61.2,
+      "reasoning": 49.7,
+      "math": 48.9,
+      "knowledge": 47.2,
+      "agentic": 53.7,
+      "overall": 52.1
+     },
+     "tiers": {
+      "coding": "capable",
+      "reasoning": "capable",
+      "math": "capable",
+      "knowledge": "capable",
+      "agentic": "strong",
+      "overall": "capable"
+     },
+     "flash": false,
      "evidence": "A",
      "capacity": 24444.44,
      "sharedCapacity": true,
@@ -14671,7 +14671,7 @@ window.WIZARD_DATA = {
    "tierModel": "GLM-5.3",
    "hasFlash": true,
    "flashModel": "GLM-5.3-Flash",
-   "flashIndex": 54.0,
+   "flashIndex": 52.9,
    "families": [
     "glm"
    ],

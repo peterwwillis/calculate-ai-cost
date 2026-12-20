@@ -67,14 +67,14 @@
         "output": 40.0
       },
       "benchmark": {
-        "coding_index": 84.4,
+        "coding_index": 84.5,
         "swe_verified": null,
         "terminal_bench": 65.2,
         "cost_per_solved_usd": null,
         "evidence": "A",
-        "basis": "Vibe Coding Index #3; official SWE-bench Verified board top-5 (Fable 5.1); Terminal-Bench 4.1 65.8% (Claude Code max)",
+        "basis": "Vibe Coding Index #2; official SWE-bench Verified board top-5 (Fable 5.1); Terminal-Bench 4.1 65.8% (Claude Code max)",
         "notes": "Claude Pro and above",
-        "retrieved": "2026-12-13",
+        "retrieved": "2026-12-19",
         "scores": {
           "apex_agents": 80.1,
           "arc_agi_2": 92.5,
@@ -155,14 +155,14 @@
         "output": 20.0
       },
       "benchmark": {
-        "coding_index": 84.6,
+        "coding_index": 83.2,
         "swe_verified": null,
         "terminal_bench": 65.2,
         "cost_per_solved_usd": null,
         "evidence": "A",
-        "basis": "Vibe Coding Index #2 (Dec 2026); official SWE-bench Verified board #1 (Kaggle/swebench.com Dec 2026); Terminal-Bench 4.1 65.8% (Claude Code max)",
+        "basis": "Vibe Coding Index #3 (Dec 19, 2026); official SWE-bench Verified board #1 (Kaggle/swebench.com Dec 2026); Terminal-Bench 4.1 65.8% (Claude Code max)",
         "notes": "Claude Pro and above",
-        "retrieved": "2026-12-13",
+        "retrieved": "2026-12-19",
         "scores": {
           "apex_agents": 73.5,
           "arc_agi_2": 91.7,
@@ -199,14 +199,14 @@
         "output": 10.0
       },
       "benchmark": {
-        "coding_index": 81.6,
+        "coding_index": 80.0,
         "swe_verified": null,
         "terminal_bench": 64.1,
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #7; official SWE-bench Verified board #2; Terminal-Bench 4.1 63.9% (Claude Code max)",
         "notes": "Claude Pro and above",
-        "retrieved": "2026-12-13",
+        "retrieved": "2026-12-19",
         "scores": {
           "apex_agents": 75.5,
           "arc_agi_2": 83.9,
@@ -377,14 +377,14 @@
         "output": 0.6
       },
       "benchmark": {
-        "coding_index": 63.0,
+        "coding_index": 71.0,
         "swe_verified": null,
         "terminal_bench": 31.8,
         "cost_per_solved_usd": null,
-        "evidence": "C",
-        "basis": "Lineage estimate from the measured 1017 build of the same model",
-        "notes": "Newer 1214 build served by OpenCode Go; no independent board entry yet, so it inherits the 1017 build's index 63.0 and Terminal-Bench 31.8 (1017 measured SWE Pro v2 Hard 89.7%). Treat as 'at least the 1017 build', not as measurements. Output price is OpenCode Go's own rate.",
-        "retrieved": "2026-12-15"
+        "evidence": "A",
+        "basis": "Vibe Coding Index #20 (Dec 19, 2026); Vibe Code Bench 72.9, LiveBench Coding 67.3, WebDev Arena 1710",
+        "notes": "Newer 1214 build served by OpenCode Go; the board now measures it directly (index 71.0 on Dec 19, 2026), replacing the earlier lineage estimate from the 1017 build. Output price is OpenCode Go's own rate.",
+        "retrieved": "2026-12-19"
       },
       "prices_source": "OpenCode Go's own published rate for this build (data/plans.json, retrieved 2026-12-14)"
     },
@@ -406,14 +406,14 @@
         "output": 0.25
       },
       "benchmark": {
-        "coding_index": 63.0,
+        "coding_index": 59.5,
         "swe_verified": null,
         "terminal_bench": 31.8,
         "cost_per_solved_usd": null,
         "evidence": "A",
-        "basis": "Vibe Coding Index #35; SWE-bench Pro v2 (Hard) 89.7% #1 of 5; DeepSWE v1.1 74.2-77%",
+        "basis": "Vibe Coding Index #42; SWE-bench Pro v2 (Hard) 89.7% #1 of 5; DeepSWE v1.1 74.2-77%",
         "notes": "Best cheap coder of Dec 2026 (1017 build); OpenCode Go now serves the 1214 build",
-        "retrieved": "2026-12-13",
+        "retrieved": "2026-12-19",
         "scores": {
           "apex_agents": 69.8,
           "arc_agi_2": 78.1,
@@ -683,14 +683,14 @@
         "output": 5.800000000000001
       },
       "benchmark": {
-        "coding_index": 59.7,
+        "coding_index": 59.8,
         "swe_verified": 82.8,
         "terminal_bench": null,
         "cost_per_solved_usd": 0.86,
         "evidence": "A",
-        "basis": "Vibe Coding Index #43; SWE-bench Vals 82.8",
+        "basis": "Vibe Coding Index #41; SWE-bench Vals 82.8",
         "notes": "",
-        "retrieved": "2026-12-13",
+        "retrieved": "2026-12-19",
         "scores": {
           "apex_agents": 45.2,
           "arc_agi_2": 22.8,
@@ -779,14 +779,14 @@
         "output": 0.24
       },
       "benchmark": {
-        "coding_index": 54.0,
+        "coding_index": 52.9,
         "swe_verified": 92.0,
         "terminal_bench": 37.4,
         "cost_per_solved_usd": 0.02,
         "evidence": "A",
-        "basis": "Vibe Coding Index #63; SWE-bench Vals 92.0; $0.02 per solved task",
+        "basis": "Vibe Coding Index #66; SWE-bench Vals 92.0; $0.02 per solved task",
         "notes": "",
-        "retrieved": "2026-12-13",
+        "retrieved": "2026-12-19",
         "scores": {
           "apex_agents": 52.8,
           "arc_agi_2": 65.8,
@@ -816,14 +816,14 @@
         "output": 4.4
       },
       "benchmark": {
-        "coding_index": 64.3,
+        "coding_index": 61.2,
         "swe_verified": null,
         "terminal_bench": 44.2,
         "cost_per_solved_usd": null,
         "evidence": "A",
-        "basis": "Vibe Coding Index #31 (Dec 2026); Terminal-Bench 4.1 (tbench.ai) 44.2%",
+        "basis": "Vibe Coding Index #39 (Dec 19, 2026); Terminal-Bench 4.1 (tbench.ai) 44.2%",
         "notes": "On Charm Hyper Shred tiers (live /v1/models probe 2026-12-13)",
-        "retrieved": "2026-12-13",
+        "retrieved": "2026-12-19",
         "scores": {
           "apex_agents": 62.0,
           "chess_puzzles": 39.0,
@@ -1021,14 +1021,14 @@
         "output": 50.0
       },
       "benchmark": {
-        "coding_index": 81.0,
+        "coding_index": 79.6,
         "swe_verified": null,
         "terminal_bench": 59.6,
         "cost_per_solved_usd": null,
         "evidence": "A",
         "basis": "Vibe Coding Index #8",
         "notes": "Astra family leads Terminal-Bench at the 6.3 build (68.2% Codex max)",
-        "retrieved": "2026-12-13",
+        "retrieved": "2026-12-19",
         "scores": {
           "apex_agents": 64.7,
           "arc_agi_2": 95.0,
@@ -1065,14 +1065,14 @@
         "output": 0.5
       },
       "benchmark": {
-        "coding_index": 51.1,
+        "coding_index": 48.9,
         "swe_verified": null,
         "terminal_bench": null,
         "cost_per_solved_usd": null,
         "evidence": "A",
-        "basis": "Vibe Coding Index #70",
+        "basis": "Vibe Coding Index #77",
         "notes": "ChatGPT Go model",
-        "retrieved": "2026-12-13",
+        "retrieved": "2026-12-19",
         "scores": {
           "apex_agents": 44.3,
           "arc_agi_2": 59.3,
@@ -1176,14 +1176,14 @@
         "output": 10.0
       },
       "benchmark": {
-        "coding_index": 76.6,
+        "coding_index": 75.5,
         "swe_verified": null,
         "terminal_bench": 55.0,
         "cost_per_solved_usd": null,
         "evidence": "A",
-        "basis": "Vibe Coding Index #12",
+        "basis": "Vibe Coding Index #13",
         "notes": "",
-        "retrieved": "2026-12-13",
+        "retrieved": "2026-12-19",
         "scores": {
           "apex_agents": 60.0,
           "arc_agi_2": 94.2,
@@ -1220,14 +1220,14 @@
         "output": 5.0
       },
       "benchmark": {
-        "coding_index": 74.3,
+        "coding_index": 71.8,
         "swe_verified": null,
         "terminal_bench": 49.5,
         "cost_per_solved_usd": null,
         "evidence": "A",
-        "basis": "Vibe Coding Index #16",
+        "basis": "Vibe Coding Index #18",
         "notes": "",
-        "retrieved": "2026-12-13",
+        "retrieved": "2026-12-19",
         "scores": {
           "apex_agents": 68.3,
           "blueprint_bench_2": 42.1,
@@ -1616,14 +1616,14 @@
         "output": 0.28099999999999997
       },
       "benchmark": {
-        "coding_index": 43.4,
+        "coding_index": 41.3,
         "swe_verified": 88.8,
         "terminal_bench": 11.8,
         "cost_per_solved_usd": null,
-        "evidence": "C",
-        "basis": "Lineage estimate: equivalent to DeepSeek V4 Flash (index 43.4, SWE-bench Vals 88.8); Terminal-Bench 4.1 (tbench.ai) 11.8%",
-        "notes": "Tencent's own Hy4-flash card places the base model next to DeepSeek-V4-flash in its pretraining comparisons, at nearly level MBPP-plus (73.7 vs 76.8); no coding board has measured the flash build. Carries DeepSeek V4 Flash's index as an always-marked lineage estimate; treat as comparable to DS V4 Flash, not as a measurement. Dataconomy's composite 'Coding 64.0' is not a tracked board.; carries DeepSeek V4 Flash's index 43.4 and SWE-bench Vals 88.8 as an always-marked lineage estimate - both scores are DeepSeek measurements, not Tencent ones",
-        "retrieved": "2026-12-15"
+        "evidence": "A",
+        "basis": "Vibe Coding Index #89 (Dec 19, 2026)",
+        "notes": "Tencent's Hy4-flash build: the Vibe Coding Index measures it at 41.3 (Dec 19, 2026), replacing the lineage estimate from DeepSeek V4 Flash. Its SWE-bench Vals 88.8 is still DeepSeek V4 Flash's measurement carried over, not Tencent's.",
+        "retrieved": "2026-12-19"
       },
       "prices_source": "openrouter_cache.json (tencent/hy4-flash, cached 2026-12-11)",
       "notes": "Dataconomy lists a composite 'Coding 64.0' (#55 of 219, 2026-12-09) that is not one of the tracked boards; qualitatively below Hy4 (index 60.7)",
@@ -1753,14 +1753,14 @@
         "output": 15.9
       },
       "benchmark": {
-        "coding_index": 58.2,
+        "coding_index": 59.1,
         "swe_verified": 93.3,
         "terminal_bench": 17.2,
         "cost_per_solved_usd": 0.81,
         "evidence": "A",
-        "basis": "Vibe Coding Index #48; SWE-bench Vals 93.3; weak Terminal-Bench 4 (17.2%)",
+        "basis": "Vibe Coding Index #44; SWE-bench Vals 93.3; weak Terminal-Bench 4 (17.2%)",
         "notes": "Retiring from Kimi Code on 2026-12-18; mid-tier agentic",
-        "retrieved": "2026-12-13",
+        "retrieved": "2026-12-19",
         "scores": {
           "apex_agents": 47.8,
           "arc_agi_2": 60.4,
@@ -1796,14 +1796,14 @@
         "output": 8.1
       },
       "benchmark": {
-        "coding_index": 75.1,
+        "coding_index": 71.5,
         "swe_verified": null,
         "terminal_bench": 63.6,
         "cost_per_solved_usd": null,
         "evidence": "A",
-        "basis": "Vibe Coding Index #14 (TB4 63.6%); DeepSWE v1.1 75.5% and Terminal-Bench 4.0 65.7% (vendor-run Claude-Code harness); top of AA Terminal-Bench 4.0",
+        "basis": "Vibe Coding Index #19 (TB4 63.6%); DeepSWE v1.1 75.5% and Terminal-Bench 4.0 65.7% (vendor-run Claude-Code harness); top of AA Terminal-Bench 4.0",
         "notes": "Moonshot flagship (Oct 2026); on Kimi Code Plus/Moderato and above",
-        "retrieved": "2026-12-13",
+        "retrieved": "2026-12-19",
         "scores": {
           "apex_agents": 65.5,
           "dtbench": 93.3,
@@ -1995,14 +1995,14 @@
         "output": 0.87
       },
       "benchmark": {
-        "coding_index": 55.9,
+        "coding_index": 51.1,
         "swe_verified": null,
         "terminal_bench": 27.0,
         "cost_per_solved_usd": null,
         "evidence": "A",
-        "basis": "Vibe Coding Index #57; Terminal-Bench 4.1 (tbench.ai) 27.0%",
+        "basis": "Vibe Coding Index #72; Terminal-Bench 4.1 (tbench.ai) 27.0%",
         "notes": "Current Xiaomi MiMo generation (V2.5 retired 2026-11-24)",
-        "retrieved": "2026-12-13",
+        "retrieved": "2026-12-19",
         "scores": {
           "apex_agents": 54.4,
           "proofbench": 70.0
@@ -2123,14 +2123,14 @@
         "output": 0.6
       },
       "benchmark": {
-        "coding_index": 50.9,
+        "coding_index": 47.7,
         "swe_verified": null,
         "terminal_bench": 25.8,
         "cost_per_solved_usd": null,
         "evidence": "A",
-        "basis": "Vibe Coding Index #72",
+        "basis": "Vibe Coding Index #79",
         "notes": "On Ollama Cloud and MiniMax catalogs",
-        "retrieved": "2026-12-13"
+        "retrieved": "2026-12-19"
       },
       "prices_source": "openrouter_cache.json (minimax/minimax-m3.1-flash, cached 2026-12-11)",
       "notes": "Vibe Coding Index #72; Terminal-Bench 4.0 25.8% (Artificial Analysis, TrustTheBench snapshot 2026-12-14); MiniMax's own launch claims TB 4.0 38.1% - the independent number is recorded",
@@ -2557,14 +2557,14 @@
         "output": 6.0
       },
       "benchmark": {
-        "coding_index": 64.1,
+        "coding_index": 64.8,
         "swe_verified": 85.6,
         "terminal_bench": null,
         "cost_per_solved_usd": null,
         "evidence": "A",
-        "basis": "Vibe Coding Index #32 (0902 build); SWE-bench Vals 85.6",
+        "basis": "Vibe Coding Index #30 (0902 build); SWE-bench Vals 85.6",
         "notes": "",
-        "retrieved": "2026-12-13",
+        "retrieved": "2026-12-19",
         "scores": {
           "chess_puzzles": 37.0,
           "frontiermath_tier_4": 34.1,
@@ -2595,14 +2595,14 @@
         "output": 1.96
       },
       "benchmark": {
-        "coding_index": 72.2,
+        "coding_index": 73.9,
         "swe_verified": 86.0,
         "terminal_bench": null,
         "cost_per_solved_usd": 1.26,
         "evidence": "A",
-        "basis": "Vibe Coding Index #18; SWE-bench Vals 86.0",
+        "basis": "Vibe Coding Index #15; SWE-bench Vals 86.0",
         "notes": "Strongest open-weight Qwen on the boards",
-        "retrieved": "2026-12-13",
+        "retrieved": "2026-12-19",
         "scores": {
           "apex_agents": 47.5,
           "arc_agi_2": 42.4,

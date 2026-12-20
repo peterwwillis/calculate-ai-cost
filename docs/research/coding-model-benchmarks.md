@@ -97,12 +97,10 @@ Kimi K2.7 Code $0.35.
   OpenRouter on 2026-11-24.
 - **Hy3** is Tencent Hunyuan's 295B-A21B coding/agent model (Jul 2026); no
   direct coding score, so it carries a lineage estimate below Hy4 (index 60.7).
-- **DeepSeek V4.1 Flash-1214** (2026-12-15): the 1214 build has no independent
-  board entry yet. It inherits the 1017 build's scores (index 63.0, SWE Pro v2
-  Hard 89.7%, Terminal-Bench 31.8%) as a lineage estimate, marked with an
-  asterisk above, because it is a later build of the same model and OpenCode
-  Go now serves it. Until a board measures the 1214 build directly, treat its
-  scores as "at least the 1017 build", not as measurements.
+- **DeepSeek V4.1 Flash-1214** (2026-12-15): the 1214 build had no independent
+  board entry then, so it inherited the 1017 build's scores as a lineage
+  estimate. **Superseded 2026-12-19**: the Vibe Coding Index now measures the
+  1214 build directly at index 71.0 (see the resweep section below).
 - **Charm Hyper** correction (2026-12-13): earlier notes treated "all
   available models" as no published lineup. Wrong - Charm publishes a
   hand-picked coding catalog at hyper.charm.land/docs/models (public
@@ -134,12 +132,10 @@ model needs benchmark evidence. This pass closed what the boards could close:
 - **Step 3.7 Flash** - maker launch blog (2026-05-29): SWE-Bench Pro 56.3%,
   Terminal-Bench 2.1 59.5%, Hermes Agent 67.5%. Again different boards -
   evidence B, notes only.
-- **Hy4 flash** - no coding board has measured the flash build. Tencent's own
-  card places Hy4-flash Base next to DeepSeek-V4-flash Base in its pretraining
-  comparisons at nearly level MBPP-plus (73.7 vs 76.8), so it carries DeepSeek
-  V4 Flash's tracked scores (index 43.4, SWE-bench Vals 88.8) as an
-  always-marked lineage estimate, evidence C. Dataconomy's composite
-  "Coding 64.0" is not a tracked board.
+- **Hy4 flash** - no coding board had measured the flash build on 2026-12-15,
+  so it carried DeepSeek V4 Flash's tracked scores as an always-marked lineage
+  estimate. **Superseded 2026-12-19**: the Vibe Coding Index measures it at
+  41.3 (index), see the resweep section below.
 
 Version discipline: SWE-Bench Pro is not SWE-bench Verified, and
 Terminal-Bench 2.1 is not Terminal-Bench 4. Maker numbers on those boards are
@@ -188,15 +184,21 @@ row it holds is maker self-reported, so it stays in notes only.
 2.2(d) / 3.3(b)(vi)) forbids automated requests, scraping and redistribution
 even though robots.txt allows crawling - nothing was taken from it.
 
-**Values that moved since Dec 13** (still from the same board, not yet applied
-to `data/models.json`): DeepSeek V4.1 Flash 1214 is now measured at **71.0**
-(was a lineage copy of 1017 at 63.0), Hy4 flash is now measured at **41.3**
-(was a lineage copy), Kimi K3.1 Pro 75.1 -> 71.5, MiMo-V2.6-Pro 55.9 -> 51.1,
+**Values that moved since Dec 13, now applied** to `data/models.json` (board
+snapshot 2026-12-19): DeepSeek V4.1 Flash 1214 is now measured at **71.0**
+(was a lineage copy of 1017 at 63.0) and Hy4 flash at **41.3** (also was a
+lineage copy); Kimi K3.1 Pro 75.1 -> 71.5, MiMo-V2.6-Pro 55.9 -> 51.1,
 DeepSeek V4.1 Flash-1017 63.0 -> 59.5, GPT-6.1 Terra 74.3 -> 71.8, Claude
-Opus 5.5 84.6 -> 83.2, Claude Sonnet 5.5 81.6 -> 80.0, GLM-5.4 64.3 -> 61.2;
-19 moved in all, 21 identical. Four scores have been withdrawn by the
-board (Gemma 4 31B, Qwen3.7 Plus, Nemotron 3 Super, GPT-6.1 Luna - three of
-those are lineage estimates).
+Opus 5.5 84.6 -> 83.2, Claude Sonnet 5.5 81.6 -> 80.0, GLM-5.4 64.3 -> 61.2,
+GPT-6 Astra 81.0 -> 79.6, GPT-6.1 Sol 76.6 -> 75.5, GPT-6 Luna 51.1 -> 48.9,
+Kimi K3 58.2 -> 59.1, GLM-5.2 59.7 -> 59.8, GLM-5.3-Flash 54.0 -> 52.9,
+MiniMax M3.1 Flash 50.9 -> 47.7, Claude Fable 5.2 84.4 -> 84.5, Qwen3.8 Max
+64.1 -> 64.8, Qwen3.8-27B 72.2 -> 73.9 (19 moved, 21 identical).
+
+Four index scores have been **withdrawn by the board** (Gemma 4 31B,
+Qwen3.7 Plus, Nemotron 3 Super, GPT-6.1 Luna - three of those are lineage
+estimates). Their Dec 13 values stay in `data/models.json` so no model is left
+without any score; the withdrawal is recorded here instead.
 
 The Dec 13 index figures for GPT-6.3 Astra (88.8) and GPT-6.2 Astra (83.9)
 quoted in the table above are no longer the board values; the current ones are
