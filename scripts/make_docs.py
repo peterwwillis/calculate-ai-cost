@@ -409,7 +409,7 @@ def splice(text, name, body):
         raise SystemExit(f"missing markers for '{name}': {begin} ... {end}")
     head, rest = text.split(begin, 1)
     _old, tail = rest.split(end, 1)
-    return f"{head}{begin}\n{body}\n{end}{tail}"
+    return f"{head}{begin}\n\n{body}\n\n{end}{tail}"
 
 
 def rewrite(check=False):

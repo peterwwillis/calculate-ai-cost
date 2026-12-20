@@ -16,6 +16,7 @@ copied here. The only hand-maintained API prices are the direct offers below,
 which the calculator adds as API rows of their own.
 
 <!-- BEGIN GENERATED: api-offers -->
+
 | Model | Period | Cache miss input | Cache hit input | Output |
 | :--- | :--- | ---: | ---: | ---: |
 | DeepSeek V4.1 Flash 1214 | Off-peak | $0.22 | $0.007 | $0.66 |
@@ -24,6 +25,7 @@ which the calculator adds as API rows of their own.
 | DeepSeek V4 Pro | Peak | $1.32 | $0.044 | $3.96 |
 
 DeepSeek's API now serves deepseek-v4-flash as DeepSeek-V4.1-Flash-1214, billed at the Flash price; prices per the docs table 2026-12-15; peak hours 01:00-04:00 and 06:00-10:00 UTC Mon-Fri. Source: [DeepSeek](https://api-docs.deepseek.com/quick_start/pricing).
+
 <!-- END GENERATED: api-offers -->
 
 ## Subscription Plans
@@ -33,6 +35,7 @@ the model lineup is. "not published" means the provider does not list the
 models a plan covers, so the reports keep the gap visible instead of guessing.
 
 <!-- BEGIN GENERATED: subscription-plans -->
+
 ### Alibaba Cloud (retrieved 2026-12-15)
 
 | Plan | Monthly cost | Published basis | Model lineup | Notes |
@@ -243,6 +246,7 @@ Source: [Synthetic](https://synthetic.new/pricing).
 | Z.ai Max | $160 | 28,000/5h credits; 140,000/week credits | 3 models | 28,000/140,000 credits; request estimate uses GLM-5.3 and peak multipliers. |
 
 Source: [Z.ai](https://docs.z.ai/devpack/overview).
+
 <!-- END GENERATED: subscription-plans -->
 
 ## Caveats That Are Not Data
