@@ -1,16 +1,24 @@
 Model,Rank in Model,Type,Offering,Monthly Cost ($),Cost per Request ($),Best for Model
+Hy4 flash,1,Subscription,OpenCode Go (Hy4 flash),10.00,0.000106,yes
+Hy4 flash,2,API,Tencent: Hy4 flash,,0.001064,
 DeepSeek V4.1 Flash-1017,1,Subscription,Synthetic Go (DeepSeek-V4.1-Flash-1017),9.00,0.000677,yes
 DeepSeek V4.1 Flash-1017,2,Subscription,Synthetic Standard (DeepSeek-V4.1-Flash-1017),30.00,0.000677,
 DeepSeek V4.1 Flash-1017,3,Subscription,Synthetic Big (DeepSeek-V4.1-Flash-1017),90.00,0.000677,
-DeepSeek V4.1 Flash-1017,4,API,DeepSeek: DeepSeek V4.1 Flash 1017,,0.000783,
-Hy4 flash,1,Subscription,OpenCode Go (Hy4 flash),10.00,0.000106,yes
-Hy4 flash,2,API,Tencent: Hy4 flash,,0.001064,
-Muse Spark 1.2 Contributor,1,Subscription,OpenCode Go (Muse Spark 1.2 Contributor),10.00,0.000200,yes
-Muse Spark 1.2 Contributor,2,API,Meta: Muse Spark 1.2 Contributor,,0.001202,
-Muse Spark 1.3 Contributor,1,Subscription,OpenCode Go (Muse Spark 1.3 Contributor),10.00,0.000200,yes
-Muse Spark 1.3 Contributor,2,API,Meta: Muse Spark 1.3 Contributor,,0.001202,
+DeepSeek V4.1 Flash-1017,4,API,DeepSeek: DeepSeek V4.1 Flash 1017,,0.001326,
+gpt-oss-120b,1,Subscription,Synthetic Standard (gpt-oss-120b),30.00,0.000250,yes
+gpt-oss-120b,2,Subscription,Synthetic Big (gpt-oss-120b),90.00,0.000250,
+gpt-oss-120b,3,Subscription,Synthetic Go (gpt-oss-120b),9.00,0.000250,
+gpt-oss-120b,4,API,OpenAI: gpt-oss-120b,,0.001447,
+gpt-oss-120b,5,Subscription,Regolo Scale (gpt-oss-120b),352.00,0.004880,
+gpt-oss-120b,6,Subscription,Regolo Pro (gpt-oss-120b),186.00,0.005157,
+gpt-oss-120b,7,Subscription,Regolo Boost (gpt-oss-120b),98.00,0.005435,
+gpt-oss-120b,8,Subscription,Regolo Core (gpt-oss-120b),43.00,0.005961,
 MiMo-V2.6-Flash,1,Subscription,OpenCode Go (MiMo-V2.6-Flash),10.00,0.000280,yes
 MiMo-V2.6-Flash,2,API,Xiaomi: MiMo-V2.6-Flash,,0.001683,
+DeepSeek V4.1 Flash 1214,1,Subscription,OpenCode Go (DeepSeek V4.1 Flash 1214),10.00,0.000210,yes
+DeepSeek V4.1 Flash 1214,2,API,DeepSeek: DeepSeek V4.1 Flash 1214,,0.001747,
+DeepSeek V4.1 Flash 1214,3,API,DeepSeek Direct: deepseek-flash (off-peak),,0.002997,
+DeepSeek V4.1 Flash 1214,4,API,DeepSeek Direct: deepseek-flash (peak),,0.005994,
 DeepSeek V4.1 Flash,1,Subscription,Synthetic Go (DeepSeek-V4.1-Flash),9.00,0.000677,yes
 DeepSeek V4.1 Flash,2,Subscription,Synthetic Standard (DeepSeek-V4.1-Flash),30.00,0.000677,
 DeepSeek V4.1 Flash,3,Subscription,Synthetic Big (DeepSeek-V4.1-Flash),90.00,0.000677,
@@ -23,11 +31,6 @@ Claude Haiku 5.5,1,Subscription,OpenCode Go (Claude Haiku 5.5),10.00,0.001273,ye
 Claude Haiku 5.5,2,API,Anthropic: Claude Haiku 5.5,,0.001910,
 GPT-6 Luna,1,Subscription,OpenCode Go (GPT-6 Luna),10.00,0.001273,yes
 GPT-6 Luna,2,API,OpenAI: GPT-6 Luna,,0.001910,
-GLM-5.3-Flash,1,Subscription,OpenCode Go (GLM-5.3-Flash),10.00,0.000563,yes
-GLM-5.3-Flash,2,Subscription,Synthetic Go (GLM-5.3-Flash),9.00,0.001799,
-GLM-5.3-Flash,3,Subscription,Synthetic Standard (GLM-5.3-Flash),30.00,0.001799,
-GLM-5.3-Flash,4,Subscription,Synthetic Big (GLM-5.3-Flash),90.00,0.001799,
-GLM-5.3-Flash,5,API,Z.ai: GLM 5.3 Flash,,0.001926,
 GPT-OSS 20B,1,API,OpenAI: gpt-oss-20b,,0.001930,yes
 GPT-OSS 20B,2,Subscription,Regolo Scale (GPT-OSS 20B),352.00,0.002440,
 GPT-OSS 20B,3,Subscription,Regolo Pro (GPT-OSS 20B),186.00,0.002579,
@@ -39,23 +42,17 @@ GLM-4.7-Flash,3,Subscription,Synthetic Go (GLM-4.7-Flash),9.00,0.000250,
 GLM-4.7-Flash,4,API,Z.ai: GLM 4.7 Flash,,0.002487,
 Qwen3.8 Flash,1,Subscription,OpenCode Go (Qwen3.8 Flash),10.00,0.000879,yes
 Qwen3.8 Flash,2,API,Qwen: Qwen3.8 Flash,,0.002636,
+GLM-5.3-Flash,1,Subscription,OpenCode Go (GLM-5.3-Flash),10.00,0.000563,yes
+GLM-5.3-Flash,2,Subscription,Synthetic Go (GLM-5.3-Flash),9.00,0.001799,
+GLM-5.3-Flash,3,Subscription,Synthetic Standard (GLM-5.3-Flash),30.00,0.001799,
+GLM-5.3-Flash,4,Subscription,Synthetic Big (GLM-5.3-Flash),90.00,0.001799,
+GLM-5.3-Flash,5,API,Z.ai: GLM 5.3 Flash,,0.002653,
 MiniMax M3.1 Flash,1,Subscription,OpenCode Go (MiniMax M3.1 Flash),10.00,0.001357,yes
 MiniMax M3.1 Flash,2,API,MiniMax: MiniMax M3.1 Flash,,0.002715,
 Nemotron 3 Super,1,Subscription,Synthetic Go (Nemotron-3-Super-120B),9.00,0.001891,yes
 Nemotron 3 Super,2,Subscription,Synthetic Big (Nemotron-3-Super-120B),90.00,0.001891,
 Nemotron 3 Super,3,Subscription,Synthetic Standard (Nemotron-3-Super-120B),30.00,0.001891,
 Nemotron 3 Super,4,API,NVIDIA: Nemotron 3 Super,,0.002987,
-DeepSeek V4.1 Flash 1214,1,Subscription,OpenCode Go (DeepSeek V4.1 Flash 1214),10.00,0.000210,yes
-DeepSeek V4.1 Flash 1214,2,API,DeepSeek Direct: deepseek-flash (off-peak),,0.002997,
-DeepSeek V4.1 Flash 1214,3,API,DeepSeek Direct: deepseek-flash (peak),,0.005994,
-gpt-oss-120b,1,Subscription,Synthetic Standard (gpt-oss-120b),30.00,0.000250,yes
-gpt-oss-120b,2,Subscription,Synthetic Big (gpt-oss-120b),90.00,0.000250,
-gpt-oss-120b,3,Subscription,Synthetic Go (gpt-oss-120b),9.00,0.000250,
-gpt-oss-120b,4,API,OpenAI: gpt-oss-120b,,0.003465,
-gpt-oss-120b,5,Subscription,Regolo Scale (gpt-oss-120b),352.00,0.004880,
-gpt-oss-120b,6,Subscription,Regolo Pro (gpt-oss-120b),186.00,0.005157,
-gpt-oss-120b,7,Subscription,Regolo Boost (gpt-oss-120b),98.00,0.005435,
-gpt-oss-120b,8,Subscription,Regolo Core (gpt-oss-120b),43.00,0.005961,
 GPT-5.6 Luna,1,Subscription,OpenCode Go (GPT-5.6 Luna),10.00,0.002680,yes
 GPT-5.6 Luna,2,API,OpenAI: GPT-5.6 Luna,,0.004020,
 Qwen3.5 9B,1,Subscription,Regolo Scale (Qwen3.5 9B),352.00,0.002440,yes
@@ -65,8 +62,6 @@ Qwen3.5 9B,4,Subscription,Regolo Core (Qwen3.5 9B),43.00,0.002981,
 Qwen3.5 9B,5,API,Qwen: Qwen3.5-9B,,0.004792,
 MiMo-V2.6-Pro,1,Subscription,OpenCode Go (MiMo-V2.6-Pro),10.00,0.003312,yes
 MiMo-V2.6-Pro,2,API,Xiaomi: MiMo-V2.6-Pro,,0.004969,
-Qwen3.7 Plus,1,Subscription,OpenCode Go (Qwen3.7 Plus),10.00,0.001207,yes
-Qwen3.7 Plus,2,API,Qwen: Qwen3.7 Plus,,0.005153,
 Qwen3.8-27B,1,Subscription,Synthetic Go (Qwen3.8-27B),9.00,0.004679,yes
 Qwen3.8-27B,2,Subscription,Synthetic Big (Qwen3.8-27B),90.00,0.004679,
 Qwen3.8-27B,3,Subscription,Synthetic Standard (Qwen3.8-27B),30.00,0.004679,
@@ -89,11 +84,6 @@ GLM-5.3,11,Subscription,Regolo Boost (GLM-5.3),98.00,0.027173,
 GLM-5.3,12,Subscription,Regolo Core (GLM-5.3),43.00,0.029807,
 Hy4,1,Subscription,OpenCode Go (Hy4),10.00,0.002025,yes
 Hy4,2,API,Tencent: Hy4,,0.006075,
-GLM-5.2,1,API,Z.ai: GLM 5.2,,0.006169,yes
-GLM-5.2,2,Subscription,Regolo Scale (GLM-5.2),352.00,0.024400,
-GLM-5.2,3,Subscription,Regolo Pro (GLM-5.2),186.00,0.025786,
-GLM-5.2,4,Subscription,Regolo Boost (GLM-5.2),98.00,0.027173,
-GLM-5.2,5,Subscription,Regolo Core (GLM-5.2),43.00,0.029807,
 MiniMax M3,1,Subscription,OpenCode Go (MiniMax M3),10.00,0.001160,yes
 MiniMax M3,2,API,MiniMax: MiniMax M3,,0.006960,
 Gemma 4 31B,1,Subscription,Regolo Scale (Gemma 4 31B),352.00,0.004880,yes
@@ -101,10 +91,12 @@ Gemma 4 31B,2,Subscription,Regolo Pro (Gemma 4 31B),186.00,0.005157,
 Gemma 4 31B,3,Subscription,Regolo Boost (Gemma 4 31B),98.00,0.005435,
 Gemma 4 31B,4,Subscription,Regolo Core (Gemma 4 31B),43.00,0.005961,
 Gemma 4 31B,5,API,Google: Gemma 4 31B,,0.007300,
+Qwen3.7 Plus,1,Subscription,OpenCode Go (Qwen3.7 Plus),10.00,0.001207,yes
+Qwen3.7 Plus,2,API,Qwen: Qwen3.7 Plus,,0.007424,
 DeepSeek V4 Pro,1,Subscription,OpenCode Go (DeepSeek V4 Pro),10.00,0.006028,yes
 DeepSeek V4 Pro,2,API,DeepSeek Direct: deepseek-v4-pro (off-peak),,0.009042,
-DeepSeek V4 Pro,3,API,DeepSeek: DeepSeek V4 Pro 0423,,0.017060,
-DeepSeek V4 Pro,4,API,DeepSeek Direct: deepseek-v4-pro (peak),,0.018084,
+DeepSeek V4 Pro,3,API,DeepSeek Direct: deepseek-v4-pro (peak),,0.018084,
+DeepSeek V4 Pro,4,API,DeepSeek: DeepSeek V4 Pro 0423,,0.019639,
 Qwen3.5 122B,1,API,Qwen: Qwen3.5-122B-A10B,,0.011050,yes
 Qwen3.5 122B,2,Subscription,Regolo Scale (Qwen3.5 122B),352.00,0.014640,
 Qwen3.5 122B,3,Subscription,Regolo Pro (Qwen3.5 122B),186.00,0.015472,
@@ -112,6 +104,11 @@ Qwen3.5 122B,4,Subscription,Regolo Boost (Qwen3.5 122B),98.00,0.016304,
 Qwen3.5 122B,5,Subscription,Regolo Core (Qwen3.5 122B),43.00,0.017884,
 MiniMax M4,1,Subscription,OpenCode Go (MiniMax M4),10.00,0.008567,yes
 MiniMax M4,2,API,MiniMax: MiniMax M4,,0.012850,
+GLM-5.2,1,API,Z.ai: GLM 5.2,,0.015140,yes
+GLM-5.2,2,Subscription,Regolo Scale (GLM-5.2),352.00,0.024400,
+GLM-5.2,3,Subscription,Regolo Pro (GLM-5.2),186.00,0.025786,
+GLM-5.2,4,Subscription,Regolo Boost (GLM-5.2),98.00,0.027173,
+GLM-5.2,5,Subscription,Regolo Core (GLM-5.2),43.00,0.029807,
 GPT-6.1 Terra,1,Subscription,ChatGPT Pro ($100) (GPT-6.1 Terra),100.00,,yes
 GPT-6.1 Terra,2,Subscription,ChatGPT Pro ($200) (GPT-6.1 Terra),200.00,,
 GPT-6.1 Terra,3,Subscription,ChatGPT Plus (GPT-6.1 Terra),20.00,0.016234,
@@ -119,7 +116,7 @@ GPT-6.1 Terra,4,API,OpenAI: GPT-6.1 Terra,,0.016550,
 Step 5,1,Subscription,OpenCode Go (Step 5),10.00,0.002800,yes
 Step 5,2,API,StepFun: Step 5,,0.016800,
 Kimi K3.1 Pro,1,Subscription,OpenCode Go (Kimi K3.1 Pro),10.00,0.006367,yes
-Kimi K3.1 Pro,2,API,MoonshotAI: Kimi K3.1 Pro,,0.019557,
+Kimi K3.1 Pro,2,API,MoonshotAI: Kimi K3.1 Pro,,0.017868,
 Qwen4 Max,1,Subscription,OpenCode Go (Qwen4 Max),10.00,0.014550,yes
 Qwen4 Max,2,API,Qwen: Qwen4 Max,,0.020734,
 Kimi K3,1,Subscription,Synthetic Go (Kimi-K3),9.00,0.025437,yes

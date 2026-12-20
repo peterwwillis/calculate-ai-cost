@@ -6,59 +6,59 @@ Rank,Type,Solution,Best-case Cost per Request ($),Best-case vs 85% Benchmark (x)
 5,Subscription,Awan LLM Core (small models),0.000045,
 6,Subscription,Awan LLM Plus (medium models),0.000076,
 7,Subscription,Awan LLM Core (medium models),0.000076,
-8,API,Upstage: Solar Mini 4.5,0.000100,1.81
-9,Subscription,OpenCode Go (Hy4 flash),0.000106,
-10,Subscription,OpenCode Go (Muse Spark 1.2 Contributor),0.000200,
-11,Subscription,OpenCode Go (Muse Spark 1.3 Contributor),0.000200,
-12,Subscription,OpenCode Go (DeepSeek V4.1 Flash 1214),0.000210,
-13,API,Qwen: Qwen4 35B A3B,0.000216,1.95
-14,Subscription,Awan LLM Plus (large models),0.000227,
-15,Subscription,Synthetic Standard (GLM-4.7-Flash),0.000250,
-16,Subscription,Synthetic Standard (gpt-oss-120b),0.000250,
-17,Subscription,Synthetic Big (GLM-4.7-Flash),0.000250,
-18,Subscription,Synthetic Big (gpt-oss-120b),0.000250,
-19,Subscription,Synthetic Go (GLM-4.7-Flash),0.000250,
-20,Subscription,Synthetic Go (gpt-oss-120b),0.000250,
-21,Subscription,OpenCode Go (MiMo-V2.6-Flash),0.000280,
+8,Subscription,OpenCode Go (Hy4 flash),0.000106,
+9,Subscription,OpenCode Go (Muse Spark 1.2 Contributor),0.000200,
+10,Subscription,OpenCode Go (Muse Spark 1.3 Contributor),0.000200,
+11,Subscription,OpenCode Go (DeepSeek V4.1 Flash 1214),0.000210,
+12,Subscription,Awan LLM Plus (large models),0.000227,
+13,Subscription,Synthetic Standard (GLM-4.7-Flash),0.000250,
+14,Subscription,Synthetic Standard (gpt-oss-120b),0.000250,
+15,Subscription,Synthetic Big (GLM-4.7-Flash),0.000250,
+16,Subscription,Synthetic Big (gpt-oss-120b),0.000250,
+17,Subscription,Synthetic Go (GLM-4.7-Flash),0.000250,
+18,Subscription,Synthetic Go (gpt-oss-120b),0.000250,
+19,API,Qwen: Qwen4 35B A3B (TEE),0.000262,1.95
+20,Subscription,OpenCode Go (MiMo-V2.6-Flash),0.000280,
+21,API,Upstage: Solar Mini 4.5,0.000300,1.81
 22,API,inclusionAI: Ling 3.0 Flash,0.000315,1.48
-23,API,Meta: Muse Spark 1.2 Contributor,0.000320,3.76
-24,API,Meta: Muse Spark 1.3 Contributor,0.000320,3.76
-25,API,DeepSeek: DeepSeek Flash Latest,0.000338,1.66
-26,API,DeepSeek: DeepSeek V4.1 Flash 1017,0.000400,1.96
-27,Subscription,BytePlus Pro,0.000417,
-28,Subscription,BytePlus Lite,0.000417,
-29,API,Xiaomi: MiMo-V2.6-Flash,0.000448,3.76
-30,API,Tencent: Hy4 flash,0.000461,2.31
-31,API,Qwen: Qwen4 35B A3B (TEE),0.000465,1.70
-32,API,Qwen: Qwen3.7 Flash,0.000490,1.44
-33,Subscription,Alibaba Cloud Studio Pro,0.000556,
-34,Subscription,OpenCode Go (GLM-5.3-Flash),0.000563,
-35,API,Google: Gemma 4 26B A4B  (TEE),0.000635,1.33
-36,Subscription,Synthetic Go (DeepSeek-V4.1-Flash),0.000677,
-37,Subscription,Synthetic Go (DeepSeek-V4.1-Flash-1017),0.000677,
-38,Subscription,Synthetic Standard (DeepSeek-V4.1-Flash),0.000677,
-39,Subscription,Synthetic Standard (DeepSeek-V4.1-Flash-1017),0.000677,
-40,Subscription,Synthetic Big (DeepSeek-V4.1-Flash),0.000677,
-41,Subscription,Synthetic Big (DeepSeek-V4.1-Flash-1017),0.000677,
-42,API,Mistral: Ministral 3 3B 2512,0.000700,2.16
-43,Subscription,OpenCode Go (LongCat 2.5),0.000701,
-44,API,Meta: Muse Ember,0.000740,2.17
-45,API,NVIDIA: Nemotron 3.5 Lightning,0.000760,1.47
-46,API,Thinking Machines: Inkling 2 Mini (TEE),0.000780,1.15
-47,Subscription,StepFun Flash Max,0.000830,
+23,Subscription,BytePlus Pro,0.000417,
+24,Subscription,BytePlus Lite,0.000417,
+25,API,Mistral: Mistral 5 Nano,0.000420,1.79
+26,API,Xiaomi: MiMo-V2.6-Flash,0.000448,3.76
+27,API,Tencent: Hy4 flash,0.000461,2.31
+28,API,Meta: Muse Ember 1.1,0.000470,2.30
+29,API,DeepSeek: DeepSeek V4.1 Flash 1017,0.000470,2.82
+30,API,Qwen: Qwen3.7 Flash,0.000490,1.44
+31,Subscription,Alibaba Cloud Studio Pro,0.000556,
+32,Subscription,OpenCode Go (GLM-5.3-Flash),0.000563,
+33,API,Google: Gemma 4 26B A4B  (TEE),0.000635,1.33
+34,Subscription,Synthetic Go (DeepSeek-V4.1-Flash),0.000677,
+35,Subscription,Synthetic Go (DeepSeek-V4.1-Flash-1017),0.000677,
+36,Subscription,Synthetic Standard (DeepSeek-V4.1-Flash),0.000677,
+37,Subscription,Synthetic Standard (DeepSeek-V4.1-Flash-1017),0.000677,
+38,Subscription,Synthetic Big (DeepSeek-V4.1-Flash),0.000677,
+39,Subscription,Synthetic Big (DeepSeek-V4.1-Flash-1017),0.000677,
+40,API,NVIDIA: Nemotron 3.5 Lightning,0.000696,1.13
+41,API,Mistral: Ministral 3 3B 2512,0.000700,2.16
+42,Subscription,OpenCode Go (LongCat 2.5),0.000701,
+43,API,Meta: Muse Ember,0.000740,2.17
+44,API,Qwen: Qwen4 35B A3B,0.000750,1.12
+45,API,Thinking Machines: Inkling 2 Mini,0.000805,1.15
+46,Subscription,StepFun Flash Max,0.000830,
+47,API,Mistral: Mistral 5 Flash,0.000840,1.79
 48,Subscription,OpenCode Go (Qwen3.8 Flash),0.000879,
 49,API,Mistral: Mistral Nemo,0.000900,1.15
-50,API,inclusionAI: Ling 3.0 Flash VL,0.000900,1.48
-51,API,Mistral: Voxtral Small 24B 2507,0.000900,1.90
-52,API,NVIDIA: Nemotron 3 Nano 30B A3B,0.000960,1.45
-53,API,Thinking Machines: Inkling 2 Mini,0.000960,1.45
-54,API,OpenAI: GPT-5 Nano,0.001000,1.36
-55,API,Google: Gemini 2.5 Flash Lite,0.001000,1.81
-56,Subscription,StepFun Flash Pro,0.001020,
-57,API,IBM: Granite 4.2 8B,0.001050,1.39
-58,API,Mistral: Ministral 3 8B 2512,0.001050,2.16
-59,API,DeepSeek: DeepSeek V4 Flash Vision Exp,0.001058,2.77
-60,API,DeepSeek: DeepSeek V4 Flash 0731,0.001080,1.38
+50,API,Mistral: Voxtral Small 24B 2507,0.000900,1.90
+51,API,NVIDIA: Nemotron 3 Nano 30B A3B,0.000960,1.45
+52,API,OpenAI: GPT-5 Nano,0.001000,1.36
+53,API,Google: Gemini 2.5 Flash Lite,0.001000,1.81
+54,API,Prime Intellect: INTELLECT-4,0.001000,1.81
+55,Subscription,StepFun Flash Pro,0.001020,
+56,API,IBM: Granite 4.2 8B,0.001050,1.39
+57,API,Mistral: Ministral 3 8B 2512,0.001050,2.16
+58,API,DeepSeek: DeepSeek V4 Flash Vision Exp,0.001058,2.77
+59,API,DeepSeek: DeepSeek V4 Flash 0731,0.001080,1.38
+60,API,DeepSeek: DeepSeek V4 Flash Latest,0.001080,1.38
 61,API,DeepSeek Direct: deepseek-flash (off-peak),0.001080,2.77
 62,API,Xiaomi: MiMo-V2.6-Pro,0.001086,4.58
 63,API,Anthropic: Claude Haiku 5.5,0.001100,1.74
@@ -66,136 +66,136 @@ Rank,Type,Solution,Best-case Cost per Request ($),Best-case vs 85% Benchmark (x)
 65,API,OpenAI: GPT Luna Latest,0.001100,1.74
 66,API,OpenAI: GPT-6 Luna,0.001100,1.74
 67,API,OpenAI: GPT-6 Luna Pro,0.001100,1.74
-68,Subscription,OpenCode Go (MiniMax M3),0.001160,
-69,API,Amazon: Nova Micro 1.0,0.001190,1.13
-70,Subscription,OpenCode Go (Qwen3.7 Plus),0.001207,
-71,API,Z.ai: GLM 5.3 Flash (TEE),0.001220,1.50
-72,API,Z.ai: GLM Flash Latest (TEE),0.001220,1.50
-73,API,Sao10K: Llama 3 8B Lunaris,0.001250,1.14
-74,API,DeepSeek: DeepSeek V4 Flash 0423,0.001260,1.51
-75,Subscription,OpenCode Go (Claude Haiku 5.5),0.001273,
-76,Subscription,OpenCode Go (GPT-6 Luna),0.001273,
-77,API,Cohere: Command R7B (12-2024),0.001275,1.13
-78,Subscription,OpenCode Go (MiniMax M3.1 Flash),0.001357,
-79,API,LiquidAI: LFM3-1.7B,0.001400,1.39
-80,API,Mistral: Ministral 3 14B 2512,0.001400,2.16
-81,API,Qwen: Qwen3.8 Flash,0.001430,1.84
-82,API,Qwen: Qwen3.8 Omni Flash,0.001430,1.84
-83,API,Z.ai: GLM 5.3 Flash,0.001440,1.34
-84,API,Upstage: Solar Pro 4 Contributor,0.001440,1.45
-85,API,Tencent: Hy-MT2-1.8B,0.001497,1.13
-86,API,MiniMax: MiniMax M3.1 Flash,0.001500,1.81
-87,API,Mistral: Mistral Small 4,0.001500,1.81
-88,Subscription,OpenCode Go (GLM-5.3),0.001513,
-89,API,DeepSeek: DeepSeek V4.1 Flash,0.001560,1.18
-90,API,DeepSeek: DeepSeek Flash Latest (TEE),0.001560,2.70
-91,API,DeepSeek: DeepSeek V4.1 Flash 1017 (TEE),0.001560,2.70
-92,API,Meta: Llama 3.1 8B Instruct,0.001580,1.14
-93,API,Mistral: Mistral Small 3,0.001580,1.14
-94,API,Google: Gemma 3 4B,0.001600,1.14
-95,Subscription,ChatGPT Plus (GPT-6.1 Luna),0.001623,
-96,API,Google: Gemma 3 12B,0.001650,1.14
-97,API,NVIDIA: Nemotron 3.5 Super VL,0.001670,1.70
-98,Subscription,StepFun Flash Plus,0.001757,
-99,Subscription,Kimi Moderato,0.001799,
-100,Subscription,Synthetic Go (GLM-5.3-Flash),0.001799,
-101,Subscription,Synthetic Standard (GLM-5.3-Flash),0.001799,
-102,Subscription,Synthetic Big (GLM-5.3-Flash),0.001799,
-103,API,inclusionAI: LingSante 3.1 Air VL,0.001800,1.48
-104,API,Ricursive: Ripple 65B Preview,0.001800,1.90
-105,API,Meta: Llama 3.2 3B Instruct,0.001830,1.12
-106,API,Z.ai: GLM Flash Latest,0.001878,1.03
-107,Subscription,Synthetic Go (Nemotron-3-Super-120B),0.001891,
-108,Subscription,Synthetic Big (Nemotron-3-Super-120B),0.001891,
-109,Subscription,Synthetic Standard (Nemotron-3-Super-120B),0.001891,
-110,API,OpenAI: gpt-oss-20b,0.001930,1.00
-111,API,Inference.net: Schematron V2 Turbo,0.001950,1.00
-112,Subscription,OpenCode Go (Hy4),0.002025,
-113,API,Amazon: Nova Lite 1.0,0.002040,1.13
-114,API,DeepSeek: DeepSeek V3.2,0.002100,2.08
-115,API,DeepSeek Direct: deepseek-flash (peak),0.002160,2.77
-116,API,OpenAI: GPT-4.1 Nano,0.002200,1.29
-117,API,LiquidAI: LFM2.5-24B-A2B,0.002200,1.10
-118,API,Qwen: Qwen3.5-Flash,0.002210,1.13
-119,API,Z.ai: GLM 4.7 Flash,0.002215,1.12
-120,Subscription,Kimi Allegretto,0.002216,
-121,API,Google: Gemma 4 26B A4B ,0.002227,1.14
-122,API,Qwen: Qwen3.8 27B (TEE),0.002229,1.18
-123,API,Microsoft: Phi 4,0.002240,1.14
-124,API,Particle AI: Particle-1,0.002300,1.16
-125,API,DeepSeek: DeepSeek V4 Flash Latest,0.002370,1.04
-126,API,Upstage: Solar Pro 4,0.002400,1.45
-127,API,OpenAI: GPT-5.6 Luna,0.002400,1.67
-128,API,OpenAI: GPT-5.6 Luna Pro,0.002400,1.67
-129,Subscription,Regolo Scale (Brick v1 Beta),0.002440,
-130,Subscription,Regolo Scale (GPT-OSS 20B),0.002440,
-131,Subscription,Regolo Scale (Qwen3.5 9B),0.002440,
-132,API,Mistral: Mistral Small 3.2 24B,0.002450,1.14
-133,API,OpenAI: GPT-5.4 Nano,0.002450,1.66
-134,API,MythoMax 13B,0.002510,1.14
-135,API,Tencent: Hy4,0.002510,2.42
-136,API,Tencent: Hy-MT2-30B-A3B,0.002515,1.13
-137,API,Tencent: Hy-MT2-7B,0.002515,1.13
-138,API,PrismML: Ternary Bonsai 2 9B,0.002530,1.14
-139,API,Google: Gemma 3 27B,0.002560,1.14
+68,API,inclusionAI: Ling 3.1 Flash,0.001125,1.48
+69,Subscription,OpenCode Go (MiniMax M3),0.001160,
+70,API,Amazon: Nova Micro 1.0,0.001190,1.13
+71,Subscription,OpenCode Go (Qwen3.7 Plus),0.001207,
+72,API,Z.ai: GLM 5.3 Flash (TEE),0.001220,1.50
+73,API,Z.ai: GLM Flash Latest (TEE),0.001220,1.50
+74,API,Sao10K: Llama 3 8B Lunaris,0.001250,1.14
+75,API,DeepSeek: DeepSeek V4 Flash 0423,0.001260,1.51
+76,Subscription,OpenCode Go (Claude Haiku 5.5),0.001273,
+77,Subscription,OpenCode Go (GPT-6 Luna),0.001273,
+78,API,Cohere: Command R7B (12-2024),0.001275,1.13
+79,API,OpenAI: gpt-oss-120b,0.001280,1.13
+80,API,Reflection: Beam 1.0 501B A23B,0.001300,1.76
+81,Subscription,OpenCode Go (MiniMax M3.1 Flash),0.001357,
+82,API,LiquidAI: LFM3-1.7B,0.001400,1.39
+83,API,Mistral: Ministral 3 14B 2512,0.001400,2.16
+84,API,Qwen: Qwen3.8 Flash,0.001430,1.84
+85,API,Qwen: Qwen3.8 Omni Flash,0.001430,1.84
+86,API,Upstage: Solar Pro 4 Contributor,0.001440,1.45
+87,API,Tencent: Hy-MT2-1.8B,0.001497,1.13
+88,API,MiniMax: MiniMax M3.1 Flash,0.001500,1.81
+89,API,Mistral: Mistral Small 4,0.001500,1.81
+90,Subscription,OpenCode Go (GLM-5.3),0.001513,
+91,API,DeepSeek: DeepSeek V4.1 Flash,0.001560,1.18
+92,API,DeepSeek: DeepSeek V4.1 Flash 1017 (TEE),0.001560,2.70
+93,API,Meta: Llama 3.1 8B Instruct,0.001580,1.14
+94,API,Mistral: Mistral Small 3,0.001580,1.14
+95,API,DeepSeek: DeepSeek Flash Latest,0.001590,1.10
+96,API,DeepSeek: DeepSeek V4.1 Flash 1214,0.001590,1.10
+97,API,Google: Gemma 3 4B,0.001600,1.14
+98,Subscription,ChatGPT Plus (GPT-6.1 Luna),0.001623,
+99,API,Google: Gemma 3 12B,0.001650,1.14
+100,API,NVIDIA: Nemotron 3.5 Super VL,0.001670,1.70
+101,Subscription,StepFun Flash Plus,0.001757,
+102,Subscription,Kimi Moderato,0.001799,
+103,Subscription,Synthetic Go (GLM-5.3-Flash),0.001799,
+104,Subscription,Synthetic Standard (GLM-5.3-Flash),0.001799,
+105,Subscription,Synthetic Big (GLM-5.3-Flash),0.001799,
+106,API,inclusionAI: LingSante 3.1 Air VL,0.001800,1.48
+107,API,Ricursive: Ripple 65B Preview,0.001800,1.90
+108,API,Meta: Llama 3.2 3B Instruct,0.001830,1.12
+109,API,Google: Gemma 4 26B A4B ,0.001856,1.14
+110,Subscription,Synthetic Go (Nemotron-3-Super-120B),0.001891,
+111,Subscription,Synthetic Big (Nemotron-3-Super-120B),0.001891,
+112,Subscription,Synthetic Standard (Nemotron-3-Super-120B),0.001891,
+113,API,OpenAI: gpt-oss-20b,0.001930,1.00
+114,API,Thinking Machines: Inkling 2 Mini (TEE),0.001943,1.15
+115,API,Inference.net: Schematron V2 Turbo,0.001950,1.00
+116,Subscription,OpenCode Go (Hy4),0.002025,
+117,API,Amazon: Nova Lite 1.0,0.002040,1.13
+118,API,DeepSeek Direct: deepseek-flash (peak),0.002160,2.77
+119,API,OpenAI: GPT-4.1 Nano,0.002200,1.29
+120,API,LiquidAI: LFM2.5-24B-A2B,0.002200,1.10
+121,API,Qwen: Qwen3.5-Flash,0.002210,1.13
+122,API,Z.ai: GLM 4.7 Flash,0.002215,1.12
+123,Subscription,Kimi Allegretto,0.002216,
+124,API,Microsoft: Phi 4,0.002240,1.14
+125,API,Particle AI: Particle-1,0.002300,1.16
+126,API,Thinking Machines: Inkling 2 Small,0.002300,1.47
+127,API,Upstage: Solar Pro 4,0.002400,1.45
+128,API,OpenAI: GPT-5.6 Luna,0.002400,1.67
+129,API,OpenAI: GPT-5.6 Luna Pro,0.002400,1.67
+130,Subscription,Regolo Scale (Brick v1 Beta),0.002440,
+131,Subscription,Regolo Scale (GPT-OSS 20B),0.002440,
+132,Subscription,Regolo Scale (Qwen3.5 9B),0.002440,
+133,API,Mistral: Mistral Small 3.2 24B,0.002450,1.14
+134,API,OpenAI: GPT-5.4 Nano,0.002450,1.66
+135,API,MythoMax 13B,0.002510,1.14
+136,API,Tencent: Hy4,0.002510,2.42
+137,API,Tencent: Hy-MT2-30B-A3B,0.002515,1.13
+138,API,Tencent: Hy-MT2-7B,0.002515,1.13
+139,API,PrismML: Ternary Bonsai 2 9B,0.002530,1.14
 140,Subscription,Regolo Pro (Brick v1 Beta),0.002579,
 141,Subscription,Regolo Pro (GPT-OSS 20B),0.002579,
 142,Subscription,Regolo Pro (Qwen3.5 9B),0.002579,
-143,API,NVIDIA: Nemotron 3 Super,0.002650,1.13
-144,Subscription,OpenCode Go (GPT-5.6 Luna),0.002680,
-145,API,Qwen: Qwen3 32B,0.002680,1.13
-146,API,DeepSeek: DeepSeek Pro Latest,0.002696,2.78
-147,API,Mistral: Codestral 2508,0.002700,1.90
-148,Subscription,Regolo Boost (Brick v1 Beta),0.002717,
-149,Subscription,Regolo Boost (GPT-OSS 20B),0.002717,
-150,Subscription,Regolo Boost (Qwen3.5 9B),0.002717,
-151,API,PrismML: Ternary Bonsai 2 27B,0.002750,1.12
-152,Subscription,OpenCode Go (Step 5),0.002800,
-153,API,Thinking Machines: Inkling 2 Small,0.002800,1.87
-154,Subscription,Z.ai Max (GLM-5.3 benchmark),0.002805,
-155,API,Baidu: ERNIE-5.5-Flash-Preview,0.002810,1.81
-156,API,Z.ai: GLM 4.5 Air,0.002900,1.53
-157,Subscription,Z.ai Pro (GLM-5.3 benchmark),0.002945,
-158,Subscription,Regolo Core (Brick v1 Beta),0.002981,
-159,Subscription,Regolo Core (GPT-OSS 20B),0.002981,
-160,Subscription,Regolo Core (Qwen3.5 9B),0.002981,
-161,API,Google: Gemini 3.1 Flash Lite,0.003000,1.68
-162,API,Google: Gemini 3.1 Flash Lite Preview,0.003000,1.68
-163,API,OpenAI: gpt-oss-120b,0.003060,1.13
-164,API,Reka Edge,0.003100,1.15
-165,API,Reka Flash 3,0.003200,1.14
-166,API,KT: Mi:dm K 3.0 Pro,0.003200,1.45
-167,API,Inference.net: Schematron V2 Small,0.003230,1.00
-168,API,Qwen: Qwen3 235B A22B Instruct 2507,0.003250,1.12
-169,API,Meta: Llama 4 Scout,0.003300,1.14
-170,API,DeepSeek Direct: deepseek-v4-pro (off-peak),0.003300,2.74
-171,Subscription,OpenCode Go (MiMo-V2.6-Pro),0.003312,
-172,API,Qwen: Qwen3 Coder Flash,0.003315,1.42
-173,API,ByteDance Seed: Seed-2.0-Mini,0.003400,1.13
-174,API,Reflection: Beam 1.0 501B A23B,0.003400,1.69
-175,Subscription,Kimi Allegro,0.003516,
-176,API,StepFun: Step 3.7 Flash,0.003550,1.41
-177,API,Qwen: Qwen3.7 Plus,0.003569,1.44
-178,API,Meta: Muse Glimmer 30B,0.003600,1.65
-179,API,Google: Gemma 4 31B (TEE),0.003694,1.10
-180,API,OpenAI: GPT-5 Mini,0.003800,1.52
-181,API,OpenAI: GPT-5.1-Codex-Mini,0.003800,1.52
-182,API,Qwen: Qwen3 Next 80B A3B Instruct,0.003800,1.11
-183,API,TNG: DeepSeek R1T2 Chimera,0.003825,3.31
-184,API,Qwen: Qwen3 14B,0.003840,1.14
-185,API,Qwen: Qwen-Plus,0.003900,1.48
-186,API,Z.ai: GLM 4.6V,0.003900,1.58
-187,API,Amazon Ergo (TEE),0.003923,2.70
-188,API,Qwen: Qwen3.5-35B-A3B,0.004000,1.20
-189,API,Xiaomi: MiMo-V2.6-Flash-MOPD,0.004000,2.01
-190,API,inclusionAI: Ling 3.2 Air,0.004000,2.01
-191,API,Qwen: Qwen3 30B A3B,0.004100,1.13
-192,API,RadixArk: DaisyRose 27B,0.004125,1.25
-193,API,Qwen: Qwen3.5-27B (TEE),0.004200,1.29
+143,API,Z.ai: GLM 5.3 Flash,0.002644,1.00
+144,API,Z.ai: GLM Flash Latest,0.002644,1.00
+145,API,NVIDIA: Nemotron 3 Super,0.002650,1.13
+146,Subscription,OpenCode Go (GPT-5.6 Luna),0.002680,
+147,API,Qwen: Qwen3 32B,0.002680,1.13
+148,API,Mistral: Codestral 2508,0.002700,1.90
+149,Subscription,Regolo Boost (Brick v1 Beta),0.002717,
+150,Subscription,Regolo Boost (GPT-OSS 20B),0.002717,
+151,Subscription,Regolo Boost (Qwen3.5 9B),0.002717,
+152,API,PrismML: Ternary Bonsai 2 27B,0.002750,1.12
+153,API,Qwen: Qwen3.8 27B (TEE),0.002784,1.18
+154,Subscription,OpenCode Go (Step 5),0.002800,
+155,Subscription,Z.ai Max (GLM-5.3 benchmark),0.002805,
+156,API,Baidu: ERNIE-5.5-Flash-Preview,0.002810,1.81
+157,API,Google: Gemma 3 27B,0.002850,1.13
+158,API,Z.ai: GLM 4.5 Air,0.002900,1.53
+159,Subscription,Z.ai Pro (GLM-5.3 benchmark),0.002945,
+160,Subscription,Regolo Core (Brick v1 Beta),0.002981,
+161,Subscription,Regolo Core (GPT-OSS 20B),0.002981,
+162,Subscription,Regolo Core (Qwen3.5 9B),0.002981,
+163,API,Google: Gemini 3.1 Flash Lite,0.003000,1.68
+164,API,Google: Gemini 3.1 Flash Lite Preview,0.003000,1.68
+165,API,Reka Edge,0.003100,1.15
+166,API,Nex AGI: Nex-IC,0.003120,2.70
+167,API,Reka Flash 3,0.003200,1.14
+168,API,KT: Mi:dm K 3.0 Pro,0.003200,1.45
+169,API,Inference.net: Schematron V2 Small,0.003230,1.00
+170,API,Qwen: Qwen3 235B A22B Instruct 2507,0.003250,1.12
+171,API,Meta: Llama 4 Scout,0.003300,1.14
+172,API,DeepSeek Direct: deepseek-v4-pro (off-peak),0.003300,2.74
+173,API,DeepSeek: DeepSeek Pro Latest,0.003300,2.74
+174,API,DeepSeek: DeepSeek V4 Pro 0813,0.003300,2.74
+175,Subscription,OpenCode Go (MiMo-V2.6-Pro),0.003312,
+176,API,Qwen: Qwen3 Coder Flash,0.003315,1.42
+177,API,ByteDance Seed: Seed-2.0-Mini,0.003400,1.13
+178,Subscription,Kimi Allegro,0.003516,
+179,API,StepFun: Step 3.7 Flash,0.003550,1.41
+180,API,Meta: Muse Glimmer 1.5,0.003600,1.65
+181,API,Meta: Muse Glimmer 30B,0.003600,1.65
+182,API,Google: Gemma 4 31B (TEE),0.003694,1.10
+183,API,OpenAI: GPT-5 Mini,0.003800,1.52
+184,API,OpenAI: GPT-5.1-Codex-Mini,0.003800,1.52
+185,API,TNG: DeepSeek R1T2 Chimera,0.003825,3.31
+186,API,Qwen: Qwen3 14B,0.003840,1.14
+187,API,Amazon Ergo,0.003884,2.75
+188,API,Qwen: Qwen-Plus,0.003900,1.48
+189,API,Z.ai: GLM 4.6V,0.003900,1.58
+190,API,Qwen: Qwen3.5-35B-A3B,0.004000,1.22
+191,API,Xiaomi: MiMo-V2.6-Flash-MOPD,0.004000,2.01
+192,API,inclusionAI: Ling 3.2 Air,0.004000,2.01
+193,API,Qwen: Qwen3 30B A3B,0.004100,1.13
 194,API,Google: Gemini 3.5 Flash Lite,0.004300,1.57
 195,API,Google: Nano Banana (Gemini 2.5 Flash Image),0.004300,1.57
-196,Subscription,Z.ai Lite (GLM-5.3 benchmark),0.004418,
-197,API,inclusionAI: Ling 3.1 Flash,0.004500,1.48
+196,API,Amazon Ergo (TEE),0.004358,2.70
+197,Subscription,Z.ai Lite (GLM-5.3 benchmark),0.004418,
 198,API,inclusionAI: Ling 3.2 Flash,0.004500,1.48
 199,API,Mistral: Mistral Large 3 2512,0.004500,1.90
 200,Subscription,Synthetic Go (Qwen3.8-27B),0.004679,
@@ -207,296 +207,302 @@ Rank,Type,Solution,Best-case Cost per Request ($),Best-case vs 85% Benchmark (x)
 206,API,MiniMax: MiniMax M3,0.004800,1.45
 207,API,Motif Technologies: Motif 3,0.004800,1.45
 208,API,NVIDIA: Nemotron 3 Ultra,0.004800,1.45
-209,API,Amazon Ergo,0.004800,2.82
-210,Subscription,Regolo Scale (Gemma 4 31B),0.004880,
-211,Subscription,Regolo Scale (Mistral Small 4 119B),0.004880,
-212,Subscription,Regolo Scale (gpt-oss-120b),0.004880,
-213,Subscription,StepFun Flash Mini,0.004917,
-214,API,Qwen: Qwen3 Coder Next,0.005000,1.09
-215,API,Cohere: Command R (08-2024),0.005100,1.13
-216,API,OpenAI: GPT-4o-mini,0.005100,1.13
-217,API,OpenAI: GPT-4o-mini (2024-07-18),0.005100,1.13
-218,API,Qwen: Qwen3 Coder 30B A3B Instruct,0.005100,1.13
-219,API,Qwen: Qwen3 VL 30B A3B Instruct,0.005100,1.13
+209,Subscription,Regolo Scale (Gemma 4 31B),0.004880,
+210,Subscription,Regolo Scale (Mistral Small 4 119B),0.004880,
+211,Subscription,Regolo Scale (gpt-oss-120b),0.004880,
+212,Subscription,StepFun Flash Mini,0.004917,
+213,API,Qwen: Qwen3 Coder Next,0.005000,1.09
+214,API,Cohere: Command R (08-2024),0.005100,1.13
+215,API,OpenAI: GPT-4o-mini,0.005100,1.13
+216,API,OpenAI: GPT-4o-mini (2024-07-18),0.005100,1.13
+217,API,Qwen: Qwen3 Coder 30B A3B Instruct,0.005100,1.13
+218,API,Qwen: Qwen3 VL 30B A3B Instruct,0.005100,1.13
+219,API,Qwen: Qwen3.7 Plus,0.005120,1.45
 220,Subscription,Regolo Pro (Gemma 4 31B),0.005157,
 221,Subscription,Regolo Pro (Mistral Small 4 119B),0.005157,
 222,Subscription,Regolo Pro (gpt-oss-120b),0.005157,
-223,Subscription,Regolo Boost (Gemma 4 31B),0.005435,
-224,Subscription,Regolo Boost (Mistral Small 4 119B),0.005435,
-225,Subscription,Regolo Boost (gpt-oss-120b),0.005435,
-226,API,Qwen: Qwen3.8 27B,0.005500,1.00
-227,API,Z.ai: GLM 5.3,0.005534,1.00
-228,API,Meta: Llama Guard 4 12B,0.005580,1.15
-229,API,Z.ai: GLM 5.3 FlashX,0.005750,1.46
-230,API,Z.ai: GLM 5.3 FlashX Legal,0.005750,1.46
-231,API,OpenAI: gpt-oss-safeguard-20b,0.005760,1.12
-232,Subscription,Regolo Core (Gemma 4 31B),0.005961,
-233,Subscription,Regolo Core (Mistral Small 4 119B),0.005961,
-234,Subscription,Regolo Core (gpt-oss-120b),0.005961,
-235,API,Perceptron: Perceptron Mk1,0.006000,1.11
-236,API,Perceptron: Perceptron Mk1.5,0.006000,1.11
-237,API,Google: Gemini 3 Flash Preview,0.006000,1.68
-238,Subscription,OpenCode Go (DeepSeek V4 Pro),0.006028,
-239,API,MiniMax: MiniMax M4,0.006100,2.11
-240,API,Z.ai: GLM 5.2,0.006160,1.00
-241,API,ByteDance: UI-TARS 7B ,0.006200,1.00
-242,API,Qwen: Qwen3 30B A3B Instruct 2507,0.006300,1.00
-243,API,Mistral: Mistral Large 4,0.006300,1.90
-244,Subscription,OpenCode Go (Kimi K3.1 Pro),0.006367,
-245,API,Google: Gemma 4 31B,0.006400,1.14
-246,API,Z.ai: GLM 4.7,0.006550,1.44
-247,API,Elorian: Glimpse,0.006600,1.74
-248,API,DeepSeek Direct: deepseek-v4-pro (peak),0.006600,2.74
-249,API,Qwen: Qwen3.6 Flash,0.006750,1.13
-250,API,Venice: Uncensored,0.006900,1.13
-251,API,Qwen: Qwen3 Coder 480B A35B,0.007000,1.26
-252,API,Qwen: Qwen3.6 35B A3B,0.007172,1.01
-253,API,Thinking Machines: Inkling Small,0.007200,1.44
-254,Subscription,Synthetic Big (GLM-5.3),0.007381,
-255,Subscription,Synthetic Standard (GLM-5.3),0.007381,
-256,Subscription,Synthetic Go (GLM-5.3),0.007381,
-257,API,OpenAI: GPT-4.1 Mini,0.007600,1.36
-258,API,Qwen: Qwen3 VL 235B A22B Instruct,0.007900,1.13
-259,API,Qwen: Qwen3 VL 8B Instruct,0.007950,1.15
-260,API,Z.ai: GLM 4.6,0.008000,1.45
-261,API,OpenAI: GPT Terra Latest,0.008000,2.07
-262,API,OpenAI: GPT-6.1 Terra,0.008000,2.07
-263,API,OpenAI: GPT-6.1 Terra Pro,0.008000,2.07
-264,API,Qwen: Qwen3.6 27B,0.008107,1.17
-265,API,Qwen: Qwen3.6 27B (TEE),0.008107,1.17
-266,API,Google: Gemini 3.6 Flash,0.008250,1.74
-267,API,Google: Gemini 3.7 Flash,0.008250,1.74
-268,API,Z.ai: GLM 4.5V,0.008400,1.53
-269,API,DeepSeek: DeepSeek V3 0324,0.008500,1.13
-270,API,DeepSeek: DeepSeek V3.2 Exp,0.008510,1.14
-271,API,Qwen: Qwen4 Max,0.008550,2.43
-272,Subscription,OpenCode Go (MiniMax M4),0.008567,
-273,API,StepFun: Step 5,0.008700,1.93
-274,API,DeepSeek: DeepSeek V3.1,0.008750,1.12
-275,API,Z.ai: GLM 4.5,0.008800,1.50
-276,API,Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image),0.009000,1.13
-277,API,OpenAI: GPT Mini Latest,0.009000,1.67
-278,API,OpenAI: GPT-5.4 Mini,0.009000,1.67
-279,API,Google: Gemini 3.8 Flash,0.009075,1.74
-280,API,DeepSeek: DeepSeek V3.1 Terminus,0.009100,1.13
-281,API,Qwen: Qwen3.5 Plus 2026-02-15,0.009360,1.12
-282,API,ByteDance Seed: Seed-2.0-Lite,0.009500,1.12
-283,API,TheDrummer: Cydonia 24B V4.1,0.009500,1.14
-284,Subscription,Regolo Scale (Apertus 70B),0.009760,
-285,Subscription,Regolo Scale (Qwen3.8-27B),0.009760,
-286,API,Qwen: Qwen3.5-122B-A10B,0.009880,1.12
-287,Subscription,Charm Hyper Shred Diet,0.010152,
-288,Subscription,Regolo Pro (Apertus 70B),0.010315,
-289,Subscription,Regolo Pro (Qwen3.8-27B),0.010315,
-290,API,Qwen: Qwen3.5-27B,0.010400,1.11
-291,API,DeepSeek: DeepSeek V3,0.010490,1.14
-292,API,Cohere: Command A+,0.010500,1.13
-293,API,Baidu: ERNIE-Light-DT-1.0,0.010720,1.85
-294,API,Qwen: Qwen3.5 Plus 2026-04-20,0.010800,1.12
-295,API,Xiaomi: MiMo-V2.6-Pro-UltraSpeed,0.010860,4.58
-296,Subscription,Regolo Boost (Apertus 70B),0.010869,
-297,Subscription,Regolo Boost (Qwen3.8-27B),0.010869,
-298,API,Anthropic: Claude Haiku 4.5,0.011000,1.74
-299,API,Mistral: Mistral Small 3.1 24B,0.011085,1.14
-300,API,Meta: Llama 4 Maverick,0.011200,1.14
-301,API,Qwen2.5 72B Instruct,0.011200,1.14
-302,API,MoonshotAI: Kimi K2.5,0.011500,1.27
-303,API,Qwen: Qwen3.6 Plus,0.011700,1.13
-304,Subscription,Regolo Core (Apertus 70B),0.011923,
-305,Subscription,Regolo Core (Qwen3.8-27B),0.011923,
-306,API,Google: Gemini 4 Hydrogen,0.012000,2.07
-307,API,Google: Gemini Flash Latest,0.012000,2.07
-308,API,Google: Gemini Hydrogen Latest,0.012000,2.07
-309,API,AionLabs: Aion 3.5 Mini,0.012200,1.38
-310,API,AionLabs: Aion-3.0-Mini,0.012200,1.38
-311,API,TheDrummer: UnslopNemo 12B,0.012400,1.15
-312,API,MoonshotAI: Kimi K2.6,0.012410,1.36
-313,API,MoonshotAI: Kimi K2.7 Code,0.012500,1.35
-314,API,Amazon: Nova 2 Lite,0.012650,1.12
-315,API,Z.ai: GLM 5.1 (TEE),0.013158,1.53
-316,API,Meta: Muse Spark 1.1,0.013250,1.75
-317,API,Meta: Muse Spark 1.2,0.013250,1.75
-318,API,Meta: Muse Spark 1.3,0.013250,1.75
-319,API,Meta: Muse Spark Open,0.013250,1.75
-320,API,Z.ai: GLM 5.1,0.013420,1.51
-321,API,AionLabs: Aion-2.0,0.013600,1.40
-322,API,SpaceXSI: Grok 4.20,0.014500,1.65
-323,API,SpaceXSI: Grok 4.20 Multi-Agent,0.014500,1.65
-324,API,SpaceXSI: Grok 4.3,0.014500,1.65
-325,Subscription,OpenCode Go (Qwen4 Max),0.014550,
-326,Subscription,Charm Hyper Shred Classic,0.014618,
-327,Subscription,Regolo Scale (DeepSeek V4.1 Flash),0.014640,
-328,Subscription,Regolo Scale (Qwen3.5 122B),0.014640,
-329,API,Nous: Hermes 4 405B,0.015000,1.48
-330,API,Z.ai: GLM 5,0.015200,1.47
-331,Subscription,Regolo Pro (DeepSeek V4.1 Flash),0.015472,
-332,Subscription,Regolo Pro (Qwen3.5 122B),0.015472,
-333,API,TheDrummer: Skyfall 36B V2,0.015800,1.17
-334,API,DeepSeek: DeepSeek V4 Pro 0423,0.015979,1.07
-335,API,Anthropic: Claude Sonnet 5.5,0.016000,2.07
-336,API,Anthropic: Claude Sonnet Latest,0.016000,2.07
-337,API,OpenAI: GPT Sol Latest,0.016000,2.07
-338,API,OpenAI: GPT-6.1 Sol,0.016000,2.07
-339,API,OpenAI: GPT-6.1 Sol Pro,0.016000,2.07
-340,API,OpenAI: GPT-6.2 Sol,0.016000,2.07
-341,API,OpenAI: GPT-6.2 Sol Pro,0.016000,2.07
-342,API,Qwen: Qwen3.5 397B A17B,0.016200,1.13
-343,Subscription,ChatGPT Plus (GPT-6.1 Terra),0.016234,
-344,Subscription,Regolo Boost (DeepSeek V4.1 Flash),0.016304,
-345,Subscription,Regolo Boost (Qwen3.5 122B),0.016304,
-346,API,Z.ai: GLM Latest,0.017200,1.51
-347,API,ByteDance Seed: Seed 2.1 Turbo,0.017500,1.13
-348,API,Google: Gemini 2.5 Pro Preview 06-05,0.017500,1.58
-349,API,OpenAI: GPT-5,0.017500,1.58
-350,API,OpenAI: GPT-5.1,0.017500,1.58
-351,API,OpenAI: GPT-5.1-Codex-Max,0.017500,1.58
-352,API,OpenAI: GPT-5.1-Codex,0.017800,1.57
-353,Subscription,Regolo Core (DeepSeek V4.1 Flash),0.017884,
-354,Subscription,Regolo Core (Qwen3.5 122B),0.017884,
-355,API,Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview),0.018000,1.13
-356,API,Google: Nano Banana 2 (Gemini 3.1 Flash Image),0.018000,1.13
-357,API,Google: Gemini 3.5 Flash,0.018000,1.67
-358,API,Z.ai: GLM 5 Turbo,0.018400,1.47
-359,API,Z.ai: GLM 5V Turbo,0.018400,1.47
-360,API,Meta: Llama 3.3 70B Instruct,0.018490,1.14
-361,API,MoonshotAI: Kimi K3.1 Pro,0.018900,1.03
-362,API,MiniMax: MiniMax M2.7,0.019800,1.14
-363,API,DeepSeek: DeepSeek V4 Pro 0813,0.020000,1.11
-364,API,Z.ai: GLM 5.4,0.020000,1.51
-365,Subscription,DevPass Lite,0.020100,
-366,Subscription,DevPass Max,0.020100,
-367,Subscription,DevPass Pro,0.020100,
-368,Subscription,GitHub Copilot Max,0.020100,
-369,API,Google: Gemma 2 27B,0.020150,1.15
-370,API,MoonshotAI: Kimi Pro Latest,0.020152,1.02
-371,Subscription,OpenCode Go (GLM-5.4),0.020173,
-372,API,OpenAI: GPT Audio Mini,0.020400,1.13
-373,API,Qwen2.5 Coder 32B Instruct,0.020800,1.14
-374,API,Qwen: Qwen3.8 2.4T A95B,0.021000,1.75
-375,API,Qwen: Qwen3.8 Max (0902),0.021000,1.75
-376,API,Sakana: Fugu Max,0.021000,1.75
-377,API,Thinking Machines: Inkling,0.021200,1.39
-378,API,Anthropic: Claude Sonnet 5,0.022000,1.74
-379,API,OpenAI: GPT-6 Sol,0.022000,1.74
-380,API,OpenAI: GPT-6 Sol Pro,0.022000,1.74
-381,API,Qwen: Qwen3.7 Max,0.022125,1.48
-382,API,Meta: Llama 3.1 70B Instruct,0.022320,1.15
-383,Subscription,GitHub Copilot Pro+,0.022397,
-384,Subscription,Awan LLM Core (large models),0.022727,
-385,Subscription,Charm Hyper Shred Energy,0.022841,
-386,API,DeepSeek: R1 0528,0.023150,1.06
-387,API,Writer: Palmyra X5,0.024000,1.11
-388,API,Sakana: Sakana Namazu,0.024000,1.60
-389,API,SpaceXSI: Grok 4.5,0.024000,1.64
-390,API,Google: Gemini 3.1 Pro Preview,0.024000,1.68
-391,API,Google: Gemini 3.1 Pro Preview Custom Tools,0.024000,1.68
-392,API,Google: Nano Banana Pro (Gemini 3 Pro Image Preview),0.024000,1.68
-393,API,Google: Nano Banana Pro (Gemini 3 Pro Image),0.024000,1.68
-394,API,OpenAI: GPT-5.6 Terra,0.024000,1.68
-395,API,OpenAI: GPT-5.6 Terra Pro,0.024000,1.68
-396,API,Google: Gemini 4 Neon,0.024000,2.07
-397,API,Google: Gemini Neon Latest,0.024000,2.07
-398,Subscription,Regolo Scale (GLM-5.2),0.024400,
-399,Subscription,Regolo Scale (GLM-5.3),0.024400,
-400,API,OpenAI: GPT-5.2,0.024500,1.58
-401,API,OpenAI: GPT-5.2 Chat,0.024500,1.58
-402,API,OpenAI: GPT-5.2-Codex,0.024500,1.58
-403,API,OpenAI: GPT-5.3-Codex,0.024500,1.58
-404,Subscription,OpenCode Go (Qwen3.8 Max),0.024500,
-405,API,Qwen: Qwen2.5 VL 72B Instruct,0.025000,1.14
-406,API,Morph: Morph V3 Fast,0.025200,1.14
-407,Subscription,Synthetic Go (Kimi-K3),0.025437,
-408,Subscription,Synthetic Standard (Kimi-K3),0.025437,
-409,Subscription,Synthetic Big (Kimi-K3),0.025437,
-410,API,Z.ai: GLM 5.3 Prime,0.025440,1.48
-411,API,AionLabs: Aion-RP 1.0 (8B),0.025600,1.14
-412,Subscription,Regolo Pro (GLM-5.2),0.025786,
-413,Subscription,Regolo Pro (GLM-5.3),0.025786,
-414,Subscription,Charm Hyper Shred Nitro,0.026482,
-415,API,Relace: Relace Apply 3,0.026750,1.14
-416,Subscription,GitHub Copilot Pro,0.026800,
-417,API,MoonshotAI: Kimi K3,0.026820,1.00
-418,API,MoonshotAI: Kimi Latest,0.026820,1.00
-419,Subscription,Regolo Boost (GLM-5.2),0.027173,
-420,Subscription,Regolo Boost (GLM-5.3),0.027173,
-421,API,Amazon: Nova Pro 1.0,0.027200,1.13
-422,API,Morph: Morph V3 Large,0.028900,1.14
-423,Subscription,Regolo Core (GLM-5.2),0.029807,
-424,Subscription,Regolo Core (GLM-5.3),0.029807,
-425,API,OpenAI: GPT-5.4,0.030000,1.68
-426,Subscription,Charm Hyper Shred Animal,0.030455,
-427,API,Perplexity: Sonar,0.031000,1.15
-428,Subscription,ChatGPT Plus (GPT-6.3 Astra),0.031596,
-429,API,Anthropic: Claude Opus 5.5,0.032000,2.07
-430,API,Anthropic: Claude Opus Latest,0.032000,2.07
-431,API,Google: Gemini 4 Argon,0.032000,2.07
-432,API,Google: Gemini 4 Carbon,0.032000,2.07
-433,API,Google: Gemini Carbon Latest,0.032000,2.07
-434,API,Google: Gemini Pro Latest,0.032000,2.07
-435,API,Meta: Muse Wonder,0.032000,2.07
-436,API,Relace: Relace Search,0.033000,1.14
-437,API,Anthropic: Claude Sonnet 4.5,0.033000,1.74
-438,API,Anthropic: Claude Sonnet 4.6,0.033000,1.74
-439,API,Fireworks: Ember-1,0.033000,1.74
-440,Subscription,OpenCode Go (Grok 4.7),0.033000,
-441,Subscription,ChatGPT Plus (GPT-6.2 Sol),0.033445,
-442,API,SpaceXSI: Grok 4.6,0.036000,1.38
-443,API,SpaceXSI: Grok 4.7,0.036000,1.38
-444,API,xAI: Grok Latest,0.036000,1.38
-445,Subscription,ChatGPT Plus (GPT-6 Sol),0.037879,
-446,Subscription,ChatGPT Plus (GPT-6.1 Sol),0.037879,
-447,API,OpenAI: GPT-4.1,0.038000,1.36
-448,Subscription,OpenCode Go (Kimi K3),0.038200,
-449,API,Qwen: Qwen3.8 Max Prime,0.042000,1.75
-450,Subscription,OpenCode Go (Gemini 4 Argon),0.044133,
-451,API,AionLabs: Aion 3.5,0.051000,1.40
-452,API,AionLabs: Aion-3.0,0.051000,1.40
-453,API,Anthropic: Claude Fable 5.2,0.052000,2.35
-454,API,Anthropic: Claude Fable Latest,0.052000,2.35
-455,API,Anthropic: Claude Mythos 5.2,0.052000,2.35
-456,API,Google: Nano Banana 2.1,0.052500,1.13
-457,API,Google: Nano Banana 3,0.052500,1.13
-458,API,Mistral: Mistral Medium 3.5,0.052500,1.13
-459,API,Google: Gemini Omni 1.1 Flash,0.054000,1.12
-460,API,Google: Gemini Omni 1.2 Flash,0.054000,1.12
-461,API,Anthropic: Claude Opus 4.5,0.055000,1.74
-462,API,Anthropic: Claude Opus 4.6,0.055000,1.74
-463,API,Anthropic: Claude Opus 4.7,0.055000,1.74
-464,API,Anthropic: Claude Opus 4.8,0.055000,1.74
-465,API,Anthropic: Claude Opus 5,0.055000,1.74
-466,API,OpenAI: GPT Chat Latest,0.060000,1.68
-467,API,OpenAI: GPT-5.5,0.060000,1.68
-468,API,OpenAI: GPT-5.6 Sol Pro,0.060000,1.68
-469,API,Sakana: Fugu Ultra,0.060000,1.68
-470,API,Sakana: Fugu Ultra v2,0.060000,1.68
-471,API,OpenAI: GPT Astra Latest,0.064000,2.07
-472,API,OpenAI: GPT-6.2 Astra,0.064000,2.07
-473,API,OpenAI: GPT-6.2 Astra Pro,0.064000,2.07
-474,API,OpenAI: GPT-6.3 Astra,0.064000,2.07
-475,API,Anthropic: Claude Fable 5.1,0.065000,2.35
-476,API,Anthropic: Claude Mythos 5.1,0.065000,2.35
-477,API,Mistral: Pixtral Large 2502,0.066000,1.14
-478,API,OpenAI: GPT-5.6 Sol,0.066000,1.67
-479,API,Perplexity: Sonar Deep Research,0.068000,1.13
-480,API,Perplexity: Sonar Reasoning Pro,0.068000,1.13
-481,API,Cohere: Command A,0.085000,1.13
-482,API,Cohere: Command R+ (08-2024),0.085000,1.13
-483,API,OpenAI: GPT Audio,0.085000,1.13
-484,API,OpenAI: GPT-4o,0.085000,1.13
-485,API,OpenAI: GPT-4o (2024-08-06),0.085000,1.13
-486,API,OpenAI: GPT-4o (2024-11-20),0.085000,1.13
-487,Subscription,ChatGPT Plus (GPT-6.2 Astra),0.094787,
-488,API,Perplexity: Sonar Pro,0.105000,1.13
-489,API,Perplexity: Sonar Pro Search,0.105000,1.13
-490,API,Anthropic: Claude Fable 5,0.110000,1.74
-491,API,Anthropic: Claude Mythos 5,0.110000,1.74
-492,API,OpenAI: GPT-6 Astra,0.110000,1.74
-493,API,OpenAI: GPT-6 Astra Pro,0.110000,1.74
-494,Subscription,ChatGPT Plus (GPT-6 Astra),0.113636,
-495,API,OpenAI: GPT-5.4 Image 2,0.135000,1.40
-496,API,OpenAI: GPT-5.6 Cyber,0.150000,1.67
-497,API,Anthropic: Claude Opus 4.1,0.165000,1.74
-498,API,OpenAI: GPT-4o (2024-05-13),0.165000,1.14
-499,API,OpenAI: GPT-5.2 Pro,0.798000,1.12
-500,API,OpenAI: GPT-5.4 Pro,1.080000,1.12
-501,API,OpenAI: GPT-5.5 Pro,1.080000,1.12
+223,API,Qwen: Qwen3.5-27B (TEE),0.005255,1.29
+224,API,Qwen: Qwen3 Next 80B A3B Instruct,0.005300,1.05
+225,Subscription,Regolo Boost (Gemma 4 31B),0.005435,
+226,Subscription,Regolo Boost (Mistral Small 4 119B),0.005435,
+227,Subscription,Regolo Boost (gpt-oss-120b),0.005435,
+228,API,Qwen: Qwen3.8 27B,0.005500,1.00
+229,API,RadixArk: DaisyRose 27B,0.005500,1.25
+230,API,Z.ai: GLM 5.3,0.005534,1.00
+231,API,Meta: Llama Guard 4 12B,0.005580,1.15
+232,API,Z.ai: GLM 5.3 FlashX,0.005750,1.46
+233,API,Z.ai: GLM 5.3 FlashX Legal,0.005750,1.46
+234,API,OpenAI: gpt-oss-safeguard-20b,0.005760,1.12
+235,Subscription,Regolo Core (Gemma 4 31B),0.005961,
+236,Subscription,Regolo Core (Mistral Small 4 119B),0.005961,
+237,Subscription,Regolo Core (gpt-oss-120b),0.005961,
+238,API,Perceptron: Perceptron Mk1,0.006000,1.11
+239,API,Perceptron: Perceptron Mk1.5,0.006000,1.11
+240,API,Google: Gemini 3 Flash Preview,0.006000,1.68
+241,API,DeepSeek: DeepSeek Flash Latest (TEE),0.006020,1.71
+242,API,DeepSeek: DeepSeek V4.1 Flash 1214 (TEE),0.006020,1.71
+243,Subscription,OpenCode Go (DeepSeek V4 Pro),0.006028,
+244,API,MiniMax: MiniMax M4,0.006100,2.11
+245,API,ByteDance: UI-TARS 7B ,0.006200,1.00
+246,API,Qwen: Qwen3 30B A3B Instruct 2507,0.006300,1.00
+247,API,Mistral: Mistral Large 4,0.006300,1.90
+248,Subscription,OpenCode Go (Kimi K3.1 Pro),0.006367,
+249,API,Google: Gemma 4 31B,0.006400,1.14
+250,API,Z.ai: GLM 4.7,0.006550,1.44
+251,API,Elorian: Glimpse,0.006600,1.74
+252,API,DeepSeek Direct: deepseek-v4-pro (peak),0.006600,2.74
+253,API,Qwen: Qwen3.6 Flash,0.006750,1.13
+254,API,Venice: Uncensored,0.006900,1.13
+255,API,Qwen: Qwen3 Coder 480B A35B,0.007000,1.26
+256,API,Thinking Machines: Inkling Small,0.007200,1.44
+257,API,Qwen: Qwen3.6 35B A3B,0.007380,1.01
+258,Subscription,Synthetic Big (GLM-5.3),0.007381,
+259,Subscription,Synthetic Standard (GLM-5.3),0.007381,
+260,Subscription,Synthetic Go (GLM-5.3),0.007381,
+261,API,OpenAI: GPT-4.1 Mini,0.007600,1.36
+262,API,Qwen: Qwen3 VL 235B A22B Instruct,0.007900,1.13
+263,API,Qwen: Qwen3 VL 8B Instruct,0.007950,1.15
+264,API,Z.ai: GLM 4.6,0.008000,1.45
+265,API,OpenAI: GPT Terra Latest,0.008000,2.07
+266,API,OpenAI: GPT-6.1 Terra,0.008000,2.07
+267,API,OpenAI: GPT-6.1 Terra Pro,0.008000,2.07
+268,API,DeepSeek: DeepSeek V3.2,0.008180,1.14
+269,API,Google: Gemini 3.6 Flash,0.008250,1.74
+270,API,Google: Gemini 3.7 Flash,0.008250,1.74
+271,API,DeepSeek: DeepSeek V3 0324,0.008500,1.13
+272,API,DeepSeek: DeepSeek V3.2 Exp,0.008510,1.14
+273,API,Qwen: Qwen4 Max,0.008550,2.43
+274,Subscription,OpenCode Go (MiniMax M4),0.008567,
+275,API,StepFun: Step 5,0.008700,1.93
+276,API,DeepSeek: DeepSeek V3.1,0.008750,1.12
+277,API,DeepSeek: DeepSeek V3,0.008751,1.13
+278,API,Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image),0.009000,1.13
+279,API,OpenAI: GPT Mini Latest,0.009000,1.67
+280,API,OpenAI: GPT-5.4 Mini,0.009000,1.67
+281,API,Google: Gemini 3.8 Flash,0.009075,1.74
+282,API,DeepSeek: DeepSeek V3.1 Terminus,0.009100,1.13
+283,API,Z.ai: GLM 5,0.009120,1.47
+284,API,Qwen: Qwen3.6 27B,0.009200,1.34
+285,API,Qwen: Qwen3.5 Plus 2026-02-15,0.009360,1.12
+286,API,ByteDance Seed: Seed-2.0-Lite,0.009500,1.12
+287,API,TheDrummer: Cydonia 24B V4.1,0.009500,1.14
+288,Subscription,Regolo Scale (Apertus 70B),0.009760,
+289,Subscription,Regolo Scale (Qwen3.8-27B),0.009760,
+290,API,Qwen: Qwen3.5-122B-A10B,0.009880,1.12
+291,API,Qwen: Qwen3.6 27B (TEE),0.010108,1.17
+292,Subscription,Charm Hyper Shred Diet,0.010152,
+293,Subscription,Regolo Pro (Apertus 70B),0.010315,
+294,Subscription,Regolo Pro (Qwen3.8-27B),0.010315,
+295,API,Qwen: Qwen3.5-27B,0.010400,1.11
+296,API,Cohere: Command A+,0.010500,1.13
+297,API,Baidu: ERNIE-Light-DT-1.0,0.010720,1.85
+298,API,Qwen: Qwen3.5 Plus 2026-04-20,0.010800,1.12
+299,API,Z.ai: GLM 5.2,0.010820,1.40
+300,API,Xiaomi: MiMo-V2.6-Pro-UltraSpeed,0.010860,4.58
+301,Subscription,Regolo Boost (Apertus 70B),0.010869,
+302,Subscription,Regolo Boost (Qwen3.8-27B),0.010869,
+303,API,Anthropic: Claude Haiku 4.5,0.011000,1.74
+304,API,Mistral: Mistral Small 3.1 24B,0.011085,1.14
+305,API,Meta: Llama 4 Maverick,0.011200,1.14
+306,API,Qwen2.5 72B Instruct,0.011200,1.14
+307,API,Qwen: Qwen3.6 Plus,0.011700,1.13
+308,Subscription,Regolo Core (Apertus 70B),0.011923,
+309,Subscription,Regolo Core (Qwen3.8-27B),0.011923,
+310,API,Google: Gemini 4 Hydrogen,0.012000,2.07
+311,API,Google: Gemini Flash Latest,0.012000,2.07
+312,API,Google: Gemini Helium,0.012000,2.07
+313,API,Google: Gemini Helium Latest,0.012000,2.07
+314,API,AionLabs: Aion 3.5 Mini,0.012200,1.38
+315,API,AionLabs: Aion-3.0-Mini,0.012200,1.38
+316,API,TheDrummer: UnslopNemo 12B,0.012400,1.15
+317,API,MoonshotAI: Kimi K2.6,0.012410,1.36
+318,API,MoonshotAI: Kimi K2.7 Code,0.012500,1.35
+319,API,Amazon: Nova 2 Lite,0.012650,1.12
+320,API,Z.ai: GLM 5.1,0.013158,1.53
+321,API,Z.ai: GLM 5.1 (TEE),0.013158,1.53
+322,API,Meta: Muse Spark 1.1,0.013250,1.75
+323,API,Meta: Muse Spark 1.2,0.013250,1.75
+324,API,Meta: Muse Spark 1.3,0.013250,1.75
+325,API,Meta: Muse Spark Open,0.013250,1.75
+326,API,DeepSeek: DeepSeek V4 Pro 0423,0.013508,1.45
+327,API,AionLabs: Aion-2.0,0.013600,1.40
+328,API,SpaceXSI: Grok 4.20,0.014500,1.65
+329,API,SpaceXSI: Grok 4.20 Multi-Agent,0.014500,1.65
+330,API,SpaceXSI: Grok 4.3,0.014500,1.65
+331,Subscription,OpenCode Go (Qwen4 Max),0.014550,
+332,Subscription,Charm Hyper Shred Classic,0.014618,
+333,Subscription,Regolo Scale (DeepSeek V4.1 Flash),0.014640,
+334,Subscription,Regolo Scale (Qwen3.5 122B),0.014640,
+335,API,Nous: Hermes 4 405B,0.015000,1.48
+336,Subscription,Regolo Pro (DeepSeek V4.1 Flash),0.015472,
+337,Subscription,Regolo Pro (Qwen3.5 122B),0.015472,
+338,API,TheDrummer: Skyfall 36B V2,0.015800,1.17
+339,API,Anthropic: Claude Sonnet 5.5,0.016000,2.07
+340,API,Anthropic: Claude Sonnet Latest,0.016000,2.07
+341,API,OpenAI: GPT Sol Latest,0.016000,2.07
+342,API,OpenAI: GPT-6.1 Sol,0.016000,2.07
+343,API,OpenAI: GPT-6.1 Sol Pro,0.016000,2.07
+344,API,OpenAI: GPT-6.2 Sol,0.016000,2.07
+345,API,OpenAI: GPT-6.2 Sol Pro,0.016000,2.07
+346,API,Qwen: Qwen3.5 397B A17B,0.016200,1.13
+347,Subscription,ChatGPT Plus (GPT-6.1 Terra),0.016234,
+348,Subscription,Regolo Boost (DeepSeek V4.1 Flash),0.016304,
+349,Subscription,Regolo Boost (Qwen3.5 122B),0.016304,
+350,API,MoonshotAI: Kimi K3.1 Pro,0.017400,1.03
+351,API,MoonshotAI: Kimi Pro Latest,0.017400,1.03
+352,API,ByteDance Seed: Seed 2.1 Turbo,0.017500,1.13
+353,API,Google: Gemini 2.5 Pro Preview 06-05,0.017500,1.58
+354,API,OpenAI: GPT-5,0.017500,1.58
+355,API,OpenAI: GPT-5.1,0.017500,1.58
+356,API,OpenAI: GPT-5.1-Codex-Max,0.017500,1.58
+357,API,OpenAI: GPT-5.1-Codex,0.017800,1.57
+358,Subscription,Regolo Core (DeepSeek V4.1 Flash),0.017884,
+359,Subscription,Regolo Core (Qwen3.5 122B),0.017884,
+360,API,MoonshotAI: Kimi K3 (TEE),0.017903,1.86
+361,API,MoonshotAI: Kimi Latest (TEE),0.017903,1.86
+362,API,Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview),0.018000,1.13
+363,API,Google: Nano Banana 2 (Gemini 3.1 Flash Image),0.018000,1.13
+364,API,Google: Gemini 3.5 Flash,0.018000,1.67
+365,API,Z.ai: GLM 5V Turbo,0.018400,1.47
+366,API,Meta: Llama 3.3 70B Instruct,0.018490,1.14
+367,API,MiniMax: MiniMax M2.7,0.019800,1.14
+368,API,Z.ai: GLM 5.4,0.020000,1.51
+369,API,Z.ai: GLM Latest,0.020000,1.51
+370,Subscription,DevPass Lite,0.020100,
+371,Subscription,DevPass Max,0.020100,
+372,Subscription,DevPass Pro,0.020100,
+373,Subscription,GitHub Copilot Max,0.020100,
+374,API,Google: Gemma 2 27B,0.020150,1.15
+375,Subscription,OpenCode Go (GLM-5.4),0.020173,
+376,API,OpenAI: GPT Audio Mini,0.020400,1.13
+377,API,Qwen2.5 Coder 32B Instruct,0.020800,1.14
+378,API,MoonshotAI: Kimi K2.5,0.021000,1.13
+379,API,Qwen: Qwen3.8 2.4T A95B,0.021000,1.75
+380,API,Qwen: Qwen3.8 Max (0902),0.021000,1.75
+381,API,Sakana: Fugu Max,0.021000,1.75
+382,API,Thinking Machines: Inkling,0.021200,1.39
+383,API,Anthropic: Claude Sonnet 5,0.022000,1.74
+384,API,OpenAI: GPT-6 Sol,0.022000,1.74
+385,API,OpenAI: GPT-6 Sol Pro,0.022000,1.74
+386,API,Qwen: Qwen3.7 Max,0.022125,1.48
+387,API,Meta: Llama 3.1 70B Instruct,0.022320,1.15
+388,Subscription,GitHub Copilot Pro+,0.022397,
+389,Subscription,Awan LLM Core (large models),0.022727,
+390,Subscription,Charm Hyper Shred Energy,0.022841,
+391,API,DeepSeek: R1 0528,0.023150,1.06
+392,API,Writer: Palmyra X5,0.024000,1.11
+393,API,Sakana: Sakana Namazu,0.024000,1.60
+394,API,SpaceXSI: Grok 4.5,0.024000,1.64
+395,API,Google: Gemini 3.1 Pro Preview,0.024000,1.68
+396,API,Google: Gemini 3.1 Pro Preview Custom Tools,0.024000,1.68
+397,API,Google: Nano Banana Pro (Gemini 3 Pro Image Preview),0.024000,1.68
+398,API,Google: Nano Banana Pro (Gemini 3 Pro Image),0.024000,1.68
+399,API,OpenAI: GPT-5.6 Terra,0.024000,1.68
+400,API,OpenAI: GPT-5.6 Terra Pro,0.024000,1.68
+401,API,Google: Gemini 4 Neon,0.024000,2.07
+402,API,Google: Gemini Neon Latest,0.024000,2.07
+403,Subscription,Regolo Scale (GLM-5.2),0.024400,
+404,Subscription,Regolo Scale (GLM-5.3),0.024400,
+405,API,OpenAI: GPT-5.2,0.024500,1.58
+406,API,OpenAI: GPT-5.2 Chat,0.024500,1.58
+407,API,OpenAI: GPT-5.2-Codex,0.024500,1.58
+408,API,OpenAI: GPT-5.3-Codex,0.024500,1.58
+409,Subscription,OpenCode Go (Qwen3.8 Max),0.024500,
+410,API,Qwen: Qwen2.5 VL 72B Instruct,0.025000,1.14
+411,API,Morph: Morph V3 Fast,0.025200,1.14
+412,Subscription,Synthetic Go (Kimi-K3),0.025437,
+413,Subscription,Synthetic Standard (Kimi-K3),0.025437,
+414,Subscription,Synthetic Big (Kimi-K3),0.025437,
+415,API,Z.ai: GLM 5.3 Prime,0.025440,1.48
+416,API,AionLabs: Aion-RP 1.0 (8B),0.025600,1.14
+417,Subscription,Regolo Pro (GLM-5.2),0.025786,
+418,Subscription,Regolo Pro (GLM-5.3),0.025786,
+419,Subscription,Charm Hyper Shred Nitro,0.026482,
+420,API,Relace: Relace Apply 3,0.026750,1.14
+421,Subscription,GitHub Copilot Pro,0.026800,
+422,API,MoonshotAI: Kimi K3,0.026820,1.00
+423,API,MoonshotAI: Kimi Latest,0.026820,1.00
+424,Subscription,Regolo Boost (GLM-5.2),0.027173,
+425,Subscription,Regolo Boost (GLM-5.3),0.027173,
+426,API,Amazon: Nova Pro 1.0,0.027200,1.13
+427,API,Morph: Morph V3 Large,0.028900,1.14
+428,Subscription,Regolo Core (GLM-5.2),0.029807,
+429,Subscription,Regolo Core (GLM-5.3),0.029807,
+430,API,OpenAI: GPT-5.4,0.030000,1.68
+431,Subscription,Charm Hyper Shred Animal,0.030455,
+432,API,Perplexity: Sonar,0.031000,1.15
+433,Subscription,ChatGPT Plus (GPT-6.3 Astra),0.031596,
+434,API,Anthropic: Claude Opus 5.5,0.032000,2.07
+435,API,Anthropic: Claude Opus Latest,0.032000,2.07
+436,API,Google: Gemini 4 Argon,0.032000,2.07
+437,API,Google: Gemini 4 Carbon,0.032000,2.07
+438,API,Google: Gemini Carbon Latest,0.032000,2.07
+439,API,Google: Gemini Pro Latest,0.032000,2.07
+440,API,Meta: Muse Wonder,0.032000,2.07
+441,API,Relace: Relace Search,0.033000,1.14
+442,API,Anthropic: Claude Sonnet 4.5,0.033000,1.74
+443,API,Anthropic: Claude Sonnet 4.6,0.033000,1.74
+444,API,Fireworks: Ember-1,0.033000,1.74
+445,Subscription,OpenCode Go (Grok 4.7),0.033000,
+446,Subscription,ChatGPT Plus (GPT-6.2 Sol),0.033445,
+447,API,SpaceXSI: Grok 4.6,0.036000,1.38
+448,API,SpaceXSI: Grok 4.7,0.036000,1.38
+449,API,xAI: Grok Latest,0.036000,1.38
+450,Subscription,ChatGPT Plus (GPT-6 Sol),0.037879,
+451,Subscription,ChatGPT Plus (GPT-6.1 Sol),0.037879,
+452,API,OpenAI: GPT-4.1,0.038000,1.36
+453,Subscription,OpenCode Go (Kimi K3),0.038200,
+454,API,Qwen: Qwen3.8 Max Prime,0.042000,1.75
+455,Subscription,OpenCode Go (Gemini 4 Argon),0.044133,
+456,API,AionLabs: Aion 3.5,0.051000,1.40
+457,API,AionLabs: Aion-3.0,0.051000,1.40
+458,API,Anthropic: Claude Fable 5.2,0.052000,2.35
+459,API,Anthropic: Claude Fable Latest,0.052000,2.35
+460,API,Anthropic: Claude Mythos 5.2,0.052000,2.35
+461,API,Google: Nano Banana 2.1,0.052500,1.13
+462,API,Google: Nano Banana 3,0.052500,1.13
+463,API,Mistral: Mistral Medium 3.5,0.052500,1.13
+464,API,Google: Gemini Omni 1.1 Flash,0.054000,1.12
+465,API,Google: Gemini Omni 1.2 Flash,0.054000,1.12
+466,API,Anthropic: Claude Opus 4.5,0.055000,1.74
+467,API,Anthropic: Claude Opus 4.6,0.055000,1.74
+468,API,Anthropic: Claude Opus 4.7,0.055000,1.74
+469,API,Anthropic: Claude Opus 4.8,0.055000,1.74
+470,API,Anthropic: Claude Opus 5,0.055000,1.74
+471,API,OpenAI: GPT Chat Latest,0.060000,1.68
+472,API,OpenAI: GPT-5.5,0.060000,1.68
+473,API,OpenAI: GPT-5.6 Sol,0.060000,1.68
+474,API,OpenAI: GPT-5.6 Sol Pro,0.060000,1.68
+475,API,Sakana: Fugu Ultra,0.060000,1.68
+476,API,Sakana: Fugu Ultra v2,0.060000,1.68
+477,API,OpenAI: GPT Astra Latest,0.064000,2.07
+478,API,OpenAI: GPT-6.2 Astra,0.064000,2.07
+479,API,OpenAI: GPT-6.2 Astra Pro,0.064000,2.07
+480,API,OpenAI: GPT-6.3 Astra,0.064000,2.07
+481,API,Anthropic: Claude Fable 5.1,0.065000,2.35
+482,API,Anthropic: Claude Mythos 5.1,0.065000,2.35
+483,API,Mistral: Pixtral Large 2502,0.066000,1.14
+484,API,Perplexity: Sonar Deep Research,0.068000,1.13
+485,API,Perplexity: Sonar Reasoning Pro,0.068000,1.13
+486,API,Cohere: Command A,0.085000,1.13
+487,API,Cohere: Command R+ (08-2024),0.085000,1.13
+488,API,OpenAI: GPT Audio,0.085000,1.13
+489,API,OpenAI: GPT-4o,0.085000,1.13
+490,API,OpenAI: GPT-4o (2024-08-06),0.085000,1.13
+491,API,OpenAI: GPT-4o (2024-11-20),0.085000,1.13
+492,Subscription,ChatGPT Plus (GPT-6.2 Astra),0.094787,
+493,API,Perplexity: Sonar Pro,0.105000,1.13
+494,API,Perplexity: Sonar Pro Search,0.105000,1.13
+495,API,Anthropic: Claude Fable 5,0.110000,1.74
+496,API,Anthropic: Claude Mythos 5,0.110000,1.74
+497,API,OpenAI: GPT-6 Astra,0.110000,1.74
+498,API,OpenAI: GPT-6 Astra Pro,0.110000,1.74
+499,API,MagicPath: Juice 1,0.113600,1.13
+500,Subscription,ChatGPT Plus (GPT-6 Astra),0.113636,
+501,API,OpenAI: GPT-5.4 Image 2,0.135000,1.40
+502,API,OpenAI: GPT-5.6 Cyber,0.150000,1.67
+503,API,Anthropic: Claude Opus 4.1,0.165000,1.74
+504,API,OpenAI: GPT-4o (2024-05-13),0.165000,1.14
+505,API,OpenAI: GPT-5.2 Pro,0.798000,1.12
+506,API,OpenAI: GPT-5.4 Pro,1.080000,1.12
+507,API,OpenAI: GPT-5.5 Pro,1.080000,1.12
