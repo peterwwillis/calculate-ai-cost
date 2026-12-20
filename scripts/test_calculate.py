@@ -1,7 +1,13 @@
+import csv
+import os
 import unittest
 
 import catalog
-from calculate import _subscription_result, calculate_api_cost_per_request, get_subscriptions
+from calculate import (CSV_OUTPUT_FILE, _subscription_result,
+                       calculate_api_cost_per_request, get_subscriptions,
+                       is_batch_api)
+
+CSV_FILE = CSV_OUTPUT_FILE
 
 
 class SubscriptionDataTests(unittest.TestCase):
@@ -119,6 +125,15 @@ class SubscriptionDataTests(unittest.TestCase):
         self.assertEqual(self.subscriptions["Kimi Allegretto"]["credits_monthly"], 150)
         self.assertEqual(self.subscriptions["Kimi Allegro"]["credits_monthly"], 360)
         self.assertEqual(self.subscriptions["Kimi Vivace"]["credits_monthly"], 720)
+
+    def test_batch_endpoints_are_skipped(self):
+        self.assertTrue(is_batch_api("deepseek/deepseek-v4.1-flash:batch"))
+        self.assertTrue(is_batch_api("deepseek/deepseek-v4.1-flash-1017:BATCH"))
+        self.assertFalse(is_batch_api("deepseek/deepseek-v4.1-flash"))
+        with open(CSV_FILE, newline="", encoding="utf-8") as handle:
+            batch = [row["Model"] for row in csv.DictReader(handle)
+                     if is_batch_api(row["Model"])]
+        self.assertEqual(batch, [], "batch pricing is in the comparison - run: make")
 
     def test_openrouter_cached_input_field_is_used(self):
         explicit = calculate_api_cost_per_request({

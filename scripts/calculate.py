@@ -94,6 +94,16 @@ def get_openrouter_pricing():
     return models_data
 
 
+def is_batch_api(model_id):
+    """True for an OpenRouter batch endpoint (id ending ":batch").
+
+    Batch is a discounted queue for offline jobs (data pipelines, evals).
+    Interactive coding cannot use it, so it is not a price a coding agent can
+    pay and it must not win a ranking.
+    """
+    return ":batch" in model_id.lower()
+
+
 def _apply_published_conversions(sub):
     """Turn published numbers in a plan row into the figures to compare.
 
@@ -403,6 +413,8 @@ def main():
         results.append(_subscription_result(sub))
 
     for api in api_models:
+        if is_batch_api(api.get("id", "")):
+            continue
         pricing = api.get("pricing", {})
         try:
             prompt_price = float(pricing.get("prompt", 0) or 0)
