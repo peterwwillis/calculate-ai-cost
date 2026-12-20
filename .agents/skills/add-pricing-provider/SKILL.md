@@ -29,6 +29,10 @@ No Python file needs a change to add or reprice a plan. `scripts/catalog.py`
 is the only reader of `data/`; the CSV, `reports/` and `wizard/data.js` are all
 generated from it.
 
+For routine refreshes of existing providers, use the
+`refresh-provider-prices` skill and the `providers/<id>/pull.py` scripts
+first. Use this skill for a new provider, plan or model.
+
 ## When to use me
 
 Use this when the user asks to:

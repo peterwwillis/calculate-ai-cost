@@ -40,6 +40,20 @@ data/  ->  scripts/calculate.py  ->  subscription_vs_api_comparison.csv
 - **A fact appears once.** If the same price would land in two files, one of
   them is a bug.
 
+## Refreshing provider data
+
+Each provider can have a deterministic pull script at
+`providers/<provider-id>/pull.py`. Run them with:
+
+```bash
+python3 scripts/refresh_providers.py --all
+python3 scripts/refresh_providers.py --provider awan --update-dates
+```
+
+See [providers/README.md](../providers/README.md) and
+`.agents/skills/refresh-provider-prices/SKILL.md`. Pull scripts observe and
+compare; `data/` stays the source of truth.
+
 ## Checking an edit
 
 ```bash
