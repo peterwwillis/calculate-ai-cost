@@ -1,5 +1,7 @@
 """The markdown tables must match data/. Regenerate, do not hand-edit."""
 
+import os
+import re
 import unittest
 
 import make_docs
@@ -16,6 +18,28 @@ class GeneratedDocsTests(unittest.TestCase):
                 text = handle.read()
             self.assertIn(make_docs.BEGIN.format(name), text, path)
             self.assertIn(make_docs.END.format(name), text, path)
+
+    def _links(self, readme):
+        with open(readme, encoding="utf-8") as handle:
+            return set(re.findall(r"\]\(\./([^)]+)\)", handle.read()))
+
+    def test_root_csv_is_linked_from_the_readme(self):
+        """The master CSV must be a download link on the published README."""
+        for name in sorted(os.listdir(make_docs.ROOT_DIR)):
+            if name.endswith(".csv"):
+                self.assertIn(name, self._links(make_docs.README),
+                              f"{name} is not linked from README.md")
+
+    def test_every_report_csv_is_linked_from_both_readmes(self):
+        """A CSV users can download must be reachable from the page they land on."""
+        reports_dir = os.path.join(make_docs.ROOT_DIR, "reports")
+        for name in sorted(os.listdir(reports_dir)):
+            if not name.endswith(".csv"):
+                continue
+            self.assertIn(f"reports/{name}", self._links(make_docs.README),
+                          f"{name} is not linked from README.md")
+            self.assertIn(name, self._links(make_docs.REPORTS_README),
+                          f"{name} is not linked from reports/README.md")
 
     def test_price_and_count_formatting(self):
         self.assertEqual(make_docs.money(20.0), "$20")

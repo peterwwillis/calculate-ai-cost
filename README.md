@@ -278,22 +278,28 @@ Below $0.50 the two plans count as the same deal and the cheaper one is listed f
 
 ### Decision Reports
 
-`scripts/make_reports.py` derives the small CSVs in [reports/](./reports) from the master CSV:
+`scripts/make_reports.py` derives the small CSVs in [reports/](./reports) from the master CSV. Every file below can be downloaded from the published site:
+
+<!-- BEGIN GENERATED: decision-reports -->
 
 | Report | Question it answers |
 | :--- | :--- |
-| `coding_subscription_picks.csv` | Two coding plan suggestions within a $50/month budget (inclusive): one built on the best flash coding models, one on the strongest coding models? |
-| `model_coding_leaderboard.csv` | Every model on every subscription up to $50/month (inclusive) with its measured coding score, evidence grade, and tier? |
-| `coding_plan_value.csv` | For each provider, which tier is the best value per dollar — and does a bigger tier buy more capacity at a *worse* rate? |
-| `docs/research/coding-model-benchmarks.md` | Measured coding benchmark comparison with sources, retrieval dates, and the update method |
-| `docs/research/benchmark-categories.md` | Sources, licences and coverage for the picker's benchmark categories (coding, reasoning, math, knowledge, agentic) |
-| `budget_tiers.csv` | Best options at fixed $0-$200 monthly budgets? |
-| `subscription_value_ranking.csv` | Which paid plan gives the most benchmark tokens per dollar? |
-| `subscription_worst_case_ranking.csv` | Same, under the conservative 50%-cache scenario? |
-| `model_value_ranking.csv` | For each model, which plan or API offers the best rate? |
-| `subscription_vs_api_break_even.csv` | At what monthly usage does a subscription beat same-model API pay-per-use? |
-| `best_case_ranking.csv` | Best-case cost per request (API with 100% cache hits vs fixed subscription quotas)? |
-| `rate_limit_bottlenecks.csv` | Which quota window (5-hour/weekly/monthly/daily) binds each plan? |
+| [coding_subscription_picks.csv](./reports/coding_subscription_picks.csv) | Two coding plan suggestions within a $50/month budget (inclusive): one built on the best flash coding models, one on the strongest coding models? |
+| [model_coding_leaderboard.csv](./reports/model_coding_leaderboard.csv) | Every model on every subscription up to $50/month (inclusive) with its measured coding score, evidence grade, and tier? |
+| [coding_plan_value.csv](./reports/coding_plan_value.csv) | For each provider, which tier is the best value per dollar - and does a bigger tier buy more capacity at a *worse* rate? |
+| [budget_tiers.csv](./reports/budget_tiers.csv) | Best options at fixed $0-$200 monthly budgets? |
+| [subscription_value_ranking.csv](./reports/subscription_value_ranking.csv) | Which paid plan gives the most benchmark tokens per dollar? |
+| [subscription_worst_case_ranking.csv](./reports/subscription_worst_case_ranking.csv) | Same, under the conservative 50%-cache scenario? |
+| [model_value_ranking.csv](./reports/model_value_ranking.csv) | For each model, which plan or API offers the best rate? |
+| [subscription_vs_api_break_even.csv](./reports/subscription_vs_api_break_even.csv) | At what monthly usage does a subscription beat same-model API pay-per-use? |
+| [best_case_ranking.csv](./reports/best_case_ranking.csv) | Best-case cost per request (API with 100% cache hits vs fixed subscription quotas)? |
+| [rate_limit_bottlenecks.csv](./reports/rate_limit_bottlenecks.csv) | Which quota window (5-hour/weekly/monthly/daily) binds each plan? |
+| [data_gaps.csv](./reports/data_gaps.csv) | Which facts are missing (price, benchmark, rate limit, lineup) and why no public source has them? |
+| [data_freshness.csv](./reports/data_freshness.csv) | How old is each provider's pricing data, and which providers are stale? |
+| [docs/research/coding-model-benchmarks.md](./docs/research/coding-model-benchmarks.md) | Measured coding benchmark comparison with sources, retrieval dates, and the update method |
+| [docs/research/benchmark-categories.md](./docs/research/benchmark-categories.md) | Sources, licences and coverage for the picker's benchmark categories (coding, reasoning, math, knowledge, agentic) |
+
+<!-- END GENERATED: decision-reports -->
 
 Both coding reports are computed from versioned data files, not hand-written
 lists: [data/models.json](./data/models.json) holds each model's measured

@@ -20,10 +20,22 @@ import sys
 
 import calculate
 import catalog
+import make_reports
 
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 README = os.path.join(ROOT_DIR, "README.md")
 PRICING_DOC = os.path.join(ROOT_DIR, "docs", "ai_pricing_comparison.md")
+REPORTS_README = os.path.join(ROOT_DIR, "reports", "README.md")
+
+# Research that answers a question but is not a CSV download.
+RESEARCH_DOCS = [
+    ("docs/research/coding-model-benchmarks.md",
+     "Measured coding benchmark comparison with sources, retrieval dates, and "
+     "the update method"),
+    ("docs/research/benchmark-categories.md",
+     "Sources, licences and coverage for the picker's benchmark categories "
+     "(coding, reasoning, math, knowledge, agentic)"),
+]
 
 BEGIN = "<!-- BEGIN GENERATED: {} -->"
 END = "<!-- END GENERATED: {} -->"
@@ -335,6 +347,24 @@ def render_worst_case_costs():
     )
 
 
+# --- download link regions -------------------------------------------------
+
+def render_decision_reports():
+    """README table: one link per report CSV, then the research docs."""
+    rows = [(f"[{name}](./reports/{name})", question)
+            for name, question in make_reports.REPORT_INDEX]
+    rows += [(f"[{path}](./{path})", question)
+             for path, question in RESEARCH_DOCS]
+    return table(["Report", "Question it answers"], [":---", ":---"], rows)
+
+
+def render_report_downloads():
+    """reports/README.md table: one link per report CSV in this directory."""
+    rows = [(f"[{name}](./{name})", question)
+            for name, question in make_reports.REPORT_INDEX]
+    return table(["Report", "Question it answers"], [":---", ":---"], rows)
+
+
 # --- pricing doc regions ---------------------------------------------------
 
 def render_api_offers():
@@ -397,6 +427,8 @@ REGIONS = [
     (README, "published-request-quotas", render_published_request_quotas),
     (README, "benchmark-estimates", render_benchmark_estimates),
     (README, "tracked-not-ranked", render_tracked_not_ranked),
+    (README, "decision-reports", render_decision_reports),
+    (REPORTS_README, "report-downloads", render_report_downloads),
     (PRICING_DOC, "api-offers", render_api_offers),
     (PRICING_DOC, "subscription-plans", render_subscription_plans),
 ]
